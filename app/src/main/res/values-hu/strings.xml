@@ -1,0 +1,1729 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2008 The Android Open Source Project
+    modified
+    SPDX-License-Identifier: Apache-2.0 AND GPL-3.0-only
+--><resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
+    <string name="vibrate_on_keypress">Rezgés billentyűleütésre</string>
+    <string name="sound_on_keypress">Hangjelzés billentyűleütésre</string>
+    <string name="popup_on_keypress">Felugró ablak billentyűleütésre</string>
+    <string name="settings_screen_preferences">Beállítások</string>
+    <string name="settings_screen_correction">"Szövegjavítás"</string>
+    <string name="settings_screen_advanced">"Speciális"</string>
+    <string name="settings_screen_theme">"Téma"</string>
+    <string name="enable_split_keyboard">Osztott billentyűzet engedélyezése</string>
+    <string name="language_switch_key_switch_input_method">"Váltás más beviteli módra"</string>
+    <string name="show_language_switch_key">Nyelvkapcsoló-billentyű</string>
+    <string name="abbreviation_unit_milliseconds">"%s ms"</string>
+    <string name="settings_system_default">Rendszer alapértelmezett</string>
+    <string name="use_personalized_dicts">"Testreszabott javaslatok"</string>
+    <string name="use_double_space_period">Dupla szóköz ponttá válik</string>
+    <string name="use_double_space_period_summary">A szóköz kétszeri megérintése beszúr egy pontot és egy szóközt</string>
+    <string name="auto_cap">Automatikus nagy kezdőbetű</string>
+    <string name="auto_cap_summary">"Minden mondat első szava nagybetűvel"</string>
+    <string name="edit_personal_dictionary">"Személyes szótár"</string>
+    <string name="main_dictionary">"Fő szótár"</string>
+    <string name="prefs_show_suggestions">Javítási javaslatok megjelenítése</string>
+    <string name="prefs_show_suggestions_summary">Javasolt szavak megjelenítése gépelés közben</string>
+    <string name="prefs_block_potentially_offensive_title">"Sértő szavak kizárása"</string>
+    <string name="prefs_block_potentially_offensive_summary">Ne javasoljon feltehetően sértő szavakat</string>
+    <string name="autocorrect">"Automatikus javítás"</string>
+    <string name="auto_correction_summary">A szóköz és az írásjelek automatikusan kijavítják a rosszul beírt szavakat</string>
+    <string name="auto_correction_threshold_mode_modest">"Mérsékelt"</string>
+    <string name="auto_correction_threshold_mode_aggressive">"Agresszív"</string>
+    <string name="auto_correction_threshold_mode_very_aggressive">"Nagyon agresszív"</string>
+    <string name="bigram_prediction">"Következő szóra vonatkozó javaslatok"</string>
+    <string name="bigram_prediction_summary">"Az előző szó felhasználása a javaslatoknál"</string>
+    <string name="gesture_input">Kézmozdulat-gépelés engedélyezése</string>
+    <string name="gesture_input_summary">Szó beírása a betűkön való csúsztatással</string>
+    <string name="gesture_preview_trail">Kézmozdulat nyomának megjelenítése</string>
+    <string name="gesture_floating_preview_text">"Dinamikus lebegő előnézet"</string>
+    <string name="gesture_space_aware">Kifejezés-ujjmozdulat</string>
+    <string name="gesture_space_aware_summary">A szóköz feletti csúsztatás szóközt szúr be</string>
+    <string name="subtype_en_GB">Angol (brit)</string>
+    <string name="subtype_en_US">Angol (amerikai)</string>
+    <string name="subtype_es_US">Spanyol (amerikai)</string>
+    <string name="subtype_hi_Latn">"Hinglish (hindi-angol)"</string>
+    <string name="subtype_sr_Latn">"Szerb (latin)"</string>
+    <string name="subtype_generic_traditional">%s (Hagyományos)</string>
+    <string name="subtype_generic_compact">%s (Kompakt)</string>
+    <string name="subtype_no_language">"Nincs nyelv"</string>
+    <string name="subtype_emoji">Emodzsi</string>
+    <string name="add">"Hozzáadás"</string>
+    <string name="save">"Mentés"</string>
+    <string name="subtype_locale">"Nyelv"</string>
+    <string name="keyboard_layout_set">"Elrendezés"</string>
+    <string name="prefs_keypress_vibration_duration_settings">Billentyűleütés rezgési időtartama</string>
+    <string name="prefs_keypress_sound_volume_settings">Billentyűleütés hangereje</string>
+    <string name="prefs_key_longpress_timeout_settings">Billentyűk nyomva tartásának késleltetése</string>
+    <string name="prefs_enable_emoji_alt_physical_key">Emodzsi a fizikai billentyűhöz</string>
+    <string name="prefs_enable_emoji_alt_physical_key_summary">Fizikai Alt-billentyű megjeleníti a emodzsipalettát</string>
+    <string name="button_default">"Alapértelmezett"</string>
+    <string name="setup_welcome_title">Üdvözöljük a(z) %s alkalmazásban</string>
+    <string name="setup_start_action">"Első lépések"</string>
+    <string name="setup_steps_title">%s beállítása</string>
+    <string name="setup_step1_title">%s engedélyezése</string>
+    <string name="setup_step1_instruction">Ellenőrizze a következőt: „%s” a saját nyelvén a beviteli beállításokban. Ezzel engedélyezheti, hogy fusson a készülékén.</string>
+    <string name="setup_step1_action">Engedélyezés a beállításokban</string>
+    <string name="setup_step2_title">Váltás erre: %s</string>
+    <string name="setup_step2_instruction">Válassza ki a következőt: „%s” mint aktív szövegbeviteli eszközét.</string>
+    <string name="setup_step2_action">"Váltás a beviteli módok között"</string>
+    <string name="setup_step3_title">Gratulálunk, minden beállításra került!</string>
+    <string name="setup_step3_instruction">Mostantól a következővel: %s gépelhetsz a kedvenc alkalmazásaidban.</string>
+    <string name="setup_finish_action">"Befejeződött"</string>
+    <string name="dictionary_category_title">Szótárbővítmények</string>
+    <string name="dictionary_available">"Van rendelkezésre álló szótár"</string>
+    <string name="settings">"Beállítások"</string>
+    <string name="delete">"Törlés"</string>
+    <string name="version_text">%s verzió</string>
+    <string name="user_dict_settings_add_shortcut_option_name">Gyorsbillentyű:</string>
+    <string name="user_dict_settings_add_locale_option_name">"Nyelv:"</string>
+    <string name="user_dict_settings_add_word_hint">"Írjon be egy szót"</string>
+    <string name="user_dict_settings_add_shortcut_hint">Nem kötelező gyorsbillentyű</string>
+    <string name="user_dict_settings_edit_dialog_title">"Szó szerkesztése"</string>
+    <string name="user_dict_settings_all_languages">Minden nyelvhez</string>
+    <string name="settings_category_clipboard_history">Vágólapelőzmények</string>
+    <string name="settings_category_correction">Javítások</string>
+    <string name="settings_category_suggestions">Javaslatok</string>
+    <string name="settings_category_experimental">Kísérleti</string>
+    <string name="settings_no_limit">Korlátlan</string>
+    <string name="enable_clipboard_history">Vágólap előzményeinek engedélyezése</string>
+    <string name="key_borders">Betűhatárok</string>
+    <string name="ime_settings">LeanType</string>
+    <string name="android_spell_checker_settings">LeanType helyesírás-ellenőrző beállításai</string>
+    <string name="settings_category_additional_keys">További billentyűk</string>
+    <string name="delete_swipe_summary">A törlés billentyűről való csúsztatással nagyobb szövegrészleteket jelölhet ki és távolíthat el</string>
+    <string name="enable_clipboard_history_summary">Ha le van tiltva, a vágólapbillentyű beilleszti a vágólap tartalmát, ha van</string>
+    <string name="prefs_keyboard_height_scale">Billentyűzet magassága</string>
+    <string name="number_row_summary">A számsor mindig jelenjen meg</string>
+    <string name="show_hints">Billentyűtippek megjelenítése</string>
+    <string name="show_hints_summary">Nyomva tartási tippek megjelenítése</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">A szóközbillentyű nyomva tartásával a beviteli mód kiválasztási menüje jelenik meg</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">Beviteli mód megváltoztatása a szóközzel</string>
+    <string name="day_night_mode">Automatikus nappali/éjszakai mód</string>
+    <string name="spell_checker_service_name">LeanType helyesírás-ellenőrző</string>
+    <string name="delete_swipe">Törlés csúsztatással</string>
+    <string name="show_emoji_key">Emodzsibillentyű</string>
+    <string name="incognito">Inkognitómód kényszerítése</string>
+    <string name="prefs_force_incognito_mode_summary">Új szavak tanulásának letiltása</string>
+    <string name="more_keys_strip_description">Több billentyű</string>
+    <string name="autospace_after_punctuation">Szóköz automatikus beszúrása az írásjelek után</string>
+    <string name="autospace_after_punctuation_summary">Szóköz automatikus beszúrása az írásjelek után új szó beírásakor</string>
+    <string name="number_row">Számsor</string>
+    <string name="day_night_mode_summary">A megjelenés követi a rendszerbeállításokat</string>
+    <string name="use_personalized_dicts_summary">"Javaslatok javítása a kommunikáció és begépelt adatok alapján"</string>
+    <string name="label_go_key">Ugrás</string>
+    <string name="label_next_key">Következő</string>
+    <string name="label_previous_key">"Előző"</string>
+    <string name="label_done_key">"Kész"</string>
+    <string name="label_send_key">Küldés</string>
+    <string name="label_search_key">Keresés</string>
+    <string name="label_pause_key">Szüneteltetés</string>
+    <string name="label_wait_key">Várakozás</string>
+    <string name="split_spacer_scale">Osztott távolság</string>
+    <string name="language_switch_key_switch_both">Mindkettő váltása</string>
+    <string name="prefs_always_show_suggestions">A javaslatok mindig jelenjenek meg</string>
+    <string name="more_autocorrect">Több automatikus javítás</string>
+    <string name="more_autocorrect_summary">Automatikus javítás akkor is, ha a beviteli mező nem kéri kifejezetten</string>
+    <string name="auto_correction_confidence">Automatikus javítás megbízhatósága</string>
+    <string name="prefs_always_show_suggestions_summary">Más alkalmazások a javaslatok letiltására vonatkozó kérésének mellőzése (problémákat okozhat)</string>
+    <string name="switch_language">Nyelvváltás</string>
+    <string name="abbreviation_unit_minutes">%s perc</string>
+    <string name="backup_restore_message">Mentés vagy betöltés fájlból. Figyelem: a visszaállítás felülírja a meglévő adatokat</string>
+    <string name="backup_error">Biztonsági mentési hiba: %s</string>
+    <string name="restore_error">Hiba a mentés visszaállításakor: %s</string>
+    <string name="button_backup">Biztonsági mentés</string>
+    <string name="backup_restore_title">Biztonsági mentés és visszaállítás</string>
+    <string name="show_popup_keys_more">Gyakori változatok hozzáadása</string>
+    <string name="show_popup_keys_normal">Billentyűzetnyelvben megadott változatok megjelenítése</string>
+    <string name="url_detection_title">Webcímfelismerés</string>
+    <string name="show_popup_keys_all">Minden elérhető változat hozzáadása</string>
+    <string name="popup_order">Felugró billentyű sorrendjének kiválasztása</string>
+    <string name="popup_keys_number" tools:keep="@string/popup_keys_number">Számsor</string>
+    <string name="popup_keys_language_priority" tools:keep="@string/popup_keys_language_priority">Nyelv (elsőbbség)</string>
+    <string name="popup_keys_layout" tools:keep="@string/popup_keys_layout">Elrendezés</string>
+    <string name="popup_keys_symbols" tools:keep="@string/popup_keys_symbols">Szimbólumok</string>
+    <string name="toolbar_keys">Eszköztárbillentyűk kiválasztása</string>
+    <string name="clear_clipboard" tools:keep="@string/clear_clipboard">Vágólap ürítése</string>
+    <string name="voice" tools:keep="@string/voice">Hangbevitel</string>
+    <string name="clipboard" tools:keep="@string/clipboard">Vágólap</string>
+    <string name="full_right" tools:keep="@string/full_right">Teljesen jobbra</string>
+    <string name="left" tools:keep="@string/left">Balra</string>
+    <string name="right" tools:keep="@string/right">Jobbra</string>
+    <string name="prefs_bottom_padding_scale">Alsó margó mérete</string>
+    <string name="full_left" tools:keep="@string/full_left">Teljesen balra</string>
+    <string name="up" tools:keep="@string/up">Felfelé</string>
+    <string name="show_popup_hints_summary">Tippek megjelenítése, ha egy billentyű nyomva tartása további funkciókat indít el</string>
+    <string name="prefs_narrow_key_gaps">Keskeny billentyűhézagok</string>
+    <string name="localized_number_row">Helyi számsor</string>
+    <string name="localized_number_row_summary">A latin számok helyett a helyi számok előnyben részesítése</string>
+    <string name="hint_source">Tipp forrásának kiválasztása</string>
+    <string name="one_handed" tools:keep="@string/one_handed">Egykezes mód</string>
+    <string name="down" tools:keep="@string/down">Lefelé</string>
+    <string name="theme_name_darker" tools:keep="@string/theme_name_darker">Sötétebb</string>
+    <string name="select_color_functional_key_background">Funkcióbillentyű háttere</string>
+    <string name="select_input_method">Beviteli mód választása</string>
+    <string name="hidden_features_message">► A rögzített eszköztár billentyűinek nyomva tartása további funkciókat eredményez: \\&lt;br\\&gt;\n• vágólap ￫ beillesztés \\&lt;br\\&gt;\n• mozgás balra/jobbra ￫ szó balra/jobbra \\&lt;br\\&gt;\n• mozgás fel/le ￫ lapozás felfelé/lefelé \\&lt;br\\&gt;\n• szó balra/jobbra ￫ sor elejére/végére \\&lt;br\\&gt;\n• lapozás fel/le ￫ oldal elejére/végére \\&lt;br\\&gt;\n• másolás ￫ kivágás \\&lt;br\\&gt;\n• szó kijelölése ↔ összes kijelölése \\&lt;br\\&gt;\n• visszavonás ↔ mégis \\&lt;br\\&gt; \\&lt;br\\&gt;\n► A javaslatsáv eszköztárában lévő billentyűket nyomva tartva rögzítheti a javaslatsávon. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Tartsa nyomva a vessző billentyűt a vágólapnézet, emodzsinézet, egykezes mód, beállítások vagy a nyelvváltás eléréséhez: \\&lt;br\\&gt;\n• Az Emodzsinézet és a nyelvváltás eltűnik, ha a megfelelő billentyű engedélyezve van; \\&lt;br\\&gt;\n• Egyes elrendezéseknél ez nem a vessző billentyű, hanem az ugyanabban a pozícióban lévő billentyű (pl. Dvorak elrendezésnél a „q” billentyű). \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Ha az inkognitó mód engedélyezve van, a rendszer nem tanul szavakat, és nem ad hozzá emodzsikat a közelmúltban használtakhoz. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Nyomja meg az Inkognitóikont az eszköztár eléréséhez. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Csúsztatott billentyűbevitel: Csúsztassa az ujját a shift billentyű irányából egy másik billentyű felé, hogy egyetlen nagybetűt gépeljen: \\&lt;br\\&gt;\n• Ez működik a „?123” billentyűvel is, ha egyetlen szimbólumot szeretne beírni a szimbólum billentyűzetről, és a kapcsolódó billentyűkkel is. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Tartsa lenyomva a shift vagy a szimbólum billentyűt, nyomjon meg egy vagy több billentyűt, majd engedje fel a shift vagy a szimbólum billentyűt, hogy visszatérjen az előző billentyűzethez. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Tartson nyomva egy javaslatot a javaslatsávon, hogy több javaslatot jelenítsen meg, valamint egy törlés billentyűt a javaslat eltávolításához. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Csúsztassa az ujját egy javaslatról felfelé, hogy több javaslatot nyisson meg, és engedje fel a kívánt javaslaton a kiválasztásához. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Tartson nyomva egy elemet a vágólap előzményeiben, hogy rögzítse (a vágólapon marad, amíg fel nem oldja a rögzítést). \\&lt;br\\&gt; \\&lt;br\\&gt;\n► A vágólapnézetben csúsztassa balra az ujját egy bejegyzés eltávolításához (kivéve, ha az rögzítve van). \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Jelöljön ki szöveget, és nyomja meg a shift billentyűt a nagybetűs, kisbetűs és szavakkal kezdődő nagybetűs módok közötti váltáshoz. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Hozzáadhat szótárakat, ha megnyitja azokat egy fájlböngészőben: \\&lt;br\\&gt;\n• Ez csak \\&lt;i\\&gt;content-uris\\&lt;/i\\&gt; és nem \\&lt;i\\&gt;file-uris\\&lt;/i\\&gt; esetén működik, ami azt jelenti, hogy egyes fájlböngészőkkel nem működhet. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Azon felhasználók számára, akik root hozzáféréssel kézzel végeznek biztonsági mentéseket: \\&lt;br\\&gt;\n• Az Android 7-től kezdve a megosztott beállítások fájlja nem az alapértelmezett helyen van, mivel az alkalmazás %s-t használ. Ez azért szükséges, hogy a beállításokat a készülék feloldása előtt is lehessen olvasni, pl. a rendszerindításkor; \\&lt;br\\&gt;\n• A fájl a /data/user\\_de/0/package\\_id/shared\\_prefs/ helyen található, bár ez a készüléktől és az Android verziótól függően változhat. \\&lt;br\\&gt; \\&lt;br\\&gt;\n\\&lt;i\\&gt;\\&lt;b\\&gt;Hibakeresési mód / hibakeresési APK\\&lt;/b\\&gt;\\&lt;/i\\&gt; \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Tartson nyomva egy javaslatot, hogy megjelenítse a forrásszótárt. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Ha hibakeresési APK-t használ, a Hibakeresési beállításokat a Speciális beállításokban találja, bár a hasznossága korlátozott, kivéve a szótárak naplózását. \\&lt;br\\&gt;\n• Egy kiadási APK-hoz többször meg kell érintenie a verziószámot a \\&lt;i\\&gt;Névjegy\\&lt;/i\\&gt; menüpontban, majd a hibakeresési beállításokat a \\&lt;i\\&gt;Speciális beállítások\\&lt;/i\\&gt; menüpontban találja. \\&lt;br\\&gt;\n• A \\&lt;i\\&gt;Javaslatok információinak megjelenítése\\&lt;/i\\&gt; engedélyezésekor a javaslatok tetején néhány apró szám jelenik meg, amelyek a belső pontszámot és a forrásszótárt mutatják. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Az alkalmazás összeomlása esetén a Beállítások megnyitásakor a rendszer rákérdez, hogy szeretné-e az összeomlási naplókat. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► Ha többnyelvű gépelést használ, a szóközsávon egy megbízhatósági érték jelenik meg, amelyet az jelenleg használt nyelv meghatározására használnak. \\&lt;br\\&gt; \\&lt;br\\&gt;\n► A javaslatok tetején néhány apró szám jelenik meg, amelyek a belső pontszámot és a forrásszótárt mutatják (letiltható).</string>
+    <string name="subtype_xdq">Kaitag</string>
+    <string name="button_title_add_custom_layout">Egyéni elrendezés hozzáadása</string>
+    <string name="edit_layout">Koppintson a tiszta elrendezésre a szerkesztéshez</string>
+    <string name="layout_symbols_arabic" tools:keep="@string/layout_symbols_arabic">Szimbólumok (Arab)</string>
+    <string name="layout_phone" tools:keep="@string/layout_phone">Telefon</string>
+    <string name="dictionary_file_error">Hiba: A kiválasztott fájl nem egy érvényes szótárfájl</string>
+    <string name="dictionary_file_wrong_script">Hiba: a parancsfájl nem kompatibilis a billentyűzettel</string>
+    <string name="dictionary_load_error">Hiba a szótár betöltésekor</string>
+    <string name="user_dict_word_already_present">Ez a szó már benne van a(z) %s felhasználói szótárban. Írjon egy másikat.</string>
+    <string name="theme_colors">Színek</string>
+    <string name="theme_name_light" tools:keep="@string/theme_name_light">Világos</string>
+    <string name="settings_screen_about">Névjegy</string>
+    <string name="dialog_close">Bezárás</string>
+    <string name="text_tap_languages">Koppintson a nyelvre a beállítások megnyitásához</string>
+    <string name="hidden_features_title">Rejtett funkciók leírása</string>
+    <string name="layout_symbols" tools:keep="@string/layout_symbols">Szimbólumok</string>
+    <string name="theme_name_user" tools:keep="@string/theme_name_user">Felhasználó által meghatározott</string>
+    <string name="show_horizontal_space_swipe">Vízszintes csúsztatás a szóközön</string>
+    <string name="show_vertical_space_swipe">Függőleges csúsztatás a szóközön</string>
+    <string name="button_restore">Visszaállítás</string>
+    <string name="secondary_locale">Többnyelvű gépelés</string>
+    <string name="load_gesture_library">Kézmozdulat-gépelési könyvtár betöltése</string>
+    <string name="load_gesture_library_message">Szükség lesz a(z) „%s” nevű könyvtárra. Az összeférhetetlen könyvtárak összeomlást okozhatnak a ujjmozdulat-gépelés használatakor.\n\nFigyelem: külső kód betöltése biztonsági kockázatot jelenthet. Csak olyan forrásból származó könyvtárat használjon, amelyben megbízik.</string>
+    <string name="checksum_mismatch_message">Ismeretlen könyvtárfájl. Biztos benne, hogy egy megbízható forrásból szerezte be és a következőhöz való: „%s”?</string>
+    <string name="show_popup_keys_title">Több diakritikus jel megjelenítése a felugró menüben</string>
+    <string name="url_detection_summary">Webcímek felismerése és egy szóként kezelése</string>
+    <string name="language_and_layouts_title">Nyelvek és elrendezések</string>
+    <string name="select_word" tools:keep="@string/select_word">Szó kiválasztása</string>
+    <string name="undo" tools:keep="@string/undo">Visszavonás</string>
+    <string name="redo" tools:keep="@string/redo">Mégis</string>
+    <string name="show_popup_hints">Funkcióbillentyűk megjelenítése</string>
+    <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
+    <string name="subtype_generic_sebeolsik_390">%s (Sebeolsik 390)</string>
+    <string name="subtype_generic_sebeolsik_final">%s (Sebeolsik Végleges)</string>
+    <string name="message_add_custom_layout">Válasszon ki egy kompatibilis formátumú fájlt. A formátumokkal kapcsolatos információk a(z) %s oldalon találhatók.</string>
+    <string name="file_read_error">Fájl nem olvasható</string>
+    <string name="delete_layout">Biztosan törli a(z) %s nevű egyéni elrendezést?</string>
+    <string name="layout_error">Elrendezési hiba: %s</string>
+    <string name="layout_symbols_shifted" tools:keep="@string/layout_symbols_shifted">Több szimbólum</string>
+    <string name="layout_phone_symbols" tools:keep="@string/layout_phone_symbols">Telefonszimbólumok</string>
+    <string name="layout_number" tools:keep="@string/layout_number">Számok</string>
+    <string name="layout_numpad" tools:keep="@string/layout_numpad">Számbillentyűzet</string>
+    <string name="layout_numpad_landscape" tools:keep="@string/layout_numpad_landscape">Számbillentyűzet (fekvő)</string>
+    <string name="customize_background_image">Háttérkép beállítása</string>
+    <string name="day_or_night_image">Legyen külön kép nappali és éjszakai módban?</string>
+    <string name="day_or_night_day">Nappali</string>
+    <string name="day_or_night_night">Éjszakai</string>
+    <string name="dictionary_settings_category">Szótárak</string>
+    <string name="internal_dictionary_summary">Belső alap szótár</string>
+    <string name="add_new_dictionary_title">Szótár hozzáadása fájlból</string>
+    <string name="button_select_language">Nyelv kiválasztása</string>
+    <string name="replace_dictionary_message">Biztosan lecseréli a(z) \"%1$s\" szótárat? \n \nJelenlegi szótár: \n%2$s \n \nÚj szótár: \n%3$s</string>
+    <string name="replace_dictionary">Szótár lecserélése</string>
+    <string name="no_dictionary_message">"Szótár nélkül csak a korábban beírt szövegekre kap javaslatokat.&lt;br&gt;\n        Letöltheti a szótárakat innen: %1$s, vagy ellenőrizheti, hogy a(z) „%2$s” szótár közvetlenül letölthető-e innen: %3$s."</string>
+    <string name="add_dictionary">Válasszon egy hozzáadandó szótárat. „.dict” formátumú szótárakat innen: %s tölthet le.</string>
+    <string name="dictionary_link_text">itt</string>
+    <string name="available_dictionary_experimental">%s (kísérleti)</string>
+    <string name="user_dict_settings_add_weight_value">Súly:</string>
+    <string name="theme_style">Stílus</string>
+    <string name="style_name_Rounded" tools:keep="@string/style_name_Rounded">Lekerekített</string>
+    <string name="theme_colors_night">Színek (éjszakai)</string>
+    <string name="theme_navbar">Színes navigációs sáv</string>
+    <string name="theme_name_holo_white" tools:keep="@string/theme_name_holo_white">Holo Fehér</string>
+    <string name="theme_name_dark" tools:keep="@string/theme_name_dark">Sötét</string>
+    <string name="theme_name_black" tools:keep="@string/theme_name_black">Fekete</string>
+    <string name="theme_name_dynamic" tools:keep="@string/theme_name_dynamic">Dinamikus színek</string>
+    <string name="theme_name_blue_gray" tools:keep="@string/theme_name_blue_gray">Kékes szürke</string>
+    <string name="theme_name_brown" tools:keep="@string/theme_name_brown">Barna</string>
+    <string name="theme_name_chocolate" tools:keep="@string/theme_name_chocolate">Csokoládé</string>
+    <string name="theme_name_cloudy" tools:keep="@string/theme_name_cloudy">Felhős</string>
+    <string name="theme_name_forest" tools:keep="@string/theme_name_forest">Erdő</string>
+    <string name="theme_name_indigo" tools:keep="@string/theme_name_indigo">Indigó</string>
+    <string name="theme_name_pink" tools:keep="@string/theme_name_pink">Rózsaszín</string>
+    <string name="theme_name_sand" tools:keep="@string/theme_name_sand">Homok</string>
+    <string name="theme_name_violette" tools:keep="@string/theme_name_violette">Ibolya</string>
+    <string name="auto_user_color">Szín automatikus kiválasztása</string>
+    <string name="select_color_background">Billentyűzet háttere</string>
+    <string name="select_color_key">Billentyűfelirat</string>
+    <string name="select_color_key_hint">Billentyűtippszöveg</string>
+    <string name="select_color_suggestion">Javaslatsáv szövege</string>
+    <string name="select_color_key_background">Billentyűháttér</string>
+    <string name="select_color_spacebar_background">Szóközbillentyű háttere</string>
+    <string name="select_color_spacebar_text">Szóközbillentyű szövege</string>
+    <string name="select_color_accent">Kiemelőszín</string>
+    <string name="select_color_gesture">Kézmozdulat-gépelés</string>
+    <string name="version">Verzió</string>
+    <string name="about_github_link">Megtekintés a GitHubon</string>
+    <string name="save_log">Napló mentése</string>
+    <string name="license">Nyílt forráskódú licenc</string>
+    <string name="gnu_gpl">GNU General Public License v3.0</string>
+    <string name="settings_screen_appearance">Megjelenés</string>
+    <string name="hidden_features_summary">Olyan funkciók megjelenítése, amelyek észrevétlenek maradhatnak</string>
+    <string name="hidden_features_text">eszköz által védett tároló</string>
+    <string name="action_none">Semmi</string>
+    <string name="space_swipe_move_cursor_entry">Kurzor mozgatása</string>
+    <string name="popup_order_and_hint_source">Felugró billentyűk sorrendjének és tippek forrása</string>
+    <string name="layout_functional_keys_symbols" tools:keep="@string/layout_functional_keys_symbols">Funkcióbillentyűk (Szimbólumok)</string>
+    <string name="landscape">Fekvő</string>
+    <string name="prefs_space_bar_text">Egyéni szöveg a szóközbillentyűn</string>
+    <string name="prefs_always_show_suggestions_except_web_text">Ne jelenítsen meg mindig javaslatokat a webes szerkesztőmezőkben</string>
+    <string name="emoji" tools:keep="@string/emoji">Emodzsi</string>
+    <string name="backspace_reverts_autocorrect">Backspace billentyű visszavonja az automatikus javítást</string>
+    <string name="enable_split_keyboard_landscape">Osztott billentyűzet engedélyezése (fekvő)</string>
+    <string name="gesture_fast_typing_cooldown_instant">Mindig azonnal induljon el</string>
+    <string name="suggest_clipboard_content">Vágólap tartalmának javaslása</string>
+    <string name="suggest_clipboard_content_summary">A közelmúltban másolt vágólaptartalom megjelenítése javaslatként</string>
+    <string name="custom_font">Egyéni betűtípus beállítása fájlból</string>
+    <string name="subtype_probhat_bn_BD">%s (Probhat)</string>
+    <string name="remove_redundant_popups">Felesleges felugró ablakok eltávolítása</string>
+    <string name="remove_redundant_popups_summary">Elnyomja a már az alapelrendezésben szereplő felugró billentyűket</string>
+    <string name="backup_restored">Biztonsági mentés visszaállítva</string>
+    <string name="icon_style">Ikonstílus</string>
+    <string name="space_swipe_toggle_numpad_entry">Számbillentyűzet be/ki</string>
+    <string name="page_start" tools:keep="@string/page_start">Oldal tetejére</string>
+    <string name="page_end" tools:keep="@string/page_end">Oldal aljára</string>
+    <string name="page_up" tools:keep="@string/page_up">Felfelé lapozás</string>
+    <string name="prefs_emoji_font_scale">Emodzsinézet betűmérete</string>
+    <string name="subtype_baishakhi_bn_IN">%s (Baishakhi)</string>
+    <string name="layout_functional_keys" tools:keep="@string/layout_functional_keys">Funkcióbillentyűk</string>
+    <string name="layout_functional_keys_symbols_shifted" tools:keep="@string/layout_functional_keys_symbols_shifted">Funkcióbillentyűk (Több szimbólum)</string>
+    <string name="prefs_key_emoji_max_sdk">Emodzsiverzió felülírása</string>
+    <string name="discussion_section_link">vita rész</string>
+    <string name="label_tab_key" tools:keep="@string/label_tab_key">Tab</string>
+    <string name="label_bin" tools:keep="@string/label_bin">Törlés</string>
+    <string name="toolbar_mode">Eszköztármód</string>
+    <string name="subtype_dru">Dargwa (Urakhi)</string>
+    <string name="label_switch_onehanded_key" tools:keep="@string/label_switch_onehanded_key">Egykezes mód oldalának átváltása</string>
+    <string name="prefs_language_swipe_distance">Vízszintes húzási küszöb</string>
+    <string name="prefs_emoji_skin_tone">Alapértelmezett emodzsibőrszín</string>
+    <string name="suggest_emojis">Emodzsik ajánlása</string>
+    <string name="suggest_emojis_summary">Emodzsiszótár használata a normál javaslatokban</string>
+    <string name="language_switch_key_behavior">Nyelvválasztó billentyű viselkedése</string>
+    <string name="auto_correct_shortcuts">Gyorsbillentyűk automatikus javítása</string>
+    <string name="auto_correct_shortcuts_summary">Ha engedélyezve van, a gyorsbillentyűk kibővíthetők az automatikus javítással</string>
+    <string name="center_suggestion_text_to_enter">Mindig a középső javaslat használata</string>
+    <string name="center_suggestion_text_to_enter_summary">Szóköz vagy írásjel leütésével a középső javaslat beírása</string>
+    <string name="number_row_hints">Tippek megjelenítése a számsorban</string>
+    <string name="show_tld_popup_keys_summary">Webcímek és e-mail-címek beírásakor a pont billentyű leütésére megjelenő felugró ablakokat cserélje ki felső szintű tartománynevekre</string>
+    <string name="toolbar_mode_expandable">Eszköztárbillentyűk és javaslatok</string>
+    <string name="toolbar_mode_toolbar_keys">Csak eszköztárbillentyűk</string>
+    <string name="toolbar_mode_suggestion_strip">Csak javaslatok</string>
+    <string name="toolbar_mode_hidden">Rejtett</string>
+    <string name="page_down" tools:keep="@string/page_down">Lefelé lapozás</string>
+    <string name="quick_pin_toolbar_keys">Eszköztárbillentyű kitűzése nyomva tartáskor</string>
+    <string name="prefs_long_press_symbol_for_numpad">Szimbólumbillentyű nyomva tartása a számbillentyűzethez</string>
+    <string name="subtype_st">Sesotho</string>
+    <string name="prefs_emoji_key_fit">Emodzsibillentyű méretének beállítása a betűmérettel</string>
+    <string name="subtype_dag">Dagbani</string>
+    <string name="subtype_with_layout_generic">%1$s (%2$s)</string>
+    <string name="subtype_generic_extended">%s (Kiterjesztett)</string>
+    <string name="customize_background_image_landscape">Háttérkép beállítása (fekvő)</string>
+    <string name="summary_customize_background_image_landscape">Ha nincs beállítva, akkor állókép lesz használva</string>
+    <string name="customize_currencies">Pénznemek testreszabása</string>
+    <string name="after_emoji">Emodzsi kiválasztása az emodzsinézetben</string>
+    <string name="label_shift_key" tools:keep="@string/label_shift_key">Shift</string>
+    <string name="vibrate_in_dnd_mode">Rezgés ne zavarjanak módban is</string>
+    <string name="show_emoji_descriptions">Emodzsi leírásának megjelenítése nyomva tartáskor</string>
+    <string name="settings_category_space">Szóköz</string>
+    <string name="use_apps_dict">Alkalmazásnevek keresése</string>
+    <string name="use_apps_dict_summary">Telepített alkalmazások neveinek használata a javaslatokhoz és javításokhoz</string>
+    <string name="suggest_punctuation">Írásjel-javaslatok</string>
+    <string name="suggest_punctuation_summary">Ha nincs más javaslat, akkor jelenítse meg az írásjeleket</string>
+    <string name="gesture_floating_preview_static">Lebegő előnézet</string>
+    <string name="gesture_floating_preview_static_summary">Ajánlott szó megjelenítése ujjmozdulat-gépelés közben</string>
+    <string name="gesture_floating_preview_dynamic_summary">Előnézet mozgatása ujjmozdulat-gépelés közben</string>
+    <string name="gesture_trail_fadeout_duration">Mozdulat nyomának megjelenési ideje</string>
+    <string name="timestamp_format_title">Időbélyeg-billentyű formátuma</string>
+    <string name="locales_with_dict">Szótárral rendelkező nyelvek</string>
+    <string name="autospace_after_suggestion">Automatikus szóközbeszúrás egy javaslat kiválasztása után</string>
+    <string name="autospace_before_gesture_typing">Automatikus szóközbeszúrás a ujjmozdulat-gépeléssel történő bevitel előtt</string>
+    <string name="autospace_after_gesture_typing">Automatikus szóközbeszúrás a ujjmozdulat-gépelés után</string>
+    <string name="shift_removes_autospace">Shift billentyű leütésekor nincs automatikus szóköz</string>
+    <string name="shift_removes_autospace_summary">A Shift billentyű eltávolítja a függőben lévő automatikus szóközt</string>
+    <string name="show_popup_keys_main">Nagyon gyakori változatok hozzáadása (alapértelmezett)</string>
+    <string name="toolbar_hiding_global">Vágólap- és emodzsisáv elrejtése</string>
+    <string name="split" tools:keep="@string/split">Osztott billentyűzet</string>
+    <string name="word_left" tools:keep="@string/word_left">Balra lévő szó</string>
+    <string name="word_right" tools:keep="@string/word_right">Jobbra lévő szó</string>
+    <string name="close_history" tools:keep="@string/close_history">Vágólapelőzmények bezárása</string>
+    <string name="clipboard_toolbar_keys">Vágólapeszköztár billentyűinek kiválasztása</string>
+    <string name="pinned_toolbar_keys">Kitűzött eszköztárbillentyűk kiválasztása</string>
+    <string name="prefs_font_scale">Billentyűzet betűmérete</string>
+    <string name="prefs_emoji_skin_tone_neutral">Semleges</string>
+    <string name="subtype_generic_phonetic">%s (Fonetikus)</string>
+    <string name="subtype_generic_student">%s (Tanuló)</string>
+    <string name="load">Betöltés</string>
+    <string name="button_save_file">Mentés fájlba</string>
+    <string name="copy_to_clipboard">Másolás a vágólapra</string>
+    <string name="layout_in_use">Figyelmeztetés: az elrendezés jelenleg használatban van</string>
+    <string name="settings_screen_secondary_layouts">Másodlagos elrendezés</string>
+    <string name="layout_functional_keys_tablet" tools:keep="@string/layout_functional_keys_tablet">Funkcióbillentyűk (nagy kijező)</string>
+    <string name="layout_number_row" tools:keep="@string/layout_number_row">Számsor</string>
+    <string name="layout_number_row_basic" tools:keep="@string/layout_number_row_basic">Számsor (alap)</string>
+    <string name="customize_currencies_detail">A fő és legfeljebb 6 másodlagos pénznemszimbólum beállítása, szóközzel elválasztva</string>
+    <string name="switch_keyboard_after">Átváltás a fő billentyűzetre miután…</string>
+    <string name="after_clip">A vágólap előzménybejegyzésének kiválasztása</string>
+    <string name="after_symbol_and_space">Enter- vagy szóközbillentyű leütése más billentyűk után a szimbólumnézetben</string>
+    <string name="after_numpad_and_space">Enter- vagy szóközbillentyű leütése más billentyűk után a számbillentyűzeten</string>
+    <string name="get_colors_message">A színeket a következő helyen találja és oszthatja meg: %s.</string>
+    <string name="get_layouts_message">Az elrendezéseket a következő helyen találja és oszthatja meg: %s.</string>
+    <string name="settings_screen_toolbar">Eszköztár</string>
+    <string name="label_enter_key" tools:keep="@string/label_enter_key">Enter</string>
+    <string name="label_delete_key" tools:keep="@string/label_delete_key">Törlés</string>
+    <string name="label_shift_key_shifted" tools:keep="@string/label_shift_key_shifted">Shift (eltolt)</string>
+    <string name="label_shift_key_locked" tools:keep="@string/label_shift_key_locked">Caps lock</string>
+    <string name="label_space_key_for_number_layout" tools:keep="@string/label_space_key_for_number_layout">Szóköz (számelrendezés)</string>
+    <string name="label_stop_onehanded_mode_key" tools:keep="@string/label_stop_onehanded_mode_key">Egykezes mód befejezése</string>
+    <string name="label_resize_onehanded_key" tools:keep="@string/label_resize_onehanded_key">Egykezes mód átméretezése</string>
+    <string name="label_shortcut_key_disabled" tools:keep="@string/label_shortcut_key_disabled">Hangbevitel letiltva</string>
+    <string name="label_toolbar_key" tools:keep="@string/label_toolbar_key">Eszköztár be/ki</string>
+    <string name="space_swipe_hide_keyboard_entry">Billentyűzet elrejtése</string>
+    <string name="var_toolbar_direction">Változtatható eszköztárirány</string>
+    <string name="var_toolbar_direction_summary">Fordított irány, ha jobbról balra író billentyűzet-altípus van kiválasztva</string>
+    <string name="customize_toolbar_key_codes">Eszköztár billentyűkódjainak testreszabása</string>
+    <string name="customize_toolbar_key_code_reset_message">Biztosan törölni szeretné az összes egyéni billentyűkódot?</string>
+    <string name="key_code">Billentyűkód</string>
+    <string name="auto_show_toolbar_summary">Eszköztár megjelenítése a gépelés megkezdésekor vagy szöveg kijelölésekor</string>
+    <string name="auto_hide_toolbar">Eszköztár automatikus elrejtése</string>
+    <string name="auto_hide_toolbar_summary">Eszköztár elrejtése, amikor javaslatok állnak rendelkezésre</string>
+    <string name="toast_msg_clipboard_copy">Tartalom másolva</string>
+    <string name="customize_icons">Ikonok testreszabása</string>
+    <string name="customize_icons_reset_message">Biztosan visszaállít minden testre szabott ikont?</string>
+    <string name="delete_confirmation">Biztosan törli a következőt: %s?</string>
+    <string name="name_invalid">Érvénytelen név</string>
+    <string name="subtype_mns">Mansi</string>
+    <string name="long_press_code">Nyomva tartott kód</string>
+    <string name="gesture_fast_typing_cooldown">Gyorsgépelési szünet</string>
+    <string name="label_zwj_key" tools:keep="@string/label_zwj_key">Nulla szélességű összekötő</string>
+    <string name="label_zwnj_key" tools:keep="@string/label_zwnj_key">Nulla szélességű nem-összekötő</string>
+    <string name="prefs_side_padding_scale">Oldalsó margó mérete</string>
+    <string name="prefs_always_show_suggestions_except_web_text_summary">A webes szerkesztőmezők (többnyire böngészőkben találhatók) nagyon gyakori problémákat okoznak a „javaslatok mindig jelenjenek meg” beállítással</string>
+    <string name="show_tld_popup_keys">TLD felugró billentyűk megjelenítése</string>
+    <string name="quick_pin_toolbar_keys_summary">Ez letiltja a többi nyomva tartásos műveletet a nem rögzített eszköztárbillentyűknél</string>
+    <string name="layout_emoji_bottom_row" tools:keep="@string/layout_emoji_bottom_row">Emodzsi alsó sorának elrendezése</string>
+    <string name="layout_clip_bottom_row" tools:keep="@string/layout_clip_bottom_row">Vágólap alsó sorának elrendezése</string>
+    <string name="save_subtype_per_app">Emlékezzen a kiválasztott nyelvre alkalmazásonként</string>
+    <string name="subtype_khipro_bn">%s (Khipro)</string>
+    <string name="clipboard_history_pinned_first">Kitűzött elemek megjelenítése felül</string>
+    <string name="inline_emoji_search">Beágyazott emodzsi keresése</string>
+    <string name="inline_emoji_search_summary">Emodzsik javaslása csak akkor, ha a szó kettősponttal kezdődik</string>
+    <string name="emoji_dictionary_required">Ehhez a funkcióhoz emodzsi-szótár szükséges. A .dict formátumú szótárak letölthetők a következő helyről: %s.</string>
+    <string name="subtype_mhr">Mari (keleti)</string>
+    <string name="layout_emoji_bottom_row_with_action" tools:keep="@string/layout_emoji_bottom_row_with_action">Emodzsik alsó sora akciógombbal</string>
+    <string name="layout_clip_bottom_row_with_action" tools:keep="@string/layout_clip_bottom_row_with_action">Vágólap alsó sora akciógombbal</string>
+    <string name="number_row_in_symbols">Számsor megjelenítése a szimbólumnézetben</string>
+    <string name="custom_emoji_font">Egyéni emodzsi-betűtípus beállítása fájlból</string>
+    <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">Funkcióbillentyűk (Khipro)</string>
+    <string name="settings_screen_suggestions">Javaslatok</string>
+    <string name="settings_category_prediction">Előrejelzés &amp; tanulás</string>
+    <string name="settings_category_smart_suggestions">Intelligens javaslatok &amp; eszközök</string>
+    <string name="settings_category_configuration">Konfiguráció</string>
+    <string name="settings_category_visuals">Megjelenés &amp; előnézet</string>
+    <string name="settings_category_gestures_advanced">Speciális gesztusok</string>
+    <string name="add_to_personal_dict_threshold">Tanulási küszöb</string>
+    <string name="add_to_personal_dict_threshold_times_1">Hozzáadás 1 begépelés után</string>
+    <string name="add_to_personal_dict_threshold_times_many">Hozzáadás %d begépelés után</string>
+    <string name="edit_blocked_words">Blokkolt szavak</string>
+    <string name="add_blocked_word">Szó blokkolása</string>
+    <string name="blocked_word_already_present">A szó már blokkolva van</string>
+    <string name="clear_all_blocked_words_confirmation">Biztosan feloldja az összes szó blokkolását?</string>
+    <string name="auto_correction_trigger">Automatikus javítás bekapcsolása</string>
+    <string name="auto_correction_trigger_both">Szóköz és írásjelek</string>
+    <string name="auto_correction_trigger_space">Csak szóköz</string>
+    <string name="auto_correction_trigger_punctuation">Csak írásjelek</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts">Fizikai billentyűzet javaslati parancsikonok</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts_summary">Javaslati jelöltek kiválasztása billentyűparancsokkal és számozott jelvények megjelenítése</string>
+    <string name="physical_keyboard_shortcut_disabled">Letiltva</string>
+    <string name="physical_keyboard_shortcut_alt">Alt + szám (Alt+1, Alt+2, Alt+3)</string>
+    <string name="physical_keyboard_shortcut_ctrl">Ctrl + szám (Ctrl+1, Ctrl+2, Ctrl+3)</string>
+    <string name="physical_keyboard_shortcut_number">Szám billentyű (1, 2, 3 szerkesztés közben)</string>
+    <string name="auto_correct_aggressiveness_title">Automatikus javítás agresszivitása</string>
+    <string name="auto_correct_aggressiveness_desc_1">Mérsékelt\nCsak nagyon hasonló helyesírású szavakat javít a standard beviteli mezőkben.</string>
+    <string name="auto_correct_aggressiveness_desc_2">Kiegyensúlyozott (alapértelmezett)\nStandard javítási megbízhatóság a támogatott beviteli mezőkben.</string>
+    <string name="auto_correct_aggressiveness_desc_3">Agresszív\nKiterjeszti az automatikus javítást több alkalmazásra és nem támogatott szövegmezőkre.</string>
+    <string name="auto_correct_aggressiveness_desc_4">Nagyon agresszív\nFeltétel nélküli javítás bármely közeli egyezésre minden mezőben.</string>
+    <string name="prioritize_personal_suggestions">Személyes &amp; tanult szavak előnyben részesítése</string>
+    <string name="prioritize_personal_suggestions_summary">Magasabb pontszám-prioritás adása a személyes szótárnak és tanult szavaknak a következő szó előrejelzésekor</string>
+    <string name="suggestion_balance_title">Javaslati egyensúly</string>
+    <string name="suggestion_balance_summary">A szótár pontossága és a személyes gépelési előzmények közötti egyensúly beállítása</string>
+    <string name="suggestion_balance_desc_1">Szótár-központú\nA standard nyelvi szótárakat részesíti előnyben; minimalizálja az ellenőrizetlen tanult szavakat.</string>
+    <string name="suggestion_balance_desc_2">Konzervatív\nEnyhe előny a standard szótáraknak alacsony személyes szó-kiemeléssel.</string>
+    <string name="suggestion_balance_desc_3">Kiegyensúlyozott (alapértelmezett)\nStandard egyensúly a szótári szókincs és a személyes gépelési szokások között.</string>
+    <string name="suggestion_balance_desc_4">Személyre szabott\nA gyakran begépelt szavakat és kifejezéseket részesíti előnyben.</string>
+    <string name="suggestion_balance_desc_5">Nagyon személyre szabott\nErősen a tanult előzményeket és személyes szavakat részesíti előnyben a standard szókincs helyett.</string>
+    <string name="next_word_strict_ngram">Kontextus-egyezés megkövetelése tanult szavakhoz</string>
+    <string name="next_word_strict_ngram_summary">Csak akkor javasoljon tanult szavakat, ha az előző szó kontextusa egyezik</string>
+    <string name="immediate_auto_space">Azonnali automatikus szóköz</string>
+    <string name="immediate_auto_space_summary">Szóköz azonnali beszúrása javaslat kiválasztásakor, hogy elkerüljük a késést a következő begépelt betűnél</string>
+    <string name="suggest_screenshots">Legutóbbi képernyőképek javasolása</string>
+    <string name="suggest_screenshots_summary">Nemrég készített képernyőképek megjelenítése javaslatként</string>
+    <string name="compress_screenshots">Képernyőkép-javaslatok tömörítése</string>
+    <string name="compress_screenshots_summary">A képernyőkép-javaslatok minőségének és méretének csökkentése a helymegtakarítás érdekében</string>
+    <string name="clipboard_fold_pinned">Rögzített elemek alapértelmezett összecsukása</string>
+    <string name="clear_clipboard_icon">Vágólap törlése ikon</string>
+    <string name="clear_clipboard_icon_bin">Kuka</string>
+    <string name="clear_clipboard_icon_sweep">Kisöprés / Összes törlése</string>
+    <string name="clear_clipboard_icon_sweep_slanted">Ferde vonalak</string>
+    <string name="clear_clipboard_icon_clipboard_slash">Vágólap körvonala perjellel</string>
+    <string name="clear_clipboard_icon_legacy">Klasszikus vágólap</string>
+    <string name="clipboard_pinned">Rögzítve</string>
+    <string name="clipboard_search_hint">Keresés a vágólapon...</string>
+    <string name="clipboard_empty_text">Nincs találat</string>
+    <string name="clipboard_item_deleted">Elem törölve</string>
+    <string name="clipboard_no_search_results">Nincs találat</string>
+    <string name="clear_all">Összes törlése</string>
+    <string name="load_gesture_library_downloading">Gesztuskönyvtár letöltése…</string>
+    <string name="load_gesture_library_download_success">Letöltés kész! Újraindítás…</string>
+    <string name="load_gesture_library_download_failed">Letöltés sikertelen: %s</string>
+    <string name="load_handwriting_plugin">Kézírás bővítmény betöltése</string>
+    <string name="load_handwriting_plugin_failed">Nem sikerült betölteni a kézírás bővítmény APK-t</string>
+    <string name="load_translation_plugin">Fordítási bővítmény betöltése</string>
+    <string name="load_translation_plugin_failed">Nem sikerült betölteni a fordítási bővítmény APK-t</string>
+    <string name="load_offline_ai_plugin">Offline AI bővítmény</string>
+    <string name="load_offline_ai_plugin_summary">APK bővítmény biztosítása az eszközön lévő GGUF modellek engedélyezéséhez</string>
+    <string name="load_offline_ai_plugin_failed">Nem sikerült betölteni az Offline AI bővítmény APK-t</string>
+    <string name="ocr">Szövegfelismerés (OCR)</string>
+    <string name="ocr_title">Szövegfelismerés (OCR)</string>
+    <string name="ocr_settings_title">Szövegfelismerési beállítások</string>
+    <string name="load_ocr_plugin">OCR bővítmény betöltése</string>
+    <string name="load_ocr_plugin_success">OCR bővítmény sikeresen importálva</string>
+    <string name="load_ocr_plugin_failed">Nem sikerült betölteni az OCR bővítmény APK-t</string>
+    <string name="ocr_plugin_required_title">OCR bővítmény szükséges</string>
+    <string name="ocr_plugin_required_summary">Telepítse a Szövegfelismerés bővítmény APK-t a kamera és képernyőkép OCR engedélyezéséhez.</string>
+    <string name="ocr_plugin_open_settings">OCR beállítások megnyitása</string>
+    <string name="ocr_flash_button_desc">Kamera vaku be/ki</string>
+    <string name="ocr_shutter_button_desc">Szöveg rögzítése kamerából</string>
+    <string name="ocr_camera_permission_required">Kamera engedély szükséges az OCR keresőhöz</string>
+    <string name="ocr_screenshot_load_failed">Nem sikerült betölteni a képernyőkép képét</string>
+    <string name="ocr_no_text_detected">Nem észlelhető szöveg</string>
+    <string name="ocr_keep_line_breaks">Sortörések megőrzése</string>
+    <string name="ocr_keep_line_breaks_summary">Sortörések megőrzése a felismert szövegblokkokban</string>
+    <string name="ocr_suggest_screenshot_text">Szövegkinyerés javasolása képernyőképekből</string>
+    <string name="ocr_suggest_screenshot_text_summary">OCR szövegkinyerési opció megjelenítése a képernyőkép-javaslatok mellett (a \"Legutóbbi képernyőképek javasolása\" engedélyezése szükséges)</string>
+    <string name="ocr_trim_whitespace">Felesleges szóközök levágása</string>
+    <string name="ocr_trim_whitespace_summary">Kezdő és záró szóközök eltávolítása a felismert szövegsorokból</string>
+    <string name="ocr_casing_title">Szöveg nagybetűsítése</string>
+    <string name="ocr_casing_as_is">Ahogy felismerte (eredeti)</string>
+    <string name="ocr_casing_sentence">Mondat nagybetűvel</string>
+    <string name="ocr_casing_lower">kisbetű</string>
+    <string name="ocr_casing_upper">NAGYBETŰ</string>
+    <string name="ocr_casing_title_case">Címformátum (Szavak Nagybetűvel)</string>
+    <string name="ocr_line_join_title">Sorösszeillesztési formátum</string>
+    <string name="ocr_line_join_newline">Sortörések (alapértelmezett)</string>
+    <string name="ocr_line_join_space">Egyetlen szóköz</string>
+    <string name="ocr_line_join_comma">Vessző &amp; szóköz (, )</string>
+    <string name="ocr_line_join_bullet">Felsorolási pontok (• )</string>
+    <string name="ocr_line_join_numbered">Számozott lista (1. 2. 3.)</string>
+    <string name="ocr_dehyphenate">Elválasztott szavak összeillesztése</string>
+    <string name="ocr_dehyphenate_summary">Kötőjelekkel sortörések mentén elválasztott szavak újraegyesítése</string>
+    <string name="ocr_normalize_punctuation">Írásjelek &amp; idézőjelek normalizálása</string>
+    <string name="ocr_normalize_punctuation_summary">Intelligens idézőjelek átalakítása standard idézőjelekké és írásjelek térközének javítása</string>
+    <string name="ocr_strip_bullets">Felsorolási pontok &amp; jelölők eltávolítása</string>
+    <string name="ocr_strip_bullets_summary">Kezdő felsorolási pontok, jelölőnégyzetek, kötőjelek és számok eltávolítása a kinyert sorokból</string>
+    <string name="ocr_remove_noise">Kóbor zajkarakterek szűrése</string>
+    <string name="ocr_remove_noise_summary">Elszigetelt írásjelek vagy egyetlen nem betű artefaktumok elvetése</string>
+    <string name="ocr_auto_copy">Automatikus másolás vágólapra</string>
+    <string name="ocr_auto_copy_summary">Felismert szöveg automatikus másolása a rendszer vágólapjára kinyeréskor</string>
+    <string name="ocr_auto_insert">Automatikus beszúrás beviteli mezőbe</string>
+    <string name="ocr_auto_insert_summary">Kinyert szöveg automatikus beszúrása közvetlenül az aktív szövegmezőbe</string>
+    <string name="ocr_persist_flash">Vaku állapotának megjegyzése</string>
+    <string name="ocr_persist_flash_summary">Zseblámpa bekapcsolva vagy kikapcsolva tartása a kereső munkamenetek között</string>
+    <string name="ocr_script_title">Felismerési írásrendszer</string>
+    <string name="ocr_script_all">Univerzális (minden írásrendszer: dévanágari, ázsiai &amp; latin)</string>
+    <string name="ocr_script_devanagari">Dévanágari (hindi, maráthi, szanszkrit, nepáli)</string>
+    <string name="ocr_script_latin">Latin (angol, spanyol, francia stb.)</string>
+    <string name="ocr_script_chinese">Kínai</string>
+    <string name="ocr_script_japanese">Japán</string>
+    <string name="ocr_script_korean">Koreai</string>
+    <string name="ocr_plugin_category">Bővítménykezelés</string>
+    <string name="ocr_permissions_category">Engedélyek</string>
+    <string name="ocr_camera_permission">Kamera engedély</string>
+    <string name="ocr_camera_permission_granted">Engedély megadva</string>
+    <string name="ocr_camera_permission_desc">Koppintson a kamera engedély megadásához a billentyűzetbe épített keresőhöz</string>
+    <string name="ocr_text_options_category">Szövegkinyerés &amp; formázás</string>
+    <string name="ocr_workflow_category">Munkafolyamat &amp; automatizálás</string>
+    <string name="ocr_camera_category">Kamera &amp; kereső</string>
+    <string name="screenshot">Képernyőkép</string>
+    <string name="ocr_extract_text_button">Szöveg kinyerése</string>
+    <string name="handwriting">Kézírás</string>
+    <string name="delete_handwriting_model">Letöltött modell törlése</string>
+    <string name="handwriting_model_deleted">Kézírás modell törölve</string>
+    <string name="handwriting_plugin_required">Kézírás bővítmény szükséges</string>
+    <string name="handwriting_plugin_summary_text">Töltse be a kézírás bővítmény könyvtárat a rajzfelismerés engedélyezéséhez.</string>
+    <string name="handwriting_plugin_load_button">Bővítmény betöltése</string>
+    <string name="handwriting_hint_write_here">Írjon ide</string>
+    <string name="autospace_after_emoji">Automatikus szóköz emoji után</string>
+    <string name="autospace_after_emoji_summary">Szóköz automatikus beszúrása emoji után új szó gépelésekor</string>
+    <string name="preserve_space_before_punctuation">Szóköz megőrzése írásjelek előtt</string>
+    <string name="preserve_space_before_punctuation_summary">Ne törölje automatikusan a szóközt írásjelek előtt: ]}):;!?,.</string>
+    <string name="touchpad">Touchpad</string>
+    <string name="text_edit">Szövegszerkesztés</string>
+    <string name="select_mode">Kijelölési mód</string>
+    <string name="pref_inline_calculator_suggestions">Beágyazott matematikai számítás</string>
+    <string name="pref_inline_calculator_suggestions_summary">Számított eredmények javasolása gépelés közben (pl. 25*4=)</string>
+    <string name="touchpad_fullscreen">Teljes képernyős touchpad</string>
+    <string name="touchpad_fullscreen_summary">Javaslati sáv és eszköztár elrejtése, ha a touchpad mód aktív</string>
+    <string name="languages_title">Nyelvek</string>
+    <string name="compact_number_row_in_symbols">Kompakt szimbólum szám sor</string>
+    <string name="compact_number_row_in_symbols_summary">Az első szimbólumsor cseréje külön sor hozzáadása helyett</string>
+    <string name="clipboard_search">Keresés a vágólapon</string>
+    <string name="download">Letöltés</string>
+    <string name="downloading">Letöltés…</string>
+    <string name="download_failed">Letöltés sikertelen</string>
+    <string name="installed">Telepítve</string>
+    <string name="voice_input_title">Hangbevitel</string>
+    <string name="pref_voice_language_title">Beszédfelismerés nyelve</string>
+    <string name="voice_lang_follow_keyboard">Billentyűzet nyelvének követése</string>
+    <string name="voice_lang_auto_detect">Beszélt nyelv automatikus felismerése</string>
+    <string name="voice_command_executed">Hangparancs végrehajtva</string>
+    <string name="voice_status_connecting">Kapcsolódás a beszéd motorhoz…</string>
+    <string name="voice_status_listening">Hallgatás… beszéljen most</string>
+    <string name="voice_status_processing">Feldolgozás…</string>
+    <string name="voice_action_done">Kész</string>
+    <string name="voice_provider_title">Hangbeviteli szolgáltató</string>
+    <string name="voice_provider_summary">Válassza ki, hogyan dolgozza fel a hangdiktálást</string>
+    <string name="voice_provider_offline">Offline hangbevitel (bővítmény)</string>
+    <string name="voice_provider_online">Online AI hangbevitel</string>
+    <string name="voice_provider_third_party">Rendszer / harmadik fél hangbevitel</string>
+    <string name="voice_provider_none">Letiltva</string>
+    <string name="voice_provider_none_summary">Hangbevitel kikapcsolása és mikrofon billentyű elrejtése</string>
+    <string name="voice_third_party_app_title">Hanggépelési alkalmazás</string>
+    <string name="voice_third_party_system_default">Rendszer alapértelmezett (automatikus felismerés)</string>
+    <string name="voice_open_system_settings">Képernyő-billentyűzetek kezelése</string>
+    <string name="voice_open_system_settings_summary">Telepített hanggépelési alkalmazások engedélyezése vagy konfigurálása az Android beállításaiban</string>
+    <string name="voice_app_not_enabled">A hanggépelési alkalmazás telepítve van, de nincs engedélyezve. Engedélyezze az Android beállításokban → Képernyő-billentyűzet.</string>
+    <string name="voice_no_app_found">Nem található hanggépelési alkalmazás. Telepítsen egy alkalmazást, mint a FUTO Voice Input, vagy engedélyezze az Offline hangot a LeanType beállításaiban.</string>
+    <string name="floating">Lebegő</string>
+    <string name="proofread">Lektorálás</string>
+    <string name="api_error_rate_limit">Elérte a kérések korlátját. Kérjük, várjon egy pillanatot, és próbálja újra.</string>
+    <string name="api_error_service_unavailable">A szolgáltatás ideiglenesen nem érhető el. Kérjük, próbálja újra később.</string>
+    <string name="gemini_api_key_title">Gemini API kulcs</string>
+    <string name="gemini_api_key_summary">Adja meg Google Gemini API kulcsát a lektoráláshoz</string>
+    <string name="gemini_api_key_hint">Adja meg az API kulcsot</string>
+    <string name="get_api_key">API kulcs beszerzése</string>
+    <string name="gemini_model_title">Gemini modell</string>
+    <string name="gemini_model_summary">Válassza ki az AI modellt a lektoráláshoz</string>
+    <string name="gemini_api_key_valid">Az API kulcs érvényes!</string>
+    <string name="ai_provider_title">AI szolgáltató</string>
+    <string name="ai_provider_summary">Válasszon AI szolgáltatást a lektoráláshoz</string>
+    <string name="ai_provider_gemini">Google Gemini</string>
+    <string name="split_toolbar">Osztott eszköztár</string>
+    <string name="split_toolbar_summary">Javaslatok elkülönítése az eszköztárból</string>
+    <string name="auto_span_toolbar_keys">Eszköztár billentyűk automatikus nyújtása</string>
+    <string name="auto_span_toolbar_keys_summary">Eszköztár billentyűk nyújtása a rendelkezésre álló szabad hely kitöltéséhez</string>
+    <string name="show_download_button_in_toolbar">Letöltés gomb megjelenítése az eszköztáron</string>
+    <string name="show_download_button_in_toolbar_summary">Szótár letöltési ikon megjelenítése a javaslati sávban, ha hiányzik a fő szótár</string>
+    <string name="ai_provider_huggingface">Groq</string>
+    <string name="ai_provider_openai">HF/OpenAI-kompatibilis</string>
+    <string name="huggingface_token_title">API token</string>
+    <string name="huggingface_token_summary">Adja meg HuggingFace vagy OpenAI-kompatibilis API kulcsát</string>
+    <string name="groq_token_title">API token</string>
+    <string name="groq_token_summary">Adja meg Groq API kulcsát</string>
+    <string name="groq_token_hint">Adja meg az API kulcsot</string>
+    <string name="huggingface_token_hint">Adja meg az API kulcsot</string>
+    <string name="get_groq_key">Groq kulcs beszerzése</string>
+    <string name="get_huggingface_key">API token beszerzése</string>
+    <string name="huggingface_no_token">API token nincs beállítva. Menjen a Beállítások → AI integrációhoz.</string>
+    <string name="huggingface_model_title">Modell</string>
+    <string name="huggingface_model_summary">Válassza ki a Groq modellt</string>
+    <string name="huggingface_model_hint">modell-nev</string>
+    <string name="huggingface_no_model">Nincs konfigurált modell. Menjen a Beállítások → AI integrációhoz.</string>
+    <string name="huggingface_endpoint_title">API végpont</string>
+    <string name="huggingface_endpoint_summary">API végpont URL</string>
+    <string name="huggingface_endpoint_hint">https://api.groq.com/openai/v1/chat/completions</string>
+    <string name="insecure_connection_blocked">Nem biztonságos HTTP kapcsolat blokkolva. Engedélyezze a \'Nem biztonságos kapcsolatok engedélyezése\' opciót az AI beállításokban.</string>
+    <string name="ai_allow_insecure_connections_title">Nem biztonságos kapcsolatok engedélyezése</string>
+    <string name="ai_allow_insecure_connections_summary">HTTP-kapcsolatok engedélyezése és az SSL-tanúsítványhibák figyelmen kívül hagyása. Figyelmeztetés: a bemenetet a helyi hálózaton történő lehallgatásnak teszi ki.</string>
+    <string name="backup_category_layouts">Elrendezések</string>
+    <string name="backup_category_theme">Téma &amp; egyéni hátterek</string>
+    <string name="backup_category_clipboard">Vágólap előzmények</string>
+    <string name="backup_category_general">Általános beállítások</string>
+    <string name="backup_select_items">Válassza ki a belefoglalni kívánt elemeket:</string>
+    <string name="offline_keep_model_loaded_title">Modell betöltve tartása</string>
+    <string name="offline_keep_model_loaded_summary">Az offline AI modell memóriában tartása az újratöltési késleltetés elkerülése érdekében (több RAM-ot használ)</string>
+    <string name="translate">Fordítás</string>
+    <string name="translate_error">A fordítás sikertelen: %s</string>
+    <string name="translate_no_text">Nincs lefordítandó szöveg</string>
+    <string name="translate_target_language_title">Fordítás célnyelve</string>
+    <string name="translate_target_language_summary">Válassza ki a nyelvet, amelyre fordítani szeretne</string>
+    <string name="translate_model_title">Fordítási modell</string>
+    <string name="translate_model_summary">Válassza ki az AI modellt a fordításhoz. Hagyja üresen a lektorálási modell használatához.</string>
+    <string name="voice_model_title">Hangmodell</string>
+    <string name="voice_model_summary">Válassza ki az AI modellt a hangátirathoz</string>
+    <string name="plugins_title">Bővítmények</string>
+    <string name="translation_settings_title">Fordítás</string>
+    <string name="translation_engine_title">Fordítási motor</string>
+    <string name="translation_engine_summary">Válasszon backend-et a fordításhoz (Bővítmény vagy AI)</string>
+    <string name="pref_translation_mode_title">Fordítási mód</string>
+    <string name="pref_translation_mode_auto">Automatikus (Először offline, online tartalékként)</string>
+    <string name="pref_translation_mode_offline_only">Csak offline (Eszközön lévő ML Kit modellek)</string>
+    <string name="pref_translation_mode_online_only">Csak online (Google Web)</string>
+    <string name="offline_translation_models_title">Offline fordítási modellek</string>
+    <string name="offline_translation_models_summary">Nyelvi modellek letöltése és kezelése az eszközön (kb. 30 MB mindegyik)</string>
+    <string name="translation_model_not_downloaded">Az offline modell nincs letöltve. Töltse le a Beállítások → Fordítás menüpontban.</string>
+    <string name="translation_specific_model_not_downloaded">A(z) %s modell nincs letöltve. Töltse le a Beállítások → Fordítás menüpontban.</string>
+    <string name="translation_switching_to_ai">A(z) %s modell nem található a bővítményben. Átváltás AI-ra…</string>
+    <string name="translation_plugin_fallback_to_ai">A bővítmény nem érhető el. Átváltás AI-ra…</string>
+    <string name="translate_source_language_title">Fordítás forrásnyelve</string>
+    <string name="translate_source_language_summary">Válassza ki a forrásnyelvet vagy az automatikus felismerést</string>
+    <string name="translate_language_auto">Automatikus felismerés</string>
+    <string name="translate_language_keyboard">Alapértelmezett</string>
+    <string name="translate_language_keyboard_short">Alapértelmezett</string>
+    <string name="toolbar_keys_alignment">Eszköztár billentyűk igazítása</string>
+    <string name="toolbar_keys_alignment_summary">Billentyűk igazítása az eszköztáron és a vágólap sávban</string>
+    <string name="toolbar_keys_alignment_left">Balra</string>
+    <string name="toolbar_keys_alignment_center">Középre</string>
+    <string name="toolbar_keys_alignment_right">Jobbra</string>
+    <string name="toolbar_long_press_hint">Hosszú nyomásra utaló tippek megjelenítése</string>
+    <string name="toolbar_long_press_hint_summary">Címkék megjelenítése azokon az eszköztár billentyűkön, amelyek hosszú nyomási művelettel rendelkeznek</string>
+    <string name="prefs_popup_keys_vertical_offset">Hosszú nyomás felugró ablak pozíciója</string>
+    <string name="prefs_narrow_key_gaps_level">Szűkítési szint</string>
+    <string name="prefs_use_system_emoji">Rendszer emoji betűtípus használata</string>
+    <string name="prefs_use_system_emoji_summary">Rendszer emoji betűtípus használata a beállításokban és a keresésben (újraindítja az alkalmazást)</string>
+    <string name="edit">Szerkesztés</string>
+    <string name="add_custom_layout">Egyéni elrendezés hozzáadása</string>
+    <string name="layout_custom1">Egyéni elrendezés 1</string>
+    <string name="layout_custom2">Egyéni elrendezés 2</string>
+    <string name="layout_custom3">Egyéni elrendezés 3</string>
+    <string name="layout_custom4">Egyéni elrendezés 4</string>
+    <string name="layout_custom5">Egyéni elrendezés 5</string>
+    <string name="prefs_keypress_vibration_amplitude_settings">Billentyűleütés rezgésének erőssége</string>
+    <string name="prefs_keypress_sound_style_settings">Billentyűleütés hangstílusa</string>
+    <string name="prefs_keypress_sound_style_system">Rendszer alapértelmezett</string>
+    <string name="prefs_keypress_sound_style_dialog_title">Billentyűleütés hangstílusa</string>
+    <string name="sound_packs_title">Billentyűleütés hangja</string>
+    <string name="prefs_sound_acoustics_category">Akusztika &amp; lejátszás</string>
+    <string name="prefs_sound_pitch_scale">Hangmagasság eltolása</string>
+    <string name="prefs_sound_random_pitch">Véletlenszerű hangmagasság-ingadozás</string>
+    <string name="prefs_sound_random_pitch_summary">Finom mikro-hangmagasság-ingadozások minden leütésnél az ismétlődő hangok okozta fáradtság megelőzésére</string>
+    <string name="prefs_sound_stereo_pan">Térhatású sztereó panorámázás</string>
+    <string name="prefs_sound_stereo_pan_summary">A hangot balra vagy jobbra panorámázza a billentyű pozíciója alapján a billentyűzeten</string>
+    <string name="prefs_sound_dynamic_velocity">Dinamikus gépelési sebesség</string>
+    <string name="prefs_sound_dynamic_velocity_summary">Finoman hangsúlyozza a hangerőt a gyors gépelési rohamok során</string>
+    <string name="prefs_sound_system_category">Rendszer &amp; profilok</string>
+    <string name="prefs_sound_mute_in_silent">Némítás néma/rezgő módban</string>
+    <string name="prefs_sound_mute_in_silent_summary">A billentyűleütés hangjának elnyomása, ha az eszköz csengője néma vagy rezgő módba van állítva</string>
+    <string name="prefs_sound_mute_in_dnd">Némítás Ne zavarjanak módban</string>
+    <string name="prefs_sound_mute_in_dnd_summary">A billentyűleütés hangjának elnyomása, ha a Ne zavarjanak mód aktív</string>
+    <string name="prefs_sound_play_over_bluetooth">Egyéni hangok lejátszása Bluetooth-on keresztül</string>
+    <string name="prefs_sound_play_over_bluetooth_summary">Egyéni hangcsomagok hangjának lejátszása Bluetooth-eszközökön. Ha le van tiltva, a natív rendszerkattintásokra vált vissza, hogy ne szakítsa meg az autórádiót vagy a médialejátszást.</string>
+    <string name="prefs_sound_balance_category">Billentyűhang egyensúly</string>
+    <string name="prefs_sound_vol_space">Szóköz hangereje</string>
+    <string name="prefs_sound_vol_delete">Backspace hangereje</string>
+    <string name="prefs_sound_vol_enter">Enter billentyű hangereje</string>
+    <string name="prefs_sound_vol_modifiers">Módosítók hangereje (Shift &amp; szimbólumok)</string>
+    <string name="user_dict_clear_all_confirmation">Biztosan törli az összes szót ebből a szótárból?</string>
+    <string name="key_border_radius">Billentyű saroksugara</string>
+    <string name="key_border_radius_functional">Funkcióbillentyű saroksugara</string>
+    <string name="key_border_radius_action">Műveletbillentyű saroksugara</string>
+    <string name="key_preview_width_scale">Billentyű felugró ablakának szélessége</string>
+    <string name="key_preview_height_scale">Billentyű felugró ablakának magassága</string>
+    <string name="key_preview_radius">Billentyű felugró ablakának saroksugara</string>
+    <string name="theme_name_mint_and_pink">Menta és rózsaszín</string>
+    <string name="theme_name_leanbitlab_light">LeanBitLab Light</string>
+    <string name="theme_name_leanbitlab_dark">LeanBitLab Dark</string>
+    <string name="sponsor_dialog_title">Szponzorálja ezt a projektet</string>
+    <string name="sponsor_dialog_message">Ezt a projektet teljes mértékben a közösség vezeti, és adományokból tartja fenn a fejlesztést. Ha hasznosnak találja ezt a billentyűzetet, kérjük, fontolja meg a szponzorálást!</string>
+    <string name="sponsor_dialog_never_show_again">Soha többé ne jelenjen meg</string>
+    <string name="sponsor_dialog_not_now">Most nem</string>
+    <string name="about_features_link">Ugrás a FEATURES.md fájlhoz</string>
+    <string name="about_features_link_description">A fő funkciók listája és a billentyűzet kézikönyve</string>
+    <string name="settings_screen_updates">Frissítések</string>
+    <string name="updates_check_title">Frissítések keresése</string>
+    <string name="updates_checking">Frissítések keresése…</string>
+    <string name="updates_up_to_date">A legújabb verziót használja</string>
+    <string name="updates_auto_check_title">Frissítések automatikus keresése</string>
+    <string name="updates_auto_check_summary">Rendszeresen keressen új kiadásokat a háttérben</string>
+    <string name="updates_frequency_title">Ellenőrzés gyakorisága</string>
+    <string name="updates_support_title">Fejlesztés támogatása</string>
+    <string name="updates_support_summary" formatted="false">A LeanType 100%-ban ingyenes, nyílt forráskódú és független. Támogatása közvetlenül segít nekünk az aktív fejlesztés folytatásában!</string>
+    <string name="updates_github_sponsor_title">GitHub Sponsors</string>
+    <string name="updates_github_sponsor_desc">Szponzoráljon havonta vagy egyszeri alkalommal a GitHub Sponsors-on keresztül</string>
+    <string name="updates_opencollective_title">Adományozás az Open Collective-en</string>
+    <string name="updates_opencollective_desc">Támogassa nyílt forráskódú fejlesztésünket az Open Collective-en keresztül</string>
+    <string name="updates_community_title">Közösség &amp; közösségi média</string>
+    <string name="updates_community_summary">Csatlakozzon hivatalos csatornáinkhoz a frissítésekért, visszajelzésekért és beszélgetésekért</string>
+    <string name="social_website">Weboldal</string>
+    <string name="social_telegram">Telegram</string>
+    <string name="social_reddit">Reddit</string>
+    <string name="social_x">X</string>
+    <string name="social_youtube">YouTube</string>
+    <string name="libraries_hub_title">Könyvtárak</string>
+    <string name="libraries_hub_emoji_title">Emoji könyvtárak</string>
+    <string name="libraries_hub_handwriting_title">Kézírás beviteli bővítmény</string>
+    <string name="pref_handwriting_language_title">Kézírás nyelve</string>
+    <string name="handwriting_lang_follow_keyboard">Billentyűzet nyelvének követése</string>
+    <string name="libraries_status_active">Aktív</string>
+    <string name="libraries_status_not_installed">Nincs telepítve</string>
+    <string name="log_options_title">Naplózási beállítások</string>
+    <string name="save_log_to_file">Mentés fájlba</string>
+    <string name="clear_log">Napló törlése</string>
+    <string name="share_log">Napló megosztása</string>
+    <string name="log_cleared">Napló törölve</string>
+    <string name="direct_ime_switch_title">Közvetlen IME váltási cél</string>
+    <string name="direct_ime_switch_summary">Beviteli módszer, amelyre közvetlenül vált az egyéni billentyűkód opció használatakor</string>
+    <string name="direct_ime_switch_none">Nincs</string>
+    <string name="app_language_title">Alkalmazás nyelve</string>
+    <string name="app_language_summary">A beállítási képernyő és a billentyűzet felület nyelvének módosítása</string>
+    <string name="app_language_system">Rendszer alapértelmezett</string>
+    <string name="settings_screen_ai_integration">AI integráció</string>
+    <string name="custom_ai_keys_title">Egyéni AI billentyűk</string>
+    <string name="custom_ai_keys_summary">Számozott eszköztár billentyűk testreszabása saját promptokkal</string>
+    <string name="space_swipe_touchpad_mode_entry">Touchpad mód</string>
+    <string name="touchpad_sensitivity">Touchpad érzékenysége</string>
+    <string name="force_auto_caps_title">Automatikus nagybetűsítés kényszerítése</string>
+    <string name="force_auto_caps_summary">Mondatkezdő nagybetűk kényszerítése minden szövegmezőben, kivéve a jelszavakat</string>
+    <string name="toolbar_only_with_hw_keyboard">Csak az eszköztár megjelenítése fizikai billentyűzettel</string>
+    <string name="toolbar_only_with_hw_keyboard_summary">A virtuális billentyűzet megjelenítését továbbra is engedélyeznie kell a rendszerbeállításokban</string>
+    <string name="auto_show_toolbar_open">Eszköztár automatikus megjelenítése megnyitáskor</string>
+    <string name="auto_show_toolbar_select">Eszköztár automatikus megjelenítése kijelöléskor</string>
+    <string name="auto_show_toolbar_select_summary">Az eszköztár megjelenítése szöveg kijelölésekor</string>
+    <string name="auto_show_toolbar_no_suggestions">Eszköztár automatikus megjelenítése, ha nincsenek javaslatok</string>
+    <string name="auto_show_toolbar_no_suggestions_summary">Az eszköztár megjelenítése, ha nem állnak rendelkezésre szó-javaslatok</string>
+    <string name="auto_hide_pinned_keys">Rögzített billentyűk automatikus elrejtése</string>
+    <string name="auto_hide_pinned_keys_summary">Rögzített billentyűk elrejtése, amikor az eszköztár ki van bontva</string>
+    <string name="remember_toolbar_state">Eszköztár állapotának megjegyzése</string>
+    <string name="remember_toolbar_state_summary">Az eszköztár kibontott vagy összecsukott állapotának fenntartása a munkamenetek között és gépelés közben</string>
+    <string name="close_translate_language_selector">Nyelvválasztó bezárása</string>
+    <string name="offline_model_title">Offline modell</string>
+    <string name="offline_model_summary">Helyi LLM kezelése</string>
+    <string name="offline_max_tokens_title">Offline AI Max Tokens</string>
+    <string name="offline_max_tokens_custom_option">Egyéni…</string>
+    <string name="offline_max_tokens_custom_desc">Egyéni (%1$d token)</string>
+    <string name="offline_temp_title">Hőmérséklet</string>
+    <string name="offline_top_p_title">Top-P (Nucleus Sampling)</string>
+    <string name="offline_top_k_title">Top-K</string>
+    <string name="offline_min_p_title">Min-P</string>
+    <string name="offline_show_thinking_title">Gondolkodás megjelenítése</string>
+    <string name="offline_show_thinking_summary">Az érvelési folyamat és a belső gondolkodási tokenek megjelenítése, ha a modell generálja azokat</string>
+    <string name="cloud_ai_max_tokens_title">Cloud AI Max Tokens</string>
+    <string name="cloud_ai_max_tokens_summary">Az AI által generált válaszok maximális hossza</string>
+    <string name="cloud_ai_max_tokens_custom_option">Egyéni…</string>
+    <string name="cloud_ai_max_tokens_custom_desc">Egyéni (%1$d token)</string>
+    <string name="image_pasting_not_supported">Ez az alkalmazás nem támogatja a képek beillesztését</string>
+    <string name="clear_emoji_history_title">Emoji előzmények törlése</string>
+    <string name="floating_keyboard_drag_handle">Húzza a billentyűzet mozgatásához</string>
+    <string name="floating_keyboard_resize_handle">Húzza a billentyűzet átméretezéséhez</string>
+    <string name="floating_keyboard_dock_handle">Billentyűzet dokkolása</string>
+    <string name="remember_floating_keyboard_title">Lebegő mód megjegyzése</string>
+    <string name="remember_floating_keyboard_summary">A billentyűzet újbóli megnyitása lebegő módban, amikor a gépelés újra elindul, ha legutóbb is lebegő volt</string>
+    <string name="persist_text_edit_mode_title">Szövegszerkesztési mód fenntartása</string>
+    <string name="persist_text_edit_mode_summary">Ne lépjen ki a szövegszerkesztési módból a bevitel befejezésekor</string>
+    <string name="disable_multi_word_suggestions_title">Többszavas javaslatok letiltása</string>
+    <string name="disable_multi_word_suggestions_summary">Az olyan javaslatok megakadályozása, amelyek több kombinált szóból állnak (török nyelvhez ajánlott)</string>
+    <string name="upgrade">Frissítés</string>
+    <string name="dictionary_update_available">Frissítés érhető el</string>
+    <string name="dictionary_source_title">Szótár tároló</string>
+    <string name="dictionary_source_summary">Szótárak böngészése vagy letöltése közvetlenül a böngészőjében</string>
+    <string name="text_expander_title">Szövegbővítő</string>
+    <string name="text_expander_enable_title">Szövegbővítő engedélyezése</string>
+    <string name="text_expander_enable_summary">Parancsikonok automatikus kibontása szóközre vagy írásjelre natívan és biztonságosan.</string>
+    <string name="text_expander_immediate_title">Azonnali kibontás</string>
+    <string name="text_expander_immediate_summary">Parancsikonok azonnali kibontása a szóköz lenyomása nélkül.</string>
+    <string name="text_expander_backspace_undo_title">A Backspace visszavonja a kibontást</string>
+    <string name="text_expander_backspace_undo_summary">A kibontott szöveg visszaállítása parancsikonná a backspace lenyomásakor.</string>
+    <string name="text_expander_custom_shortcuts_title">Egyéni parancsikonok</string>
+    <string name="text_expander_add_shortcut">Parancsikon hozzáadása</string>
+    <string name="text_expander_edit_shortcut">Parancsikon szerkesztése</string>
+    <string name="text_expander_prefix_title">Előtag (opcionális)</string>
+    <string name="text_expander_shortcut_title">Parancsikon (pl. \'brb\')</string>
+    <string name="text_expander_regex_pattern_title">Regex minta</string>
+    <string name="text_expander_regex_title">Reguláris kifejezés</string>
+    <string name="text_expander_regex_invalid">⚠️ Érvénytelen reguláris kifejezés minta</string>
+    <string name="text_expander_template_title">Sablon kibontása</string>
+    <string name="text_expander_template_hint" formatted="false">Mindjárt jövök! vagy Az e-mail címem %clipboard%</string>
+    <string name="text_expander_quick_placeholders_title">Gyors helyőrzők (koppintson a kurzorhoz való beszúráshoz):</string>
+    <string name="custom_ai_keys_what_are_keywords">Mik azok a kulcsszavak?</string>
+    <string name="custom_ai_keys_keywords_description">A kulcsszavak (mint a #proofread vagy a #summarize) gyors utasításokként működnek az AI számára. Válassza ki őket egy billentyű konfigurálásakor a viselkedésének meghatározásához. Saját egyéni promptot is hozzá kell adnia a billentyű létrehozásához.</string>
+    <string name="custom_ai_keys_show_tags_title">Címkék megjelenítése a billentyűzeten</string>
+    <string name="custom_ai_keys_show_tags_summary">Ha engedélyezve van, az egyéni címkék tematikus kapszulaként jelennek meg a billentyűzet eszköztárán az alapértelmezett AI ikon helyett.</string>
+    <string name="custom_ai_keys_not_configured">Nincs konfigurálva</string>
+    <string name="custom_ai_keys_configure_title">%1$d billentyű konfigurálása</string>
+    <string name="custom_ai_keys_config_instruction">Válasszon kulcsszavakat a viselkedés meghatározásához, és kombinálja őket egyéni utasításaival.\n\nPélda: Válassza a #editor lehetőséget, és írja be, hogy \"Fordítsd franciára\", hogy létrehozzon egy speciális fordítási billentyűt.\n\nMegjegyzés: A mentéshez meg kell adnia egy egyéni promptot, és ki kell választania legalább egy kulcsszót.</string>
+    <string name="custom_ai_keys_prompt_label">Egyéni prompt a(z) %1$d billentyűhöz</string>
+    <string name="custom_ai_keys_tag_label">Címke / Megnevezés (pl. \'Francia\', \'Nyelvtan\', \'Átírás\')</string>
+    <string name="custom_ai_keys_selected_functions">Kiválasztott kulcsszó funkciók:</string>
+    <string name="settings_category_window_modes">Ablak &amp; lebegő módok</string>
+    <string name="settings_category_key_appearance">Billentyűk megjelenése &amp; tippek</string>
+    <string name="app_quirks_title">Alkalmazásprofilok</string>
+    <string name="app_quirks_summary">Alkalmazásonkénti billentyűzet-viselkedés, webes kompatibilitás és automatikus inkognitó</string>
+    <string name="app_quirks_force_web_editor">Webes szerkesztő kompatibilitás</string>
+    <string name="app_quirks_force_web_editor_summary">Web-biztonságos backspace, kötegelt szinkronizálás és gyorsítótár-megkerülés kényszerítése szövegmezőkhöz</string>
+    <string name="app_quirks_force_incognito">Automatikus inkognitó</string>
+    <string name="app_quirks_force_incognito_summary">Soha ne tanulja meg a begépelt szavakat, és ne rögzítsen előzményeket, ha ebben az alkalmazásban gépel</string>
+    <string name="app_quirks_force_non_incognito">Nem-inkognitó kényszerítése</string>
+    <string name="app_quirks_force_non_incognito_summary">Inkognitó jelzők (például az IME_FLAG_NO_PERSONALIZED_LEARNING) felülírása a normál javaslatok és tanulás engedélyezéséhez</string>
+    <string name="app_quirks_strip_no_enter">No-Enter jelző eltávolítása</string>
+    <string name="app_quirks_strip_no_enter_summary">Műveletbillentyű megjelenítése akkor is, ha az alkalmazás beállítja az IME_FLAG_NO_ENTER_ACTION-t (pl. Pixel Launcher)</string>
+    <string name="app_quirks_enter_action">Műveletbillentyű felülírása</string>
+    <string name="app_quirks_enter_action_default">Rendszer alapértelmezett</string>
+    <string name="app_quirks_enter_action_none">Új sor kényszerítése (None)</string>
+    <string name="app_quirks_enter_action_send">Küldés kényszerítése</string>
+    <string name="app_quirks_enter_action_search">Keresés kényszerítése</string>
+    <string name="app_quirks_enter_action_go">Ugrás kényszerítése</string>
+    <string name="app_quirks_enter_action_next">Következő kényszerítése</string>
+    <string name="app_quirks_enter_action_done">Kész kényszerítése</string>
+    <string name="app_quirks_badge_web">Web</string>
+    <string name="app_quirks_badge_incognito">Inkognitó</string>
+    <string name="app_quirks_badge_non_incognito">Nem inkognitó</string>
+    <string name="app_quirks_badge_action">Művelet</string>
+    <string name="app_quirks_badge_no_enter">No-Enter eltávolítás</string>
+    <string name="app_quirks_badge_default">Alapértelmezett profil</string>
+    <string name="app_quirks_filter_configured">Csak konfiguráltak</string>
+    <string name="app_quirks_reset_default">Visszaállítás alapértelmezettre</string>
+    <string name="app_quirks_force_direct_commit">Közvetlen szöveg véglegesítés kényszerítése</string>
+    <string name="app_quirks_force_direct_commit_summary">Összeállító span-ek megkerülése és a karakterek közvetlen véglegesítése a bemeneti kapcsolatba (javítja a hibás szövegfigyelőket)</string>
+    <string name="app_quirks_allow_symbol_composing">Szimbólum-összeállítás engedélyezése</string>
+    <string name="app_quirks_allow_symbol_composing_summary">A szimbólumok, mint az aláhúzások, az összeállított szavak belsejében maradnak az azonnali véglegesítés helyett (javítja a Tasker változó mezőket)</string>
+    <string name="app_quirks_disable_auto_space">Automatikus szóközök letiltása</string>
+    <string name="app_quirks_disable_auto_space_summary">Soha ne illesszen be automatikus szóközöket az írásjelek és szimbólumok elé vagy mögé</string>
+    <string name="app_quirks_badge_direct_commit">Közvetlen bevitel</string>
+    <string name="app_quirks_badge_symbol_composing">Szimbólum-összetétel</string>
+    <string name="app_quirks_badge_no_auto_space">Nincs automatikus szóköz</string>
+    <string name="app_quirks_allow_type_null">Engedélyezés nem szerkeszthető mezőkön</string>
+    <string name="app_quirks_allow_type_null_summary">A billentyűzet elérhető marad akkor is, ha az alkalmazás nem ad meg szerkeszthető szövegmezőt (InputType.TYPE_NULL)</string>
+    <string name="app_quirks_badge_allow_type_null">TYPE_NULL</string>
+    <string name="app_quirks_autocorrect_title">Automatikus javítás</string>
+    <string name="app_quirks_autocorrect_default">Globális beállítások követése</string>
+    <string name="app_quirks_autocorrect_enable">Mindig engedélyezve</string>
+    <string name="app_quirks_autocorrect_disable">Mindig letiltva</string>
+    <string name="app_quirks_badge_autocorrect_on">Automatikus javítás BE</string>
+    <string name="app_quirks_badge_autocorrect_off">Automatikus javítás KI</string>
+<string name="suggestions_count_in_strip">Javaslatok száma</string>
+    <string name="suggestions_count_in_strip_summary">Hány javasolt szó jelenjen meg egyszerre a javaslatsávban</string>
+    <string name="prefs_physical_keyboard_layout">Fizikai billentyűzetkiosztás</string>
+    <string name="prefs_physical_keyboard_layout_summary">Kiosztás kiválasztása külső hardveres billentyűzetekhez (pl. QWERTZ, QWERTY, Dvorak)</string>
+    <string name="physical_keyboard_layout_match_soft">Egyezés a képernyő-billentyűzettel (Automatikus)</string>
+    <string name="physical_keyboard_layout_system_default">Rendszer alapértelmezett</string>
+    <string name="delete_swipe_word_by_word">Törlés szavanként</string>
+    <string name="delete_swipe_word_by_word_summary">Egész szavak kijelölése és törlése a törlés billentyűről balra húzással</string>
+    <string name="download_dictionary_for_language">%1$s szótár letöltése</string>
+    <string name="download_dictionary_prompt_description">Koppintson a szótár letöltéséhez a szójavaslatokhoz és a csúsztatással történő gépeléshez</string>
+    <string name="download_dictionary_chip">Szótár letöltése</string>
+    <string name="pref_animation_speed_scale">Animáció mértéke</string>
+    <string name="pref_animation_speed_scale_summary">Szabályozza az előugró animációk és a képernyőátmenetek időtartamát</string>
+    <string name="animation_speed_off">Ki (Azonnali)</string>
+    <string name="layout_editing">Szövegszerkesztés (szabványos)</string>
+    <string name="layout_editing_classic">Szövegszerkesztés (klasszikus)</string>
+    <string name="layout_editing_gboard">Szövegszerkesztés (Gboard)</string>
+    <string name="background_blur">Háttér elmosása</string>
+    <string name="background_blur_summary">Elmosási hatás alkalmazása a háttérképre vagy a háttérre</string>
+    <string name="use_system_wallpaper">Rendszer háttérkép használata</string>
+    <string name="use_system_wallpaper_summary">Az aktuális kezdőképernyő háttérképének használata billentyűzetháttérként</string>
+    <string name="system_wallpaper_restricted">A rendszer háttérképéhez való hozzáférés korlátozott ezen az Android verzión. Kérjük, válassza ki a képet manuálisan a \"Háttérkép beállítása\" lehetőséggel.</string>
+    <string name="blur_off">Ki</string>
+    <string name="blur_radius">Elmosás: %d</string>
+    <string name="user_dict_sort_title">Rendezés</string>
+    <string name="user_dict_sort_alphabetical">Betűrendben</string>
+    <string name="user_dict_sort_last_added">Legutóbb hozzáadott</string>
+    <string name="user_dict_sort_oldest">Legrégebbi</string>
+    <string name="show_vertical_down_space_swipe">Lefelé húzási gesztus a szóközön</string>
+    <string name="toolbar_swipe_up_gesture">Felfelé húzási gesztus az eszköztáron</string>
+    <string name="toolbar_swipe_down_gesture">Lefelé húzási gesztus az eszköztáron</string>
+    <string name="toolbar_swipe_more_suggestions_entry">További javaslatok</string>
+    <string name="vertical_swipe_threshold">Függőleges húzási küszöb</string>
+    <string name="vertical_swipe_threshold_summary">A függőleges húzási gesztusok aktiválásához szükséges távolság a szóközön és az eszköztáron</string>
+
+    <string name="caps_control_on">Be</string>
+    <string name="caps_control_off">Ki</string>
+    <string name="caps_control_paused_auto_cap">Bekapcsolva mentve; automatikus nagy kezdőbetűt igényel</string>
+    <string name="caps_control_no_uppercase">Bekapcsolva mentve; ebben a nyelvben nincsenek nagybetűk</string>
+<string name="glide_typing_no_dict_warning_title">Szótár szükséges a csúsztatással történő gépeléshez</string>
+    <string name="glide_typing_no_dict_warning_summary">A csúsztatással történő gépelés telepített szótár nélkül nem tudja felismerni a szavakat. Kérjük, töltsön le vagy importáljon egy szótárt a nyelvéhez.</string>
+    <string name="glide_typing_no_dict_warning_toast">A csúsztatással történő gépeléshez szótár szükséges. Kérjük, töltsön le egyet a Szótár beállításaiban.</string>
+    <string name="download_dictionaries_button">Szótár letöltése</string>
+    <string name="pref_voice_auto_retry_title">Sikertelen hanggépelés automatikus újrapóbálása</string>
+    <string name="pref_voice_auto_retry_summary">Az átírás automatikus újrapóbálása átmeneti hálózati kimaradás esetén</string>
+    <string name="voice_no_internet_warning">Nincs internetkapcsolat</string>
+    <string name="voice_retry_button">Újra</string>
+    <string name="select_color_strip_background">Eszköztár háttér</string>
+    <string name="select_color_toolbar_key">Eszköztár ikonok</string>
+    <string name="welcome_tagline">Az Ön privát, testreszabható billentyűzete</string>
+    <string name="setup_step_previous">Előző</string>
+    <string name="setup_step3_title_languages">Nyelv és bevitel kiválasztása</string>
+    <string name="setup_step3_instruction_languages">Konfigurálja a gépelési nyelveket.</string>
+    <string name="setup_typing_languages_title">Gépelési nyelvek</string>
+    <string name="setup_enabled_languages_title">Engedélyezett nyelvek:</string>
+    <string name="setup_choose_languages_button">Nyelvek kiválasztása</string>
+    <string name="setup_step4_title_libraries">Könyvtárak</string>
+    <string name="setup_step4_instruction_libraries">Töltsön le emoji és gesztuskönyvtárakat a gépelés és a javaslatok javításához.</string>
+    <string name="setup_enable_gesture_typing">Gesztusalapú gépelés engedélyezése</string>
+    <string name="setup_gesture_typing_summary">Csúsztassa ujját a billentyűkön a szavak beírásához</string>
+    <string name="setup_step5_title_offline_ai">Offline AI integráció</string>
+    <string name="setup_step5_instruction_offline_ai">Konfigurálja az eszközön futó GGUF AI modelleket a helyi lektoráláshoz és fordításhoz internet nélkül.</string>
+    <string name="setup_step5_title_cloud_ai">AI integráció</string>
+    <string name="setup_step5_instruction_cloud_ai">Konfigurálja a felhőalapú AI szolgáltatásokat (Groq, Gemini vagy OpenAI-kompatibilis) az intelligens lektoráláshoz és átfogalmazáshoz.</string>
+    <string name="setup_offline_ai_plugin_active">Bővítmény aktív (%s verzió)</string>
+    <string name="setup_offline_ai_plugin_needed">Szükséges az eszközön végzett GGUF következtetéshez - koppintson a letöltéshez vagy betöltéshez</string>
+    <string name="setup_gguf_model_title">GGUF modell (.gguf)</string>
+    <string name="setup_gguf_model_summary">Opcionális - helyi GGUF modellfájl kiválasztása</string>
+    <string name="setup_remove_model">Modell eltávolítása</string>
+    <string name="setup_remove_model_summary">Modell memóriából való eltávolítása és a kijelölés törlése</string>
+    <string name="setup_offline_lite_active">Offline Lite kiadás aktív.
+Nincs háttérbeli AI vagy hálózati használat.</string>
+    <string name="setup_step6_title_screenshots">Képernyőkép javaslatok</string>
+    <string name="setup_step6_instruction_screenshots">A közelmúltban készült képernyőképek megjelenítése a javaslati sávban. Megjegyzés: ez az engedély lehetővé teszi a képernyőképek vágólapra mentését is.</string>
+    <string name="setup_step7_title_height">Billentyűzet magassága</string>
+    <string name="setup_step7_instruction_height" formatted="false">Állítsa be a billentyűzet magasságát. Javasolt: 77% a szögletesebb billentyűkhöz, 100% a magasabb billentyűkhöz.</string>
+    <string name="setup_step0_headline">Üdvözöljük a jobb gépelési élményben</string>
+    <string name="setup_step0_subtitle">LeanType az alapoktól kezdve az adatvédelemre, a sebességre és a mély testreszabhatóságra lett tervezve.</string>
+    <string name="setup_step0_feature1_title" formatted="false">100% privát és biztonságos</string>
+    <string name="setup_step0_feature1_desc">Nincs telemetria, hálózati követés vagy felhőbeli naplózás. A beírt szöveg az eszközén marad.</string>
+    <string name="setup_step0_feature2_title">Mélyen testreszabható</string>
+    <string name="setup_step0_feature2_desc">Szabja testre az elrendezéseket, billentyűzettémákat, méreteket, gesztusokat és a többnyelvű gépelést igényei szerint.</string>
+    <string name="setup_step0_feature3_title">Intelligens produktivitás</string>
+    <string name="setup_step0_feature3_desc">Gyors szójavaslatok, vágólapkezelő, hangbevitel és gazdag szerkesztési billentyűparancsok.</string>
+    <string name="text_expander_no_shortcuts_title">Még nincsenek billentyűparancsok konfigurálva.</string>
+    <string name="text_expander_no_shortcuts_desc">Koppintson a lebegő \'Billentyűparancs hozzáadása\' gombra az alsó sarokban az első intelligens szövegkiegészítő sablon gyors létrehozásához.</string>
+    <string name="updates_new_update_title">Új frissítés érhető el</string>
+    <string name="updates_new_update_desc">A(z) %s verzió készen áll a telepítésre</string>
+    <string name="updates_view_release">Kiadás megtekintése</string>
+    <string name="updates_installed_version">Telepítve: v%1$s (%2$s)</string>
+    <string name="updates_badge_update">Frissítés</string>
+    <string name="updates_badge_latest">Legújabb</string>
+    <string name="updates_badge_current">Jelenlegi</string>
+    <string name="updates_whats_new_title">Újdonságok a(z) v%s verzióban</string>
+    <string name="updates_frequency_daily">Naponta</string>
+    <string name="updates_frequency_weekly">Hetente</string>
+    <string name="updates_frequency_monthly">Havonta</string>
+    <string name="updates_network_error">Hálózati hiba a frissítések ellenőrzésekor</string>
+    <string name="updates_update_available">Frissítés érhető el: %s</string>
+    <string name="sponsor_github_button">Támogatás GitHubon</string>
+    <string name="sponsor_opencollective_button">Adományozás Open Collective-en</string>
+    <string name="emoji_dict_download_desc">Töltsön le vagy töltsön be egy emoji szótárfájlt az aktuális nyelvhez (%s) az emoji javaslatok engedélyezéséhez.</string>
+    <string name="emoji_dict_loaded_success">Emoji szótár sikeresen betöltve</string>
+    <string name="emoji_dict_load_failed">Nem sikerült betölteni az emoji szótárt a fájlból</string>
+    <string name="emoji_dict_download_failed">Az emoji szótár letöltése sikertelen</string>
+    <string name="word_learning_category">Szótanulás</string>
+    <string name="dictionary_available_in_repo">Elérhető a szótártárban</string>
+    <string name="dictionary_no_active">Nincsenek aktív szótárak</string>
+    <string name="downloading_in_browser_import">Letöltés böngészőben… ha befejeződött, importálja a szótárt</string>
+    <string name="personal_dict_imported_count">%1$d szó importálva</string>
+    <string name="personal_dict_import_failed">Az importálás sikertelen: %1$s</string>
+    <string name="libraries_active_engines_title">Aktív motorok és képességek</string>
+    <string name="libraries_storage_category_title">Tárhely és karbantartás</string>
+    <string name="libraries_documentation_title">Dokumentáció</string>
+    <string name="libraries_features_guide_title">Funkciókalauz</string>
+    <string name="libraries_features_guide_desc">Tekintse meg a részletes features.md útmutatót a GitHubon</string>
+    <string name="libraries_storage_cache_title">Tárhely és gyorsítótár</string>
+    <string name="libraries_storage_cache_desc">Bővítmények, offline modellek, szótárak és gyorsítótár megtekintése és törlése</string>
+    <string name="libraries_requires_android">Android %s szükséges hozzá</string>
+    <string name="voice_provider_online_ai">Online AI</string>
+    <string name="voice_provider_system_third_party">Rendszer / Harmadik fél</string>
+    <string name="storage_overview_title">Tárhely áttekintése</string>
+    <string name="storage_internal_data">Belső adatok</string>
+    <string name="storage_cache">Gyorsítótár</string>
+    <string name="storage_total_used">Összesen felhasznált</string>
+    <string name="storage_clear_cache_button">Gyorsítótár ürítése</string>
+    <string name="storage_prune_files_button">Felesleges fájlok eltávolítása</string>
+    <string name="storage_installed_plugins">Telepített bővítmények (%d)</string>
+    <string name="storage_no_plugins">Nincsenek dinamikus bővítmények telepítve</string>
+    <string name="storage_translation_models">Fordítási modellek (%d)</string>
+    <string name="storage_no_translation_models">Nincsenek letöltött fordítási modellek</string>
+    <string name="storage_handwriting_models">Kézírás modellek (%d)</string>
+    <string name="storage_no_handwriting_models">Nincsenek letöltött kézírás modellek</string>
+    <string name="storage_cached_dictionaries">Szótárak (%d)</string>
+    <string name="storage_no_dictionaries">Nem találhatók gyorsítótárazott szótárak</string>
+    <string name="storage_cache_temp_files">Gyorsítótár és ideiglenes fájlok (%d)</string>
+    <string name="storage_cache_clean">A gyorsítótár tiszta</string>
+    <string name="storage_delete_confirm_title">Törlés megerősítése</string>
+    <string name="storage_delete_confirm_message">Biztosan el szeretné távolítani ezt: %1$s (%2$s)? Ez felszabadít %3$s tárhelyet.</string>
+    <string name="storage_deleted_item">Törölve: %s</string>
+    <string name="storage_clear_cache_title">Alkalmazás gyorsítótárának ürítése</string>
+    <string name="storage_clear_cache_message">Biztosan üríteni szeretné az ideiglenes letöltési gyorsítótárakat és az előkészített fájlokat? Ez nem törli a letöltött modelleket és beállításokat.</string>
+    <string name="storage_cache_cleared_freed">Gyorsítótár kiürítve (%s felszabadítva)</string>
+    <string name="storage_prune_confirm_title">Felesleges fájlok eltávolítása</string>
+    <string name="storage_prune_confirm_message">Ez a folyamat megkeresi a felesleges duplikált modellmappákat, az elavult előkészítő .zip fájlokat és a használaton kívüli szótárgyorsítótárakat, és biztonságosan eltávolítja őket.</string>
+    <string name="storage_prune_complete_freed">Tisztítás kész (%s felszabadítva)</string>
+    <string name="storage_button_clear">Ürítés</string>
+    <string name="storage_button_prune">Eltávolítás</string>
+    <string name="translation_plugin_management">Bővítménykezelés</string>
+    <string name="translation_offline_models">Offline modellek</string>
+    <string name="translation_engine_mlkit">Fordítási bővítmény (ML Kit)</string>
+    <string name="translation_engine_local_gguf">Beépített AI (Helyi GGUF)</string>
+    <string name="translation_engine_cloud_ai">Beépített AI (Gemini/Groq/OpenAI)</string>
+    <string name="translation_custom_language_button">+ Egyéni nyelv</string>
+    <string name="translation_add_custom_language_title">Egyéni nyelv hozzáadása</string>
+    <string name="translation_custom_lang_name_hint">Nyelv neve (pl. Szanszkrit)</string>
+    <string name="translation_custom_lang_code_hint">Nyelvkód (pl. sa)</string>
+    <string name="translation_plugin_update_available_dialog">Frissítés érhető el a fordítási bővítményhez!
+Helyi verzió: %1$s
+Legújabb verzió: %2$s
+
+Szeretné letölteni és frissíteni?</string>
+    <string name="translation_plugin_active_warning">A fordítási bővítmény aktív (%s verzió).
+
+Figyelem: külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó bővítményt használjon.</string>
+    <string name="translation_plugin_download_dialog_msg">Töltse le vagy nyissa meg a hivatalos LeanType fordítási bővítményt (APK) az ML Kit által támogatott offline neurális gépi fordítás engedélyezéséhez.
+
+Figyelem: külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó bővítményt használjon.</string>
+    <string name="translation_plugin_loaded_restarting">Fordítási bővítmény betöltve. Újraindítás…</string>
+    <string name="translation_plugin_removed_restarting">Fordítási bővítmény eltávolítva. Újraindítás…</string>
+    <string name="translation_plugin_open_browser_toast">GitHub kiadások megnyitása böngészőben… töltse le az APK-t és használja a \'Load from file\' lehetőséget</string>
+    <string name="translation_import_model_title">Fordítási modell importálása</string>
+    <string name="translation_imported_model">Fordítási modell importálva ehhez: %s</string>
+    <string name="translation_import_failed">Nem sikerült importálni a fordítási modellt</string>
+    <string name="translation_model_browser_note">Töltse le a modellt böngészőben, majd importálja a .zip fájlt</string>
+    <string name="translation_model_app_note">Töltse le az alkalmazásban vagy importálja a .zip fájlt</string>
+    <string name="translation_model_builtin">Beépített</string>
+    <string name="translation_model_downloaded_offline_ready">Letöltve (Offline használatra kész)</string>
+    <string name="translation_model_removed">%s modell eltávolítva</string>
+    <string name="translation_model_remove_failed">Nem sikerült eltávolítani a modellt</string>
+    <string name="translation_model_downloading_in_browser">Letöltés böngészőben… ha befejeződött, importálja a .zip fájlt</string>
+    <string name="translation_model_url_not_available">A letöltési URL nem érhető el</string>
+    <string name="handwriting_models_title">Kézírás modellek</string>
+    <string name="handwriting_import_model_title">Kézírás modell importálása</string>
+    <string name="handwriting_browser_download_note">Töltse le a modelleket böngészőben, majd importálja</string>
+    <string name="handwriting_app_download_note">Töltse le az alkalmazásban vagy importáljon fájlokat</string>
+    <string name="handwriting_status_ready_full">Kész (Teljes: Modell + FST)</string>
+    <string name="handwriting_status_ready">Kész</string>
+    <string name="handwriting_status_missing_fst">Hiányzó szótár (FST)</string>
+    <string name="handwriting_status_missing_model">Hiányzó neurális modell</string>
+    <string name="handwriting_status_not_downloaded">Nincs letöltve</string>
+    <string name="handwriting_downloaded_model">Letöltve: %s</string>
+    <string name="handwriting_download_failed">Letöltés sikertelen</string>
+    <string name="handwriting_imported_model">Kézírás modell importálva ehhez: %s</string>
+    <string name="handwriting_import_failed">Nem sikerült importálni a modellfájlokat</string>
+    <string name="background_services_title">Háttérszolgáltatások</string>
+    <string name="background_services_subtitle">Háttérbeli figyelők és memóriazárak kezelése.</string>
+    <string name="bg_service_spellchecker_title">Helyesírás-ellenőrző szolgáltatás</string>
+    <string name="bg_service_spellchecker_desc">Rendszer helyesírás-ellenőrző és szótárgyorsítótár.</string>
+    <string name="bg_service_spellchecker_stopped">Helyesírás-ellenőrző leállítva és a memória kiürítve</string>
+    <string name="bg_service_clipboard_title">Vágólapfigyelő</string>
+    <string name="bg_service_clipboard_desc">Figyeli a rendszer elsődleges vágólapjának változásait.</string>
+    <string name="bg_service_clipboard_stopped">Vágólapfigyelő leállítva</string>
+    <string name="bg_service_appsync_title">Alkalmazásindító szinkronizálás</string>
+    <string name="bg_service_appsync_desc">Figyeli az alkalmazástelepítéseket az alkalmazásnév-javaslatokhoz.</string>
+    <string name="bg_service_appsync_stopped">Alkalmazásszinkronizáló figyelő leállítva</string>
+    <string name="bg_service_stop_free_memory">Leállítás és memória felszabadítása</string>
+    <string name="status_active">AKTÍV</string>
+    <string name="status_listening">FIGYEL</string>
+    <string name="status_disabled">LETILTVA</string>
+    <string name="custom_ai_1">Egyéni AI 1</string>
+    <string name="custom_ai_2">Egyéni AI 2</string>
+    <string name="custom_ai_3">Egyéni AI 3</string>
+    <string name="custom_ai_4">Egyéni AI 4</string>
+    <string name="custom_ai_5">Egyéni AI 5</string>
+    <string name="custom_ai_6">Egyéni AI 6</string>
+    <string name="custom_ai_7">Egyéni AI 7</string>
+    <string name="custom_ai_8">Egyéni AI 8</string>
+    <string name="custom_ai_9">Egyéni AI 9</string>
+    <string name="custom_ai_10">Egyéni AI 10</string>
+    <string name="custom_ai_key_format">%1$d. billentyű</string>
+    <string name="custom_ai_key_not_set">Az egyéni AI billentyű nincs beállítva. Hosszan nyomja meg a konfiguráláshoz.</string>
+    <string name="proofread_output_truncated">A modell csonkította a lektorálási kimenetet; csere megszakítva.</string>
+    <string name="translation_output_truncated">A modell csonkította a fordítási kimenetet; csere megszakítva.</string>
+    <string name="translation_unchanged">A fordítás nem változott, vagy megegyezik a forrásszöveggel.</string>
+    <string name="error_getting_suggestions">Hiba a javaslatok lekérésekor</string>
+    <string name="ai_error_format">AI hiba: %s</string>
+    <string name="suggestion_word_removed">\"%1$s\" eltávolítva</string>
+    <string name="key_set">Billentyű beállítva</string>
+    <string name="key_not_set">Nincs beállítva</string>
+    <string name="default_proofreading">Alapértelmezett (Lektorálás)</string>
+    <string name="search_languages_placeholder">Nyelvek keresése…</string>
+    <string name="search_placeholder">Keresés…</string>
+    <string name="custom_ai_keyword_editor_label">Szöveg szerkesztése</string>
+    <string name="custom_ai_keyword_proofread_label">Nyelvtan javítása</string>
+    <string name="custom_ai_keyword_paraphrase_label">Átfogalmazás</string>
+    <string name="custom_ai_keyword_summarize_label">Összegzés</string>
+    <string name="custom_ai_keyword_expand_label">Kifejtés</string>
+    <string name="custom_ai_keyword_toneshift_label">Hangnem módosítása</string>
+    <string name="custom_ai_keyword_generate_label">Létrehozás</string>
+    <string name="custom_ai_keyword_outputonly_label">Csak az eredmény</string>
+    <string name="custom_ai_keyword_append_label">Eredmény hozzáfűzése</string>
+    <string name="custom_ai_keyword_showthought_label">Gondolatmenet megjelenítése</string>
+    <string name="custom_ai_keyword_editor_desc">A szöveg szabad formátumú szerkesztése és formázása az utasítás szerint.</string>
+    <string name="custom_ai_keyword_proofread_desc">Javítja a nyelvtant, a helyesírást és az írásjeleket.</string>
+    <string name="custom_ai_keyword_paraphrase_desc">Átfogalmazza a szöveget, megtartva az eredeti jelentést.</string>
+    <string name="custom_ai_keyword_summarize_desc">A legfontosabb pontokra sűríti a szöveget.</string>
+    <string name="custom_ai_keyword_expand_desc">Részletesebbé teszi a szöveget további információk hozzáadásával.</string>
+    <string name="custom_ai_keyword_toneshift_desc">Megváltoztatja a hangnemet (pl. hivatalos, közvetlen).</string>
+    <string name="custom_ai_keyword_generate_desc">Új szöveget generál a kijelölt szöveg teljes figyelmen kívül hagyásával.</string>
+    <string name="custom_ai_keyword_outputonly_desc">Csak a módosított szöveget adja vissza társalgási kitöltő szavak nélkül.</string>
+    <string name="custom_ai_keyword_append_desc">Az eredményt az eredeti szöveg végéhez fűzi.</string>
+    <string name="custom_ai_keyword_showthought_desc">Az eredmény mellett tartalmazza az AI gondolkodási folyamatát is.</string>
+    <string name="label_select">Kiválasztás</string>
+    <string name="label_all">Összes</string>
+    <string name="label_word">Szó</string>
+    <string name="next_step">Tovább</string>
+<string name="handwriting_plugin_update_available_dialog">Frissítés érhető el a kézírás-bővítményhez!
+Helyi verzió: %1$s
+Legújabb verzió: %2$s
+
+Szeretné letölteni és frissíteni?</string>
+    <string name="handwriting_plugin_active_warning">A kézírás-bővítmény aktív (%s verzió).
+
+Figyelmeztetés: külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó bővítményt használjon.</string>
+    <string name="handwriting_plugin_download_dialog_version_msg">Töltse le a legújabb kézírás-bővítményt (%s verzió) a GitHubról, vagy töltsön be egy APK-t a helyi tárolóból.
+
+Figyelmeztetés: külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó bővítményt használjon.</string>
+    <string name="handwriting_plugin_download_dialog_msg">Töltse le a kézírás-bővítményt a GitHubról, vagy töltsön be egy APK-t a helyi tárolóból.
+
+Figyelmeztetés: külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó bővítményt használjon.</string>
+    <string name="handwriting_plugin_loaded_restarting">Kézírás-bővítmény betöltve. Újraindítás...</string>
+    <string name="handwriting_plugin_removed_restarting">Kézírás-bővítmény eltávolítva. Újraindítás...</string>
+    <string name="handwriting_plugin_open_browser_toast">GitHub kiadások megnyitása a böngészőben… töltse le az APK-t és használja a \'Betöltés fájlból\' opciót</string>
+    <string name="ocr_plugin_update_available_dialog">Frissítés érhető el az OCR-bővítményhez!
+Helyi verzió: %1$s
+Legújabb verzió: %2$s
+
+Szeretné letölteni és frissíteni?</string>
+    <string name="ocr_plugin_active_warning">Az OCR-bővítmény aktív (%s verzió).
+
+Figyelmeztetés: külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó bővítményt használjon.</string>
+    <string name="ocr_plugin_download_dialog_version_msg">Töltse le a legújabb OCR-bővítményt (%s verzió) a GitHubról, vagy töltsön be egy APK-t a helyi tárolóból.
+
+Figyelmeztetés: külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó bővítményt használjon.</string>
+    <string name="ocr_plugin_download_dialog_msg">Töltse le az OCR-bővítményt a GitHubról, vagy töltsön be egy APK-t a helyi tárolóból.
+
+Figyelmeztetés: külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó bővítményt használjon.</string>
+    <string name="ocr_plugin_button_update_version">Frissítés erre: %s</string>
+    <string name="ocr_plugin_button_download_version">Bővítmény letöltése (%s)</string>
+    <string name="ocr_plugin_removed_restarting">OCR-bővítmény eltávolítva. Újraindítás...</string>
+    <string name="ocr_plugin_open_browser_toast">GitHub kiadások megnyitása a böngészőben… töltse le az APK-t és használja az \'APK betöltése tárolóból\' opciót</string>
+    <string name="ocr_plugin_downloading">Bővítmény letöltése...</string>
+    <string name="ocr_plugin_active_status">Aktív</string>
+    <string name="ocr_plugin_active_version_status">Aktív v%s</string>
+    <string name="offline_ai_plugin_update_available_dialog">Frissítés érhető el az Offline AI bővítményhez!
+Helyi verzió: %1$s
+Legújabb verzió: %2$s
+
+Szeretné frissíteni?</string>
+    <string name="offline_ai_plugin_active_desc">Az Offline AI bővítmény aktív (%s verzió).
+
+Lehetővé teszi az eszközön futó GGUF / llama.cpp következtetést a javításhoz és átfogalmazáshoz.</string>
+    <string name="offline_ai_plugin_download_dialog_version_msg">Töltse le a legújabb Offline AI bővítményt (%s verzió) a GitHubról, vagy töltsön be egy APK-t a helyi tárolóból.</string>
+    <string name="offline_ai_plugin_download_dialog_msg">Töltse le az Offline AI bővítményt a GitHubról, vagy töltsön be egy APK-t a helyi tárolóból a helyi GGUF javítás engedélyezéséhez.</string>
+    <string name="offline_ai_plugin_loaded_restarting">Offline AI bővítmény betöltve. Újraindítás...</string>
+    <string name="offline_ai_plugin_removed_restarting">Offline AI bővítmény eltávolítva. Újraindítás...</string>
+    <string name="offline_ai_plugin_open_browser_toast">GitHub kiadások megnyitása a böngészőben… töltse le az APK-t és használja a \'Betöltés fájlból\' opciót</string>
+    <string name="gesture_lib_loaded_restarting">Gesztuskönyvtár betöltve. Újraindítás...</string>
+    <string name="gesture_lib_removed_restarting">Gesztuskönyvtár eltávolítva. Újraindítás...</string>
+    <string name="gesture_lib_open_browser_toast">Böngésző megnyitása a könyvtár letöltéséhez… letöltés után használja a \'Betöltés fájlból\' opciót</string>
+    <string name="button_download_in_browser">Letöltés böngészőben</string>
+    <string name="plugin_download_failed_format">Letöltés sikertelen: %s</string>
+    <string name="open_browser_failed_format">A böngésző megnyitása sikertelen: %s</string>
+    <string name="storage_item_temporary_cache_name">Ideiglenes gyorsítótár</string>
+    <string name="storage_item_temporary_cache_desc">Modell-letöltések előkészítése, ideiglenes kibontások és összeomlási naplók</string>
+    <string name="storage_item_code_cache_name">Kód gyorsítótár</string>
+    <string name="storage_item_code_cache_desc">Optimalizált dex kód és fordítási gyorsítótárak</string>
+    <string name="storage_item_plugin_translation_name">Fordító bővítmény</string>
+    <string name="storage_item_plugin_translation_desc">Dinamikus futtatókörnyezet az offline ML Kit fordításhoz</string>
+    <string name="storage_item_plugin_handwriting_name">Kézírás-bővítmény</string>
+    <string name="storage_item_plugin_handwriting_desc">Digital Ink felismerő motor</string>
+    <string name="storage_item_plugin_ocr_name">Szövegfelismerő (OCR) bővítmény</string>
+    <string name="storage_item_plugin_ocr_desc">Kamera és képi OCR felismerő motor</string>
+    <string name="storage_item_plugin_offline_ai_name">Offline AI bővítmény</string>
+    <string name="storage_item_plugin_offline_ai_desc">Eszközön futó LLM szövegjavító motor</string>
+    <string name="storage_item_trans_model_desc">Offline fordítási modellfájlok</string>
+    <string name="storage_item_hw_model_desc">Digital Ink felismerő modell</string>
+    <string name="storage_item_dict_desc">Gyorsítótárazott szólista szótár</string>
+    <string name="storage_type_plugin">bővítmény</string>
+    <string name="storage_type_translation_model">fordítási modell</string>
+    <string name="storage_type_handwriting_model">kézírási modell</string>
+    <string name="storage_type_dictionary">szótár</string>
+    <string name="storage_type_cache">gyorsítótár-elem</string>
+    <string name="voice_plugin_not_installed">A hangbővítmény nincs telepítve. Kérjük, először telepítse a hangbővítményt.</string>
+    <string name="voice_model_installed_success">%s modell sikeresen telepítve!</string>
+    <string name="voice_plugin_import_failed">Nem sikerült importálni a modellt a hangbővítménybe. Győződjön meg arról, hogy a hangbővítmény frissítve van.</string>
+    <string name="voice_opening_browser_for">Böngésző megnyitása ehhez: %s</string>
+    <string name="voice_whisper_models_title">Whisper modellek</string>
+    <string name="voice_custom_model_title">Egyéni GGML modell</string>
+    <string name="voice_loaded_external_model">Külső modell betöltve</string>
+    <string name="voice_imported_and_ready">Importálva és kész</string>
+    <string name="voice_load_external_bin">Külső .bin fájl betöltése</string>
+    <string name="voice_custom_model_removed">Egyéni modell eltávolítva</string>
+    <string name="voice_model_replace">Csere</string>
+    <string name="voice_model_removed">%s modell eltávolítva</string>
+    <string name="voice_model_name_format">%s modell</string>
+    <string name="voice_model_downloaded_format">Letöltve (%s)</string>
+    <string name="button_import">Importálás</string>
+    <string name="sound_pack_browser_note">Töltse le böngészőben, majd importálja a .zip fájlt</string>
+    <string name="sound_pack_app_note">Töltse le az alkalmazásban vagy importálja a .zip fájlt</string>
+    <string name="search_sound_pack_placeholder">Hangcsomag keresése…</string>
+    <string name="sound_pack_default_system_desc">Alapértelmezett rendszer billentyűleütési hang</string>
+    <string name="sound_pack_installed_title">Telepített hangcsomagok</string>
+    <string name="sound_pack_available_title">Elérhető hangcsomagok</string>
+    <string name="sound_pack_imported_success">Hangcsomag sikeresen importálva</string>
+    <string name="sound_pack_import_failed">Nem sikerült importálni a hangcsomagot (érvényes hangfájlokat vagy pack.json-t kell tartalmaznia)</string>
+    <string name="sound_pack_downloaded_activated">%s letöltve és aktiválva</string>
+    <string name="sound_pack_download_failed">Letöltés sikertelen ehhez: %s</string>
+    <string name="sound_pack_deleted_format">%s törölve</string>
+    <string name="sound_pack_downloading_in_browser_toast">Letöltés böngészőben… importálja a .zip fájlt, ha kész</string>
+    <string name="sound_pack_preview">Előnézet</string>
+<string name="app_slogan">Nyílt forráskódú billentyűzet fejlett funkciókkal.</string>
+    <string name="debug_settings_title">Hibakeresési beállítások</string>
+    <string name="prefs_show_debug_settings">Hibakeresési beállítások engedélyezése</string>
+    <string name="prefs_debug_settings_enabled">Hibakeresési beállítások engedélyezve. A speciális beállítások között találja.</string>
+    <string name="prefs_debug_mode">Hibakeresési mód</string>
+    <string name="prefs_show_suggestion_infos">Javaslat-információk megjelenítése</string>
+    <string name="prefs_force_non_distinct_multitouch">Nem különálló többérintés kényszerítése</string>
+    <string name="sliding_key_input_preview">Csúszásjelző megjelenítése</string>
+    <string name="sliding_key_input_preview_summary">Vizuális jelzés megjelenítése a Shift vagy Szimbólum billentyűkről történő csúsztatáskor</string>
+    <string name="prefs_dump_dynamic_dicts">Szótár kiírása</string>
+    <string name="debug_dump_dict_format">%s szótár kiírása</string>
+    <string name="debug_dumping_dict_toast_format">%s szótár kiírása a logcatbe…</string>
+    <string name="background_services_summary">Aktív háttérszolgáltatások, memóriazárak és megfigyelők kezelése</string>
+    <string name="sound_pack_category_title">Hangcsomag</string>
+    <string name="sound_pack_active_info_title">Aktív csomag adatai</string>
+    <string name="plugin_management_category">Bővítménykezelés</string>
+    <string name="handwriting_plugin_title">Kézírásbővítmény</string>
+    <string name="configuration_category">Konfiguráció</string>
+    <string name="offline_models_category">Offline modellek</string>
+    <string name="handwriting_models_management_desc">Offline felismerési modellek letöltése és kezelése</string>
+    <string name="ocr_plugin_title">OCR bővítmény APK</string>
+    <string name="plugin_active_version_format">Bővítmény aktív (%s verzió)</string>
+    <string-array name="cloud_ai_max_tokens_entries">
+        <item>Kompakt (1024 token)</item>
+        <item>Normál (2048 token)</item>
+        <item>Nagy (4096 token)</item>
+        <item>Extra nagy (8192 token)</item>
+    </string-array>
+    <string-array name="offline_max_tokens_entries">
+        <item>Rendkívül gyors (12 token)</item>
+        <item>Gyors (20 token)</item>
+        <item>Kiegyensúlyozott (32 token)</item>
+        <item>Pontos (64 token)</item>
+        <item>Mélyreható (128 token)</item>
+    </string-array>
+    <string name="prefs_haptic_engine">Haptikus visszacsatoló motor</string>
+    <string name="haptic_engine_system">Rendszer alapértelmezett (natív nézet)</string>
+    <string name="haptic_engine_primitives">Modern primitívek (rezgéshatások)</string>
+    <string name="haptic_engine_oneshot">Hagyományos egylövés (impulzus vibráció)</string>
+    <string name="center_typed_word">A beírt szót mindig középen mutasd</string>
+    <string name="center_typed_word_summary">A beírt szó középen marad, mellette megjelenik az automatikus javítás</string>
+    <string name="clipboard_select_items">Válasszon klipeket</string>
+    <string name="clipboard_selected_count">%1$d kiválasztva</string>
+    <string name="clipboard_action_select_all">Válassza ki az összeset</string>
+    <string name="clipboard_action_deselect_all">Törölje az összes kijelölését</string>
+    <string name="clipboard_action_pin">Pin</string>
+    <string name="clipboard_action_unpin">Kibont</string>
+    <string name="clipboard_action_select">Válassza ki</string>
+    <string name="clipboard_items_deleted">%1$d elem törölve</string>
+    <string name="shift_recapitalizes_word">A Shift megváltoztatja a beírt szó nagybetűit</string>
+    <string name="shift_recapitalizes_word_summary">A szó végén a Shift megnyomása váltogatja a kisbetűket, a nagybetűket és a NAGYBETŐKET (nagybetűkkel)</string>
+    <string name="action_back">Vissza</string>
+    <string name="touchpad_close">Az érintőpad mód bezárása</string>
+    <string name="text_expander_greeting_morning">Jó reggelt</string>
+    <string name="text_expander_greeting_afternoon">Jó napot</string>
+    <string name="text_expander_greeting_evening">Jó estét</string>
+    <string name="text_expander_greeting_night">Jó éjszakát</string>
+    <string name="dictionaries_screen_summary">Fő, személyes és letölthető szótárak kezelése</string>
+    <string name="crash_reports_dialog_title">Összeomlási jelentések találhatók</string>
+    <string name="crash_reports_dialog_message">Összeomlási jelentés fájlokat találtunk egy korábbi munkamenetből.</string>
+    <string name="crash_report_save">Mentés fájlba</string>
+    <string name="crash_report_share">Megosztás</string>
+    <string name="button_ignore">Figyelmen kívül hagyni</string>
+    <string name="voice_plugin_title">Voice Plugin</string>
+    <string name="voice_plugin_view_update_github">Frissítés megtekintése a GitHubon</string>
+    <string name="voice_plugin_download_github">Töltse le a bővítményt a GitHubról</string>
+    <string name="voice_plugin_connect">Csatlakozás</string>
+    <string name="voice_plugin_uninstall">Eltávolítás</string>
+    <string name="voice_plugin_update_available_msg">Frissítés érhető el a hangbővítményhez!\nTelepített verzió:%1$s\nLegújabb verzió:%2$s\n\nA letöltéshez és frissítéshez keresse fel a GitHub kiadási oldalát.</string>
+    <string name="voice_plugin_active_msg">A Voice beépülő modul aktív (verzió:%1$s).\n\nA LeanType Voice Plugin kezeli a nagy teljesítményű, az eszközön található Whisper beszéd-szöveg következtetést.</string>
+    <string name="voice_plugin_disconnected_msg">A Voice beépülő modul telepítve van ezen az eszközön, de jelenleg nincs csatlakoztatva.\n\nA kapcsolat létrehozásához koppintson a Csatlakozás elemre.</string>
+    <string name="voice_plugin_download_latest_msg">Töltse le a legújabb hangbeépülő modult (%1$sverzió) a GitHubról, hogy engedélyezze a privát, gyors offline hangalapú gépelést.</string>
+    <string name="voice_plugin_download_required_msg">Az offline hangbevitelhez a LeanType Voice Plugin (com.leanbitlab.leantype.voice.offline) szükséges.\n\nTöltse le a hangbeépülő modult a GitHubról a privát, gyors offline hangalapú gépelés engedélyezéséhez.</string>
+    <string name="voice_plugin_status_update_available">Frissítés elérhető (%1$s→%2$s)</string>
+    <string name="voice_plugin_status_active">Aktív (%1$s)</string>
+    <string name="voice_plugin_status_disconnected">Telepítve (leválasztva)</string>
+    <string name="voice_plugin_status_not_installed">Nincs telepítve</string>
+    <string name="voice_open_settings_error">Nem sikerült megnyitni a beállításokat:%s</string>
+    <string name="permissions_category">Engedélyek</string>
+    <string name="mic_permission_title">Mikrofon engedély</string>
+    <string name="mic_permission_granted">Engedély megadva</string>
+    <string name="mic_permission_prompt">Koppintson a mikrofon engedélyének megadásához a hangos diktáláshoz</string>
+    <string name="voice_engine_models_category">Motor és modellek</string>
+    <string name="voice_speech_language_category">Beszédnyelv</string>
+    <string name="voice_badge_ready">Kész</string>
+    <string name="voice_badge_loading">Terhelés…</string>
+    <string name="voice_badge_error">Hiba</string>
+    <string name="voice_badge_no_model">Nincs modell</string>
+    <string name="voice_badge_connecting">Csatlakozás…</string>
+    <string name="voice_badge_disconnected">Szétkapcsolt</string>
+    <string name="voice_manage_download_models">Modellek kezelése és letöltése</string>
+    <string name="voice_dictation_behavior_category">Diktálás és viselkedés</string>
+    <string name="voice_smart_punctuation_setting_title">Intelligens írásjelek</string>
+    <string name="voice_smart_punctuation_setting_desc">Írásjelek és mondatok nagybetűinek automatikus hozzáadása</string>
+    <string name="voice_silence_timeout_title">Néma időtúllépés</string>
+    <string name="voice_silence_timeout_2s">2 másodperc (leggyorsabb)</string>
+    <string name="voice_silence_timeout_3s">3 másodperc</string>
+    <string name="voice_silence_timeout_5s">5 másodperc (ajánlott)</string>
+    <string name="voice_silence_timeout_7s">7 másodperc</string>
+    <string name="voice_silence_timeout_10s">10 másodperc</string>
+    <string name="voice_silence_timeout_15s">15 másodperc</string>
+    <string name="voice_silence_timeout_never">Soha (Hallgasd, amíg meg nem koppint a mikrofon)</string>
+    <string name="voice_mic_sensitivity_title">Mikrofon érzékenység</string>
+    <string name="voice_mic_sensitivity_high">Magas (Csendes szobák / Suttogás)</string>
+    <string name="voice_mic_sensitivity_normal">Normál (ajánlott)</string>
+    <string name="voice_mic_sensitivity_low">Alacsony (zajos környezet / autóban)</string>
+    <string name="voice_max_duration_title">Maximális felvételi időtartam</string>
+    <string name="voice_max_duration_15s">15 másodperc</string>
+    <string name="voice_max_duration_30s">30 másodperc (alapértelmezett)</string>
+    <string name="voice_max_duration_60s">60 másodperc</string>
+    <string name="voice_max_duration_unlimited">Korlátlan</string>
+    <string name="voice_performance_advanced_category">Teljesítmény és haladó</string>
+    <string name="voice_cpu_threads_title">CPU következtetési szálak</string>
+    <string name="voice_cpu_threads_2">2 szál (akkumulátorkímélő)</string>
+    <string name="voice_cpu_threads_4">4 szál (ajánlott)</string>
+    <string name="voice_cpu_threads_6">6 szál (nagy teljesítmény)</string>
+    <string name="voice_cpu_threads_8">8 szál (maximális sebesség)</string>
+    <string name="voice_custom_prompt_title">Szókincs és kontextusprompt</string>
+    <string name="voice_custom_prompt_desc">Útmutató Whisper szakkifejezésekkel, nevekkel, szlenggel vagy zsargonnal</string>
+    <string name="voice_whisper_keep_loaded_title">Tartsa a Whispert feltöltve</string>
+    <string name="voice_keep_loaded_always">Mindig őrizze meg az emlékezetben</string>
+    <string name="voice_keep_loaded_15m">Tartsa a memóriában 15 percig</string>
+    <string name="voice_keep_loaded_5m">Tartsa a memóriában 5 percig</string>
+    <string name="voice_keep_loaded_1m">Tartsa a memóriában 1 percig</string>
+    <string name="voice_keep_loaded_never">A munkamenet után azonnal törölje le</string>
+    <string name="voice_ai_provider_model_title">AI szolgáltató és hangmodell</string>
+    <string name="voice_whisper_import_dispatched">Whisper modell import kiküldve</string>
+    <string name="voice_model_import_failed_format">A modell importálása sikertelen:%s</string>
+    <string name="voice_model_multilingual">Többnyelvű</string>
+    <string name="app_quirks_hide_suggestion_strip">Javaslatsáv elrejtése</string>
+    <string name="app_quirks_hide_suggestion_strip_summary">A szójavaslatok és a jelöltsáv elrejtése, amikor gépel ebben az alkalmazásban</string>
+    <string name="app_quirks_hide_toolbar">Eszköztár elrejtése</string>
+    <string name="app_quirks_hide_toolbar_summary">Az eszköztár billentyűinek, műveleteinek elrejtése és a kibontás gomb, amikor gépel ebben az alkalmazásban</string>
+    <string name="app_quirks_badge_no_suggestions">Nincsenek javaslatok</string>
+    <string name="app_quirks_badge_no_toolbar">Nincs eszköztár</string>
+    <string name="app_quirks_always_show_suggestions">Mindig mutasson javaslatokat</string>
+    <string name="app_quirks_always_show_suggestions_summary">Hagyja figyelmen kívül az alkalmazás kéréseit a javaslatok letiltásához</string>
+    <string name="app_quirks_badge_always_suggestions">Mindig javaslatok</string>
+    <string name="app_quirks_use_selection_replacement">Kijelölés alapú szócsere</string>
+    <string name="app_quirks_use_selection_replacement_summary">Cserélje ki a szavakat kijelöléssel és véglegesítéssel a tartományok írása helyett (javítja a Chrome Omniboxot)</string>
+    <string name="app_quirks_badge_selection_replacement">Kiválasztás Csere</string>
+    <string name="gif">GIF</string>
+    <string name="gif_search_hint">GIF-ek keresése</string>
+    <string name="gif_no_results">Nincs eredmény</string>
+    <string name="gif_error_plugin_not_installed">A GIF bővítmény nincs telepítve</string>
+    <string name="gif_error_untrusted">A GIF beépülő modul aláírása nem megbízható</string>
+    <string name="gif_error_host_too_old">Frissítse a billentyűzetet</string>
+    <string name="gif_error_plugin_too_old">Frissítse a GIF bővítményt</string>
+    <string name="gif_error_unavailable">A GIF beépülő modul nem válaszol</string>
+    <string name="gif_error_not_configured">Adja hozzá az API-kulcsot a beállításokhoz</string>
+    <string name="gif_error_rate_limited">Az ár korlátozott, próbálja újra rövidesen</string>
+    <string name="gif_error_timeout">Időtúllépés</string>
+    <string name="gif_error_busy">A GIF-bővítmény foglalt, próbálkozzon újra</string>
+    <string name="gif_error_generic">Nem sikerült betölteni a GIF-eket</string>
+    <string name="gif_settings_title">GIF keresés</string>
+    <string name="gif_plugin_status_title">Beépülő modul állapota</string>
+    <string name="gif_plugin_not_installed_desc">A GIF beépülő modul keresést és beillesztést biztosít a GIPHY, a Klipy és más szolgáltatók számára anélkül, hogy hálózati hozzáférést biztosítana a billentyűzethez.</string>
+    <string name="gif_plugin_untrusted_desc">A telepített GIF-bővítmény aláírása nem egyezik a megbízható tanúsítvánnyal.</string>
+    <string name="gif_plugin_unavailable_desc">A GIF beépülő modul szolgáltatás nem válaszol. Kérjük, indítsa el egyszer a beépülő modult, vagy ellenőrizze az engedélyeit.</string>
+    <string name="gif_providers_title">Elérhető szolgáltatók</string>
+    <string name="gif_dialog_title">Konfigurálja az API-kulcsot</string>
+    <string name="gif_provider_configured">Beállítva</string>
+    <string name="gif_provider_not_configured">API-kulcs szükséges</string>
+    <string name="gif_enter_api_key">Írja be az API kulcsot</string>
+    <string name="gif_connecting">Csatlakozás…</string>
+    <string name="gif_api_key_saved">API-kulcs mentve</string>
+    <string name="gif_api_key_cleared">API-kulcs törölve</string>
+    <string name="gif_provider_active">Aktív</string>
+    <string name="gif_search_clear">Keresés törlése</string>
+    <string name="gif_retry">Próbálja újra</string>
+    <string name="gif_open_settings">Nyissa meg a Beállítások lehetőséget</string>
+    <string name="gif_no_results_query">Nem található GIF a következőhöz: \"%s\"</string>
+    <string name="gif_category_gifs">GIF-ek</string>
+    <string name="gif_category_stickers">Matricák</string>
+    <string name="gif_category_memes">Mémek</string>
+    <string name="gif_category_emojis">Hangulatjelek</string>
+    <string name="gif_enable">Engedélyezés</string>
+    <string name="gif_disable">Letiltás</string>
+    <string name="gif_switched_to">Átváltva a következőre: %s</string>
+    <string name="gif_disabled_message">A GIF-keresés le van tiltva</string>
+    <string name="app_quirks_filter_all">Összes alkalmazás megjelenítése</string>
+    <string name="app_quirks_badge_custom">Egyéni</string>
+    <string name="label_forward_delete_key">Törlés előre</string>
+    <string name="forward_delete">Törlés előre</string>
+    <string name="openai_use_max_completion_tokens_title">max_completion_tokens használata</string>
+    <string name="openai_use_max_completion_tokens_summary">max_completion_tokens küldése max_tokens helyett az újabb modelleknél (pl. o1, o3, GPT-5/6)</string>
+    <string name="voice_keep_screen_on_title">Tartsa bekapcsolva a képernyőt</string>
+    <string name="voice_keep_screen_on_summary">Megakadályozza a képernyő időtúllépését, amikor a hangos gépelés aktív</string>
+    <string name="gif_category_recent">Legutóbbiak</string>
+    <string name="gif_no_recent_items">Nincsenek legutóbbi elemek</string>
+    <string name="gif_manage_local_media">Helyi média kezelése</string>
+
+    <string name="full_keyboard_swipe_gesture">Teljes billentyűzetes csúsztatási kézmozdulat</string>
+    <string name="full_keyboard_swipe_gesture_summary">Csúsztassa el ujját vízszintesen a billentyűzeten egy művelet végrehajtásához (automatikusan kikapcsolja a csúsztatásos gépelést)</string>
+    <string name="backup_category_dictionaries">Szótárak</string>
+    <string name="backup_category_typing_history">Gépelési előzmények</string>
+    <string name="backup_category_api_keys">API kulcsok</string>
+    <string name="backup_api_keys_warning_title">Biztonsági figyelmeztetés</string>
+    <string name="backup_api_keys_warning_message">Az API-kulcsok érzékeny hitelesítő adatok. Belefoglalásuk titkosítatlan egyszerű szövegként tárolja őket a biztonsági mentési fájlban. Bárki, aki hozzáfér ehhez a fájlhoz, hozzáférhet az API-kulcsokhoz.</string>
+    <string name="backup_api_keys_warning_confirm">Tartalmazza az API kulcsokat</string>
+    <string name="gif_get_api_key">Szerezze be az API-kulcsot</string>
+    <string name="gif_provider_disabled">Letiltva</string>
+    <string name="translation_custom_language_label">Nyelvnév vagy kód (pl. eszperantó, malajálam, de)</string>
+    <string name="translation_custom_target_language_title">Egyéni célnyelv</string>
+    <string name="offline_system_instruction_title">Rendszer utasítás</string>
+    <string name="offline_translate_system_instruction_title">Fordítsa le a rendszer utasításait</string>
+    <string name="cjk_candidate_prev_page">Korábbi jelöltek</string>
+    <string name="cjk_candidate_next_page">Következő jelöltek</string>
+    <string name="cjk_settings_title">CJK bemenet</string>
+    <string name="cjk_plugin_management">Beépülő modulok kezelése</string>
+    <string name="load_cjk_plugin">CJK kiegészítő beépülő modul betöltése</string>
+    <string name="load_cjk_plugin_success">A CJK bővítmény sikeresen importálva</string>
+    <string name="load_cjk_plugin_failed">Nem sikerült betölteni a CJK bővítmény APK-ját</string>
+    <string name="cjk_plugin_active_status">Beépülő modul aktív</string>
+    <string name="cjk_plugin_active_version_status">Beépülő modul aktív (v%s)</string>
+    <string name="cjk_plugin_downloading">CJK bővítmény letöltése…</string>
+    <string name="cjk_plugin_update_available_dialog">Frissítés érhető el a CJK bővítményhez!\nHelyi verzió:%1$s\nLegújabb verzió:%2$s\n\nSzeretné letölteni és frissíteni?</string>
+    <string name="cjk_plugin_active_warning">A CJK kiegészítő beépülő modul aktív (verzió:%s).\n\nFigyelem: a külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó beépülő modult használjon.</string>
+    <string name="cjk_plugin_download_dialog_msg">Töltse le vagy töltse be a hivatalos LeanType CJK kiegészítő bővítményt (APK) a kínai pinjin és a japán Romaji-Kana-Kanji bevitel engedélyezéséhez.\n\nFigyelem: a külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó beépülő modult használjon.</string>
+    <string name="cjk_plugin_download_dialog_version_msg">Töltse le vagy töltse be a LeanType CJK bővítményt (%s) a kínai pinjin és a japán Romaji-Kana-Kanji bevitel engedélyezéséhez.\n\nFigyelem: a külső kód betöltése biztonsági kockázatot jelenthet. Csak megbízható forrásból származó beépülő modult használjon.</string>
+    <string name="cjk_plugin_button_download_version">Letöltés és telepítés (%s)</string>
+    <string name="cjk_plugin_button_update_version">Frissítés erre:%s</string>
+    <string name="cjk_plugin_loaded_restarting">CJK bővítmény betöltve. Újraindítás...</string>
+    <string name="cjk_plugin_removed_restarting">CJK plugin eltávolítva. Újraindítás...</string>
+    <string name="cjk_plugin_open_browser_toast">A GitHub kiadásainak megnyitása a böngészőben… töltse le az APK-t, és használja a \'Betöltés a tárhelyről\' lehetőséget</string>
+    <string name="cjk_supported_languages_title">Támogatott nyelvek</string>
+    <string name="cjk_lang_chinese_title">kínai (pinjin)</string>
+    <string name="cjk_lang_chinese_summary">Teljes mondat Pinyin dekódolás több karakteres jelölt felbontással</string>
+    <string name="cjk_lang_japanese_title">japán (romaji - Kana/Kanji)</string>
+    <string name="cjk_lang_japanese_summary">Hepburn/Kunrei Romaji átírás 297 ezer szót tartalmazó SKK szótárral</string>
+    <string name="cjk_lang_korean_title">koreai (hangul)</string>
+    <string name="cjk_lang_korean_summary">Natív hangul kombináló 2-Bulshik és Sebeolsik elrendezésekhez</string>
+    <string name="cjk_engine_options_title">Motor segédprogramok</string>
+    <string name="cjk_mock_engine_title">Mock Engine (hibakeresés) engedélyezése</string>
+    <string name="cjk_mock_engine_summary">Használja a beépített álmotort, ha nincs telepítve a kísérő beépülő modul</string>
+    <string name="cjk_clear_user_dict_title">CJK felhasználói előzmények törlése</string>
+    <string name="cjk_clear_user_dict_summary">Állítsa vissza a tanult jelöltek rangsorát és a felhasználói szótár gyorsítótárát</string>
+    <string name="cjk_clear_user_dict_success">A CJK felhasználói előzményei törölve</string>
+    <string name="backspace_repeat_deletes_words">A törlés tartása egész szavakat eltávolít</string>
+    <string name="backspace_repeat_deletes_words_summary">Miután egy pillanatig lenyomva tartja a törlés billentyűt, szóról szóra, növekvő sebességgel törölje</string>
+    <string name="clipboard_skip_sensitive">Ne őrizzen meg jelszavakat és kódokat</string>
+    <string name="clipboard_skip_sensitive_summary">A bizalmasként megjelölt bejegyzések (például a jelszókezelőktől származó) és a 4-8 számjegyből álló egyszeri kódok nem kerülnek az előzmények közé. A beillesztés továbbra is működik</string>
+    <string name="prefs_secondary_font_scale">Másodlagos karakter font skála</string>
+    <string name="clipboard_font_scale">Vágólap-előzmények betűméret-skálája</string>
+    <string name="openai_omit_temperature_title">Hőmérséklet elhagyása</string>
+    <string name="openai_omit_temperature_summary">Ne küldje el a hőmérsékleti paramétert (az újabb Claude és érvelési modellekhez szükséges)</string>
+    <string name="floating_keyboard_landscape_title">Lebegő mód tájképben</string>
+    <string name="floating_keyboard_landscape_summary">Automatikus váltás lebegő billentyűzetre fekvő helyzetben</string>
+    <string name="keycodes_reference_title">Kulcskódok és műveletek hivatkozása</string>
+    <string name="keycodes_reference_summary">Tekintse meg az egyéni elrendezések és az eszköztár-parancsikonok teljes kulcskódértékeit</string>
+    <string name="keycodes_reference_button">Kulcskódok</string>
+    <string name="keycodes_link_text">Kulcskódok útmutató</string>
+    <string name="message_keycodes_reference">Kulcskódok és műveletek hivatkozása:%s</string>
+    <string name="updates_plugins_title">Kísérő bővítmények</string>
+    <string name="updates_plugin_update_available">Új verzió%selérhető</string>
+    <string name="fine_tune_foldable_title">Összecsukható és nagy kijelző</string>
+    <string name="unfolded_keyboard_height_scale">Kihajtott billentyűzet magasság</string>
+    <string name="unfolded_bottom_padding_scale">Kibontott alsó párnázás</string>
+    <string name="unfolded_split_keyboard">Osztott billentyűzet kibontott állapotban</string>
+    <string name="unfolded_split_spacer_scale">Kibontott osztott távtartó skála</string>
+    <string name="fine_tune_key_previews_title">Legfontosabb előugró ablakok és előnézetek</string>
+    <string name="fine_tune_toolbar_title">Az eszköztár viselkedése</string>
+    <string name="fine_tune_gesture_title">Gépelés kézmozdulatokkal</string>
+    <string name="fine_tune_swipes_title">Csúsztatási mozdulatok és az érintőpad</string>
+    <string name="fine_tune_advanced_title">Fizikai billentyűzetek és kísérleti</string>
+    <string name="layout_symbols_cjk">Szimbólumok (kínai / CJK)</string>
+    <string name="import_blocked_words">Letiltott szavak importálása</string>
+    <string name="export_blocked_words">A blokkolt szavak exportálása</string>
+    <string name="blocked_words_imported_count">%1$dblokkolt szó importálva (%2$dismétlődés kimaradt)</string>
+    <string name="blocked_words_exported_count">%1$dblokkolt szót exportált</string>
+    <string name="blocked_words_no_words_to_export">Nincsenek letiltott szavak az exportáláshoz</string>
+    <string name="blocked_words_import_failed">Nem sikerült importálni a blokkolt szavakat:%1$s</string>
+    <string name="blocked_words_export_failed">Nem sikerült a blokkolt szavak exportálása:%1$s</string>
+    <string name="select_import_language">Válassza ki az alapértelmezett nyelvet a nyelvi címkék nélkül importált szavakhoz:</string>
+    <string name="clear_learned_words_title">Tisztítsa meg a tanult szavakat</string>
+    <string name="clear_learned_words_success">A tanult szavak tisztázva</string>
+    <string name="space_swipe_delete_word_entry">Szó törlése</string>
+    <string name="personal_dict_export">Szótár exportálása</string>
+    <string name="personal_dict_exported_count">%1$dszó exportálva</string>
+    <string name="personal_dict_export_failed">Az exportálás sikertelen:%1$s</string>
+    <string name="auto_pair_symbols_title">Automatikus párosítási szimbólumok</string>
+    <string name="auto_pair_symbols_summary">A záró zárójelek, idézőjelek és címjelek automatikus beszúrása</string>
+    <string name="font_style">Betűstílus</string>
+    <string name="style_active_indicator">Aktív stílus:%s</string>
+    <string name="style_active_none">Nincs (egyszerű szöveg)</string>
+    <string name="style_plain">Normál</string>
+    <string name="setup_skip_action">Ugrás a beállításokhoz</string>
+    <string name="setup_wizard_title">Telepítő varázsló</string>
+    <string name="setup_not_active_title">%s engedélyezése</string>
+    <string name="setup_not_active_summary">Érintse meg a billentyűzet beállításának befejezéséhez</string>
+    <string name="setup_welcome_summary">Futtassa a kezdeti beállítási és konfigurációs varázslót</string>
+    <string name="localized_numbers_in_popups">Lokalizált számok a felugró ablakokban</string>
+    <string name="localized_numbers_in_popups_summary">Lokalizált számjegyek megjelenítése a számsor előugró ablakaiban, ha a számsor latin számjegyeket használ</string>
+    <string name="text_expander_suggestions_title">Megjelenítés a javaslatokban</string>
+    <string name="text_expander_suggestions_summary">Kibontható szövegrészletek megjelenítése a javaslatsávban gépelés közben.</string>
+    <string name="text_expander_suggestions_only_title">Csak javaslat (nincs automatikus kibontás)</string>
+    <string name="text_expander_suggestions_only_summary">Csak akkor bontsa ki a szöveget, ha a javaslatok közül kiválasztotta, így megakadályozza az automatikus beillesztést.</string>
+    <string name="portrait">Portré</string>
+    <string name="proofread_error">A lektorálás sikertelen:%s</string>
+    <string name="proofread_no_text">Nincs lektorálandó szöveg</string>
+    <string name="proofread_no_api_key">A Gemini API kulcs nincs beállítva. Lépjen a Beállítások → AI integráció menüpontra.</string>
+    <string name="restart_ime_title">Indítsa újra a billentyűzetet</string>
+    <string name="restart_ime_summary">Töltse be újra az összes modellt, beépülő modult és háttérszolgáltatást</string>
+    <string name="restart_ime_dialog_title">Folyamat újratöltése</string>
+    <string name="restart_ime_dialog_message">Ezzel leállítja a billentyűzet folyamatát, és újraindítja a Beállításokat. Minden modell, beépülő modul és háttérszolgáltatás tisztán újratöltve lesz.</string>
+    <string name="restart_ime_confirm">Indítsa újra most</string>
+    <string name="text_expander_all_as_text">Tömeges szerkesztő</string>
+    <string name="text_expander_all_title">Tömeges szerkesztő</string>
+    <string name="text_expander_shortcuts_count">%d billentyűparancs</string>
+    <string name="text_expander_all_hint">Formátum: === billentyűparancs === a kibontandó szöveggel</string>
+    <string name="text_expander_save_file">Mentés fájlként</string>
+    <string name="text_expander_file_name">text_shortcuts.txt</string>
+    <string name="text_expander_file_error">Nem lehetett olvasni vagy írni a fájlt</string>
+    <string name="text_expander_restore_previous">Az előző visszaállítása</string>
+    <string name="text_expander_restore_previous_confirm">Visszaállítja a parancsikonokat úgy, ahogy az utolsó mentés előtt voltak? A jelenlegi állapot megmarad, így vissza lehet váltani.</string>
+    <string name="text_expander_no_changes">Nincs változás</string>
+    <string name="text_expander_saved">Mentve</string>
+    <string name="text_expander_save_question">Menti a változtatásokat?</string>
+    <string name="text_expander_changes">%1$dúj,%2$dmegváltozott,%3$dtörölve</string>
+    <string name="text_expander_changes_deleted">Törölve:%s</string>
+    <string name="text_expander_errors_title">Kérlek javítsd ki</string>
+    <string name="text_expander_error_text_before">%dsor: szöveg az első === parancsikon === sor előtt</string>
+    <string name="text_expander_error_empty_shortcut">%d. sor: hiányzik a parancsikon</string>
+    <string name="text_expander_error_space">%1$d. sor: nem engedélyezettek szóközök a következőben: \"%2$s\"</string>
+    <string name="text_expander_error_empty_text">%1$d. sor: nincs szöveg ehhez: \"%2$s\"</string>
+    <string name="text_expander_error_duplicate">%1$dsor: \"%2$s\" kétszer jelenik meg</string>
+    <string name="text_expander_error_regex">%1$d. sor: érvénytelen reguláris kifejezés \"%2$s\"</string>
+    <string name="text_expander_discard_title">Elveti a módosításokat?</string>
+    <string name="text_expander_discard">Eldobni</string>
+    <string name="text_expander_options_category">Konfiguráció</string>
+    <string name="text_expander_tools_category">Kezelés és eszközök</string>
+    <string name="text_expander_guide_title">Online útmutató és szintaktikai referencia</string>
+    <string name="text_expander_guide_summary">Teljes útmutató dinamikus helyőrzőkhöz, reguláris kifejezési mintákhoz és módosítókhoz</string>
+    <string name="text_expander_all_as_text_summary">Billentyűparancsok szerkesztése, exportálása és importálása egyszerű szövegben</string>
+    <string name="text_expander_attach_image">Fénykép vagy kép csatolása</string>
+    <string name="text_expander_attach_image_desc">Válasszon ki egy fényképet, diagramot vagy képet a tárhelyről</string>
+    <string name="text_expander_change_image">Fotó módosítása</string>
+    <string name="text_expander_remove_image">Fotó eltávolítása</string>
+    <string name="text_expander_image_shortcut_badge">Fénykép</string>
+    <string name="text_expander_image_optional_label">Választható felirat vagy címke</string>
+    <string name="text_expander_delete_confirm_title">Parancsikon törlése</string>
+    <string name="text_expander_delete_confirm_message">Biztosan törli a következőt: \"%s\"?</string>
+    <string name="text_expander_create_first_button">Parancsikon létrehozása</string>
+    <string name="text_expander_file_too_large">A kiválasztott kép meghaladja a maximális méretkorlátot (20 MB)</string>
+    <string name="text_expander_image_attached">Fénykép csatolva</string>
+    <string name="active_keyboards_title">Aktív billentyűzetek</string>
+    <string name="add_language_title">Nyelv hozzáadása</string>
+    <string name="add_language_summary">A gépelési nyelvek kezelése és engedélyezése</string>
+    <string name="auto_correct_indicator_underline_title">Automatikus javításjelző aláhúzás</string>
+    <string name="auto_correct_indicator_underline_summary">Mutasson aláhúzást a szavak alatt, amelyek gépelés közben automatikusan javításra kerülnek</string>
+    <string name="after_keyboard_reopen">A billentyűzet újranyitása</string>
+    <string name="text_expander_image_missing">A képfájl nem található. Szerkessze a parancsikont az újbóli csatoláshoz.</string>
+    <string name="text_expander_image_missing_short">Hiányzik a kép – koppintson az újbóli csatoláshoz</string>
+    <string name="text_expander_image_load_failed">Nem sikerült betölteni vagy feldolgozni a kiválasztott képet</string>
+    <string name="text_expander_image_processing">Kép előkészítése…</string>
+    <string name="voice_max_duration_10m">10 perc</string>
+    <string name="text_expander_prefix_autocomplete_title">Automatikus kiegészítés parancsikonok</string>
+    <string name="text_expander_prefix_autocomplete_summary">Javasoljon részleges egyezéseket az előtag nélküli szöveges és képi parancsikonokhoz 2+ karakter beírása után (az előtaggal ellátott billentyűparancsok automatikusan kiegészítenek is).</string>
+    <string name="unfolded_side_padding_scale">Kibontott oldalpárna</string>
+    <string name="voice_futo_models_title">FUTO hangmodellek (ACFT)</string>
+    <string name="button_browse">Tallózás</string>
+    <string name="voice_transcribe_while_speaking_title">Átírás beszéd közben</string>
+    <string name="voice_piecewise_field_changed">A diktálás leállt: a szövegmező megváltozott, a többi nem került be</string>
+    <string name="settings_search_show_in_screen">Megjelenítés a képernyőjén</string>
+    <string name="custom_text_styles_title">Egyedi szövegstílusok</string>
+    <string name="custom_text_styles_summary">Soronként egy stílus. Formátum: Név: A-Z a-z 0-9 stílusban (52 vagy 62 karakter).</string>
+    <string name="voice_transcribe_while_speaking_summary">Rövidebb várakozás a hosszú diktálásokra</string>
+    <string name="backup_category_personal_dictionary">Személyes szótár</string>
+    <string name="backup_category_text_expander">Szövegbővítő</string>
+    <string name="gif_pack_close"></string>
+    <string name="settings_screen_gestures_swipes">Gesztusok és csúsztatások</string>
+    <string name="settings_category_input_sound_vibration">Bemenet, hang és rezgés</string>
+    <string name="settings_category_size_layout_fonts">Méret, elrendezés és betűtípusok</string>
+    <string name="settings_group_keyboard">Billentyűzet</string>
+    <string name="settings_group_typing">Gépelés</string>
+    <string name="settings_group_extras">Extrák</string>
+    <string name="settings_group_system">Rendszer</string>
+    <string-array name="translate_language_names">
+        <item>Angol</item>
+        <item>Spanyol</item>
+        <item>Francia</item>
+        <item>Német</item>
+        <item>Olasz</item>
+        <item>Portugál</item>
+        <item>Kínai (Egyszerűsített)</item>
+        <item>Kínai (Hagyományos)</item>
+        <item>Japán</item>
+        <item>Koreai</item>
+        <item>Arab</item>
+        <item>Orosz</item>
+        <item>Hindi</item>
+        <item>Bangla</item>
+        <item>Indonéz</item>
+        <item>Holland</item>
+        <item>Török</item>
+        <item>Lengyel</item>
+        <item>Ukrán</item>
+        <item>Svéd</item>
+        <item>Dán</item>
+        <item>Norvég</item>
+        <item>Finn</item>
+        <item>Görög</item>
+        <item>Héber</item>
+        <item>Thai</item>
+        <item>Vietnámi</item>
+        <item>Tamil</item>
+        <item>Telugu</item>
+        <item>Maráthi</item>
+        <item>Gudzsaráti</item>
+        <item>Kannada</item>
+        <item>Malajálam</item>
+        <item>Urdu</item>
+        <item>Perzsa</item>
+        <item>Szuahéli</item>
+        <item>Román</item>
+        <item>Cseh</item>
+        <item>Magyar</item>
+        <item>Filippínó (tagalog)</item>
+        <item>Maláj</item>
+        <item>Szerb</item>
+        <item>Horvát</item>
+        <item>Bolgár</item>
+        <item>Szlovák</item>
+        <item>Szlovén</item>
+        <item>Litván</item>
+        <item>Lett</item>
+        <item>Észt</item>
+        <item>Katalán</item>
+        <item>Baszk</item>
+    </string-array>
+    <string name="language_pack_title">Alkalmazás fordítása</string>
+    <string name="language_pack_installed">%s: telepítve</string>
+    <string name="language_pack_missing">%s: nincs telepítve, az alkalmazás angolul jeleníti meg</string>
+    <string name="language_pack_dialog_title">%s fordítása</string>
+    <string name="language_pack_dialog_message">Az alkalmazás kis méretének megőrzése érdekében a fordítások külön töltődnek le. Töltse le a(z) %s fordítását, vagy importálja fájlból.</string>
+    <string name="language_pack_download_failed">A letöltés sikertelen. Ehhez az alkalmazásverzióhoz még nincs elérhető fordítás.</string>
+    <string name="language_pack_wrong_build">Ez a fordítási fájl egy másik alkalmazásverzióhoz készült.</string>
+    <string name="language_pack_invalid">Ez a fájl nem fordítási fájl.</string>
+    <string name="storage_language_packs">Alkalmazásfordítások (%d)</string>
+    <string name="storage_item_language_pack_desc">Letöltött alkalmazásfordítás (felületi szövegek)</string>
+    <string name="storage_type_language_pack">alkalmazásfordítás</string>
+    <string name="ocr_camera_failed">Nem sikerült elindítani a kamerát. Koppintson az újrapróbálkozáshoz.</string>
+    <string name="handwriting_not_recognized">Nem sikerült felismerni a kézírást. Próbálja újra.</string>
+    <string name="cursor_swipe_step">Kurzorcsúsztatás távolsága</string>
+    <string name="cursor_swipe_step_summary">Az ujj által megtett távolság karakterenként szóköz- vagy törlésbillentyűn csúsztatáskor. Magasabb érték = lassabb</string>
+    <string name="ai_cancelled">MI-kérés megszakítva</string>
+    <string name="learned_words">Megtanult szavak</string>
+    <string name="learned_words_summary">A gépelés során megtanult egyes szavak megtekintése és törlése</string>
+    <string name="learned_words_empty">A billentyűzet jelenlegi nyelveihez még nincsenek megtanult szavak</string>
+    <string name="clear_learned_words_details">Ez törli az összes szót és a következő szóra vonatkozó javaslatot, amelyet a gépelés alapján tanult meg, minden nyelven. A személyes szótár és a letiltott szavak megmaradnak. Ez a művelet nem vonható vissza.</string>
+    <string name="auto_add_learned_words">Új szavak automatikus hozzáadása</string>
+    <string name="auto_add_learned_words_summary">Az billentyűzet által a gépelésből tanult szavak mentése az eszköz személyes szótárába</string>
+    <string name="prefs_physical_key_long_press_popup">Fizikai billentyűk tartása a felugró karakterekhez</string>
+    <string name="prefs_physical_key_long_press_popup_summary">Fizikai billentyű tartása esetén a felugró karakterei megjelennek a javaslatsávban; válasszon egyet a beírt betű helyettesítéséhez</string>
+    <string name="clipboard_history_retention">Előzmények megőrzése</string>
+    <string name="abbreviation_unit_hours">%s ó</string>
+    <string name="abbreviation_unit_days">%s nap</string>
+    <string name="abbreviation_unit_months">%s hó</string>
+    <string name="abbreviation_unit_years">%s év</string>
+    <string name="theme_name_dynamic_vivid">Dinamikus színek (élénk)</string>
+    <string name="theme_name_warm_night">Meleg éjszaka</string>
+    <string name="theme_name_high_contrast_light">Nagy kontrasztú világos</string>
+    <string name="theme_name_high_contrast_dark">Nagy kontrasztú sötét</string>
+    <string name="theme_name_arctic">Sarkvidéki</string>
+    <string name="theme_name_solar_light">Napfényes világos</string>
+    <string name="theme_name_solar_dark">Napfényes sötét</string>
+    <string name="theme_name_ocean">Óceán</string>
+    <string name="theme_name_dynamic_subtle">Dinamikus színek (visszafogott)</string>
+    <string name="theme_name_clean_light">Tiszta világos</string>
+    <string name="theme_name_clean_dark">Tiszta sötét</string>
+    <string name="theme_name_graphite">Grafit</string>
+    <string name="theme_name_pure_black">Tiszta fekete (halványított)</string>
+    <string name="theme_name_deep_sea">Mély-tengeri</string>
+    <string name="theme_name_pastel">Pasztell</string>
+    <string name="auto">Automatikus</string>
+    <string name="layout_handwriting_bottom_row">Kézíráskarakter-sor alja</string>
+    <string name="layout_handwriting_bottom_row_with_action">Kézíráskarakter-sor alja műveletgombbal</string>
+    <string name="fade_unavailable_toolbar_keys">Nem elérhető gombok halványítása</string>
+</resources>

@@ -1,0 +1,1729 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2008 The Android Open Source Project
+    modified
+    SPDX-License-Identifier: Apache-2.0 AND GPL-3.0-only
+--><resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vibrate_on_keypress">"Vibracija pri pritisku na tipku"</string>
+    <string name="sound_on_keypress">"Zvuk pri pritisku tipke"</string>
+    <string name="popup_on_keypress">Skočni prozorčić pri pritisku tipke</string>
+    <string name="settings_screen_preferences">"Postavke"</string>
+    <string name="settings_screen_correction">"Ispravljanje teksta"</string>
+    <string name="settings_screen_advanced">Napredno</string>
+    <string name="settings_screen_theme">"Tema"</string>
+    <string name="enable_split_keyboard">"Omogući razdvojenu tipkovnicu"</string>
+    <string name="language_switch_key_switch_input_method">Prebaci na druge načine unosa</string>
+    <string name="show_language_switch_key">"Tipka za izmjenjivanje jezika"</string>
+    <string name="abbreviation_unit_milliseconds">"%s ms"</string>
+    <string name="settings_system_default">"Zadano sustavom"</string>
+    <string name="use_personalized_dicts">"Prilagođeni prijedlozi"</string>
+    <string name="use_double_space_period">Točka unosom dva razmaka</string>
+    <string name="use_double_space_period_summary">"Dvostrukim dodirivanjem razmaknice umeću se točka i razmak"</string>
+    <string name="auto_cap">"Autom. veliko početno slovo"</string>
+    <string name="auto_cap_summary">"Napiši velikim slovom prvu riječ svake rečenice"</string>
+    <string name="edit_personal_dictionary">"Osobni rječnik"</string>
+    <string name="main_dictionary">"Glavni rječnik"</string>
+    <string name="prefs_show_suggestions">"Pokaži prijedloge ispravka"</string>
+    <string name="prefs_show_suggestions_summary">"Prikazivanje predloženih riječi prilikom upisivanja"</string>
+    <string name="prefs_block_potentially_offensive_title">"Blokiraj uvredljive riječi"</string>
+    <string name="prefs_block_potentially_offensive_summary">"Ne predlaži potencijalno uvredljive riječi"</string>
+    <string name="autocorrect">"Automatski ispravak"</string>
+    <string name="auto_correction_summary">"Razmak i interpunkcija automatski ispravljaju krive riječi"</string>
+    <string name="auto_correction_threshold_mode_modest">"Skromno"</string>
+    <string name="auto_correction_threshold_mode_aggressive">"Agresivno"</string>
+    <string name="auto_correction_threshold_mode_very_aggressive">"Vrlo agresivno"</string>
+    <string name="bigram_prediction">"Prijedlozi za sljedeću riječ"</string>
+    <string name="bigram_prediction_summary">"Koristi se prethodnom riječi u izradi prijedloga"</string>
+    <string name="gesture_input">"Omogući pisanje kretnjama"</string>
+    <string name="gesture_input_summary">"Unesite riječ klizanjem preko slova"</string>
+    <string name="gesture_preview_trail">"Prikaži trag pokreta"</string>
+    <string name="gesture_floating_preview_text">"Dinamički plutajući pregled"</string>
+    <string name="gesture_space_aware">"Unos izraza kretnjom"</string>
+    <string name="gesture_space_aware_summary">"Umećite razmake tijekom izvođenja kretnji kliznuvši prema razmaknici"</string>
+    <string name="subtype_en_GB">engleski (UK)</string>
+    <string name="subtype_en_US">engleski (SAD)</string>
+    <string name="subtype_es_US">španjolski (SAD)</string>
+    <string name="subtype_hi_Latn">hinglish</string>
+    <string name="subtype_sr_Latn">srpski (latinica)</string>
+    <string name="subtype_generic_traditional">%s (tradicionalno)</string>
+    <string name="subtype_generic_compact">%s (kompaktno)</string>
+    <string name="subtype_no_language">Neodređen jezik</string>
+    <string name="subtype_emoji">"Emoji"</string>
+    <string name="add">"Dodaj"</string>
+    <string name="save">"Spremi"</string>
+    <string name="subtype_locale">"Jezik"</string>
+    <string name="keyboard_layout_set">Raspored</string>
+    <string name="prefs_keypress_vibration_duration_settings">"Trajanje vibracije pritiska"</string>
+    <string name="prefs_keypress_sound_volume_settings">"Glasnoća pritiska tipke"</string>
+    <string name="prefs_key_longpress_timeout_settings">"Trajanje dugog pritiska tipke"</string>
+    <string name="prefs_enable_emoji_alt_physical_key">"Emoji za fizičku tipkovnicu"</string>
+    <string name="prefs_enable_emoji_alt_physical_key_summary">"Fizička tipka Alt prikazuje paletu emojija"</string>
+    <string name="button_default">"Zadano"</string>
+    <string name="setup_welcome_title">Dobro došli u %s</string>
+    <string name="setup_start_action">"Počnite s radom"</string>
+    <string name="setup_steps_title">Postavljanje aplikacije %s</string>
+    <string name="setup_step1_title">Omogućite %s</string>
+    <string name="setup_step1_instruction">Označite „%s” u postavkama jezika i unosa. Time se omogućuje izvođenje aplikacije na uređaju.</string>
+    <string name="setup_step1_action">Omogući u postavkama</string>
+    <string name="setup_step2_title">Prijeđite na %s</string>
+    <string name="setup_step2_instruction">Zatim odaberite „%s” kao aktivni način unosa teksta.</string>
+    <string name="setup_step2_action">Prijeđi na drugi način unosa</string>
+    <string name="setup_step3_title">Čestitamo, sve je spremno!</string>
+    <string name="setup_step3_instruction">Sada možete pisati u svim svojim omiljenim aplikacijama pomoću aplikacije %s.</string>
+    <string name="setup_finish_action">"Završeno"</string>
+    <string name="dictionary_category_title">Dodatni rječnici</string>
+    <string name="dictionary_available">"Dostupan je rječnik"</string>
+    <string name="settings">"Postavke"</string>
+    <string name="delete">"Izbriši"</string>
+    <string name="version_text">Verzija %s</string>
+    <string name="user_dict_settings_add_shortcut_option_name">"Prečac:"</string>
+    <string name="user_dict_settings_add_locale_option_name">"Jezik:"</string>
+    <string name="user_dict_settings_add_word_hint">"Upišite riječ"</string>
+    <string name="user_dict_settings_add_shortcut_hint">"Neobavezni prečac"</string>
+    <string name="user_dict_settings_edit_dialog_title">"Uređivanje riječi"</string>
+    <string name="user_dict_settings_all_languages">"Za sve jezike"</string>
+    <string name="spell_checker_service_name">LeanType provjera pravopisa</string>
+    <string name="android_spell_checker_settings">Postavke LeanType provjere pravopisa</string>
+    <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
+    <string name="settings_category_suggestions">Prijedlozi</string>
+    <string name="settings_category_clipboard_history">Povijest međuspremnika</string>
+    <string name="settings_category_correction">Ispravci</string>
+    <string name="settings_category_experimental">Eksperimentalno</string>
+    <string name="show_emoji_key">Tipka za emojije</string>
+    <string name="abbreviation_unit_minutes">%s min</string>
+    <string name="settings_no_limit">Bez ograničenja</string>
+    <string name="ime_settings">LeanType</string>
+    <string name="settings_category_additional_keys">Dodatne tipke</string>
+    <string name="enable_clipboard_history">Omogući povijest međuspremnika</string>
+    <string name="enable_clipboard_history_summary">Ako je onemogućeno, tipka međuspremnika će umetnuti sadržaj međuspremnika, ako ga ima</string>
+    <string name="delete_swipe">Izbriši povlačenjem</string>
+    <string name="delete_swipe_summary">Povuci prstom od tipke za brisanje, za biranje i uklanjanje većih dijelova teksta</string>
+    <string name="prefs_force_incognito_mode_summary">Onemogući učenje novih riječi</string>
+    <string name="autospace_after_punctuation">Automatski dodaj razmak nakon interpunkcije</string>
+    <string name="autospace_after_punctuation_summary">Automatski dodaj razmak nakon interpunkcije kad pišeš novu riječ</string>
+    <string name="incognito">Prisili anonimni način rada</string>
+    <string name="more_keys_strip_description">Više tipki</string>
+    <string name="number_row_summary">Uvijek prikaži redak brojeva</string>
+    <string name="show_hints">Pokaži pomoćne oznake tipki</string>
+    <string name="show_hints_summary">Pokazuje pomoćne oznake za dugi pritisak tipki</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">Promijeni način unosa s razmaknicom</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">Dugi pritisak razmaknice prikazat će izbornik za način unosa</string>
+    <string name="prefs_keyboard_height_scale">Visine tipkovnice</string>
+    <string name="key_borders">Rubovi tipki</string>
+    <string name="day_night_mode">Automatski danji/noćni način rada</string>
+    <string name="day_night_mode_summary">Izgled će slijediti postavke sustava</string>
+    <string name="number_row">Redak brojeva</string>
+    <string name="auto_correction_confidence">Pouzdanje u automatsko ispravljanje</string>
+    <string name="select_input_method">"Odabir načina unosa"</string>
+    <string name="undo">"Poništi"</string>
+    <string name="redo">"Ponovi"</string>
+    <string name="use_personalized_dicts_summary">"Upotrijebi poruke i upisane podatke za poboljšanje prijedloga"</string>
+    <string name="label_go_key">Idi</string>
+    <string name="label_next_key">"Dalje"</string>
+    <string name="label_previous_key">"Pret."</string>
+    <string name="label_done_key">"Got."</string>
+    <string name="label_send_key">Šalji</string>
+    <string name="label_search_key">"Traži"</string>
+    <string name="label_pause_key">Pauza</string>
+    <string name="label_wait_key">"Čekaj"</string>
+    <string name="vibrate_in_dnd_mode">Vibracije tijekom načina „Ne ometaj”</string>
+    <string name="suggest_emojis">Predlaži emojije</string>
+    <string name="suggest_emojis_summary">Koristi rječnik emojija u običnim prijedlozima</string>
+    <string name="inline_emoji_search_summary">Predlaže emojije samo kada se ispred riječi nalazi dvotočka</string>
+    <string name="inline_emoji_search">Pretraživanje emojija unutar teksta</string>
+    <string name="emoji_dictionary_required">Za ovu značajku je potreban rječnik emojija. Rječnici u formatu .dict mogu se preuzeti %s.</string>
+    <string name="show_emoji_descriptions">Prikaži opis emojija dugim pritiskom</string>
+    <string name="settings_category_space">Razmak</string>
+    <string name="enable_split_keyboard_landscape">Omogući razdvojenu tipkovnicu (horizontalno)</string>
+    <string name="split_spacer_scale">Razmak razdvajanja</string>
+    <string name="switch_language">Prebaci jezik</string>
+    <string name="language_switch_key_switch_both">Prebaci oboje</string>
+    <string name="language_switch_key_behavior">Ponašanje tipke za prebacivanje jezika</string>
+    <string name="use_apps_dict">Potraži nazive aplikacija</string>
+    <string name="use_apps_dict_summary">Koristi nazive instaliranih aplikacija za prijedloge i ispravke</string>
+    <string name="prefs_always_show_suggestions">Uvijek prikaži prijedloge</string>
+    <string name="prefs_always_show_suggestions_summary">Ignorira zahtjeve drugih aplikacija da se onemoguće prijedlozi (može uzrokovati probleme)</string>
+    <string name="more_autocorrect">Više automatskog ispravljanja</string>
+    <string name="more_autocorrect_summary">Automatski ispravlja čak i kada polje unosa to nije izričito zatražilo</string>
+    <string name="auto_correct_shortcuts">Automatski ispravljaj kratice</string>
+    <string name="auto_correct_shortcuts_summary">Kada je omogućeno, automatsko ispravljanje možda će proširiti kratice u pune riječi</string>
+    <string name="backspace_reverts_autocorrect">Tipka brisanja vraća automatski ispravljenu riječ</string>
+    <string name="center_suggestion_text_to_enter">Uvijek koristi srednji prijedlog</string>
+    <string name="center_suggestion_text_to_enter_summary">Pritiskom razmaknice ili interpunkcije, umetnut će se srednji prijedlog</string>
+    <string name="suggest_punctuation">Prijedlozi interpunkcije</string>
+    <string name="suggest_punctuation_summary">Prikazuje interpunkciju kada ni jedan drugi prijedlog nije dostupan</string>
+    <string name="suggest_clipboard_content">Predloži sadržaj međuspremnika</string>
+    <string name="suggest_clipboard_content_summary">Prikazuje nedavno kopirani sadržaj međuspremnika kao prijedlog</string>
+    <string name="gesture_floating_preview_static">Plutajući pregled</string>
+    <string name="gesture_floating_preview_static_summary">Prikazuje predloženu riječ tijekom kretnje</string>
+    <string name="gesture_floating_preview_dynamic_summary">Pomiče pregled tijekom kretnje</string>
+    <string name="gesture_trail_fadeout_duration">Trajanje traga kretnji</string>
+    <string name="clipboard_history_pinned_first">Prikaži prikvačene stavke na vrhu</string>
+    <string name="backup_restore_title">Sig. kopiranje i vraćanje</string>
+    <string name="backup_error">Greška kod sig. kopiranja: %s</string>
+    <string name="restore_error">Greška vraćanja sig. kopije: %s</string>
+    <string name="button_backup">Sigurnosno kopiraj</string>
+    <string name="button_restore">Vrati podatke</string>
+    <string name="backup_restored">Sig. kopija je vraćena</string>
+    <string name="secondary_locale">Višejezično pisanje</string>
+    <string name="locales_with_dict">Jezici i rječnici</string>
+    <string name="autospace_after_suggestion">Automatski razmak nakon odabira prijedloga</string>
+    <string name="autospace_before_gesture_typing">Automatski razmak prije riječi pisane kretnjom</string>
+    <string name="autospace_after_gesture_typing">Automatski razmak nakon riječi pisane kretnjom</string>
+    <string name="shift_removes_autospace">Bez automatskog razmaka kada se pritisne shift</string>
+    <string name="shift_removes_autospace_summary">Shift uklanja automatski razmak koji čeka svoje umetanje</string>
+    <string name="show_popup_keys_title">Prikaži više slova s dijakritičkim znakovima u skočnom prozorčiću</string>
+    <string name="show_popup_keys_normal">Prikaži varijante definirane u jeziku tipkovnice</string>
+    <string name="show_popup_keys_main">Dodaj vrlo česte varijante (zadano)</string>
+    <string name="show_popup_keys_more">Dodaj česte varijante</string>
+    <string name="show_popup_keys_all">Dodaj sve dostupne varijante</string>
+    <string name="url_detection_title">Otkrivanje URL-a</string>
+    <string name="url_detection_summary">Pokušava otkriti URL-ove i slično kao jednu riječ</string>
+    <string name="language_and_layouts_title">Jezici i rasporedi</string>
+    <string name="number_row_in_symbols">Prikaži redak brojeva u prikazu simbola</string>
+    <string name="localized_number_row">Lokaliziraj redak brojeva</string>
+    <string name="localized_number_row_summary">Preferira lokalizirane brojeve nad latiničnim</string>
+    <string name="number_row_hints">Prikaži pomoćne oznake na retku brojeva</string>
+    <string name="save_subtype_per_app">Zapamti jezik po aplikaciji</string>
+    <string name="popup_order_and_hint_source">Raspored skočnih tipki i izvor pomoćnih oznaka</string>
+    <string name="hint_source">Odaberi izvor pomoćnih oznaka</string>
+    <string name="show_popup_hints">Prikaži funkcionalne pomoćne oznake</string>
+    <string name="show_popup_hints_summary">Prikazuje pomoćne oznake, ako dugi pritisak neke tipke pokreće dodatnu funkcionalnost</string>
+    <string name="select_color_key_hint">Tekst pomoćnih oznaka tipki</string>
+    <string name="gesture_fast_typing_cooldown_instant">Uvijek pokreni odmah</string>
+    <string name="backup_restore_message">Spremi u ili učitaj iz datoteke. Upozorenje: vraćanje podataka će pisati preko postojećih podataka</string>
+    <string name="load_gesture_library">Učitaj biblioteku za pisanje kretnjama</string>
+    <string name="load_gesture_library_message">Bit će Vam potrebna biblioteka za „%s”. Nekompatibilne biblioteke mogu se srušiti prilikom pisanja kretnjama. \n\nUpozorenje: učitavanje vanjskog koda može predstavljati sigurnosni rizik. Samo koristite biblioteke iz pouzdanih izvora.</string>
+    <string name="checksum_mismatch_message">Nepoznata datoteka biblioteke. Jeste li sigurni da dolazi iz pouzdanog izvora i da je za „%s”?</string>
+    <string name="popup_order">Odaberi poredak skočnih tipki</string>
+    <string name="show_tld_popup_keys">Prikaži skočne tipke vršnih domena</string>
+    <string name="show_tld_popup_keys_summary">Kada se upisuju URL-ovi i adrese e-pošte, skočni prozorčić za tipku točke prikazivat će vršne domene (TLD)</string>
+    <string name="popup_keys_number" tools:keep="@string/popup_keys_number">Redak brojeva</string>
+    <string name="popup_keys_language_priority" tools:keep="@string/popup_keys_language_priority">Jezik (prioritet)</string>
+    <string name="popup_keys_layout" tools:keep="@string/popup_keys_layout">Raspored</string>
+    <string name="popup_keys_symbols" tools:keep="@string/popup_keys_symbols">Simboli</string>
+    <string name="toolbar_mode">Način rada alatne trake</string>
+    <string name="toolbar_mode_expandable" tools:keep="@string/toolbar_mode_expandable">Prijedlozi i tipke alatne trake</string>
+    <string name="toolbar_mode_toolbar_keys" tools:keep="@string/toolbar_mode_toolbar_keys">Samo tipke alatne trake</string>
+    <string name="toolbar_mode_suggestion_strip" tools:keep="@string/toolbar_mode_suggestion_strip">Samo prijedlozi</string>
+    <string name="toolbar_mode_hidden" tools:keep="@string/toolbar_mode_hidden">Sakriveno</string>
+    <string name="toolbar_hiding_global">Sakrij i alatne trake međuspremnika i emojija</string>
+    <string name="toolbar_keys">Odaberi tipke alatne trake</string>
+    <string name="clipboard" tools:keep="@string/clipboard">Međuspremnik</string>
+    <string name="clear_clipboard" tools:keep="@string/clear_clipboard">Očisti međuspremnik</string>
+    <string name="voice" tools:keep="@string/voice">Glasovni unos</string>
+    <string name="select_word" tools:keep="@string/select_word">Odaberi riječ</string>
+    <string name="one_handed" tools:keep="@string/one_handed">Jednoručni način rada</string>
+    <string name="split" tools:keep="@string/split">Razdvojena tipkovnica</string>
+    <string name="left" tools:keep="@string/left">Lijevo</string>
+    <string name="right" tools:keep="@string/right">Desno</string>
+    <string name="up" tools:keep="@string/up">Gore</string>
+    <string name="down" tools:keep="@string/down">Dolje</string>
+    <string name="close_history" tools:keep="@string/close_history">Zatvori povijest međuspremnika</string>
+    <string name="emoji" tools:keep="@string/emoji">Emoji</string>
+    <string name="clipboard_toolbar_keys">Odaberi tipke alatne trake međuspremnika</string>
+    <string name="pinned_toolbar_keys">Odaberi prikvačene tipke alatne trake</string>
+    <string name="quick_pin_toolbar_keys">Prikvači tipke alatne trake pomoću dugog pritiska</string>
+    <string name="quick_pin_toolbar_keys_summary">Ovo će onemogućiti druge radnje za dugi pritisak tipki alatne trake koje nisu prikvačene</string>
+    <string name="remove_redundant_popups">Ukloni suvišne skočne tipke</string>
+    <string name="remove_redundant_popups_summary">Sakriva skočne tipke koje se već nalaze na osnovnom rasporedu tipkovnice</string>
+    <string name="prefs_always_show_suggestions_except_web_text">Ne prikazuj uvijek prijedloge za web-polja za unos teksta</string>
+    <string name="prefs_always_show_suggestions_except_web_text_summary">Web-polja za unos teksta (većinom u preglednicima) vrlo često uzrokuju probleme s postavkom za stalno prikazivanje prijedloga</string>
+    <string name="gesture_fast_typing_cooldown">Vrijeme čekanja brzog tipkanja</string>
+    <string name="timestamp_format_title">Format vremenske tipke</string>
+    <string name="full_left" tools:keep="@string/full_left">Potpuno lijevo</string>
+    <string name="full_right" tools:keep="@string/full_right">Potpuno desno</string>
+    <string name="page_start" tools:keep="@string/page_start">Početak stranice</string>
+    <string name="page_end" tools:keep="@string/page_end">Kraj stranice</string>
+    <string name="word_left" tools:keep="@string/word_left">Riječ lijevo</string>
+    <string name="word_right" tools:keep="@string/word_right">Riječ desno</string>
+    <string name="page_up" tools:keep="@string/page_up">Stranica gore</string>
+    <string name="page_down" tools:keep="@string/page_down">Stranica dolje</string>
+    <string name="prefs_long_press_symbol_for_numpad">Dugi pritisak na tipku simbola za brojčanik</string>
+    <string name="prefs_narrow_key_gaps">Uski razmak tipki</string>
+    <string name="prefs_bottom_padding_scale">Veličina odmaka dna</string>
+    <string name="prefs_side_padding_scale">Veličina odmaka strana</string>
+    <string name="prefs_font_scale">Veličina fonta tipkovnice</string>
+    <string name="prefs_emoji_font_scale">Veličina fonta emojija</string>
+    <string name="prefs_emoji_key_fit">Skaliraj veličinu tipke emojija s veličinom fonta</string>
+    <string name="prefs_emoji_skin_tone">Zadani ton kože emojija</string>
+    <string name="prefs_emoji_skin_tone_neutral">Neutralno</string>
+    <string name="prefs_space_bar_text">Prilagođeni tekst na razmaknici</string>
+    <string name="custom_font">Postavi prilagođeni font iz datoteke</string>
+    <string name="custom_emoji_font">Postavi prilagođeni font emojija iz datoteke</string>
+    <string name="subtype_mns">mansijski</string>
+    <string name="subtype_xdq">kajtaški</string>
+    <string name="subtype_dag">dagbani</string>
+    <string name="subtype_st">sesotho</string>
+    <string name="subtype_dru">dargvinski (Urakhi)</string>
+    <string name="subtype_mhr">marijski (istočni)</string>
+    <string name="subtype_with_layout_generic">%1$s (%2$s)</string>
+    <string name="subtype_generic_extended">%s (prošireno)</string>
+    <string name="subtype_probhat_bn_BD">%s (Probhat)</string>
+    <string name="subtype_baishakhi_bn_IN">%s (Baishakhi)</string>
+    <string name="subtype_khipro_bn">%s (Khipro)</string>
+    <string name="subtype_generic_phonetic">%s (fonetski)</string>
+    <string name="subtype_generic_sebeolsik_390">%s (Sebeolsik 390)</string>
+    <string name="subtype_generic_sebeolsik_final">%s (Sebeolsik Final)</string>
+    <string name="subtype_generic_student">%s (student)</string>
+    <string name="load">Učitaj</string>
+    <string name="button_title_add_custom_layout">Dodaj prilagođeni raspored</string>
+    <string name="message_add_custom_layout">Odaberite datoteku kompatibilnog formata. Informacije o formatima dostupne su %s.</string>
+    <string name="button_save_file">Spremi dat.</string>
+    <string name="copy_to_clipboard">Kopiraj u međuspremnik</string>
+    <string name="file_read_error">Nije moguće pročitati datoteku</string>
+    <string name="delete_layout">Zaista izbrisati prilagođeni raspored „%s”?</string>
+    <string name="layout_in_use">Upozorenje: raspored se trenutno koristi</string>
+    <string name="layout_error">Greška rasporeda: %s</string>
+    <string name="edit_layout">Dotaknite za uređivanje izvornog rasporeda</string>
+    <string name="settings_screen_secondary_layouts">Sporedni rasporedi</string>
+    <string name="layout_functional_keys" tools:keep="@string/layout_functional_keys">Funkcionalne tipke</string>
+    <string name="layout_functional_keys_tablet" tools:keep="@string/layout_functional_keys_tablet">Funkcionalne tipke (veliki zaslon)</string>
+    <string name="layout_functional_keys_symbols" tools:keep="@string/layout_functional_keys_symbols">Funkcionalne tipke (simboli)</string>
+    <string name="layout_functional_keys_symbols_shifted" tools:keep="@string/layout_functional_keys_symbols_shifted">Funkcionalne tipke (više simbola)</string>
+    <string name="layout_symbols" tools:keep="@string/layout_symbols">Simboli</string>
+    <string name="layout_symbols_arabic" tools:keep="@string/layout_symbols_arabic">Simboli (arapski)</string>
+    <string name="layout_symbols_shifted" tools:keep="@string/layout_symbols_shifted">Više simbola</string>
+    <string name="layout_phone" tools:keep="@string/layout_phone">Telefonski raspored</string>
+    <string name="layout_phone_symbols" tools:keep="@string/layout_phone_symbols">Simboli telefona</string>
+    <string name="layout_number" tools:keep="@string/layout_number">Brojevi</string>
+    <string name="layout_numpad" tools:keep="@string/layout_numpad">Brojčanik</string>
+    <string name="layout_numpad_landscape" tools:keep="@string/layout_numpad_landscape">Brojčanik (horizontalno)</string>
+    <string name="layout_number_row" tools:keep="@string/layout_number_row">Redak brojeva</string>
+    <string name="layout_number_row_basic" tools:keep="@string/layout_number_row_basic">Redak brojeva (osnovno)</string>
+    <string name="layout_emoji_bottom_row" tools:keep="@string/layout_emoji_bottom_row">Donji redak emojija</string>
+    <string name="layout_emoji_bottom_row_with_action" tools:keep="@string/layout_emoji_bottom_row_with_action">Donji redak emojija s tipkom za radnju</string>
+    <string name="layout_clip_bottom_row" tools:keep="@string/layout_clip_bottom_row">Donji redak međuspremnika</string>
+    <string name="layout_clip_bottom_row_with_action" tools:keep="@string/layout_clip_bottom_row_with_action">Donji redak međuspremnika s tipkom za radnju</string>
+    <string name="customize_background_image">Postavi pozadinsku sliku</string>
+    <string name="customize_background_image_landscape">Postavi pozadinsku sliku (horizontalno)</string>
+    <string name="summary_customize_background_image_landscape">Ako nije postavljeno, koristit će se slika za vertikalni način rada</string>
+    <string name="customize_currencies">Prilagodi valute</string>
+    <string name="customize_currencies_detail">Postavite glavni i do 6 sporednih simbola valuta, odvojenih razmakom</string>
+    <string name="switch_keyboard_after">Prebaci se na glavnu tipkovnicu nakon…</string>
+    <string name="after_emoji">odabira emojija u prikazu emojija</string>
+    <string name="after_clip">odabira stavke iz povijesti međuspremnika</string>
+    <string name="after_symbol_and_space">pritiska entera ili razmaka nakon drugih tipki u prikazu simbola</string>
+    <string name="after_numpad_and_space">pritiska entera ili razmaka nakon drugih tipki u brojčaniku</string>
+    <string name="day_or_night_image">Postaviti sliku za dnevni ili noćni način?</string>
+    <string name="day_or_night_day">Dnevni</string>
+    <string name="day_or_night_night">Noćni</string>
+    <string name="prefs_key_emoji_max_sdk">Nadjačaj verziju emojija</string>
+    <string name="dictionary_settings_category">Rječnici</string>
+    <string name="internal_dictionary_summary">Unutarnji glavni rječnik</string>
+    <string name="add_new_dictionary_title">Dodaj rječnik iz datoteke</string>
+    <string name="button_select_language">Odaberi jezik</string>
+    <string name="replace_dictionary_message">Zaista zamijeniti korisnički rječnik „%1$s”?\n\nTrenutni rječnik:\n%2$s\n\nNovi rječnik:\n%3$s</string>
+    <string name="replace_dictionary">Zamijeni rječnik</string>
+    <string name="no_dictionary_message">"Bez rječnika dobivat ćete samo prijedloge za tekst koji ste prethodno unijeli.&lt;br&gt;\n        Rječnike možete preuzeti %1$s ili možete provjeriti je li rječnik za „%2$s” dostupan za izravno preuzimanje %3$s."</string>
+    <string name="add_dictionary">Odaberite rječnik koji će se dodati. Rječnici u formatu .dict mogu se preuzeti %s.</string>
+    <string name="dictionary_link_text">ovdje</string>
+    <string name="available_dictionary_experimental">%s (eksperimentalno)</string>
+    <string name="dictionary_file_error">Greška: odabrana datoteka nije važeći rječnik</string>
+    <string name="dictionary_file_wrong_script">Greška: skripta nije kompatibilna s ovom tipkovnicom</string>
+    <string name="dictionary_load_error">Greška kod učitavanja datoteke rječnika</string>
+    <string name="user_dict_settings_add_weight_value">Težina:</string>
+    <string name="user_dict_word_already_present">Ova riječ već postoji u korisničkom rječniku „%s”. Upišite drugu.</string>
+    <string name="theme_style">Stil</string>
+    <string name="icon_style">Stil ikona</string>
+    <string name="style_name_Rounded" tools:keep="@string/style_name_Rounded">Okruglo</string>
+    <string name="theme_colors">Boje</string>
+    <string name="theme_colors_night">Boje (noćno)</string>
+    <string name="theme_navbar">Oboji navigacijsku traku</string>
+    <string name="theme_name_light" tools:keep="@string/theme_name_light">Svijetlo</string>
+    <string name="theme_name_holo_white" tools:keep="@string/theme_name_holo_white">Holo bijelo</string>
+    <string name="theme_name_dark" tools:keep="@string/theme_name_dark">Tamno</string>
+    <string name="theme_name_darker" tools:keep="@string/theme_name_darker">Tamnije</string>
+    <string name="theme_name_black" tools:keep="@string/theme_name_black">Crno</string>
+    <string name="theme_name_dynamic" tools:keep="@string/theme_name_dynamic">Dinamičke boje</string>
+    <string name="theme_name_blue_gray" tools:keep="@string/theme_name_blue_gray">Plavo-sivo</string>
+    <string name="theme_name_brown" tools:keep="@string/theme_name_brown">Smeđe</string>
+    <string name="theme_name_chocolate" tools:keep="@string/theme_name_chocolate">Čokoladno</string>
+    <string name="theme_name_cloudy" tools:keep="@string/theme_name_cloudy">Oblačno</string>
+    <string name="theme_name_forest" tools:keep="@string/theme_name_forest">Šuma</string>
+    <string name="theme_name_indigo" tools:keep="@string/theme_name_indigo">Indigo</string>
+    <string name="theme_name_pink" tools:keep="@string/theme_name_pink">Rozo</string>
+    <string name="theme_name_sand" tools:keep="@string/theme_name_sand">Pjesak</string>
+    <string name="theme_name_violette" tools:keep="@string/theme_name_violette">Ljubičasto</string>
+    <string name="theme_name_user" tools:keep="@string/theme_name_user">Korisnički definirano</string>
+    <string name="auto_user_color">Odaberi boju automatski</string>
+    <string name="select_color_background">Pozadina tipkovnice</string>
+    <string name="select_color_key">Tekst tipki</string>
+    <string name="select_color_suggestion">Tekst trake prijedloga</string>
+    <string name="select_color_key_background">Pozadina tipki</string>
+    <string name="select_color_functional_key_background">Pozadina funkcijskih tipki</string>
+    <string name="select_color_spacebar_background">Pozadina razmaknice</string>
+    <string name="select_color_spacebar_text">Tekst razmaknice</string>
+    <string name="select_color_accent">Akcent</string>
+    <string name="select_color_gesture">Unos kretnjama</string>
+    <string name="get_colors_message">Boje možete pronaći i dijeliti u %s.</string>
+    <string name="get_layouts_message">Rasporede možete pronaći i dijeliti u %s.</string>
+    <string name="discussion_section_link">odjeljku diskusija</string>
+    <string name="settings_screen_about">O aplikaciji</string>
+    <string name="version">Verzija</string>
+    <string name="about_github_link">Pogledaj na GitHubu</string>
+    <string name="save_log">Spremi zapisnik</string>
+    <string name="license">Licencije otvorenog koda</string>
+    <string name="gnu_gpl">GNU General Public License v3.0</string>
+    <string name="dialog_close">Zatvori</string>
+    <string name="text_tap_languages">Dotaknite jezik za otvaranje postavki</string>
+    <string name="settings_screen_appearance">Izgled</string>
+    <string name="settings_screen_toolbar">Alatna traka</string>
+    <string name="hidden_features_title">Opis skrivenih značajki</string>
+    <string name="hidden_features_summary">Prikazuje značajke koje mogu proći nezapaženo</string>
+    <string name="label_enter_key" tools:keep="@string/label_enter_key">Enter</string>
+    <string name="label_tab_key" tools:keep="@string/label_tab_key">Tab</string>
+    <string name="label_delete_key" tools:keep="@string/label_delete_key">Izbriši</string>
+    <string name="label_shift_key" tools:keep="@string/label_shift_key">Shift</string>
+    <string name="label_shift_key_shifted" tools:keep="@string/label_shift_key_shifted">Shift (aktivno)</string>
+    <string name="label_shift_key_locked" tools:keep="@string/label_shift_key_locked">Caps lock</string>
+    <string name="label_space_key_for_number_layout" tools:keep="@string/label_space_key_for_number_layout">Razmak (brojčani raspored)</string>
+    <string name="label_stop_onehanded_mode_key" tools:keep="@string/label_stop_onehanded_mode_key">Zatvori jednoručni način rada</string>
+    <string name="label_resize_onehanded_key" tools:keep="@string/label_resize_onehanded_key">Promijeni veličinu jednoručnog načina rada</string>
+    <string name="label_switch_onehanded_key" tools:keep="@string/label_switch_onehanded_key">Prebaci stranu jednoručnog načina rada</string>
+    <string name="label_shortcut_key_disabled" tools:keep="@string/label_shortcut_key_disabled">Glasovni unos onemogućen</string>
+    <string name="label_toolbar_key" tools:keep="@string/label_toolbar_key">Prikaži/sakrij alatnu traku</string>
+    <string name="label_bin" tools:keep="@string/label_bin">Koš</string>
+    <string name="action_none">Nema</string>
+    <string name="space_swipe_move_cursor_entry">Pomakni kursor</string>
+    <string name="space_swipe_toggle_numpad_entry">Prebaci na brojčanik</string>
+    <string name="space_swipe_hide_keyboard_entry">Sakrij tipkovnicu</string>
+    <string name="var_toolbar_direction">Promjenjivi smjer alatne trake</string>
+    <string name="var_toolbar_direction_summary">Mijenja smjer kada je odabran raspored tipkovnice za jezike koji se piše s desna na lijevo</string>
+    <string name="auto_show_toolbar_summary">Prikazuje alatnu traku, ako započne unos ili je označen tekst</string>
+    <string name="auto_hide_toolbar">Automatsko sakrivanje alatne trake</string>
+    <string name="auto_hide_toolbar_summary">Sakriva alatnu traku kada prijedlozi postanu dostupni</string>
+    <string name="toast_msg_clipboard_copy">Sadržaj je kopiran</string>
+    <string name="customize_icons">Prilagodi ikone</string>
+    <string name="customize_icons_reset_message">Zaista ponovno postaviti sve prilagođene ikone?</string>
+    <string name="delete_confirmation">Zaista izbrisati „%s”?</string>
+    <string name="name_invalid">Nevažeći naziv</string>
+    <string name="landscape">Horizontalno</string>
+    <string name="label_zwj_key" tools:keep="@string/label_zwj_key">Spojnica nulte širine</string>
+    <string name="label_zwnj_key" tools:keep="@string/label_zwnj_key">Ne-spojnica nulte širine</string>
+    <string name="show_horizontal_space_swipe">Horizontalna gesta razmaknice</string>
+    <string name="show_vertical_space_swipe">Vertikalna gesta razmaknice</string>
+    <string name="prefs_language_swipe_distance">Prag vodoravnog prevlačenja</string>
+    <string name="customize_toolbar_key_codes">Prilagodi kodove tipki alatne trake</string>
+    <string name="customize_toolbar_key_code_reset_message">Zaista očistiti sve prilagođene kodove tipki?</string>
+    <string name="key_code">Kôd tipke</string>
+    <string name="long_press_code">Kôd dugog pritiska</string>
+    <string name="hidden_features_text">zaštićenu pohranu uređaja</string>
+    <string name="hidden_features_message">► Dugim pritiskom na prikvačene tipke alatne trake daje dodatne funkcije: &lt;br&gt; \n\t• međuspremnik &amp;#65515; lijepljenje &lt;br&gt; \n\t• pomicanje lijevo/desno &amp;#65515; riječ lijevo/desno &lt;br&gt; \n\t• pomicanje gore/dolje &amp;#65515; stranica gore/dolje &lt;br&gt; \n\t• riječ lijevo/desno &amp;#65515; početak/kraj retka &lt;br&gt; \n\t• stranica gore/dolje &amp;#65515; početak/kraj stranice &lt;br&gt; \n\t• kopiranje &amp;#65515; izrezivanje &lt;br&gt; \n\t• označi riječ &amp;#65515; označi sve &lt;br&gt; \n\t• poništi &amp;#65515; ponovi &lt;br&gt; &lt;br&gt; \n► Dugim pritiskom tipki u alatnoj traci prijedloga prikvači ih u traku prijedloga. &lt;br&gt; &lt;br&gt; \n► Dugim pritiskom tipke zareza možete pristupiti međuspremniku, emojijima, jednoručnom načinu rada, postavkama i prebacivanju između jezika: &lt;br&gt; \n\t• prikaz emojija i promjena jezika neće se pojaviti, ako imate uključene njihove tipke u glavnoj tipkovnici; &lt;br&gt; \n\t• za neke rasporede to nije tipka zareza, nego tipka koja se nalazi na istome mjestu (npr. za raspored Dvorak to je tipka q). &lt;br&gt; &lt;br&gt; \n► Kada je omogućen anonimni način, ni jedna riječ neće se naučiti niti će se emojiji pojaviti među nedavnima. &lt;br&gt; &lt;br&gt; \n► Pritisnite ikonu anonimnog načina za pristup alatnoj traci. &lt;br&gt; &lt;br&gt; \n► Unos potezom od tipke: potegnite prstom od tipke Shift do neke druge tipke unijet će jedno veliko slovo: &lt;br&gt; \n\t• ovo funkcionira i za tipku „?123” čime će se unijeti jedan simbol, te i za druge slične tipke. &lt;br&gt; &lt;br&gt; \n► Držite tipku Shift ili tipku simbola, pritisnite jednu ili više tipki i pustite tipku koju ste držali pa ćete se vratiti na prethodnu tipkovnicu. &lt;br&gt; &lt;br&gt; \n► Dugo pritisnite prijedlog u traci prijedloga da biste vidjeli više prijedloga i tipku za brisanje tog prijedloga. &lt;br&gt; &lt;br&gt; \n► Povucite prijedlog prema gore da biste vidjeli više prijedloga i otpustite prst iznad prijedloga koji želite odabrati. &lt;br&gt; &lt;br&gt; \n► Dugo pritisnite stavku u povijesti međuspremnika da biste ju prikvačili (ostat će u međuspremniku do kad ju ne otkvačite). &lt;br&gt; &lt;br&gt; \n► Povucite stavku iz međuspremnika ulijevo da biste ju uklonili (osim ako je prikvačena). &lt;br&gt; &lt;br&gt; \n► Označite tekst i pritišćite Shift da biste mijenjali mala i velika slova. &lt;br&gt; &lt;br&gt; \n► Možete dodati rječnike tako da ih otvorite u pregledniku datoteka: &lt;br&gt; \n\t• ovo funkcionira samo za &lt;i&gt;content-uri&lt;/i&gt;, ali ne i za &lt;i&gt;file_uri&lt;/i&gt;, što znači da ovo možda neće funkcionirati u nekim preglednicima datoteka. &lt;br&gt; &lt;br&gt; \n► Za korisnike koji ručno izrađuju sigurnosne kopije pomoću root pristupa: &lt;br&gt; \n\t• Počevši od Androida 7, dijeljene datoteke postavki ne nalaze se u standardnoj lokaciji jer aplikacija koristi %s. Ovo je nužno kako bi se postavke mogle pročitati prije nego se uređaj otključa, npr. tijekom pokretanja uređaja. &lt;br&gt; \n\t• Datoteka se nalazi u /data/user_de/0/package_id/shared_prefs/ no to može ovisiti o uređaju i verziji Androida. &lt;br&gt; &lt;br&gt; \n&lt;i&gt;&lt;b&gt;Način otklanjanja grešaka/ APK za otklanjanje grešaka&lt;/b&gt;&lt;/i&gt; &lt;br&gt; &lt;br&gt; \n► Dugo pritisnite prijedlog za prikaz izvornog rječnika. &lt;br&gt; &lt;br&gt; \n► Kada koristite APK za otklanjanje grešaka, morate nekoliko puta dotaknuti verziju u &lt;i&gt;O aplikaciji&lt;/i&gt;, nakon čega možete pronaći postavke za otklanjanje grešaka u &lt;i&gt;Naprednim postavkama&lt;/i&gt;. &lt;br&gt; \n\t• Kada omogućite &lt;i&gt;Prikaži informacije o prijedlogu&lt;/i&gt;, prijedlozi će imati sitne brojeve na vrhu koji pokazuju njihovu internu vrijednost i izvorni rječnik. &lt;br&gt; &lt;br&gt; \n► Ako se aplikacija sruši, bit ćete upitani želite li zapisnik o rušenju kada otvorite postavke. &lt;br&gt; &lt;br&gt; \n► Kada koristite višejezični unos, razmaknica će prikazati vrijednost pouzdanosti koja se koristi za određivanje korištenog jezika. &lt;br&gt; &lt;br&gt; \n► Prijedlozi će imati sitne brojeve na vrhu koji pokazuju njihovu internu vrijednost i izvorni rječnik (može se onemogućiti).</string>
+    <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">Funkcionalne tipke (Khipro)</string>
+    <string name="settings_screen_suggestions">Prijedlozi</string>
+    <string name="settings_category_prediction">Predviđanje &amp; učenje</string>
+    <string name="settings_category_smart_suggestions">Pametni prijedlozi &amp; alati</string>
+    <string name="settings_category_configuration">Konfiguracija</string>
+    <string name="settings_category_visuals">Vizualni elementi &amp; pregled</string>
+    <string name="settings_category_gestures_advanced">Napredne geste</string>
+    <string name="add_to_personal_dict_threshold">Prag učenja</string>
+    <string name="add_to_personal_dict_threshold_times_1">Dodaj nakon 1 upisa</string>
+    <string name="add_to_personal_dict_threshold_times_many">Dodaj nakon %d upisa</string>
+    <string name="edit_blocked_words">Blokirane riječi</string>
+    <string name="add_blocked_word">Blokiraj riječ</string>
+    <string name="blocked_word_already_present">Riječ je već blokirana</string>
+    <string name="clear_all_blocked_words_confirmation">Jeste li sigurni da želite odblokirati sve riječi?</string>
+    <string name="auto_correction_trigger">Automatsko ispravljanje uključeno</string>
+    <string name="auto_correction_trigger_both">Razmaknica i interpunkcija</string>
+    <string name="auto_correction_trigger_space">Samo razmaknica</string>
+    <string name="auto_correction_trigger_punctuation">Samo interpunkcija</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts">Prečaci za prijedloge na fizičkoj tipkovnici</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts_summary">Odaberite kandidate za prijedloge pomoću prečaca na tipkovnici i prikažite numeričke značke</string>
+    <string name="physical_keyboard_shortcut_disabled">Isključeno</string>
+    <string name="physical_keyboard_shortcut_alt">Alt + broj (Alt+1, Alt+2, Alt+3)</string>
+    <string name="physical_keyboard_shortcut_ctrl">Ctrl + broj (Ctrl+1, Ctrl+2, Ctrl+3)</string>
+    <string name="physical_keyboard_shortcut_number">Numerička tipka (1, 2, 3 tijekom sastavljanja)</string>
+    <string name="auto_correct_aggressiveness_title">Agresivnost automatskog ispravljanja</string>
+    <string name="auto_correct_aggressiveness_desc_1">Skromno\nAutomatski ispravlja samo riječi s vrlo bliskim pravopisom u standardnim poljima za unos.</string>
+    <string name="auto_correct_aggressiveness_desc_2">Uravnoteženo (Zadano)\nStandardna pouzdanost ispravljanja u podržanim poljima za unos.</string>
+    <string name="auto_correct_aggressiveness_desc_3">Agresivno\nProširuje automatsko ispravljanje na više aplikacija i nepomognuta tekstualna polja.</string>
+    <string name="auto_correct_aggressiveness_desc_4">Vrlo agresivno\nBezuvijetno ispravljanje za bilo koje blisko podudaranje u svim poljima.</string>
+    <string name="prioritize_personal_suggestions">Dajte prednost osobnim &amp; naučenim riječima</string>
+    <string name="prioritize_personal_suggestions_summary">Dajte veći prioritet rezultatu osobnog rječnika i naučenih riječi tijekom predviđanja sljedeće riječi</string>
+    <string name="suggestion_balance_title">Ravnoteža prijedloga</string>
+    <string name="suggestion_balance_summary">Prilagodite ravnotežu između točnosti rječnika i osobne povijesti tipkanja</string>
+    <string name="suggestion_balance_desc_1">Fokusirano na rječnik\nDaje prednost standardnim jezičnim rječnicima; minimizira neprovjerene naučene riječi.</string>
+    <string name="suggestion_balance_desc_2">Konzervativno\nLagana prednost standardnim rječnicima s niskim pojačanjem osobnih riječi.</string>
+    <string name="suggestion_balance_desc_3">Uravnoteženo (Zadano)\nStandardna ravnoteža između vokabulara rječnika i osobnih navika tipkanja.</string>
+    <string name="suggestion_balance_desc_4">Personalizirano\nDaje prednost riječima i frazama koje ste često tipkali.</string>
+    <string name="suggestion_balance_desc_5">Visoko personalizirano\nSnažno favorizira naučenu povijest i osobne riječi u odnosu na standardni vokabular.</string>
+    <string name="next_word_strict_ngram">Zahtijevaj podudaranje konteksta za naučene riječi</string>
+    <string name="next_word_strict_ngram_summary">Predlažite naučene riječi samo kada se kontekst prethodne riječi podudara</string>
+    <string name="immediate_auto_space">Trenutni automatski razmak</string>
+    <string name="immediate_auto_space_summary">Trenutno potvrdite razmak prilikom odabira prijedloga kako biste spriječili odgodu na sljedećem upisanom slovu</string>
+    <string name="suggest_screenshots">Predloži nedavne snimke zaslona</string>
+    <string name="suggest_screenshots_summary">Prikažite nedavno napravljene snimke zaslona kao prijedlog</string>
+    <string name="compress_screenshots">Komprimiraj prijedloge snimki zaslona</string>
+    <string name="compress_screenshots_summary">Smanjite kvalitetu i veličinu prijedloga snimki zaslona kako biste uštedjeli prostor</string>
+    <string name="clipboard_fold_pinned">Zadano sklopi prikvačene stavke</string>
+    <string name="clear_clipboard_icon">Ikona za brisanje međuspremnika</string>
+    <string name="clear_clipboard_icon_bin">Kanta za smeće</string>
+    <string name="clear_clipboard_icon_sweep">Pometi / Očisti sve</string>
+    <string name="clear_clipboard_icon_sweep_slanted">Kose linije</string>
+    <string name="clear_clipboard_icon_clipboard_slash">Obris međuspremnika s kosom crtom</string>
+    <string name="clear_clipboard_icon_legacy">Klasični međuspremnik</string>
+    <string name="clipboard_pinned">Prikvačeno</string>
+    <string name="clipboard_search_hint">Pretraži isječke...</string>
+    <string name="clipboard_empty_text">Nema pronađenih stavki</string>
+    <string name="clipboard_item_deleted">Stavka izbrisana</string>
+    <string name="clipboard_no_search_results">Nema pronađenih rezultata</string>
+    <string name="clear_all">Očisti sve</string>
+    <string name="load_gesture_library_downloading">Preuzimanje knjižnice gesti…</string>
+    <string name="load_gesture_library_download_success">Preuzimanje dovršeno! Ponovno pokretanje…</string>
+    <string name="load_gesture_library_download_failed">Preuzimanje nije uspjelo: %s</string>
+    <string name="load_handwriting_plugin">Učitaj dodatak za rukopis</string>
+    <string name="load_handwriting_plugin_failed">Nije uspjelo učitavanje APK-a dodatka za rukopis</string>
+    <string name="load_translation_plugin">Učitaj dodatak za prevođenje</string>
+    <string name="load_translation_plugin_failed">Nije uspjelo učitavanje APK-a dodatka za prevođenje</string>
+    <string name="load_offline_ai_plugin">Offline AI dodatak</string>
+    <string name="load_offline_ai_plugin_summary">Navedite APK dodatak za omogućavanje GGUF modela na uređaju</string>
+    <string name="load_offline_ai_plugin_failed">Nije uspjelo učitavanje APK-a Offline AI dodatka</string>
+    <string name="ocr">Prepoznavanje teksta (OCR)</string>
+    <string name="ocr_title">Prepoznavanje teksta (OCR)</string>
+    <string name="ocr_settings_title">Postavke prepoznavanja teksta</string>
+    <string name="load_ocr_plugin">Učitaj OCR dodatak</string>
+    <string name="load_ocr_plugin_success">OCR dodatak uspješno importiran</string>
+    <string name="load_ocr_plugin_failed">Nije uspjelo učitavanje APK-a OCR dodatka</string>
+    <string name="ocr_plugin_required_title">Potreban je OCR dodatak</string>
+    <string name="ocr_plugin_required_summary">Instalirajte APK dodatka za prepoznavanje teksta kako biste omogućili OCR kamere i snimki zaslona.</string>
+    <string name="ocr_plugin_open_settings">Otvori OCR postavke</string>
+    <string name="ocr_flash_button_desc">Uključi/isključi bljeskalicu kamere</string>
+    <string name="ocr_shutter_button_desc">Snimi tekst iz kamere</string>
+    <string name="ocr_camera_permission_required">Potrebna je dozvola za kameru za OCR tražilo</string>
+    <string name="ocr_screenshot_load_failed">Nije uspjelo učitavanje slike snimke zaslona</string>
+    <string name="ocr_no_text_detected">Tekst nije otkriven</string>
+    <string name="ocr_keep_line_breaks">Sačuvaj prijelome redaka</string>
+    <string name="ocr_keep_line_breaks_summary">Zadržite prijelome redaka u prepoznatim tekstualnim blokovima</string>
+    <string name="ocr_suggest_screenshot_text">Predloži izvlačenje teksta iz snimki zaslona</string>
+    <string name="ocr_suggest_screenshot_text_summary">Prikažite opciju izvlačenja OCR teksta uz prijedloge snimki zaslona (zahtijeva da je omogućeno \"Predloži nedavne snimke zaslona\")</string>
+    <string name="ocr_trim_whitespace">Obreži dodatne razmake</string>
+    <string name="ocr_trim_whitespace_summary">Uklonite vodeće i prateće razmake iz prepoznatih redaka teksta</string>
+    <string name="ocr_casing_title">Velika i mala slova teksta</string>
+    <string name="ocr_casing_as_is">Kako je prepoznato (Izvorno)</string>
+    <string name="ocr_casing_sentence">Početno veliko slovo rečenice</string>
+    <string name="ocr_casing_lower">mala slova</string>
+    <string name="ocr_casing_upper">VELIKA SLOVA</string>
+    <string name="ocr_casing_title_case">Naslovna slova (Velika početna slova riječi)</string>
+    <string name="ocr_line_join_title">Format spajanja redaka</string>
+    <string name="ocr_line_join_newline">Prijelomi redaka (Zadano)</string>
+    <string name="ocr_line_join_space">Jednostruki razmak</string>
+    <string name="ocr_line_join_comma">Zarez &amp; razmak (, )</string>
+    <string name="ocr_line_join_bullet">Grafičke oznake (• )</string>
+    <string name="ocr_line_join_numbered">Numerirani popis (1. 2. 3.)</string>
+    <string name="ocr_dehyphenate">Ukloni crtice iz prekinutih riječi</string>
+    <string name="ocr_dehyphenate_summary">Ponovno spojite riječi podijeljene preko prijeloma redaka crticama</string>
+    <string name="ocr_normalize_punctuation">Normaliziraj interpunkciju &amp; navodnike</string>
+    <string name="ocr_normalize_punctuation_summary">Pretvorite pametne navodnike u standardne i popravite razmake oko interpunkcije</string>
+    <string name="ocr_strip_bullets">Ukloni grafičke oznake popisa &amp; markere</string>
+    <string name="ocr_strip_bullets_summary">Uklonite vodeće grafičke oznake, kvačice, crtice i brojeve iz izvučenih redaka</string>
+    <string name="ocr_remove_noise">Filtriraj zalutale znakove šuma</string>
+    <string name="ocr_remove_noise_summary">Odbacite izolirane interpunkcijske znakove ili pojedinačne ne-slovne artefakte</string>
+    <string name="ocr_auto_copy">Automatsko kopiranje u međuspremnik</string>
+    <string name="ocr_auto_copy_summary">Automatski kopirajte prepoznati tekst u sistemski međuspremnik nakon izvlačenja</string>
+    <string name="ocr_auto_insert">Automatsko umetanje u polje za unos</string>
+    <string name="ocr_auto_insert_summary">Automatski umetnite izvučeni tekst izravno u aktivno tekstualno polje</string>
+    <string name="ocr_persist_flash">Zapamti stanje bljeskalice</string>
+    <string name="ocr_persist_flash_summary">Zadržite svjetiljku uključenom ili isključenom kroz sesije tražila</string>
+    <string name="ocr_script_title">Pismo za prepoznavanje</string>
+    <string name="ocr_script_all">Univerzalno (Sva pisma: Devanagari, azijsko &amp; latinično)</string>
+    <string name="ocr_script_devanagari">Devanagari (hindski, marathski, sanskrt, nepalski)</string>
+    <string name="ocr_script_latin">Latinično (engleski, španjolski, francuski itd.)</string>
+    <string name="ocr_script_chinese">Kineski</string>
+    <string name="ocr_script_japanese">Japanski</string>
+    <string name="ocr_script_korean">Korejski</string>
+    <string name="ocr_plugin_category">Upravljanje dodacima</string>
+    <string name="ocr_permissions_category">Dozvole</string>
+    <string name="ocr_camera_permission">Dozvola za kameru</string>
+    <string name="ocr_camera_permission_granted">Dozvola dodijeljena</string>
+    <string name="ocr_camera_permission_desc">Dodirnite za dodjelu dozvole za kameru za tražilo unutar tipkovnice</string>
+    <string name="ocr_text_options_category">Izvlačenje teksta &amp; formatiranje</string>
+    <string name="ocr_workflow_category">Tijek rada &amp; automatizacija</string>
+    <string name="ocr_camera_category">Kamera &amp; tražilo</string>
+    <string name="screenshot">Snimka zaslona</string>
+    <string name="ocr_extract_text_button">Izvuci tekst</string>
+    <string name="handwriting">Rukopis</string>
+    <string name="delete_handwriting_model">Izbriši preuzeti model</string>
+    <string name="handwriting_model_deleted">Model rukopisa izbrisan</string>
+    <string name="handwriting_plugin_required">Potreban je dodatak za rukopis</string>
+    <string name="handwriting_plugin_summary_text">Molimo učitajte knjižnicu dodatka za rukopis kako biste omogućili prepoznavanje crteža.</string>
+    <string name="handwriting_plugin_load_button">Učitaj dodatak</string>
+    <string name="handwriting_hint_write_here">Pišite ovdje</string>
+    <string name="autospace_after_emoji">Automatski razmak nakon emojija</string>
+    <string name="autospace_after_emoji_summary">Automatski umetnite razmak nakon emojija prilikom tipkanja nove riječi</string>
+    <string name="preserve_space_before_punctuation">Sačuvaj razmak prije interpunkcije</string>
+    <string name="preserve_space_before_punctuation_summary">Nemojte automatski brisati razmak prije interpunkcijskih znakova: ]}):;!?,.</string>
+    <string name="touchpad">Dodirna pločica</string>
+    <string name="text_edit">Uređivanje teksta</string>
+    <string name="select_mode">Način odabira</string>
+    <string name="pref_inline_calculator_suggestions">Ugrađeni matematički izračun</string>
+    <string name="pref_inline_calculator_suggestions_summary">Predlažite izračunate rezultate dok tipkate (npr. 25*4=)</string>
+    <string name="touchpad_fullscreen">Dodirna pločica preko cijelog zaslona</string>
+    <string name="touchpad_fullscreen_summary">Sakrijte traku s prijedlozima i alatnu traku kada je aktivan način dodirne pločice</string>
+    <string name="languages_title">Jezici</string>
+    <string name="compact_number_row_in_symbols">Kompaktni red s brojevima u simbolima</string>
+    <string name="compact_number_row_in_symbols_summary">Zamijenite prvi red simbola umjesto dodavanja zasebnog reda</string>
+    <string name="clipboard_search">Pretraživanje međuspremnika</string>
+    <string name="download">Preuzmi</string>
+    <string name="downloading">Preuzimanje…</string>
+    <string name="download_failed">Preuzimanje nije uspjelo</string>
+    <string name="installed">Instalirano</string>
+    <string name="voice_input_title">Glasovni unos</string>
+    <string name="pref_voice_language_title">Jezik prepoznavanja glasa</string>
+    <string name="voice_lang_follow_keyboard">Slijedi jezik tipkovnice</string>
+    <string name="voice_lang_auto_detect">Automatsko otkrivanje govornog jezika</string>
+    <string name="voice_command_executed">Glasovna naredba izvršena</string>
+    <string name="voice_status_connecting">Povezivanje s govornim mehanizmom…</string>
+    <string name="voice_status_listening">Slušam… govorite sada</string>
+    <string name="voice_status_processing">Obrada…</string>
+    <string name="voice_action_done">Gotovo</string>
+    <string name="voice_provider_title">Pružatelj usluga glasovnog unosa</string>
+    <string name="voice_provider_summary">Odaberite način obrade glasovne diktature</string>
+    <string name="voice_provider_offline">Offline glasovni unos (Dodatak)</string>
+    <string name="voice_provider_online">Online AI glasovni unos</string>
+    <string name="voice_provider_third_party">Sustav / Glasovni unos treće strane</string>
+    <string name="voice_provider_none">Isključeno</string>
+    <string name="voice_provider_none_summary">Isključite glasovni unos i sakrijte tipku mikrofona</string>
+    <string name="voice_third_party_app_title">Aplikacija za glasovno tipkanje</string>
+    <string name="voice_third_party_system_default">Zadano sustavom (Automatsko otkrivanje)</string>
+    <string name="voice_open_system_settings">Upravljajte tipkovnicama na zaslonu</string>
+    <string name="voice_open_system_settings_summary">Omogućite ili konfigurirajte instalirane aplikacije za glasovno tipkanje u Postavkama Androida</string>
+    <string name="voice_app_not_enabled">Aplikacija za glasovno tipkanje je instalirana, ali nije omogućena. Omogućite je u Postavkama Androida → Tipkovnica na zaslonu.</string>
+    <string name="voice_no_app_found">Nije pronađena aplikacija za glasovno tipkanje. Instalirajte aplikaciju poput FUTO Voice Input ili omogućite Offline glas u postavkama LeanTypea.</string>
+    <string name="floating">Plutajuće</string>
+    <string name="proofread">Lektoriranje</string>
+    <string name="api_error_rate_limit">Dosegnuto je ograničenje stope. Molimo pričekajte trenutak i pokušajte ponovo.</string>
+    <string name="api_error_service_unavailable">Usluga je privremeno nedostupna. Molimo pokušajte ponovo kasnije.</string>
+    <string name="gemini_api_key_title">Gemini API ključ</string>
+    <string name="gemini_api_key_summary">Unesite svoj Google Gemini API ključ za lektoriranje</string>
+    <string name="gemini_api_key_hint">Unesite API ključ</string>
+    <string name="get_api_key">Nabavite API ključ</string>
+    <string name="gemini_model_title">Gemini model</string>
+    <string name="gemini_model_summary">Odaberite AI model za lektoriranje</string>
+    <string name="gemini_api_key_valid">API ključ je valjan!</string>
+    <string name="ai_provider_title">AI pružatelj usluga</string>
+    <string name="ai_provider_summary">Odaberite AI uslugu za lektoriranje</string>
+    <string name="ai_provider_gemini">Google Gemini</string>
+    <string name="split_toolbar">Podijeljena alatna traka</string>
+    <string name="split_toolbar_summary">Odvojite prijedloge od alatne trake</string>
+    <string name="auto_span_toolbar_keys">Automatsko proširenje tipki alatne trake</string>
+    <string name="auto_span_toolbar_keys_summary">Proširite tipke alatne trake kako bi ispunile dostupni slobodni prostor</string>
+    <string name="show_download_button_in_toolbar">Prikaži gumb za preuzimanje u alatnoj traci</string>
+    <string name="show_download_button_in_toolbar_summary">Prikažite ikonu za preuzimanje rječnika u traci s prijedlozima kada glavni rječnik nedostaje</string>
+    <string name="ai_provider_huggingface">Groq</string>
+    <string name="ai_provider_openai">Kompatibilno s HF/OpenAI</string>
+    <string name="huggingface_token_title">API token</string>
+    <string name="huggingface_token_summary">Unesite svoj HuggingFace ili OpenAI-kompatibilni API ključ</string>
+    <string name="groq_token_title">API token</string>
+    <string name="groq_token_summary">Unesite svoj Groq API ključ</string>
+    <string name="groq_token_hint">Unesite API ključ</string>
+    <string name="huggingface_token_hint">Unesite API ključ</string>
+    <string name="get_groq_key">Nabavite Groq ključ</string>
+    <string name="get_huggingface_key">Nabavite API token</string>
+    <string name="huggingface_no_token">API token nije postavljen. Idite na Postavke → AI integracija.</string>
+    <string name="huggingface_model_title">Model</string>
+    <string name="huggingface_model_summary">Odaberite Groq model</string>
+    <string name="huggingface_model_hint">naziv-modela</string>
+    <string name="huggingface_no_model">Nijedan model nije konfiguriran. Idite na Postavke → AI integracija.</string>
+    <string name="huggingface_endpoint_title">API krajnja točka</string>
+    <string name="huggingface_endpoint_summary">URL API krajnje točke</string>
+    <string name="huggingface_endpoint_hint">https://api.groq.com/openai/v1/chat/completions</string>
+    <string name="insecure_connection_blocked">Nesigurna HTTP veza blokirana. Omogućite \'Dopusti nesigurne veze\' u AI postavkama.</string>
+    <string name="ai_allow_insecure_connections_title">Dopusti nesigurne veze</string>
+    <string name="ai_allow_insecure_connections_summary">Dopusti HTTP veze i ignoriraj pogreške SSL certifikata. Upozorenje: izlaže unos presretanju na lokalnoj mreži.</string>
+    <string name="backup_category_layouts">Rasporedi</string>
+    <string name="backup_category_theme">Tema &amp; prilagođene pozadine</string>
+    <string name="backup_category_clipboard">Povijest međuspremnika</string>
+    <string name="backup_category_general">Opće postavke</string>
+    <string name="backup_select_items">Odaberite stavke za uključivanje:</string>
+    <string name="offline_keep_model_loaded_title">Zadrži model učitanim</string>
+    <string name="offline_keep_model_loaded_summary">Zadržite offline AI model u memoriji kako biste izbjegli odgodu ponovnog učitavanja (koristi više RAM-a)</string>
+    <string name="translate">Prevedi</string>
+    <string name="translate_error">Prijevod nije uspio: %s</string>
+    <string name="translate_no_text">Nema teksta za prevođenje</string>
+    <string name="translate_target_language_title">Ciljni jezik prijevoda</string>
+    <string name="translate_target_language_summary">Odaberite jezik na koji želite prevesti</string>
+    <string name="translate_model_title">Model prijevoda</string>
+    <string name="translate_model_summary">Odaberite AI model za prevođenje. Ostavite prazno za korištenje modela za lektoriranje.</string>
+    <string name="voice_model_title">Glasovni model</string>
+    <string name="voice_model_summary">Odaberite AI model za glasovnu transkripciju</string>
+    <string name="plugins_title">Dodaci</string>
+    <string name="translation_settings_title">Prijevod</string>
+    <string name="translation_engine_title">Mehanizam za prevođenje</string>
+    <string name="translation_engine_summary">Odaberite pozadinski sustav za prevođenje (Dodatak ili AI)</string>
+    <string name="pref_translation_mode_title">Način prevođenja</string>
+    <string name="pref_translation_mode_auto">Automatski (Prvo offline, online kao rezerva)</string>
+    <string name="pref_translation_mode_offline_only">Samo offline (ML Kit modeli na uređaju)</string>
+    <string name="pref_translation_mode_online_only">Samo online (Google Web)</string>
+    <string name="offline_translation_models_title">Offline modeli za prevođenje</string>
+    <string name="offline_translation_models_summary">Preuzmite i upravljajte jezičnim modelima na uređaju (oko 30 MB svaki)</string>
+    <string name="translation_model_not_downloaded">Offline model nije preuzet. Preuzmite u Postavke → Prijevod.</string>
+    <string name="translation_specific_model_not_downloaded">Model %s nije preuzet. Preuzmite u Postavke → Prijevod.</string>
+    <string name="translation_switching_to_ai">Model %s nije pronađen u dodatku. Prebacivanje na AI…</string>
+    <string name="translation_plugin_fallback_to_ai">Dodatak nije dostupan. Prebacivanje na AI…</string>
+    <string name="translate_source_language_title">Izvorni jezik prijevoda</string>
+    <string name="translate_source_language_summary">Odaberite izvorni jezik ili automatsko otkrivanje</string>
+    <string name="translate_language_auto">Automatsko otkrivanje</string>
+    <string name="translate_language_keyboard">Zadano</string>
+    <string name="translate_language_keyboard_short">Zadano</string>
+    <string name="toolbar_keys_alignment">Poravnanje tipki alatne trake</string>
+    <string name="toolbar_keys_alignment_summary">Poravnajte tipke u alatnoj traci i traci međuspremnika</string>
+    <string name="toolbar_keys_alignment_left">Lijevo</string>
+    <string name="toolbar_keys_alignment_center">Sredina</string>
+    <string name="toolbar_keys_alignment_right">Desno</string>
+    <string name="toolbar_long_press_hint">Prikaži savjete za dugi pritisak</string>
+    <string name="toolbar_long_press_hint_summary">Prikažite savjete na tipkama alatne trake koje imaju radnju dugog pritiska</string>
+    <string name="prefs_popup_keys_vertical_offset">Pozicija skočnog prozora pri dugom pritisku</string>
+    <string name="prefs_narrow_key_gaps_level">Razina suženja</string>
+    <string name="prefs_use_system_emoji">Koristi sustavski font za emojije</string>
+    <string name="prefs_use_system_emoji_summary">Koristite sustavski font za emojije u postavkama i pretraživanju (ponovno pokreće aplikaciju)</string>
+    <string name="edit">Uredi</string>
+    <string name="add_custom_layout">Dodaj prilagođeni raspored</string>
+    <string name="layout_custom1">Prilagođeni raspored 1</string>
+    <string name="layout_custom2">Prilagođeni raspored 2</string>
+    <string name="layout_custom3">Prilagođeni raspored 3</string>
+    <string name="layout_custom4">Prilagođeni raspored 4</string>
+    <string name="layout_custom5">Prilagođeni raspored 5</string>
+    <string name="prefs_keypress_vibration_amplitude_settings">Snaga vibracije pri pritisku tipke</string>
+    <string name="prefs_keypress_sound_style_settings">Stil zvuka pri pritisku tipke</string>
+    <string name="prefs_keypress_sound_style_system">Zadano sustavom</string>
+    <string name="prefs_keypress_sound_style_dialog_title">Stil zvuka pri pritisku tipke</string>
+    <string name="sound_packs_title">Zvuk pritiska tipke</string>
+    <string name="prefs_sound_acoustics_category">Akustika &amp; reprodukcija</string>
+    <string name="prefs_sound_pitch_scale">Promjena visine tona</string>
+    <string name="prefs_sound_random_pitch">Slučajna varijacija visine tona</string>
+    <string name="prefs_sound_random_pitch_summary">Suptilne mikro-varijacije visine tona pri svakom pritisku kako bi se spriječio umor od ponavljajućeg zvuka</string>
+    <string name="prefs_sound_stereo_pan">Prostorno stereo panoramiranje</string>
+    <string name="prefs_sound_stereo_pan_summary">Panoramira zvuk lijevo ili desno na temelju položaja tipke na tipkovnici</string>
+    <string name="prefs_sound_dynamic_velocity">Dinamična brzina tipkanja</string>
+    <string name="prefs_sound_dynamic_velocity_summary">Suptilno naglašava glasnoću tijekom brzih rafala tipkanja</string>
+    <string name="prefs_sound_system_category">Sustav &amp; profili</string>
+    <string name="prefs_sound_mute_in_silent">Isključi zvuk u tihom/vibracijskom načinu</string>
+    <string name="prefs_sound_mute_in_silent_summary">Potisnite zvuk pritiska tipke kada je zvono uređaja postavljeno na tiho ili vibraciju</string>
+    <string name="prefs_sound_mute_in_dnd">Isključi zvuk u načinu Ne uznemiravaj</string>
+    <string name="prefs_sound_mute_in_dnd_summary">Potisnite zvuk pritiska tipke kada je aktivan način Ne uznemiravaj</string>
+    <string name="prefs_sound_play_over_bluetooth">Reproduciraj prilagođene zvukove putem Bluetootha</string>
+    <string name="prefs_sound_play_over_bluetooth_summary">Reproducirajte zvuk prilagođenih zvučnih paketa putem Bluetooth uređaja. Kada je isključeno, vraća se na nativne sustavske klikove kako bi se izbjeglo prekidanje autoradija ili reprodukcije medija.</string>
+    <string name="prefs_sound_balance_category">Balans zvuka tipki</string>
+    <string name="prefs_sound_vol_space">Glasnoća razmaknice</string>
+    <string name="prefs_sound_vol_delete">Glasnoća tipke za brisanje</string>
+    <string name="prefs_sound_vol_enter">Glasnoća tipke Enter</string>
+    <string name="prefs_sound_vol_modifiers">Glasnoća modifikatora (Shift &amp; simboli)</string>
+    <string name="user_dict_clear_all_confirmation">Jeste li sigurni da želite obrisati sve riječi iz ovog rječnika?</string>
+    <string name="key_border_radius">Radijus kuta tipke</string>
+    <string name="key_border_radius_functional">Radijus kuta funkcijske tipke</string>
+    <string name="key_border_radius_action">Radijus kuta akcijske tipke</string>
+    <string name="key_preview_width_scale">Širina skočnog prozora tipke</string>
+    <string name="key_preview_height_scale">Visina skočnog prozora tipke</string>
+    <string name="key_preview_radius">Radijus kuta skočnog prozora tipke</string>
+    <string name="theme_name_mint_and_pink">Menta i roza</string>
+    <string name="theme_name_leanbitlab_light">LeanBitLab Light</string>
+    <string name="theme_name_leanbitlab_dark">LeanBitLab Dark</string>
+    <string name="sponsor_dialog_title">Sponzorirajte ovaj projekt</string>
+    <string name="sponsor_dialog_message">Ovaj projekt u potpunosti vodi zajednica i oslanja se na donacije kako bi razvoj ostao živ. Ako vam je ova tipkovnica korisna, molimo razmislite o sponzoriranju!</string>
+    <string name="sponsor_dialog_never_show_again">Nikada više ne prikazuj</string>
+    <string name="sponsor_dialog_not_now">Ne sada</string>
+    <string name="about_features_link">Idi na FEATURES.md</string>
+    <string name="about_features_link_description">Popis glavnih značajki i priručnik za tipkovnicu</string>
+    <string name="settings_screen_updates">Ažuriranja</string>
+    <string name="updates_check_title">Provjeri ažuriranja</string>
+    <string name="updates_checking">Provjera ažuriranja…</string>
+    <string name="updates_up_to_date">Koristite najnoviju verziju</string>
+    <string name="updates_auto_check_title">Automatska provjera ažuriranja</string>
+    <string name="updates_auto_check_summary">Periodično provjeravajte nova izdanja u pozadini</string>
+    <string name="updates_frequency_title">Učestalost provjere</string>
+    <string name="updates_support_title">Podržite razvoj</string>
+    <string name="updates_support_summary" formatted="false">LeanType je 100% besplatan, otvorenog koda i neovisan. Vaša podrška izravno nam pomaže da nastavimo aktivni razvoj!</string>
+    <string name="updates_github_sponsor_title">GitHub Sponsors</string>
+    <string name="updates_github_sponsor_desc">Sponzorirajte mjesečno ili jednokratno putem GitHub Sponsorsa</string>
+    <string name="updates_opencollective_title">Donirajte na Open Collective</string>
+    <string name="updates_opencollective_desc">Podržite naš razvoj otvorenog koda putem Open Collectivea</string>
+    <string name="updates_community_title">Zajednica &amp; društvene mreže</string>
+    <string name="updates_community_summary">Pridružite se našim službenim kanalima za ažuriranja, povratne informacije i rasprave</string>
+    <string name="social_website">Web stranica</string>
+    <string name="social_telegram">Telegram</string>
+    <string name="social_reddit">Reddit</string>
+    <string name="social_x">X</string>
+    <string name="social_youtube">YouTube</string>
+    <string name="libraries_hub_title">Knjižnice</string>
+    <string name="libraries_hub_emoji_title">Knjižnice emojija</string>
+    <string name="libraries_hub_handwriting_title">Dodatak za unos rukopisom</string>
+    <string name="pref_handwriting_language_title">Jezik rukopisa</string>
+    <string name="handwriting_lang_follow_keyboard">Slijedi jezik tipkovnice</string>
+    <string name="libraries_status_active">Aktivno</string>
+    <string name="libraries_status_not_installed">Nije instalirano</string>
+    <string name="log_options_title">Opcije zapisnika</string>
+    <string name="save_log_to_file">Spremi u datoteku</string>
+    <string name="clear_log">Obriši zapisnik</string>
+    <string name="share_log">Podijeli zapisnik</string>
+    <string name="log_cleared">Zapisnik obrisan</string>
+    <string name="direct_ime_switch_title">Ciljni IME za izravno prebacivanje</string>
+    <string name="direct_ime_switch_summary">Način unosa na koji se izravno prebacuje prilikom korištenja opcije prilagođenog koda tipke</string>
+    <string name="direct_ime_switch_none">Nijedan</string>
+    <string name="app_language_title">Jezik aplikacije</string>
+    <string name="app_language_summary">Promijenite jezik zaslona postavki i sučelja tipkovnice</string>
+    <string name="app_language_system">Zadano sustavom</string>
+    <string name="settings_screen_ai_integration">AI integracija</string>
+    <string name="custom_ai_keys_title">Prilagođene AI tipke</string>
+    <string name="custom_ai_keys_summary">Prilagodite numerirane tipke alatne trake vlastitim uputama (promptovima)</string>
+    <string name="space_swipe_touchpad_mode_entry">Način dodirne pločice</string>
+    <string name="touchpad_sensitivity">Osjetljivost dodirne pločice</string>
+    <string name="force_auto_caps_title">Prisili automatsko pisanje velikih slova</string>
+    <string name="force_auto_caps_summary">Prisilite pisanje velikog početnog slova u rečenici na svim tekstualnim poljima osim lozinki</string>
+    <string name="toolbar_only_with_hw_keyboard">Prikaži samo alatnu traku s fizičkom tipkovnicom</string>
+    <string name="toolbar_only_with_hw_keyboard_summary">Još uvijek morate omogućiti prikaz virtualne tipkovnice u postavkama sustava</string>
+    <string name="auto_show_toolbar_open">Automatski prikaži alatnu traku pri otvaranju</string>
+    <string name="auto_show_toolbar_select">Automatski prikaži alatnu traku pri odabiru</string>
+    <string name="auto_show_toolbar_select_summary">Prikažite alatnu traku prilikom odabira teksta</string>
+    <string name="auto_show_toolbar_no_suggestions">Automatski prikaži alatnu traku kada nema prijedloga</string>
+    <string name="auto_show_toolbar_no_suggestions_summary">Prikažite alatnu traku kada prijedlozi riječi nisu dostupni</string>
+    <string name="auto_hide_pinned_keys">Automatski sakrij prikvačene tipke</string>
+    <string name="auto_hide_pinned_keys_summary">Sakrijte prikvačene tipke kada je alatna traka proširena</string>
+    <string name="remember_toolbar_state">Zapamti stanje alatne trake</string>
+    <string name="remember_toolbar_state_summary">Zadržite alatnu traku proširenu ili sažetu između sesija i tijekom tipkanja</string>
+    <string name="close_translate_language_selector">Zatvori odabir jezika</string>
+    <string name="offline_model_title">Offline model</string>
+    <string name="offline_model_summary">Upravljajte lokalnim LLM-om</string>
+    <string name="offline_max_tokens_title">Offline AI maks. tokeni</string>
+    <string name="offline_max_tokens_custom_option">Prilagođeno…</string>
+    <string name="offline_max_tokens_custom_desc">Prilagođeno (%1$d tokena)</string>
+    <string name="offline_temp_title">Temperatura</string>
+    <string name="offline_top_p_title">Top-P (Nucleus Sampling)</string>
+    <string name="offline_top_k_title">Top-K</string>
+    <string name="offline_min_p_title">Min-P</string>
+    <string name="offline_show_thinking_title">Prikaži razmišljanje</string>
+    <string name="offline_show_thinking_summary">Prikažite proces zaključivanja i interne tokene razmišljanja ako ih model generira</string>
+    <string name="cloud_ai_max_tokens_title">Cloud AI maks. tokeni</string>
+    <string name="cloud_ai_max_tokens_summary">Maksimalna duljina AI generiranih odgovora</string>
+    <string name="cloud_ai_max_tokens_custom_option">Prilagođeno…</string>
+    <string name="cloud_ai_max_tokens_custom_desc">Prilagođeno (%1$d tokena)</string>
+    <string name="image_pasting_not_supported">Ova aplikacija ne podržava lijepljenje slika</string>
+    <string name="clear_emoji_history_title">Obriši povijest emojija</string>
+    <string name="floating_keyboard_drag_handle">Povucite za pomicanje tipkovnice</string>
+    <string name="floating_keyboard_resize_handle">Povucite za promjenu veličine tipkovnice</string>
+    <string name="floating_keyboard_dock_handle">Usidri tipkovnicu</string>
+    <string name="remember_floating_keyboard_title">Zapamti plutajući način</string>
+    <string name="remember_floating_keyboard_summary">Ponovno otvorite tipkovnicu u plutajućem načinu kada tipkanje ponovno započne ako je zadnji put bila plutajuća</string>
+    <string name="persist_text_edit_mode_title">Zadrži način uređivanja teksta</string>
+    <string name="persist_text_edit_mode_summary">Ne izlazite iz načina uređivanja teksta kada unos završi</string>
+    <string name="disable_multi_word_suggestions_title">Isključi prijedloge s više riječi</string>
+    <string name="disable_multi_word_suggestions_summary">Spriječite prijedloge koji se sastoje od više kombiniranih riječi (preporučeno za turski)</string>
+    <string name="upgrade">Nadogradi</string>
+    <string name="dictionary_update_available">Dostupno ažuriranje</string>
+    <string name="dictionary_source_title">Repozitorij rječnika</string>
+    <string name="dictionary_source_summary">Pregledajte ili preuzmite rječnike izravno u svom pregledniku</string>
+    <string name="text_expander_title">Ekspander teksta</string>
+    <string name="text_expander_enable_title">Omogući ekspander teksta</string>
+    <string name="text_expander_enable_summary">Automatsko proširivanje prečaca na razmaknici ili interpunkciji nativno i sigurno.</string>
+    <string name="text_expander_immediate_title">Proširi odmah</string>
+    <string name="text_expander_immediate_summary">Proširite prečace odmah bez pritiska na razmaknicu.</string>
+    <string name="text_expander_backspace_undo_title">Tipka za brisanje poništava proširenje</string>
+    <string name="text_expander_backspace_undo_summary">Vratite prošireni tekst natrag na prečac pritiskom na tipku za brisanje.</string>
+    <string name="text_expander_custom_shortcuts_title">Prilagođeni prečaci</string>
+    <string name="text_expander_add_shortcut">Dodaj prečac</string>
+    <string name="text_expander_edit_shortcut">Uredi prečac</string>
+    <string name="text_expander_prefix_title">Prefiks (opcionalno)</string>
+    <string name="text_expander_shortcut_title">Prečac (npr. \'brb\')</string>
+    <string name="text_expander_regex_pattern_title">Regex uzorak</string>
+    <string name="text_expander_regex_title">Regularni izraz</string>
+    <string name="text_expander_regex_invalid">⚠️ Neispravan uzorak regularnog izraza</string>
+    <string name="text_expander_template_title">Proširenje predloška</string>
+    <string name="text_expander_template_hint" formatted="false">Odmah se vraćam! ili Moj e-mail je %clipboard%</string>
+    <string name="text_expander_quick_placeholders_title">Brze oznake mjesta (dodirnite za unos na kursor):</string>
+    <string name="custom_ai_keys_what_are_keywords">Što su ključne riječi?</string>
+    <string name="custom_ai_keys_keywords_description">Ključne riječi (poput #proofread ili #summarize) djeluju kao brze upute za AI. Odaberite ih prilikom konfiguriranja tipke kako biste definirali njeno ponašanje. Također morate dodati vlastitu prilagođenu uputu (prompt) za kreiranje tipke.</string>
+    <string name="custom_ai_keys_show_tags_title">Prikaži oznake na tipkovnici</string>
+    <string name="custom_ai_keys_show_tags_summary">Kada je omogućeno, prilagođene oznake prikazivat će se kao tematske kapsule na alatnoj traci tipkovnice umjesto zadane AI ikone.</string>
+    <string name="custom_ai_keys_not_configured">Nije konfigurirano</string>
+    <string name="custom_ai_keys_configure_title">Konfiguriraj tipku %1$d</string>
+    <string name="custom_ai_keys_config_instruction">Odaberite ključne riječi za definiranje ponašanja i kombinirajte ih s vlastitim prilagođenim uputama.\n\nPrimjer: Odaberite #editor i upišite &quot;Prevedi na francuski&quot; za kreiranje specijalizirane tipke za prevođenje.\n\nNapomena: Morate unijeti i prilagođenu uputu i odabrati barem jednu ključnu riječ za spremanje.</string>
+    <string name="custom_ai_keys_prompt_label">Prilagođena uputa za tipku %1$d</string>
+    <string name="custom_ai_keys_tag_label">Oznaka / Natpis (npr. \'Francuski\', \'Gramatika\', \'Prepiši\')</string>
+    <string name="custom_ai_keys_selected_functions">Odabrane funkcije ključnih riječi:</string>
+    <string name="settings_category_window_modes">Načini prozora &amp; plutajući načini</string>
+    <string name="settings_category_key_appearance">Izgled tipki &amp; savjeti</string>
+    <string name="app_quirks_title">Profili aplikacija</string>
+    <string name="app_quirks_summary">Ponašanje tipkovnice po aplikaciji, web kompatibilnost i automatski inkognito</string>
+    <string name="app_quirks_force_web_editor">Kompatibilnost web uređivača</string>
+    <string name="app_quirks_force_web_editor_summary">Prisilite web-sigurno brisanje, grupnu sinkronizaciju i zaobilaženje predmemorije za tekstualna polja</string>
+    <string name="app_quirks_force_incognito">Automatski inkognito</string>
+    <string name="app_quirks_force_incognito_summary">Nikada ne učite upisane riječi niti snimajte povijest prilikom tipkanja u ovoj aplikaciji</string>
+    <string name="app_quirks_force_non_incognito">Prisili ne-inkognito</string>
+    <string name="app_quirks_force_non_incognito_summary">Prepišite inkognito zastavice (poput IME_FLAG_NO_PERSONALIZED_LEARNING) kako biste omogućili normalne prijedloge i učenje</string>
+    <string name="app_quirks_strip_no_enter">Ukloni No-Enter zastavicu</string>
+    <string name="app_quirks_strip_no_enter_summary">Prikažite akcijsku tipku čak i kada aplikacija postavi IME_FLAG_NO_ENTER_ACTION (npr. Pixel Launcher)</string>
+    <string name="app_quirks_enter_action">Prepisivanje akcijske tipke</string>
+    <string name="app_quirks_enter_action_default">Zadano sustavom</string>
+    <string name="app_quirks_enter_action_none">Prisili novi red (None)</string>
+    <string name="app_quirks_enter_action_send">Prisili pošalji</string>
+    <string name="app_quirks_enter_action_search">Prisili traži</string>
+    <string name="app_quirks_enter_action_go">Prisili idi</string>
+    <string name="app_quirks_enter_action_next">Prisili sljedeće</string>
+    <string name="app_quirks_enter_action_done">Prisili gotovo</string>
+    <string name="app_quirks_badge_web">Web</string>
+    <string name="app_quirks_badge_incognito">Anonimno</string>
+    <string name="app_quirks_badge_non_incognito">Neanonimno</string>
+    <string name="app_quirks_badge_action">Akcija</string>
+    <string name="app_quirks_badge_no_enter">Uklanjanje No-Enter</string>
+    <string name="app_quirks_badge_default">Zadani profil</string>
+    <string name="app_quirks_filter_configured">Samo konfigurirano</string>
+    <string name="app_quirks_reset_default">Resetiraj na zadano</string>
+    <string name="app_quirks_force_direct_commit">Prisili izravno potvrđivanje teksta</string>
+    <string name="app_quirks_force_direct_commit_summary">Zaobiđite sastavljanje spanova i izravno potvrdite znakove u vezu unosa (ispravlja slomljene text watchere)</string>
+    <string name="app_quirks_allow_symbol_composing">Dopusti sastavljanje simbola</string>
+    <string name="app_quirks_allow_symbol_composing_summary">Zadržite simbole poput podvlaka unutar riječi koje se sastavljaju umjesto da ih odmah potvrdite (ispravlja Tasker varijabilna polja)</string>
+    <string name="app_quirks_disable_auto_space">Isključi automatsko dodavanje razmaka</string>
+    <string name="app_quirks_disable_auto_space_summary">Nikada ne umetajte automatske razmake prije ili poslije interpunkcije i simbola</string>
+    <string name="app_quirks_badge_direct_commit">Izravan unos</string>
+    <string name="app_quirks_badge_symbol_composing">Sastavljanje simbola</string>
+    <string name="app_quirks_badge_no_auto_space">Bez automatskog razmaka</string>
+    <string name="app_quirks_allow_type_null">Dopusti na poljima koja se ne mogu uređivati</string>
+    <string name="app_quirks_allow_type_null_summary">Zadržite tipkovnicu dostupnom čak i kada aplikacija ne specificira tekstualno polje koje se može uređivati (InputType.TYPE_NULL)</string>
+    <string name="app_quirks_badge_allow_type_null">TYPE_NULL</string>
+    <string name="app_quirks_autocorrect_title">Automatsko ispravljanje</string>
+    <string name="app_quirks_autocorrect_default">Slijedi globalne postavke</string>
+    <string name="app_quirks_autocorrect_enable">Uvijek omogućeno</string>
+    <string name="app_quirks_autocorrect_disable">Uvijek isključeno</string>
+    <string name="app_quirks_badge_autocorrect_on">Auto-ispravljanje UKLJUČENO</string>
+    <string name="app_quirks_badge_autocorrect_off">Auto-ispravljanje ISKLJUČENO</string>
+<string name="suggestions_count_in_strip">Broj prijedloga</string>
+    <string name="suggestions_count_in_strip_summary">Koliko predloženih riječi prikazati istovremeno na traci s prijedlozima</string>
+    <string name="prefs_physical_keyboard_layout">Raspored fizičke tipkovnice</string>
+    <string name="prefs_physical_keyboard_layout_summary">Odaberite raspored za vanjske hardverske tipkovnice (npr. QWERTZ, AZERTY, Dvorak)</string>
+    <string name="physical_keyboard_layout_match_soft">Usklađeno s tipkovnicom na zaslonu (Automatski)</string>
+    <string name="physical_keyboard_layout_system_default">Zadano sustavom</string>
+    <string name="delete_swipe_word_by_word">Brisanje riječ po riječ</string>
+    <string name="delete_swipe_word_by_word_summary">Odaberite i izbrišite cijele riječi prevlačenjem ulijevo s tipke za brisanje</string>
+    <string name="download_dictionary_for_language">Preuzmi rječnik za %1$s</string>
+    <string name="download_dictionary_prompt_description">Dodirnite za preuzimanje rječnika za prijedloge riječi i unos potezom</string>
+    <string name="download_dictionary_chip">Preuzmi rječnik</string>
+    <string name="pref_animation_speed_scale">Brzina animacije</string>
+    <string name="pref_animation_speed_scale_summary">Upravlja trajanjem skočnih animacija i prijelaza zaslona</string>
+    <string name="animation_speed_off">Isključeno (Trenutačno)</string>
+    <string name="layout_editing">Uređivanje teksta (standardno)</string>
+    <string name="layout_editing_classic">Uređivanje teksta (klasično)</string>
+    <string name="layout_editing_gboard">Uređivanje teksta (Gboard)</string>
+    <string name="background_blur">Zamućenje pozadine</string>
+    <string name="background_blur_summary">Primijenite efekt zamućenja na pozadinsku sliku ili pozadinu</string>
+    <string name="use_system_wallpaper">Koristi pozadinu sustava</string>
+    <string name="use_system_wallpaper_summary">Koristi trenutnu pozadinu početnog zaslona kao pozadinu tipkovnice</string>
+    <string name="system_wallpaper_restricted">Pristup pozadini sustava ograničen je na ovoj verziji Androida. Ručno odaberite sliku putem opcije \"Postavi pozadinsku sliku\".</string>
+    <string name="blur_off">Isključeno</string>
+    <string name="blur_radius">Zamućenje: %d</string>
+    <string name="user_dict_sort_title">Poredaj po</string>
+    <string name="user_dict_sort_alphabetical">Abecedno</string>
+    <string name="user_dict_sort_last_added">Zadnje dodano</string>
+    <string name="user_dict_sort_oldest">Najstarije</string>
+    <string name="show_vertical_down_space_swipe">Gesta prevlačenja prema dolje na razmaknici</string>
+    <string name="toolbar_swipe_up_gesture">Gesta prevlačenja prema gore na alatnoj traci</string>
+    <string name="toolbar_swipe_down_gesture">Gesta prevlačenja prema dolje na alatnoj traci</string>
+    <string name="toolbar_swipe_more_suggestions_entry">Više prijedloga</string>
+    <string name="vertical_swipe_threshold">Prag okomitog prevlačenja</string>
+    <string name="vertical_swipe_threshold_summary">Udaljenost potrebna za pokretanje okomitih gesta na razmaknici i alatnoj traci</string>
+
+    <string name="caps_control_on">Uključeno</string>
+    <string name="caps_control_off">Isključeno</string>
+    <string name="caps_control_paused_auto_cap">Spremljeno kao uključeno; zahtijeva automatsko veliko početno slovo</string>
+    <string name="caps_control_no_uppercase">Spremljeno kao uključeno; ovaj jezik nema velika slova</string>
+<string name="glide_typing_no_dict_warning_title">Potreban je rječnik za tipkanje klizanjem</string>
+    <string name="glide_typing_no_dict_warning_summary">Tipkanje klizanjem ne može prepoznati riječi bez instaliranog rječnika. Preuzmite ili uvezite rječnik za svoj jezik.</string>
+    <string name="glide_typing_no_dict_warning_toast">Tipkanje klizanjem zahtijeva rječnik. Preuzmite ga u postavkama rječnika.</string>
+    <string name="download_dictionaries_button">Preuzmi rječnik</string>
+    <string name="pref_voice_auto_retry_title">Automatski ponovi neuspjelo glasovno tipkanje</string>
+    <string name="pref_voice_auto_retry_summary">Automatski ponovi transkripciju kada dođe do privremenog prekida mreže</string>
+    <string name="voice_no_internet_warning">Nema internetske veze</string>
+    <string name="voice_retry_button">Ponovi</string>
+    <string name="select_color_strip_background">Pozadina alatne trake</string>
+    <string name="select_color_toolbar_key">Ikone alatne trake</string>
+    <string name="welcome_tagline">Vaša privatna, prilagodljiva tipkovnica</string>
+    <string name="setup_step_previous">Prethodno</string>
+    <string name="setup_step3_title_languages">Odabir jezika i unosa</string>
+    <string name="setup_step3_instruction_languages">Konfigurirajte svoje jezike tipkanja.</string>
+    <string name="setup_typing_languages_title">Jezici tipkanja</string>
+    <string name="setup_enabled_languages_title">Omogućeni jezici:</string>
+    <string name="setup_choose_languages_button">Odaberi jezike</string>
+    <string name="setup_step4_title_libraries">Biblioteke</string>
+    <string name="setup_step4_instruction_libraries">Preuzmite biblioteke emotikona i gesti za poboljšanje tipkanja i prijedloga.</string>
+    <string name="setup_enable_gesture_typing">Omogući tipkanje gestama</string>
+    <string name="setup_gesture_typing_summary">Klizite preko tipki za tipkanje riječi</string>
+    <string name="setup_step5_title_offline_ai">Integracija offline AI</string>
+    <string name="setup_step5_instruction_offline_ai">Konfigurirajte GGUF AI modele na uređaju za lokalno lektoriranje i prevođenje bez interneta.</string>
+    <string name="setup_step5_title_cloud_ai">Integracija AI</string>
+    <string name="setup_step5_instruction_cloud_ai">Konfigurirajte AI usluge u oblaku (kompatibilne s Groq, Gemini ili OpenAI) za pametno lektoriranje i prepisivanje.</string>
+    <string name="setup_offline_ai_plugin_active">Priključak je aktivan (verzija %s)</string>
+    <string name="setup_offline_ai_plugin_needed">Potrebno za GGUF zaključivanje na uređaju - dodirnite za preuzimanje ili učitavanje</string>
+    <string name="setup_gguf_model_title">GGUF model (.gguf)</string>
+    <string name="setup_gguf_model_summary">Neobavezno - odaberite lokalnu datoteku GGUF modela</string>
+    <string name="setup_remove_model">Ukloni model</string>
+    <string name="setup_remove_model_summary">Isključi model i očisti odabir</string>
+    <string name="setup_offline_lite_active">Offline Lite izdanje aktivno.
+Bez AI u pozadini ili korištenja mreže.</string>
+    <string name="setup_step6_title_screenshots">Prijedlozi snimki zaslona</string>
+    <string name="setup_step6_instruction_screenshots">Predloži nedavno snimljene snimke zaslona u traci s prijedlozima. Napomena: Ova dozvola također omogućuje spremanje snimki zaslona u međuspremnik.</string>
+    <string name="setup_step7_title_height">Visina tipkovnice</string>
+    <string name="setup_step7_instruction_height" formatted="false">Prilagodite visinu tipkovnice. Preporučeno: 77% za kvadratnije tipke, 100% za više tipke.</string>
+    <string name="setup_step0_headline">Dobrodošli u bolje iskustvo tipkanja</string>
+    <string name="setup_step0_subtitle">LeanType je dizajniran od nule za privatnost, brzinu i duboko prilagođavanje.</string>
+    <string name="setup_step0_feature1_title" formatted="false">100% Privatno i sigurno</string>
+    <string name="setup_step0_feature1_desc">Nula telemetrije, mrežnog praćenja ili bilježenja u oblaku. Vaše tipkanje ostaje na vašem uređaju.</string>
+    <string name="setup_step0_feature2_title">Duboko prilagodljivo</string>
+    <string name="setup_step0_feature2_desc">Prilagodite rasporede, teme tipkovnice, veličine, geste i višejezično tipkanje prema svojim željama.</string>
+    <string name="setup_step0_feature3_title">Pametna produktivnost</string>
+    <string name="setup_step0_feature3_desc">Brzi prijedlozi riječi, upravitelj međuspremnika, glasovni unos i bogati prečaci za uređivanje.</string>
+    <string name="text_expander_no_shortcuts_title">Još nema konfiguriranih prečaca.</string>
+    <string name="text_expander_no_shortcuts_desc">Dodirnite plutajući gumb \'Dodaj prečac\' u donjem kutu kako biste brzo stvorili svoj prvi pametni predložak za proširenje teksta.</string>
+    <string name="updates_new_update_title">Dostupno je novo ažuriranje</string>
+    <string name="updates_new_update_desc">Verzija %s je spremna za instalaciju</string>
+    <string name="updates_view_release">Prikaži izdanje</string>
+    <string name="updates_installed_version">Instalirano: v%1$s (%2$s)</string>
+    <string name="updates_badge_update">Ažuriraj</string>
+    <string name="updates_badge_latest">Najnovije</string>
+    <string name="updates_badge_current">Trenutačno</string>
+    <string name="updates_whats_new_title">Što je novo u v%s</string>
+    <string name="updates_frequency_daily">Dnevno</string>
+    <string name="updates_frequency_weekly">Tjedno</string>
+    <string name="updates_frequency_monthly">Mjesečno</string>
+    <string name="updates_network_error">Mrežna pogreška pri provjeri ažuriranja</string>
+    <string name="updates_update_available">Dostupno ažuriranje: %s</string>
+    <string name="sponsor_github_button">Sponzorirajte na GitHubu</string>
+    <string name="sponsor_opencollective_button">Donirajte na Open Collective</string>
+    <string name="emoji_dict_download_desc">Preuzmite ili učitajte datoteku rječnika emotikona za trenutni jezik (%s) kako biste omogućili prijedloge emotikona.</string>
+    <string name="emoji_dict_loaded_success">Rječnik emotikona uspješno učitan</string>
+    <string name="emoji_dict_load_failed">Učitavanje rječnika emotikona iz datoteke nije uspjelo</string>
+    <string name="emoji_dict_download_failed">Preuzimanje rječnika emotikona nije uspjelo</string>
+    <string name="word_learning_category">Učenje riječi</string>
+    <string name="dictionary_available_in_repo">Dostupno u repozitoriju rječnika</string>
+    <string name="dictionary_no_active">Nema aktivnih rječnika</string>
+    <string name="downloading_in_browser_import">Preuzimanje u pregledniku… uvezite rječnik kada završi</string>
+    <string name="personal_dict_imported_count">Uvezeno %1$d riječi</string>
+    <string name="personal_dict_import_failed">Uvoz nije uspio: %1$s</string>
+    <string name="libraries_active_engines_title">Aktivni motori i mogućnosti</string>
+    <string name="libraries_storage_category_title">Pohrana i održavanje</string>
+    <string name="libraries_documentation_title">Dokumentacija</string>
+    <string name="libraries_features_guide_title">Vodič kroz značajke</string>
+    <string name="libraries_features_guide_desc">Pogledajte detaljan vodič features.md na GitHubu</string>
+    <string name="libraries_storage_cache_title">Pohrana i predmemorija</string>
+    <string name="libraries_storage_cache_desc">Pregledajte i izbrišite priključke, offline modele, rječnike i predmemoriju</string>
+    <string name="libraries_requires_android">Zahtijeva Android %s</string>
+    <string name="voice_provider_online_ai">Online AI</string>
+    <string name="voice_provider_system_third_party">Sustav / Treća strana</string>
+    <string name="storage_overview_title">Pregled pohrane</string>
+    <string name="storage_internal_data">Interni podaci</string>
+    <string name="storage_cache">Predmemorija</string>
+    <string name="storage_total_used">Ukupno iskorišteno</string>
+    <string name="storage_clear_cache_button">Očisti predmemoriju</string>
+    <string name="storage_prune_files_button">Ukloni zastarjele datoteke</string>
+    <string name="storage_installed_plugins">Instalirani priključci (%d)</string>
+    <string name="storage_no_plugins">Nema instaliranih dinamičkih priključaka</string>
+    <string name="storage_translation_models">Modeli prevođenja (%d)</string>
+    <string name="storage_no_translation_models">Nema preuzetih modela prevođenja</string>
+    <string name="storage_handwriting_models">Modeli rukopisa (%d)</string>
+    <string name="storage_no_handwriting_models">Nema preuzetih modela rukopisa</string>
+    <string name="storage_cached_dictionaries">Rječnici (%d)</string>
+    <string name="storage_no_dictionaries">Nema pronađenih rječnika u predmemoriji</string>
+    <string name="storage_cache_temp_files">Predmemorija i privremene datoteke (%d)</string>
+    <string name="storage_cache_clean">Predmemorija je čista</string>
+    <string name="storage_delete_confirm_title">Potvrda brisanja</string>
+    <string name="storage_delete_confirm_message">Jeste li sigurni da želite ukloniti ovaj %1$s (%2$s)? To će osloboditi %3$s.</string>
+    <string name="storage_deleted_item">Izbrisano %s</string>
+    <string name="storage_clear_cache_title">Očisti predmemoriju aplikacije</string>
+    <string name="storage_clear_cache_message">Jeste li sigurni da želite očistiti privremene predmemorije preuzimanja i pripremljene datoteke? To neće ukloniti vaše preuzete modele ili postavke.</string>
+    <string name="storage_cache_cleared_freed">Predmemorija očišćena (oslobođeno %s)</string>
+    <string name="storage_prune_confirm_title">Ukloni suvišne datoteke</string>
+    <string name="storage_prune_confirm_message">Ovo će pretražiti dvostruke mape modela, zastarjele zip arhive i neiskorištene predmemorije rječnika te ih sigurno ukloniti.</string>
+    <string name="storage_prune_complete_freed">Čišćenje završeno (oslobođeno %s)</string>
+    <string name="storage_button_clear">Očisti</string>
+    <string name="storage_button_prune">Ukloni suvišno</string>
+    <string name="translation_plugin_management">Upravljanje priključcima</string>
+    <string name="translation_offline_models">Offline modeli</string>
+    <string name="translation_engine_mlkit">Priključak za prevođenje (ML Kit)</string>
+    <string name="translation_engine_local_gguf">Ugrađeni AI (Lokalni GGUF)</string>
+    <string name="translation_engine_cloud_ai">Ugrađeni AI (Gemini/Groq/OpenAI)</string>
+    <string name="translation_custom_language_button">+ Prilagođeni jezik</string>
+    <string name="translation_add_custom_language_title">Dodaj prilagođeni jezik</string>
+    <string name="translation_custom_lang_name_hint">Naziv jezika (npr. Sanskrit)</string>
+    <string name="translation_custom_lang_code_hint">Kod jezika (npr. sa)</string>
+    <string name="translation_plugin_update_available_dialog">Dostupno je ažuriranje za priključak prevođenja!
+Lokalna verzija: %1$s
+Najnovija verzija: %2$s
+
+Želite li preuzeti i ažurirati?</string>
+    <string name="translation_plugin_active_warning">Priključak prevođenja je aktivan (verzija %s).
+
+Upozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo priključak iz izvora kojem vjerujete.</string>
+    <string name="translation_plugin_download_dialog_msg">Preuzmite ili učitajte službeni LeanType priključak za prevođenje (APK) kako biste omogućili offline neuronsko strojno prevođenje koje pokreće ML Kit.
+
+Upozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo priključak iz izvora kojem vjerujete.</string>
+    <string name="translation_plugin_loaded_restarting">Priključak prevođenja učitan. Ponovno pokretanje...</string>
+    <string name="translation_plugin_removed_restarting">Priključak prevođenja uklonjen. Ponovno pokretanje...</string>
+    <string name="translation_plugin_open_browser_toast">Otvaranje GitHub izdanja u pregledniku… preuzmite APK i upotrijebite \'Učitaj iz datoteke\'</string>
+    <string name="translation_import_model_title">Uvezi model prevođenja</string>
+    <string name="translation_imported_model">Uvezen model prevođenja za %s</string>
+    <string name="translation_import_failed">Uvoz modela prevođenja nije uspio</string>
+    <string name="translation_model_browser_note">Preuzmite model u pregledniku, a zatim uvezite .zip</string>
+    <string name="translation_model_app_note">Preuzmite u aplikaciji ili uvezite .zip</string>
+    <string name="translation_model_builtin">Ugrađeno</string>
+    <string name="translation_model_downloaded_offline_ready">Preuzeto (Spremno offline)</string>
+    <string name="translation_model_removed">Model %s uklonjen</string>
+    <string name="translation_model_remove_failed">Uklanjanje modela nije uspjelo</string>
+    <string name="translation_model_downloading_in_browser">Preuzimanje u pregledniku… uvezite .zip kada završi</string>
+    <string name="translation_model_url_not_available">URL za preuzimanje nije dostupan</string>
+    <string name="handwriting_models_title">Modeli rukopisa</string>
+    <string name="handwriting_import_model_title">Uvezi model rukopisa</string>
+    <string name="handwriting_browser_download_note">Preuzmite modele u pregledniku, a zatim uvezite</string>
+    <string name="handwriting_app_download_note">Preuzmite u aplikaciji ili uvezite datoteke</string>
+    <string name="handwriting_status_ready_full">Spremno (Potpuno: Model + FST)</string>
+    <string name="handwriting_status_ready">Spremno</string>
+    <string name="handwriting_status_missing_fst">Nedostaje rječnik (FST)</string>
+    <string name="handwriting_status_missing_model">Nedostaje neuronski model</string>
+    <string name="handwriting_status_not_downloaded">Nije preuzeto</string>
+    <string name="handwriting_downloaded_model">Preuzeto %s</string>
+    <string name="handwriting_download_failed">Preuzimanje nije uspjelo</string>
+    <string name="handwriting_imported_model">Uvezen model rukopisa za %s</string>
+    <string name="handwriting_import_failed">Uvoz datoteka modela nije uspio</string>
+    <string name="background_services_title">Usluge u pozadini</string>
+    <string name="background_services_subtitle">Upravljanje slušateljima u pozadini i zaključavanjem memorije.</string>
+    <string name="bg_service_spellchecker_title">Usluga provjere pravopisa</string>
+    <string name="bg_service_spellchecker_desc">Sustavna provjera pravopisa i predmemorija rječnika.</string>
+    <string name="bg_service_spellchecker_stopped">Provjera pravopisa zaustavljena i memorija oslobođena</string>
+    <string name="bg_service_clipboard_title">Slušatelj međuspremnika</string>
+    <string name="bg_service_clipboard_desc">Oluškuje promjene primarnog međuspremnika sustava.</string>
+    <string name="bg_service_clipboard_stopped">Slušatelj međuspremnika zaustavljen</string>
+    <string name="bg_service_appsync_title">Sinkronizacija pokretača aplikacija</string>
+    <string name="bg_service_appsync_desc">Prati instalacije aplikacija radi predlaganja naziva aplikacija.</string>
+    <string name="bg_service_appsync_stopped">Slušatelj sinkronizacije aplikacija zaustavljen</string>
+    <string name="bg_service_stop_free_memory">Zaustavi i oslobodi memoriju</string>
+    <string name="status_active">AKTIVNO</string>
+    <string name="status_listening">SLUŠA</string>
+    <string name="status_disabled">ONEMOGUĆENO</string>
+    <string name="custom_ai_1">Prilagođeni AI 1</string>
+    <string name="custom_ai_2">Prilagođeni AI 2</string>
+    <string name="custom_ai_3">Prilagođeni AI 3</string>
+    <string name="custom_ai_4">Prilagođeni AI 4</string>
+    <string name="custom_ai_5">Prilagođeni AI 5</string>
+    <string name="custom_ai_6">Prilagođeni AI 6</string>
+    <string name="custom_ai_7">Prilagođeni AI 7</string>
+    <string name="custom_ai_8">Prilagođeni AI 8</string>
+    <string name="custom_ai_9">Prilagođeni AI 9</string>
+    <string name="custom_ai_10">Prilagođeni AI 10</string>
+    <string name="custom_ai_key_format">Tipka %1$d</string>
+    <string name="custom_ai_key_not_set">Prilagođena AI tipka nije postavljena. Dugo pritisnite za konfiguraciju.</string>
+    <string name="proofread_output_truncated">Izlaz lektoriranja prekinut od strane modela; zamjena prekinuta.</string>
+    <string name="translation_output_truncated">Izlaz prevođenja prekinut od strane modela; zamjena prekinuta.</string>
+    <string name="translation_unchanged">Prijevod je nepromijenjen ili identičan izvornom tekstu.</string>
+    <string name="error_getting_suggestions">Pogreška pri dohvaćanju prijedloga</string>
+    <string name="ai_error_format">AI pogreška: %s</string>
+    <string name="suggestion_word_removed">\"%1$s\" uklonjeno</string>
+    <string name="key_set">Tipka postavljena</string>
+    <string name="key_not_set">Nije postavljeno</string>
+    <string name="default_proofreading">Zadano (Lektoriranje)</string>
+    <string name="search_languages_placeholder">Traži jezike…</string>
+    <string name="search_placeholder">Traži…</string>
+    <string name="custom_ai_keyword_editor_label">Uredi tekst</string>
+    <string name="custom_ai_keyword_proofread_label">Ispravi gramatiku</string>
+    <string name="custom_ai_keyword_paraphrase_label">Preformuliraj</string>
+    <string name="custom_ai_keyword_summarize_label">Sažmi</string>
+    <string name="custom_ai_keyword_expand_label">Proširi</string>
+    <string name="custom_ai_keyword_toneshift_label">Prilagodi ton</string>
+    <string name="custom_ai_keyword_generate_label">Generiraj</string>
+    <string name="custom_ai_keyword_outputonly_label">Samo rezultat</string>
+    <string name="custom_ai_keyword_append_label">Dodaj rezultat na kraj</string>
+    <string name="custom_ai_keyword_showthought_label">Prikaži razmišljanje</string>
+    <string name="custom_ai_keyword_editor_desc">Slobodno uređivanje i formatiranje teksta prema upitu.</string>
+    <string name="custom_ai_keyword_proofread_desc">Ispravlja gramatiku, pravopis i interpunkciju.</string>
+    <string name="custom_ai_keyword_paraphrase_desc">Prepisuje tekst zadržavajući izvorno značenje.</string>
+    <string name="custom_ai_keyword_summarize_desc">Sažima tekst na najvažnije točke.</string>
+    <string name="custom_ai_keyword_expand_desc">Razrađuje tekst dodavanjem više pojedinosti.</string>
+    <string name="custom_ai_keyword_toneshift_desc">Mijenja ton (npr. profesionalni, ležerni).</string>
+    <string name="custom_ai_keyword_generate_desc">Generira novi tekst potpuno zanemarujući odabrani tekst.</string>
+    <string name="custom_ai_keyword_outputonly_desc">Vraća samo izmijenjeni tekst, bez uvodnih razgovornih fraza.</string>
+    <string name="custom_ai_keyword_append_desc">Dodaje rezultat na kraj izvornog teksta.</string>
+    <string name="custom_ai_keyword_showthought_desc">Uključuje proces razmišljanja AI zajedno s rezultatom.</string>
+    <string name="label_select">Odaberi</string>
+    <string name="label_all">Sve</string>
+    <string name="label_word">Riječ</string>
+    <string name="next_step">Dalje</string>
+<string name="handwriting_plugin_update_available_dialog">Dostupno je ažuriranje za dodatak za rukopis!
+Lokalna verzija: %1$s
+Najnovija verzija: %2$s
+
+Želite li preuzeti i ažurirati?</string>
+    <string name="handwriting_plugin_active_warning">Dodatak za rukopis je aktivan (verzija %s).
+
+Upozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo dodatke iz pouzdanih izvora.</string>
+    <string name="handwriting_plugin_download_dialog_version_msg">Preuzmite najnoviji dodatak za rukopis (%s) s GitHuba ili učitajte APK iz lokalne pohrane.
+
+Upozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo dodatke iz pouzdanih izvora.</string>
+    <string name="handwriting_plugin_download_dialog_msg">Preuzmite dodatak za rukopis s GitHuba ili učitajte APK iz lokalne pohrane.
+
+Upozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo dodatke iz pouzdanih izvora.</string>
+    <string name="handwriting_plugin_loaded_restarting">Dodatak za rukopis je učitan. Ponovno pokretanje...</string>
+    <string name="handwriting_plugin_removed_restarting">Dodatak za rukopis je uklonjen. Ponovno pokretanje...</string>
+    <string name="handwriting_plugin_open_browser_toast">Otvaranje GitHub izdanja u pregledniku… preuzmite APK i upotrijebite \'Učitaj iz datoteke\'</string>
+    <string name="ocr_plugin_update_available_dialog">Dostupno je ažuriranje za OCR dodatak!
+Lokalna verzija: %1$s
+Najnovija verzija: %2$s
+
+Želite li preuzeti i ažurirati?</string>
+    <string name="ocr_plugin_active_warning">OCR dodatak je aktivan (verzija %s).
+
+Upozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo dodatke iz pouzdanih izvora.</string>
+    <string name="ocr_plugin_download_dialog_version_msg">Preuzmite najnoviji OCR dodatak (%s) s GitHuba ili učitajte APK iz lokalne pohrane.
+
+Upozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo dodatke iz pouzdanih izvora.</string>
+    <string name="ocr_plugin_download_dialog_msg">Preuzmite OCR dodatak s GitHuba ili učitajte APK iz lokalne pohrane.
+
+Upozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo dodatke iz pouzdanih izvora.</string>
+    <string name="ocr_plugin_button_update_version">Ažuriraj na %s</string>
+    <string name="ocr_plugin_button_download_version">Preuzmi dodatak (%s)</string>
+    <string name="ocr_plugin_removed_restarting">OCR dodatak je uklonjen. Ponovno pokretanje...</string>
+    <string name="ocr_plugin_open_browser_toast">Otvaranje GitHub izdanja u pregledniku… preuzmite APK i upotrijebite \'Učitaj APK iz pohrane\'</string>
+    <string name="ocr_plugin_downloading">Preuzimanje dodatka...</string>
+    <string name="ocr_plugin_active_status">Aktivan</string>
+    <string name="ocr_plugin_active_version_status">Aktivan v%s</string>
+    <string name="offline_ai_plugin_update_available_dialog">Dostupno je ažuriranje za offline AI dodatak!
+Lokalna verzija: %1$s
+Najnovija verzija: %2$s
+
+Želite li ažurirati?</string>
+    <string name="offline_ai_plugin_active_desc">Offline AI dodatak je aktivan (verzija %s).
+
+Omogućuje lokalno GGUF / llama.cpp zaključivanje na uređaju za lekturu i prepisivanje.</string>
+    <string name="offline_ai_plugin_download_dialog_version_msg">Preuzmite najnoviji offline AI dodatak (%s) s GitHuba ili učitajte APK iz lokalne pohrane.</string>
+    <string name="offline_ai_plugin_download_dialog_msg">Preuzmite offline AI dodatak s GitHuba ili učitajte APK iz lokalne pohrane za omogućavanje lokalne GGUF lekture.</string>
+    <string name="offline_ai_plugin_loaded_restarting">Offline AI dodatak je učitan. Ponovno pokretanje...</string>
+    <string name="offline_ai_plugin_removed_restarting">Offline AI dodatak je uklonjen. Ponovno pokretanje...</string>
+    <string name="offline_ai_plugin_open_browser_toast">Otvaranje GitHub izdanja u pregledniku… preuzmite APK i upotrijebite \'Učitaj iz datoteke\'</string>
+    <string name="gesture_lib_loaded_restarting">Biblioteka gesti je učitana. Ponovno pokretanje...</string>
+    <string name="gesture_lib_removed_restarting">Biblioteka gesti je uklonjena. Ponovno pokretanje...</string>
+    <string name="gesture_lib_open_browser_toast">Otvaranje preglednika za preuzimanje biblioteke… upotrijebite \'Učitaj iz datoteke\' nakon preuzimanja</string>
+    <string name="button_download_in_browser">Preuzmi u pregledniku</string>
+    <string name="plugin_download_failed_format">Preuzimanje nije uspjelo: %s</string>
+    <string name="open_browser_failed_format">Otvaranje preglednika nije uspjelo: %s</string>
+    <string name="storage_item_temporary_cache_name">Privremena predmemorija</string>
+    <string name="storage_item_temporary_cache_desc">Priprema preuzimanja modela, privremena raspakiravanja i zapisnici rušenja</string>
+    <string name="storage_item_code_cache_name">Predmemorija koda</string>
+    <string name="storage_item_code_cache_desc">Optimizirani dex kod i predmemorije kompilacije</string>
+    <string name="storage_item_plugin_translation_name">Dodatak za prevođenje</string>
+    <string name="storage_item_plugin_translation_desc">Dinamičko okruženje za offline prevođenje uz ML Kit</string>
+    <string name="storage_item_plugin_handwriting_name">Dodatak za rukopis</string>
+    <string name="storage_item_plugin_handwriting_desc">Pogon za prepoznavanje Digital Ink</string>
+    <string name="storage_item_plugin_ocr_name">Dodatak za prepoznavanje teksta (OCR)</string>
+    <string name="storage_item_plugin_ocr_desc">OCR pogon za prepoznavanje teksta za kameru i slike</string>
+    <string name="storage_item_plugin_offline_ai_name">Offline AI dodatak</string>
+    <string name="storage_item_plugin_offline_ai_desc">Pogon za lekturu teksta s LLM-om na uređaju</string>
+    <string name="storage_item_trans_model_desc">Datoteke modela za offline prevođenje</string>
+    <string name="storage_item_hw_model_desc">Model prepoznavanja Digital Ink</string>
+    <string name="storage_item_dict_desc">Predmemorirani rječnik popisa riječi</string>
+    <string name="storage_type_plugin">dodatak</string>
+    <string name="storage_type_translation_model">model prevođenja</string>
+    <string name="storage_type_handwriting_model">model rukopisa</string>
+    <string name="storage_type_dictionary">rječnik</string>
+    <string name="storage_type_cache">stavka predmemorije</string>
+    <string name="voice_plugin_not_installed">Glasovni dodatak nije instaliran. Prvo instalirajte glasovni dodatak.</string>
+    <string name="voice_model_installed_success">Model %s uspješno je instaliran!</string>
+    <string name="voice_plugin_import_failed">Uvoz modela u glasovni dodatak nije uspio. Provjerite je li glasovni dodatak ažuriran.</string>
+    <string name="voice_opening_browser_for">Otvaranje preglednika za %s</string>
+    <string name="voice_whisper_models_title">Whisper modeli</string>
+    <string name="voice_custom_model_title">Prilagođeni GGML model</string>
+    <string name="voice_loaded_external_model">Učitan vanjski model</string>
+    <string name="voice_imported_and_ready">Uvezeno i spremno</string>
+    <string name="voice_load_external_bin">Učitaj vanjsku .bin datoteku</string>
+    <string name="voice_custom_model_removed">Prilagođeni model uklonjen</string>
+    <string name="voice_model_replace">Zamijeni</string>
+    <string name="voice_model_removed">Model %s uklonjen</string>
+    <string name="voice_model_name_format">Model %s</string>
+    <string name="voice_model_downloaded_format">Preuzeto (%s)</string>
+    <string name="button_import">Uvoz</string>
+    <string name="sound_pack_browser_note">Preuzmite u pregledniku, a zatim uvezite .zip</string>
+    <string name="sound_pack_app_note">Preuzmite u aplikaciji ili uvezite .zip</string>
+    <string name="search_sound_pack_placeholder">Traži zvučni paket…</string>
+    <string name="sound_pack_default_system_desc">Zadani zvuk klika tipke sustava</string>
+    <string name="sound_pack_installed_title">Instalirani zvučni paketi</string>
+    <string name="sound_pack_available_title">Dostupni zvučni paketi</string>
+    <string name="sound_pack_imported_success">Zvučni paket uspješno uvezen</string>
+    <string name="sound_pack_import_failed">Uvoz zvučnog paketa nije uspio (mora sadržavati valjane audio datoteke ili pack.json)</string>
+<string name="sound_pack_downloaded_activated">%s preuzet i aktiviran</string>
+    <string name="sound_pack_download_failed">Preuzimanje %s nije uspjelo</string>
+    <string name="sound_pack_deleted_format">%s izbrisan</string>
+    <string name="sound_pack_downloading_in_browser_toast">Preuzimanje u pregledniku… uvezite .zip po završetku</string>
+    <string name="sound_pack_preview">Pregled</string>
+<string name="app_slogan">Tipkovnica otvorenog koda s naprednim značajkama.</string>
+    <string name="debug_settings_title">Postavke otklanjanja pogrešaka</string>
+    <string name="prefs_show_debug_settings">Omogući postavke otklanjanja pogrešaka</string>
+    <string name="prefs_debug_settings_enabled">Postavke otklanjanja pogrešaka omogućene. Pronađite ih u naprednim postavkama.</string>
+    <string name="prefs_debug_mode">Način otklanjanja pogrešaka</string>
+    <string name="prefs_show_suggestion_infos">Prikaži informacije o prijedlozima</string>
+    <string name="prefs_force_non_distinct_multitouch">Prisili nerazlučiv višedotir</string>
+    <string name="sliding_key_input_preview">Prikaži pokazivač klizanja</string>
+    <string name="sliding_key_input_preview_summary">Prikaz vizualnog vodiča pri klizanju s tipki Shift ili Simbol</string>
+    <string name="prefs_dump_dynamic_dicts">Ispiši rječnik</string>
+    <string name="debug_dump_dict_format">Ispiši rječnik %s</string>
+    <string name="debug_dumping_dict_toast_format">Ispisivanje rječnika %s u logcat…</string>
+    <string name="background_services_summary">Upravljajte aktivnim pozadinskim uslugama, zaključavanjima memorije i promatračima</string>
+    <string name="sound_pack_category_title">Zvučni paket</string>
+    <string name="sound_pack_active_info_title">Informacije o aktivnom paketu</string>
+    <string name="plugin_management_category">Upravljanje dodacima</string>
+    <string name="handwriting_plugin_title">Dodatak za rukopis</string>
+    <string name="configuration_category">Konfiguracija</string>
+    <string name="offline_models_category">Izvanmrežni modeli</string>
+    <string name="handwriting_models_management_desc">Preuzmite i upravljajte izvanmrežnim modelima prepoznavanja</string>
+    <string name="ocr_plugin_title">APK dodatka OCR</string>
+    <string name="plugin_active_version_format">Dodatak je aktivan (verzija %s)</string>
+    <string-array name="cloud_ai_max_tokens_entries">
+        <item>Kompaktno (1024 tokena)</item>
+        <item>Standardno (2048 tokena)</item>
+        <item>Veliko (4096 tokena)</item>
+        <item>Vrlo veliko (8192 tokena)</item>
+    </string-array>
+    <string-array name="offline_max_tokens_entries">
+        <item>Iznimno brzo (12 tokena)</item>
+        <item>Brzo (20 tokena)</item>
+        <item>Uravnoteženo (32 tokena)</item>
+        <item>Točno (64 tokena)</item>
+        <item>Temeljito (128 tokena)</item>
+    </string-array>
+    <string name="prefs_haptic_engine">Motor za haptičke povratne informacije</string>
+    <string name="haptic_engine_system">Zadane postavke sustava (izvorni prikaz)</string>
+    <string name="haptic_engine_primitives">Moderni primitivi (efekti vibracija)</string>
+    <string name="haptic_engine_oneshot">Naslijeđeno jednokratno snimanje (pulsna vibracija)</string>
+    <string name="center_typed_word">Uvijek prikaži upisanu riječ u sredini</string>
+    <string name="center_typed_word_summary">Riječ koju upisujete ostaje u sredini, auto-ispravak je prikazan pored nje</string>
+    <string name="clipboard_select_items">Odaberite isječke</string>
+    <string name="clipboard_selected_count">%1$d odabrano</string>
+    <string name="clipboard_action_select_all">Odaberite sve</string>
+    <string name="clipboard_action_deselect_all">Poništi odabir svih</string>
+    <string name="clipboard_action_pin">Pin</string>
+    <string name="clipboard_action_unpin">Otkvači</string>
+    <string name="clipboard_action_select">Odaberite</string>
+    <string name="clipboard_items_deleted">%1$d stavki izbrisano</string>
+    <string name="shift_recapitalizes_word">Shift mijenja velika slova u upisanoj riječi</string>
+    <string name="shift_recapitalizes_word_summary">Pritiskom na shift na kraju riječi kruži kroz mala slova, velika i velika slova (s caps lock)</string>
+    <string name="action_back">Nazad</string>
+    <string name="touchpad_close">Zatvori način dodirne podloge</string>
+    <string name="text_expander_greeting_morning">Dobro jutro</string>
+    <string name="text_expander_greeting_afternoon">Dobar dan</string>
+    <string name="text_expander_greeting_evening">Dobra večer</string>
+    <string name="text_expander_greeting_night">Laku noć</string>
+    <string name="dictionaries_screen_summary">Upravljajte glavnim, osobnim rječnicima i rječnicima koji se mogu preuzeti</string>
+    <string name="crash_reports_dialog_title">Pronađena izvješća o padu programa</string>
+    <string name="crash_reports_dialog_message">Datoteke izvješća o padu programa pronađene su iz prethodne sesije.</string>
+    <string name="crash_report_save">Spremi u datoteku</string>
+    <string name="crash_report_share">Podijeli</string>
+    <string name="button_ignore">Zanemariti</string>
+    <string name="voice_plugin_title">Glasovni dodatak</string>
+    <string name="voice_plugin_view_update_github">Pogledajte ažuriranje na GitHubu</string>
+    <string name="voice_plugin_download_github">Preuzmite dodatak s GitHuba</string>
+    <string name="voice_plugin_connect">Poveži se</string>
+    <string name="voice_plugin_uninstall">Deinstaliraj</string>
+    <string name="voice_plugin_update_available_msg">Dostupno je ažuriranje za glasovni dodatak!\nInstalirana verzija:%1$s\nNajnovija verzija:%2$s\n\nPosjetite stranicu izdanja GitHuba za preuzimanje i ažuriranje.</string>
+    <string name="voice_plugin_active_msg">Glasovni dodatak je aktivan (verzija%1$s).\n\nLeanType Voice Plugin rukuje visokoučinkovitim Whisper zaključivanjem govora u tekst na uređaju.</string>
+    <string name="voice_plugin_disconnected_msg">Glasovni dodatak instaliran je na ovom uređaju, ali trenutačno nije povezan.\n\nDodirnite Poveži za uspostavljanje veze.</string>
+    <string name="voice_plugin_download_latest_msg">Preuzmite najnoviji glasovni dodatak (verzija%1$s) s GitHuba kako biste omogućili privatno, brzo offline glasovno tipkanje.</string>
+    <string name="voice_plugin_download_required_msg">Izvanmrežni glasovni unos zahtijeva LeanType Voice Plugin (com.leanbitlab.leantype.voice.offline).\n\nPreuzmite glasovni dodatak s GitHuba kako biste omogućili privatno, brzo offline glasovno tipkanje.</string>
+    <string name="voice_plugin_status_update_available">Dostupno ažuriranje (%1$s→%2$s)</string>
+    <string name="voice_plugin_status_active">Aktivan (%1$s)</string>
+    <string name="voice_plugin_status_disconnected">Instalirano (odspojeno)</string>
+    <string name="voice_plugin_status_not_installed">Nije instaliran</string>
+    <string name="voice_open_settings_error">Nije moguće otvoriti postavke:%s</string>
+    <string name="permissions_category">Dozvole</string>
+    <string name="mic_permission_title">Dozvola za mikrofon</string>
+    <string name="mic_permission_granted">Dopuštenje odobreno</string>
+    <string name="mic_permission_prompt">Dodirnite za dopuštenje mikrofona za glasovno diktiranje</string>
+    <string name="voice_engine_models_category">Motor i modeli</string>
+    <string name="voice_speech_language_category">Jezik govora</string>
+    <string name="voice_badge_ready">Spreman</string>
+    <string name="voice_badge_loading">učitavanje...</string>
+    <string name="voice_badge_error">Greška</string>
+    <string name="voice_badge_no_model">Nema modela</string>
+    <string name="voice_badge_connecting">Povezivanje…</string>
+    <string name="voice_badge_disconnected">Isključeno</string>
+    <string name="voice_manage_download_models">Upravljanje i preuzimanje modela</string>
+    <string name="voice_dictation_behavior_category">Diktiranje i ponašanje</string>
+    <string name="voice_smart_punctuation_setting_title">Pametna interpunkcija</string>
+    <string name="voice_smart_punctuation_setting_desc">Automatski dodajte interpunkciju i velika slova u rečenici</string>
+    <string name="voice_silence_timeout_title">Prekid tišine</string>
+    <string name="voice_silence_timeout_2s">2 sekunde (najbrže)</string>
+    <string name="voice_silence_timeout_3s">3 sekunde</string>
+    <string name="voice_silence_timeout_5s">5 sekundi (preporučeno)</string>
+    <string name="voice_silence_timeout_7s">7 sekundi</string>
+    <string name="voice_silence_timeout_10s">10 sekundi</string>
+    <string name="voice_silence_timeout_15s">15 sekundi</string>
+    <string name="voice_silence_timeout_never">Nikada (Slušaj dok se ne pritisne mikrofon)</string>
+    <string name="voice_mic_sensitivity_title">Osjetljivost mikrofona</string>
+    <string name="voice_mic_sensitivity_high">Visoko (tihe sobe / šapat)</string>
+    <string name="voice_mic_sensitivity_normal">Standardno (preporučeno)</string>
+    <string name="voice_mic_sensitivity_low">Nisko (bučno okruženje / u automobilu)</string>
+    <string name="voice_max_duration_title">Maksimalno trajanje snimanja</string>
+    <string name="voice_max_duration_15s">15 sekundi</string>
+    <string name="voice_max_duration_30s">30 sekundi (zadano)</string>
+    <string name="voice_max_duration_60s">60 sekundi</string>
+    <string name="voice_max_duration_unlimited">Neograničen</string>
+    <string name="voice_performance_advanced_category">Izvedba i napredno</string>
+    <string name="voice_cpu_threads_title">CPU inferencijske niti</string>
+    <string name="voice_cpu_threads_2">2 niti (štednja baterije)</string>
+    <string name="voice_cpu_threads_4">4 niti (preporučeno)</string>
+    <string name="voice_cpu_threads_6">6 niti (visoke performanse)</string>
+    <string name="voice_cpu_threads_8">8 niti (maksimalna brzina)</string>
+    <string name="voice_custom_prompt_title">Rječnik i upit za kontekst</string>
+    <string name="voice_custom_prompt_desc">Vodite Šaptati tehničkim izrazima, imenima, slengom ili žargonom</string>
+    <string name="voice_whisper_keep_loaded_title">Držite Whisper učitanim</string>
+    <string name="voice_keep_loaded_always">Uvijek imajte u sjećanju</string>
+    <string name="voice_keep_loaded_15m">Držite u memoriji 15 minuta</string>
+    <string name="voice_keep_loaded_5m">Držite u memoriji 5 minuta</string>
+    <string name="voice_keep_loaded_1m">Zadržite u memoriji 1 minutu</string>
+    <string name="voice_keep_loaded_never">Rasterećenje odmah nakon sesije</string>
+    <string name="voice_ai_provider_model_title">Davatelj AI i glasovni model</string>
+    <string name="voice_whisper_import_dispatched">Uvoz modela Whisper je poslan</string>
+    <string name="voice_model_import_failed_format">Uvoz modela nije uspio:%s</string>
+    <string name="voice_model_multilingual">Višejezični</string>
+    <string name="app_quirks_hide_suggestion_strip">Sakrij traku s prijedlozima</string>
+    <string name="app_quirks_hide_suggestion_strip_summary">Sakrij prijedloge riječi i traku s kandidatima dok upisujete u ovoj aplikaciji</string>
+    <string name="app_quirks_hide_toolbar">Sakrij alatnu traku</string>
+    <string name="app_quirks_hide_toolbar_summary">Sakrij tipke alatne trake, radnje i gumb za proširenje kada upisujete u ovu aplikaciju</string>
+    <string name="app_quirks_badge_no_suggestions">Nema prijedloga</string>
+    <string name="app_quirks_badge_no_toolbar">Bez trake</string>
+    <string name="app_quirks_always_show_suggestions">Uvijek prikaži prijedloge</string>
+    <string name="app_quirks_always_show_suggestions_summary">Ignorirajte zahtjeve ove aplikacije za onemogućavanje prijedloga</string>
+    <string name="app_quirks_badge_always_suggestions">Uvijek prijedlozi</string>
+    <string name="app_quirks_use_selection_replacement">Zamjena riječi na temelju odabira</string>
+    <string name="app_quirks_use_selection_replacement_summary">Zamijenite riječi odabirom i uvrštavanjem umjesto sastavljanjem raspona (popravlja višenamjenski okvir Chromea)</string>
+    <string name="app_quirks_badge_selection_replacement">Odabir Zamijeni</string>
+    <string name="gif">GIF</string>
+    <string name="gif_search_hint">Pretraživanje GIF-ova</string>
+    <string name="gif_no_results">Nema rezultata</string>
+    <string name="gif_error_plugin_not_installed">GIF dodatak nije instaliran</string>
+    <string name="gif_error_untrusted">Potpis GIF dodatka nije pouzdan</string>
+    <string name="gif_error_host_too_old">Ažurirajte tipkovnicu</string>
+    <string name="gif_error_plugin_too_old">Ažurirajte GIF dodatak</string>
+    <string name="gif_error_unavailable">GIF dodatak ne reagira</string>
+    <string name="gif_error_not_configured">Dodajte svoj API ključ u postavkama</string>
+    <string name="gif_error_rate_limited">Stopa ograničena, pokušajte ponovo uskoro</string>
+    <string name="gif_error_timeout">Isteklo vrijeme</string>
+    <string name="gif_error_busy">GIF dodatak je zauzet, pokušajte ponovno</string>
+    <string name="gif_error_generic">Nije moguće učitati GIF-ove</string>
+    <string name="gif_settings_title">Pretraživanje GIF-ova</string>
+    <string name="gif_plugin_status_title">Status dodatka</string>
+    <string name="gif_plugin_not_installed_desc">GIF dodatak omogućuje pretraživanje i umetanje za GIPHY, Klipy i druge pružatelje usluga bez dopuštanja mrežnog pristupa tipkovnici.</string>
+    <string name="gif_plugin_untrusted_desc">Potpis instaliranog GIF dodatka ne odgovara pouzdanom certifikatu.</string>
+    <string name="gif_plugin_unavailable_desc">Usluga GIF dodatka ne reagira. Jednom pokrenite dodatak ili provjerite njegova dopuštenja.</string>
+    <string name="gif_providers_title">Dostupni pružatelji usluga</string>
+    <string name="gif_dialog_title">Konfigurirajte API ključ</string>
+    <string name="gif_provider_configured">Konfigurirano</string>
+    <string name="gif_provider_not_configured">Potreban je API ključ</string>
+    <string name="gif_enter_api_key">Unesite API ključ</string>
+    <string name="gif_connecting">Povezivanje…</string>
+    <string name="gif_api_key_saved">API ključ spremljen</string>
+    <string name="gif_api_key_cleared">API ključ obrisan</string>
+    <string name="gif_provider_active">Aktivan</string>
+    <string name="gif_search_clear">Očisti pretragu</string>
+    <string name="gif_retry">Pokušaj ponovo</string>
+    <string name="gif_open_settings">Otvorite postavke</string>
+    <string name="gif_no_results_query">Nije pronađen nijedan GIF za \"%s\"</string>
+    <string name="gif_category_gifs">GIF-ovi</string>
+    <string name="gif_category_stickers">Naljepnice</string>
+    <string name="gif_category_memes">Memovi</string>
+    <string name="gif_category_emojis">Emojiji</string>
+    <string name="gif_enable">Omogući</string>
+    <string name="gif_disable">Onemogući</string>
+    <string name="gif_switched_to">Prebačeno na %s</string>
+    <string name="gif_disabled_message">Pretraživanje GIF-ova je onemogućeno</string>
+    <string name="app_quirks_filter_all">Prikaži sve aplikacije</string>
+    <string name="app_quirks_badge_custom">Prilagođeno</string>
+    <string name="label_forward_delete_key">Izbriši naprijed</string>
+    <string name="forward_delete">Izbriši naprijed</string>
+    <string name="openai_use_max_completion_tokens_title">Koristi max_completion_tokens</string>
+    <string name="openai_use_max_completion_tokens_summary">Šalji max_completion_tokens umjesto max_tokens za novije modele (npr. o1, o3, GPT-5/6)</string>
+    <string name="voice_keep_screen_on_title">Držite zaslon uključenim</string>
+    <string name="voice_keep_screen_on_summary">Spriječite vremensko ograničenje zaslona dok je aktivno tipkanje glasom</string>
+    <string name="gif_category_recent">Nedavno</string>
+    <string name="gif_no_recent_items">Nema nedavnih stavki</string>
+    <string name="gif_manage_local_media">Upravljanje lokalnim medijima</string>
+
+    <string name="full_keyboard_swipe_gesture">Potez prelaska preko cijele tipkovnice</string>
+    <string name="full_keyboard_swipe_gesture_summary">Prijeđite vodoravno preko tipkovnice za izvršavanje radnje (automatski isključuje unos potezom)</string>
+    <string name="backup_category_dictionaries">Rječnici</string>
+    <string name="backup_category_typing_history">Povijest tipkanja</string>
+    <string name="backup_category_api_keys">API ključevi</string>
+    <string name="backup_api_keys_warning_title">Sigurnosno upozorenje</string>
+    <string name="backup_api_keys_warning_message">API ključevi su osjetljive vjerodajnice. Ako ih uključite, pohranit ćete ih kao nešifrirani čisti tekst u datoteku sigurnosne kopije. Svatko s pristupom ovoj datoteci imat će pristup vašim API ključevima.</string>
+    <string name="backup_api_keys_warning_confirm">Uključi API ključeve</string>
+    <string name="gif_get_api_key">Nabavite API ključ</string>
+    <string name="gif_provider_disabled">Isključeno</string>
+    <string name="translation_custom_language_label">Naziv ili kod jezika (npr. esperanto, malajalam, de)</string>
+    <string name="translation_custom_target_language_title">Prilagođeni ciljni jezik</string>
+    <string name="offline_system_instruction_title">Upute za sustav</string>
+    <string name="offline_translate_system_instruction_title">Prevedite upute sustava</string>
+    <string name="cjk_candidate_prev_page">Prethodni kandidati</string>
+    <string name="cjk_candidate_next_page">Sljedeći kandidati</string>
+    <string name="cjk_settings_title">CJK ulaz</string>
+    <string name="cjk_plugin_management">Upravljanje dodacima</string>
+    <string name="load_cjk_plugin">Učitaj popratni dodatak CJK</string>
+    <string name="load_cjk_plugin_success">Dodatak CJK uspješno je uvezen</string>
+    <string name="load_cjk_plugin_failed">Učitavanje APK-a CJK dodatka nije uspjelo</string>
+    <string name="cjk_plugin_active_status">Dodatak aktivan</string>
+    <string name="cjk_plugin_active_version_status">Dodatak aktivan (v%s)</string>
+    <string name="cjk_plugin_downloading">Preuzimanje CJK dodatka…</string>
+    <string name="cjk_plugin_update_available_dialog">Dostupno je ažuriranje za CJK dodatak!\nLokalna verzija:%1$s\nNajnovija verzija:%2$s\n\nŽelite li preuzeti i ažurirati?</string>
+    <string name="cjk_plugin_active_warning">CJK popratni dodatak je aktivan (verzija%s).\n\nUpozorenje: učitavanje vanjskog koda može predstavljati sigurnosni rizik. Koristite samo dodatak iz izvora kojem vjerujete.</string>
+    <string name="cjk_plugin_download_dialog_msg">Preuzmite ili učitajte službeni prateći dodatak LeanType CJK (APK) kako biste omogućili kineski Pinyin i japanski Romaji-Kana-Kanji unos.\n\nUpozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo dodatak iz izvora kojem vjerujete.</string>
+    <string name="cjk_plugin_download_dialog_version_msg">Preuzmite ili učitajte LeanType CJK dodatak (%s) kako biste omogućili kineski Pinyin i japanski Romaji-Kana-Kanji unos.\n\nUpozorenje: učitavanje vanjskog koda može biti sigurnosni rizik. Koristite samo dodatak iz izvora kojem vjerujete.</string>
+    <string name="cjk_plugin_button_download_version">Preuzmi i instaliraj (%s)</string>
+    <string name="cjk_plugin_button_update_version">Ažuriraj na%s</string>
+    <string name="cjk_plugin_loaded_restarting">CJK dodatak je učitan. Ponovno pokretanje...</string>
+    <string name="cjk_plugin_removed_restarting">CJK dodatak uklonjen. Ponovno pokretanje...</string>
+    <string name="cjk_plugin_open_browser_toast">Otvaranje GitHub izdanja u pregledniku… preuzmite APK i upotrijebite \'Učitaj iz pohrane\'</string>
+    <string name="cjk_supported_languages_title">Podržani jezici</string>
+    <string name="cjk_lang_chinese_title">kineski (pinyin)</string>
+    <string name="cjk_lang_chinese_summary">Pinyin dekodiranje cijele rečenice s mogućnošću razlučivosti od više znakova</string>
+    <string name="cjk_lang_japanese_title">japanski (romaji u kana/kanji)</string>
+    <string name="cjk_lang_japanese_summary">Hepburn/Kunrei Romaji transliteracija sa SKK rječnikom od 297k riječi</string>
+    <string name="cjk_lang_korean_title">korejski (hangul)</string>
+    <string name="cjk_lang_korean_summary">Izvorni Hangul kombinirač za 2-Bulshik i Sebeolsik rasporede</string>
+    <string name="cjk_engine_options_title">Pomoćni programi motora</string>
+    <string name="cjk_mock_engine_title">Omogući lažni motor (debug)</string>
+    <string name="cjk_mock_engine_summary">Upotrijebite ugrađeni lažni mehanizam kada popratni dodatak nije instaliran</string>
+    <string name="cjk_clear_user_dict_title">Obriši CJK korisničku povijest</string>
+    <string name="cjk_clear_user_dict_summary">Resetiraj naučeno rangiranje kandidata i predmemoriju korisničkog rječnika</string>
+    <string name="cjk_clear_user_dict_success">CJK korisnička povijest izbrisana</string>
+    <string name="backspace_repeat_deletes_words">Držanjem delete uklanjaju se cijele riječi</string>
+    <string name="backspace_repeat_deletes_words_summary">Nakon što na trenutak držite tipku za brisanje, brišite riječ po riječ sve većom brzinom</string>
+    <string name="clipboard_skip_sensitive">Ne čuvajte lozinke i kodove</string>
+    <string name="clipboard_skip_sensitive_summary">Unosi označeni kao povjerljivi (npr. od upravitelja lozinkama) i jednokratni kodovi s 4 do 8 znamenki ne dodaju se u povijest. Lijepljenje i dalje funkcionira</string>
+    <string name="prefs_secondary_font_scale">Razmjer fonta sekundarnog znaka</string>
+    <string name="clipboard_font_scale">Mjerilo fonta povijesti međuspremnika</string>
+    <string name="openai_omit_temperature_title">Izostaviti temperaturu</string>
+    <string name="openai_omit_temperature_summary">Nemojte slati parametar temperature (potrebno za novije modele Claude i reasoning)</string>
+    <string name="floating_keyboard_landscape_title">Plutajući način rada u pejzažu</string>
+    <string name="floating_keyboard_landscape_summary">Automatski prijeđi na lebdeću tipkovnicu kada je u pejzažnoj orijentaciji</string>
+    <string name="keycodes_reference_title">Ključni kodovi i reference radnji</string>
+    <string name="keycodes_reference_summary">Pregledajte potpune vrijednosti šifre tipki za prilagođene izglede i prečace alatne trake</string>
+    <string name="keycodes_reference_button">Šifre tipki</string>
+    <string name="keycodes_link_text"></string>
+    <string name="message_keycodes_reference">Referenca kodova ključeva i radnji:%s</string>
+    <string name="updates_plugins_title">Popratni dodaci</string>
+    <string name="updates_plugin_update_available">Dostupna je nova verzija%s</string>
+    <string name="fine_tune_foldable_title">Sklopivi i veliki zaslon</string>
+    <string name="unfolded_keyboard_height_scale">Visina rasklopljene tipkovnice</string>
+    <string name="unfolded_bottom_padding_scale">Otklopljena donja podstava</string>
+    <string name="unfolded_split_keyboard">Razdvojena tipkovnica kada je rasklopljena</string>
+    <string name="unfolded_split_spacer_scale">Otklopljena podijeljena razmaknica</string>
+    <string name="fine_tune_key_previews_title">Ključni skočni prozori i pregledi</string>
+    <string name="fine_tune_toolbar_title">Ponašanje alatne trake</string>
+    <string name="fine_tune_gesture_title">Pisanje gestama</string>
+    <string name="fine_tune_swipes_title">Pokreti prijelaza i dodirna podloga</string>
+    <string name="fine_tune_advanced_title">Fizičke tipkovnice i eksperimentalne</string>
+    <string name="layout_symbols_cjk">Simboli (kineski / CJK)</string>
+    <string name="import_blocked_words">Uvoz blokiranih riječi</string>
+    <string name="export_blocked_words">Izvezi blokirane riječi</string>
+    <string name="blocked_words_imported_count">Uvezeno%1$dblokiranih riječi (preskočeno%2$dduplikata)</string>
+    <string name="blocked_words_exported_count">Izvezeno%1$dblokiranih riječi</string>
+    <string name="blocked_words_no_words_to_export">Nema blokiranih riječi za izvoz</string>
+    <string name="blocked_words_import_failed">Uvoz blokiranih riječi nije uspio:%1$s</string>
+    <string name="blocked_words_export_failed">Izvoz blokiranih riječi nije uspio:%1$s</string>
+    <string name="select_import_language">Odaberite zadani jezik za uvezene riječi bez jezičnih oznaka:</string>
+    <string name="clear_learned_words_title">Jasne naučene riječi</string>
+    <string name="clear_learned_words_success">Naučene riječi izbrisane</string>
+    <string name="space_swipe_delete_word_entry">Izbriši riječ</string>
+    <string name="personal_dict_export">Izvezi rječnik</string>
+    <string name="personal_dict_exported_count">Izvezeno je%1$driječi</string>
+    <string name="personal_dict_export_failed">Izvoz nije uspio:%1$s</string>
+    <string name="auto_pair_symbols_title">Simboli za automatsko uparivanje</string>
+    <string name="auto_pair_symbols_summary">Automatski umetnite zagrade, navodnike i oznake naslova</string>
+    <string name="font_style">Stil fonta</string>
+    <string name="style_active_indicator">Aktivni stil:%s</string>
+    <string name="style_active_none">Ništa (običan tekst)</string>
+    <string name="style_plain">Normalan</string>
+    <string name="setup_skip_action">Prijeđi na postavke</string>
+    <string name="setup_wizard_title">Čarobnjak za postavljanje</string>
+    <string name="setup_not_active_title">Omogući %s</string>
+    <string name="setup_not_active_summary">Dodirnite za dovršetak postavljanja tipkovnice</string>
+    <string name="setup_welcome_summary">Pokrenite čarobnjaka za početno postavljanje i konfiguraciju</string>
+    <string name="localized_numbers_in_popups">Lokalizirani brojevi u skočnim prozorima</string>
+    <string name="localized_numbers_in_popups_summary">Prikaži lokalizirane znamenke u skočnim prozorima redova brojeva kada redak brojeva koristi latinične znamenke</string>
+    <string name="text_expander_suggestions_title">Prikaži u prijedlozima</string>
+    <string name="text_expander_suggestions_summary">Prikažite proširive isječke teksta u traci s prijedlozima tijekom tipkanja.</string>
+    <string name="text_expander_suggestions_only_title">Samo prijedlog (bez automatskog proširivanja)</string>
+    <string name="text_expander_suggestions_only_summary">Proširi tekst samo kada je odabran iz prijedloga, sprječavajući automatsko umetanje.</string>
+    <string name="portrait">Portret</string>
+    <string name="proofread_error">Lektoriranje nije uspjelo:%s</string>
+    <string name="proofread_no_text">Nema teksta za lekturu</string>
+    <string name="proofread_no_api_key">Gemini API ključ nije postavljen. Idite na Postavke → AI integracija.</string>
+    <string name="restart_ime_title">Ponovno pokrenite tipkovnicu</string>
+    <string name="restart_ime_summary">Ponovno učitajte sve modele, dodatke i pozadinske usluge</string>
+    <string name="restart_ime_dialog_title">Ponovno učitavanje procesa</string>
+    <string name="restart_ime_dialog_message">Ovo će prekinuti proces tipkovnice i ponovno pokrenuti Postavke. Svi modeli, dodaci i pozadinske usluge bit će ponovno učitani.</string>
+    <string name="restart_ime_confirm">Ponovno pokrenite sada</string>
+    <string name="text_expander_all_as_text">Grupni uređivač</string>
+    <string name="text_expander_all_title">Grupni uređivač</string>
+    <string name="text_expander_shortcuts_count">%d prečaca</string>
+    <string name="text_expander_all_hint">Format: === prečac === praćen tekstom proširenja</string>
+    <string name="text_expander_save_file">Spremi kao datoteku</string>
+    <string name="text_expander_file_name">text_shortcuts.txt</string>
+    <string name="text_expander_file_error">Nije moguće pročitati ili napisati datoteku</string>
+    <string name="text_expander_restore_previous">Vrati prethodno</string>
+    <string name="text_expander_restore_previous_confirm">Vratiti prečace kakvi su bili prije posljednjeg spremanja? Trenutno stanje se zadržava, tako da se možete vratiti.</string>
+    <string name="text_expander_no_changes">Nema promjena</string>
+    <string name="text_expander_saved">Spremljeno</string>
+    <string name="text_expander_save_question">Spremiti promjene?</string>
+    <string name="text_expander_changes">%1$dnovo,%2$dpromijenjeno,%3$dizbrisano</string>
+    <string name="text_expander_changes_deleted">Izbrisano:%s</string>
+    <string name="text_expander_errors_title">Molimo ispravite</string>
+    <string name="text_expander_error_text_before">Redak%d: tekst prije prvog === prečaca === retka</string>
+    <string name="text_expander_error_empty_shortcut">Redak%d: nedostaje prečac</string>
+    <string name="text_expander_error_space"></string>
+    <string name="text_expander_error_empty_text">Redak%1$d: nema teksta za \"%2$s\"</string>
+    <string name="text_expander_error_duplicate">Redak%1$d: \"%2$s\" pojavljuje se dvaput</string>
+    <string name="text_expander_error_regex">Redak%1$d: nevažeći regularni izraz \"%2$s\"</string>
+    <string name="text_expander_discard_title">Odbaciti promjene?</string>
+    <string name="text_expander_discard">Odbaciti</string>
+    <string name="text_expander_options_category">Konfiguracija</string>
+    <string name="text_expander_tools_category">Upravljanje i alati</string>
+    <string name="text_expander_guide_title">Online vodič i referenca sintakse</string>
+    <string name="text_expander_guide_summary">Potpuni vodič za dinamička rezervirana mjesta, uzorke regularnih izraza i modifikatore</string>
+    <string name="text_expander_all_as_text_summary">Uređivanje, izvoz i uvoz prečaca u običnom tekstu</string>
+    <string name="text_expander_attach_image">Priložite fotografiju ili sliku</string>
+    <string name="text_expander_attach_image_desc">Odaberite fotografiju, dijagram ili sliku iz pohrane</string>
+    <string name="text_expander_change_image">Promjena fotografije</string>
+    <string name="text_expander_remove_image">Ukloni fotografiju</string>
+    <string name="text_expander_image_shortcut_badge">Fotografija</string>
+    <string name="text_expander_image_optional_label">Dodatni naslov ili oznaka</string>
+    <string name="text_expander_delete_confirm_title">Izbriši prečac</string>
+    <string name="text_expander_delete_confirm_message">Jeste li sigurni da želite izbrisati \"%s\"?</string>
+    <string name="text_expander_create_first_button">Stvori prečac</string>
+    <string name="text_expander_file_too_large">Odabrana slika premašuje maksimalno ograničenje veličine (20 MB)</string>
+    <string name="text_expander_image_attached">Fotografija u prilogu</string>
+    <string name="active_keyboards_title">Aktivne tipkovnice</string>
+    <string name="add_language_title">Dodajte jezik</string>
+    <string name="add_language_summary">Upravljajte i omogućite jezike za tipkanje</string>
+    <string name="auto_correct_indicator_underline_title">Indikator automatskog ispravljanja podvučen</string>
+    <string name="auto_correct_indicator_underline_summary">Pokaži podcrtano ispod riječi koje će se automatski ispravljati tijekom tipkanja</string>
+    <string name="after_keyboard_reopen">Ponovno otvaranje tipkovnice</string>
+    <string name="text_expander_image_missing">Slikovna datoteka nije pronađena. Uredite prečac da biste ga ponovno priložili.</string>
+    <string name="text_expander_image_missing_short">Nedostaje slika - dodirnite za ponovno pričvršćivanje</string>
+    <string name="text_expander_image_load_failed">Nije moguće učitati ili obraditi odabranu sliku</string>
+    <string name="text_expander_image_processing">Priprema slike…</string>
+    <string name="voice_max_duration_10m">10 minuta</string>
+    <string name="text_expander_prefix_autocomplete_title">Prečaci za automatsko dovršavanje</string>
+    <string name="text_expander_prefix_autocomplete_summary">Predložite djelomična podudaranja za tekstualne i slikovne prečace bez prefiksa nakon upisivanja 2+ znaka (prefiksni prečaci također se automatski dovršavaju).</string>
+    <string name="unfolded_side_padding_scale">Otklopljena bočna podstava</string>
+    <string name="voice_futo_models_title">FUTO glasovni modeli (ACFT)</string>
+    <string name="button_browse">Pregledaj</string>
+    <string name="voice_transcribe_while_speaking_title">Transkribirajte dok govorite</string>
+    <string name="voice_piecewise_field_changed">Diktiranje zaustavljeno: tekstualno polje je promijenjeno, ostatak nije umetnut</string>
+    <string name="settings_search_show_in_screen">Prikaži na njegovom ekranu</string>
+    <string name="custom_text_styles_title">Prilagođeni stilovi teksta</string>
+    <string name="custom_text_styles_summary">Jedan stil po retku. Format: Ime: stilizirano A-Z a-z 0-9 (52 ili 62 znaka).</string>
+    <string name="voice_transcribe_while_speaking_summary">Kraće čekanje za duge diktate</string>
+    <string name="backup_category_personal_dictionary">Osobni rječnik</string>
+    <string name="backup_category_text_expander">Text Expander</string>
+    <string name="gif_pack_close">Zatvori paket</string>
+    <string name="settings_screen_gestures_swipes">Pokreti i prelasci</string>
+    <string name="settings_category_input_sound_vibration">Ulaz, zvuk i vibracija</string>
+    <string name="settings_category_size_layout_fonts">Veličina, raspored i fontovi</string>
+    <string name="settings_group_keyboard">Tipkovnica</string>
+    <string name="settings_group_typing">Tipkanje</string>
+    <string name="settings_group_extras">Dodaci</string>
+    <string name="settings_group_system">Sustav</string>
+    <string-array name="translate_language_names">
+        <item>Engleski</item>
+        <item>Španjolski</item>
+        <item>Francuski</item>
+        <item>Njemački</item>
+        <item>Talijanski</item>
+        <item>Portugalski</item>
+        <item>Kineski (pojednostavljeno pismo)</item>
+        <item>Kineski (tradicionalno pismo)</item>
+        <item>Japanski</item>
+        <item>Korejski</item>
+        <item>Arapski</item>
+        <item>Ruski</item>
+        <item>Hindski</item>
+        <item>Bangla</item>
+        <item>Indonezijski</item>
+        <item>Nizozemski</item>
+        <item>Turski</item>
+        <item>Poljski</item>
+        <item>Ukrajinski</item>
+        <item>Švedski</item>
+        <item>Danski</item>
+        <item>Norveški</item>
+        <item>Finski</item>
+        <item>Grčki</item>
+        <item>Hebrejski</item>
+        <item>Tajlandski</item>
+        <item>Vijetnamski</item>
+        <item>Tamilski</item>
+        <item>Teluški</item>
+        <item>Marathski</item>
+        <item>Gudžaratski</item>
+        <item>Karnatački</item>
+        <item>Malajalamski</item>
+        <item>Urdski</item>
+        <item>Perzijski</item>
+        <item>Svahili</item>
+        <item>Rumunjski</item>
+        <item>Češki</item>
+        <item>Mađarski</item>
+        <item>Filipinski (tagalog)</item>
+        <item>Malajski</item>
+        <item>Srpski</item>
+        <item>Hrvatski</item>
+        <item>Bugarski</item>
+        <item>Slovački</item>
+        <item>Slovenski</item>
+        <item>Litavski</item>
+        <item>Latvijski</item>
+        <item>Estonski</item>
+        <item>Katalonski</item>
+        <item>Baskijski</item>
+    </string-array>
+    <string name="language_pack_title">Prijevod aplikacije</string>
+    <string name="language_pack_installed">%s: instaliran</string>
+    <string name="language_pack_missing">%s: nije instaliran, aplikacija prikazuje engleski</string>
+    <string name="language_pack_dialog_title">Prijevod za %s</string>
+    <string name="language_pack_dialog_message">Kako bi aplikacija ostala mala, prijevodi se preuzimaju zasebno. Preuzmite prijevod za %s ili ga uvezite iz datoteke.</string>
+    <string name="language_pack_download_failed">Preuzimanje nije uspjelo. Za ovu verziju aplikacije prijevod još nije dostupan.</string>
+    <string name="language_pack_wrong_build">Ova datoteka prijevoda izrađena je za drugu verziju aplikacije.</string>
+    <string name="language_pack_invalid">Ova datoteka nije datoteka prijevoda.</string>
+    <string name="storage_language_packs">Prijevodi aplikacije (%d)</string>
+    <string name="storage_item_language_pack_desc">Preuzeti prijevod aplikacije (UI nizovi)</string>
+    <string name="storage_type_language_pack">prijevod aplikacije</string>
+    <string name="ocr_camera_failed">Kameru nije bilo moguće pokrenuti. Dodirnite za ponovni pokušaj.</string>
+    <string name="handwriting_not_recognized">Rukopis nije prepoznat. Pokušajte ponovno.</string>
+    <string name="cursor_swipe_step">Zahtjev za AI prekinut</string>
+    <string name="cursor_swipe_step_summary">Udaljenost pomicanja prsta za svaki znak pri klizanju po razmaknici ili tipki za brisanje. Veća vrijednost znači sporije</string>
+    <string name="ai_cancelled">Zahtjev za AI prekinut</string>
+    <string name="learned_words">Naučene riječi</string>
+    <string name="learned_words_summary">Pregledajte i izbrišite pojedinačne riječi naučene tijekom tipkanja</string>
+    <string name="learned_words_empty">Za trenutačne jezike tipkovnice još nema naučenih riječi</string>
+    <string name="clear_learned_words_details">Ovo briše svaku riječ i prijedlog sljedeće riječi naučen iz vašeg tipkanja, na svim jezicima. Vaš osobni rječnik i blokirane riječi se čuvaju. Ovo se ne može poništiti.</string>
+    <string name="auto_add_learned_words">Automatski dodaj naučene riječi</string>
+    <string name="auto_add_learned_words_summary">Spremi riječi koje tipkovnica nauči iz vašeg tipkanja u osobni rječnik uređaja</string>
+    <string name="prefs_physical_key_long_press_popup">Dugo pritiskajte fizičke tipke za znakove iskočnog izbornika</string>
+    <string name="prefs_physical_key_long_press_popup_summary">Dugim pritiskom fizičke tipke prikazuju se znakovi njezina iskočnog izbornika u traci prijedloga. Odaberite jedan za zamjenu upisanog slova</string>
+    <string name="clipboard_history_retention">Zadržavanje povijesti</string>
+    <string name="abbreviation_unit_hours">%s h</string>
+    <string name="abbreviation_unit_days">%s d</string>
+    <string name="abbreviation_unit_months">%s mo</string>
+    <string name="abbreviation_unit_years">%s g</string>
+    <string name="theme_name_dynamic_vivid">Dinamičke boje (živopisno)</string>
+    <string name="theme_name_warm_night">Topla noć</string>
+    <string name="theme_name_high_contrast_light">Visoki kontrast, svijetla</string>
+    <string name="theme_name_high_contrast_dark">Visoki kontrast, tamna</string>
+    <string name="theme_name_arctic">Arktička</string>
+    <string name="theme_name_solar_light">Solarna svijetla</string>
+    <string name="theme_name_solar_dark">Solarna tamna</string>
+    <string name="theme_name_ocean">Ocean</string>
+    <string name="theme_name_dynamic_subtle">Dinamičke boje (suptilno)</string>
+    <string name="theme_name_clean_light">Čista svijetla</string>
+    <string name="theme_name_clean_dark">Čista tamna</string>
+    <string name="theme_name_graphite">Grafit</string>
+    <string name="theme_name_pure_black">Čista crna (zatamnjena)</string>
+    <string name="theme_name_deep_sea">Duboko more</string>
+    <string name="theme_name_pastel">Pastelna</string>
+    <string name="auto">Auto</string>
+    <string name="layout_handwriting_bottom_row">Donji red rukopisa</string>
+    <string name="layout_handwriting_bottom_row_with_action">Donji red rukopisa s tipkom radnje</string>
+    <string name="fade_unavailable_toolbar_keys">Zatamni nedostupne tipke</string>
+</resources>
