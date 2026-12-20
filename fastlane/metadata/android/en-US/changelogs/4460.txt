@@ -1,0 +1,3 @@
+- Added: Settings > Toolbar > "Fade unavailable keys" switch, off keeps Cut and Paste looking active
+- Changed: every network request sends one User-Agent with the app version and beta number
+- Fixed: the toolbar starts at its first key when the keyboard opens, unless "Remember toolbar state" is on
