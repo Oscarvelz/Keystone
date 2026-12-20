@@ -285,20 +285,11 @@ class VoicePluginManager(private val context: Context) : IBinder.DeathRecipient 
             )
         }
 
-        if (BuildConfig.DEBUG) {
-            val debugComponent = ComponentName(
-                "com.leanbitlab.leantype.voice.offline.debug",
-                "com.leanbitlab.leantype.voice.offline.VoiceEngineService"
-            )
-            val debugIntent = Intent().apply { component = debugComponent }
-            if (context.packageManager.queryIntentServices(debugIntent, 0).isNotEmpty()) {
-                return debugComponent
-            }
-        }
-
+        // Keystone: the voice engine is our own plugin (Parakeet Ultra via sherpa-onnx).
+        // The upstream LeanType voice plugin is no longer consulted.
         return ComponentName(
-            "com.leanbitlab.leantype.voice.offline",
-            "com.leanbitlab.leantype.voice.offline.VoiceEngineService"
+            "com.oscarvelz.keystone.voice",
+            "com.oscarvelz.keystone.voice.VoiceEngineService"
         )
     }
 

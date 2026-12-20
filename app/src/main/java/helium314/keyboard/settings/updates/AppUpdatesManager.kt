@@ -79,7 +79,7 @@ object AppUpdatesManager {
             releasesPageUrl = Links.VOICE_PLUGIN_REPO + "/releases",
             getInstalledVersion = { ctx ->
                 try {
-                    ctx.packageManager.getPackageInfo("com.leanbitlab.leantype.voice.offline", 0).versionName
+                    ctx.packageManager.getPackageInfo("com.oscarvelz.keystone.voice", 0).versionName
                 } catch (_: Exception) {
                     try {
                         ctx.packageManager.getPackageInfo("com.leanbitlab.leantype.voice", 0).versionName
