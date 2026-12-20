@@ -1,0 +1,1767 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2008 The Android Open Source Project
+    modified
+    SPDX-License-Identifier: Apache-2.0 AND GPL-3.0-only
+--><resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="vibrate_on_keypress">"Vibruoti, kai paspaudžiami klavišai"</string>
+    <string name="sound_on_keypress">"Klavišo paspaudimo garsas"</string>
+    <string name="popup_on_keypress">"Iššoka paspaudus klavišą"</string>
+    <string name="settings_screen_preferences">"Nuostatos"</string>
+    <string name="settings_screen_correction">"Teksto taisymas"</string>
+    <string name="settings_screen_advanced">"Išplėstiniai"</string>
+    <string name="settings_screen_theme">"Tema"</string>
+    <string name="enable_split_keyboard">"Įgalinti suskaidytą klaviatūrą"</string>
+    <string name="language_switch_key_switch_input_method">Perjungti į kitą įvesties metodą</string>
+    <string name="show_language_switch_key">"Kalbos keitimo klavišas"</string>
+    <string name="abbreviation_unit_milliseconds">"%s ms"</string>
+    <string name="settings_system_default">Sistemos numatyta</string>
+    <string name="use_personalized_dicts">"Suasmeninti pasiūlymai"</string>
+    <string name="use_double_space_period">"Tšk. ir tarp. pal. dukart"</string>
+    <string name="use_double_space_period_summary">"Dukart palietus tarpo klavišą įterpiamas taškas ir tarpas."</string>
+    <string name="auto_cap">"Automatinis didžiųjų raidžių rašymas"</string>
+    <string name="auto_cap_summary">"Kiekvieno sakinio pirmą žodį rašyti iš didžiosios raidės"</string>
+    <string name="edit_personal_dictionary">"Asmeninis žodynas"</string>
+    <string name="main_dictionary">"Pagrindinis žodynas"</string>
+    <string name="prefs_show_suggestions">"Rodyti taisymo pasiūlymus"</string>
+    <string name="prefs_show_suggestions_summary">"Įvedant tekstą pateikti siūlomų žodžių"</string>
+    <string name="prefs_block_potentially_offensive_title">"Blokuoti įžeidžiančius žodžius"</string>
+    <string name="prefs_block_potentially_offensive_summary">"Nesiūlyti galimai įžeidžiančių žodžių"</string>
+    <string name="autocorrect">"Automatinis taisymas"</string>
+    <string name="auto_correction_summary">Tarpas ir skyrybos ženklai automatiškai pataiso kladingus žodžius</string>
+    <string name="auto_correction_threshold_mode_modest">"Vidutinis"</string>
+    <string name="auto_correction_threshold_mode_aggressive">"Atkakliai"</string>
+    <string name="auto_correction_threshold_mode_very_aggressive">"Labai atkakliai"</string>
+    <string name="bigram_prediction">"Kito žodžio pasiūlymai"</string>
+    <string name="bigram_prediction_summary">"Sudarant pasiūlymus naudoti ankstesnį žodį"</string>
+    <string name="gesture_input">"Įgalinti įvestį gestais"</string>
+    <string name="gesture_input_summary">"Įvesti žodį slenkant raidėmis"</string>
+    <string name="gesture_preview_trail">"Rodyti gestų kelią"</string>
+    <string name="gesture_floating_preview_text">"Dinaminė slankioji peržiūra"</string>
+    <string name="gesture_space_aware">"Frazės gestas"</string>
+    <string name="gesture_space_aware_summary">"Atlikdami gestus įveskite tarpus perbraukę tarpo klavišą"</string>
+    <string name="subtype_en_GB">"Anglų k. (JK)"</string>
+    <string name="subtype_en_US">"Anglų k. (JAV)"</string>
+    <string name="subtype_es_US">"Ispanų k. (JAV)"</string>
+    <string name="subtype_hi_Latn">"Hindi ir anglų k. derinys"</string>
+    <string name="subtype_sr_Latn">"Serbų k. (lot. rašmenys)"</string>
+    <string name="subtype_generic_traditional">"%s (tradicinė)"</string>
+    <string name="subtype_generic_compact">"%s (kompaktiška)"</string>
+    <string name="subtype_no_language">"Kalbos nėra"</string>
+    <string name="subtype_emoji">"Jaustukai"</string>
+    <string name="add">"Pridėti"</string>
+    <string name="save">"Išsaugoti"</string>
+    <string name="subtype_locale">"Kalba"</string>
+    <string name="keyboard_layout_set">"Išdėstymas"</string>
+    <string name="prefs_keypress_vibration_duration_settings">"Vibrav. paspaudus mygt. trukmė"</string>
+    <string name="prefs_keypress_sound_volume_settings">"Garso paspaudus mygt. garsumas"</string>
+    <string name="prefs_key_longpress_timeout_settings">"Klavišo ilgo paspaudimo delsa"</string>
+    <string name="prefs_enable_emoji_alt_physical_key">"Fizinės klaviatūros jaustukai"</string>
+    <string name="prefs_enable_emoji_alt_physical_key_summary">"Paspaudus fizinį klavišą „Alt“ rodoma jaustukų paletė"</string>
+    <string name="button_default">"Numatytieji"</string>
+    <string name="setup_welcome_title">"Sveiki! Tai „%s“"</string>
+    <string name="setup_start_action">"Pradėti"</string>
+    <string name="setup_steps_title">"„%s“ sąranka"</string>
+    <string name="setup_step1_title">"Įgalinkite „%s“"</string>
+    <string name="setup_step1_instruction">Patikrinkite \"%s\" savo kalbos ir įvesties nustatymuose. Tada leiskite vykdyti savo įrenginyje.</string>
+    <string name="setup_step1_action">"Įgalinti nustatymuose"</string>
+    <string name="setup_step2_title">"Perjungimas į „%s“"</string>
+    <string name="setup_step2_instruction">Toliau pasirinkite \"%s“ kaip aktyvų teksto įvesties metodą.</string>
+    <string name="setup_step2_action">"Perjungti įvesties metodus"</string>
+    <string name="setup_step3_title">"Sveikiname, viską nustatėte!"</string>
+    <string name="setup_step3_instruction">Dabar galite rašyti visose mėgstamose programose naudodami „%s“.</string>
+    <string name="setup_finish_action">"Baigta"</string>
+    <string name="dictionary_category_title">"Papildomi žodynai"</string>
+    <string name="dictionary_available">"Galimas žodynas"</string>
+    <string name="settings">"Nustatymai"</string>
+    <string name="delete">"Ištrinti"</string>
+    <!-- syntax error in translation for should_download_over_metered_prompt (6737084685073734292) org.xmlpull.v1.XmlPullParserException: expected: /string read: b (position:END_TAG </b>@1:781 in     <string name="should_download_over_metered_prompt">"Pasiekiamas mobiliajame įrenginyje pasirinktos kalbos žodynas.&lt;br/&gt; Rekomenduojame &lt;b&gt;atsisiųsti&lt;/b&gt; %1$s žodyną, kad pagerintumėte savo teksto vedimo įgūdžius.&lt;br/&gt; &lt;br/&gt; Jei naudojamas 3G ryšys, atsisiuntimas truks kelias minutes. Jei neturite &lt;b&gt;neribotų duomenų plano&lt;/b&gt;, gali būti taikomi mokesčiai.&lt;br/&gt; Jei nežinote, kokį duomenų planą naudojate, rekomenduojame prisijungti prie „Wi-Fi“ ryšio, kad atsisiuntimas būtų pradėtas automatiškai.&lt;br/&gt; &lt;br/&gt; Patarimas: žodynus galite atsisiųsti ir pridėti mobiliajame įrenginyje nuėję į meniu <b>Nustatymai</b> skiltį &lt;b&gt;Kalbos ir įvestis</b>."</string>
+)  -->
+    <string name="version_text">Versija %s</string>
+    <string name="user_dict_settings_add_shortcut_option_name">"Spartusis klavišas:"</string>
+    <string name="user_dict_settings_add_locale_option_name">"Kalba:"</string>
+    <string name="user_dict_settings_add_word_hint">"Įveskite žodį"</string>
+    <string name="user_dict_settings_add_shortcut_hint">"Pasirenkamasis spartusis klavišas"</string>
+    <string name="user_dict_settings_edit_dialog_title">"Redaguoti žodį"</string>
+    <string name="user_dict_settings_all_languages">"Visos kalbos"</string>
+    <string name="select_input_method">"Pasirinkite įvesties metodą"</string>
+    <string name="undo">"Anuliuoti"</string>
+    <string name="redo">"Grąžinti"</string>
+    <string name="use_personalized_dicts_summary">"Mokytis iš ryšių ir įvestų duomenų, siekiant pagerinti pasiūlymus"</string>
+    <string name="label_go_key">"Prad."</string>
+    <string name="label_next_key">"Kitas"</string>
+    <string name="label_previous_key">"Anks."</string>
+    <string name="label_done_key">"Atl."</string>
+    <string name="label_send_key">"Siųs."</string>
+    <string name="label_search_key">"Paieška"</string>
+    <string name="label_pause_key">Pristabdyti</string>
+    <string name="label_wait_key">"Lauk."</string>
+    <string name="spell_checker_service_name">LeanType rašybos tikrinimas</string>
+    <string name="ime_settings">LeanType</string>
+    <string name="android_spell_checker_settings">LeanType rašybos tikrinimo nustatymai</string>
+    <string name="vibrate_in_dnd_mode">Vibruoti netrukdymo režime</string>
+    <string name="suggest_emojis">Siūlyti jaustukus</string>
+    <string name="suggest_emojis_summary">Naudoti jaustukų žodyną įprastuose pasiūlymuose</string>
+    <string name="inline_emoji_search">Jaustukų paieška</string>
+    <string name="inline_emoji_search_summary">Siūlyti jaustuką tik tada kai žodis prasideda kabliataškiu</string>
+    <string name="emoji_dictionary_required">Šiai galimybei reikia jaustukų žodyno. Žodyną .dict formate galite parsisiųsti iš %s.</string>
+    <string name="show_emoji_descriptions">Ilgai paspaudus rodyti jaustuko aprašymą</string>
+    <string name="settings_category_additional_keys">Papildomi klavišai</string>
+    <string name="settings_category_clipboard_history">Iškarpinės istorija</string>
+    <string name="settings_category_correction">Pataisymai</string>
+    <string name="settings_category_space">Tarpas</string>
+    <string name="settings_category_suggestions">Pasiūlymai</string>
+    <string name="settings_category_experimental">Eksperimentinis</string>
+    <string name="enable_split_keyboard_landscape">Įgalinti perskirtą klaviatūrą (horizontaliai)</string>
+    <string name="split_spacer_scale">Perskyrimo atstumas</string>
+    <string name="switch_language">Perjungti kalbą</string>
+    <string name="language_switch_key_switch_both">Perjungti abu</string>
+    <string name="language_switch_key_behavior">Kalbos perjungimo elgsena</string>
+    <string name="show_emoji_key">Jaustukų mygtukas</string>
+    <string name="abbreviation_unit_minutes">%s min</string>
+    <string name="settings_no_limit">Be limito</string>
+    <string name="use_apps_dict">Ieškoti pavadinimų</string>
+    <string name="use_apps_dict_summary">Pasiūlymam ir taisymam naudoti įdiegtų programų pavadinimus</string>
+    <string name="prefs_always_show_suggestions">Visada rodyti pasiūlymus</string>
+    <string name="prefs_always_show_suggestions_summary">Ignoruoti kitų programų prašymus išjungti pasiūlymus (gali kilti bėdų)</string>
+    <string name="prefs_always_show_suggestions_except_web_text">Interneto taisymo laukeliam nerodyti pasiūlymų</string>
+    <string name="prefs_always_show_suggestions_except_web_text_summary">Interneto įvedimo laukeliai(paprastai naršyklėje) labai dažnai gali sukelti bėdų</string>
+    <string name="more_autocorrect">Daugiau auto taisymas</string>
+    <string name="more_autocorrect_summary">Taisyti automatiškai net jei to nereikalaujama</string>
+    <string name="auto_correction_confidence">Auto taisymo pasitikėjimo lygis</string>
+    <string name="auto_correct_shortcuts">Auto taisymo nuorodos</string>
+    <string name="auto_correct_shortcuts_summary">Įjungus nuorodos gali būt įjungtos auto taisymo</string>
+    <string name="backspace_reverts_autocorrect">Grįžimo klavišas atšaukia auto taisymą</string>
+    <string name="center_suggestion_text_to_enter">Visada naudoti vidurinį pasiūlymą</string>
+    <string name="center_suggestion_text_to_enter_summary">Paspaudus tarpą arba kablelį bus įvestas vidurinis pasiūlymas</string>
+    <string name="suggest_punctuation">Skyrybos ženklų pasiūlymai</string>
+    <string name="suggest_punctuation_summary">Jei nėra prieinamų kitų pasiūlymų naudoti skyrybos ženklų pasiūlymus</string>
+    <string name="suggest_clipboard_content">Siūlyti iškarpinės turinį</string>
+    <string name="suggest_clipboard_content_summary">Kaip pasiūlymą naudoti nesenai kopijuotą teksta</string>
+    <string name="gesture_floating_preview_static">Plaukiojanti peržiūra</string>
+    <string name="gesture_floating_preview_static_summary">Naudojant gestus matyti siūlomus žodžius</string>
+    <string name="gesture_floating_preview_dynamic_summary">Naudojant gestą perstumti peržiūrą</string>
+    <string name="gesture_fast_typing_cooldown">Greito rašymo laukimo laikas</string>
+    <string name="gesture_fast_typing_cooldown_instant">Visada pradėti iškart</string>
+    <string name="gesture_trail_fadeout_duration">Gesto pėdsako gyvavimo laikas</string>
+    <string name="enable_clipboard_history">Įgalinti iškarpinės istoriją</string>
+    <string name="enable_clipboard_history_summary">Išjungus iškarpinės klavišas įklijuos iškarpinės turinį</string>
+    <string name="clipboard_history_pinned_first">Prisegtus įrašus laikyti viršuje</string>
+    <string name="delete_swipe">Trynimas perbraukiant</string>
+    <string name="delete_swipe_summary">Norėdami pašalinti daugiau teksto, naudokite perbraukimą nuo šalinimo klavišo iki pasirinkimo</string>
+    <string name="backup_restore_title">Išsaugoti ir atkurti</string>
+    <string name="backup_restore_message">Išsaugoti ir įkelti iš failo. Įspėjimas: atkuriant bus pašalinti esami duomenys</string>
+    <string name="backup_error">Atkūrimo klaida: %s</string>
+    <string name="restore_error">Klaida atukuriant atsarginę kopiją: %s</string>
+    <string name="button_backup">Atsarginė kopija</string>
+    <string name="button_restore">Atkurti</string>
+    <string name="backup_restored">Atsarginė kopija atstatyta</string>
+    <string name="timestamp_format_title">Laiko žymės formatas</string>
+    <string name="secondary_locale">Kelių kalbų įvedimas</string>
+    <string name="locales_with_dict">Kalbos ir žodynai</string>
+    <string name="load_gesture_library">Įkelti gestų biblioteką</string>
+    <string name="load_gesture_library_message">Jums reikės bibliotekos skirtos \"%s:. Netinkamos bibliotekos gali išjungti programą.\n\nĮspėjimas: išorinio kodo įkėlimas yra saugumo rizika. Naudokite tik patikimus šaltinius.</string>
+    <string name="checksum_mismatch_message">Nežinomas bibliotekos failas. Ar tikrai gavote jį iš patikimo šaltinio ir jis skirtas \"%s\"?</string>
+    <string name="autospace_after_punctuation">Po skyrybos ženklo automatinis tarpas</string>
+    <string name="autospace_after_punctuation_summary">Rašant naują žodį, po skyrybos ženklo automatiškai bus parašytas tarpas</string>
+    <string name="autospace_after_suggestion">Pasirinkus pasiūlymą po jo atsiras tarpas</string>
+    <string name="autospace_before_gesture_typing">Prieš gestu rašant žodį padėti tarpą</string>
+    <string name="autospace_after_gesture_typing">Gestu parašius žodį po jo padėti tarpą</string>
+    <string name="shift_removes_autospace">Laikant \"shift\" jokio automatinio tarpo</string>
+    <string name="shift_removes_autospace_summary">\"Shift\" pašalina laukiantį tarpą</string>
+    <string name="show_popup_keys_title">Iššokančiame lange rodyti daugiau raidžių su diakritikais</string>
+    <string name="show_popup_keys_normal">Rodyti variantus kurie nurodyti klaviatūros kalbose</string>
+    <string name="show_popup_keys_main">Pridėti labai panašius variantus (numatyta)</string>
+    <string name="show_popup_keys_more">Pridėti dažnus variantus</string>
+    <string name="show_popup_keys_all">Pridėti visus variantus</string>
+    <string name="url_detection_title">URL aptikimas</string>
+    <string name="url_detection_summary">Pabandyti aptikti URL viename žodyje</string>
+    <string name="incognito">Priverstinai naudoti \"Incognito\" režimą</string>
+    <string name="prefs_force_incognito_mode_summary">Išjungti naujų žodžių mokymasi</string>
+    <string name="more_keys_strip_description">Daugiau klavišų</string>
+    <string name="language_and_layouts_title">Kalbos ir išdėstymai</string>
+    <string name="number_row">Skaičių eilė</string>
+    <string name="number_row_summary">Visada rodyti skaičių eilę</string>
+    <string name="localized_number_row">Pritaikyti skaičių eilę</string>
+    <string name="localized_number_row_summary">Pirmenybę teikti pritaikytiem skaičiam</string>
+    <string name="number_row_hints">Skaičių eilėje rodyti patarimus</string>
+    <string name="save_subtype_per_app">Prisiminti kalbą programoje</string>
+    <string name="show_hints">Rodyti klavišų patarimus</string>
+    <string name="show_hints_summary">Rodyti ilgo paspaudimo patarimus</string>
+    <string name="popup_order_and_hint_source">Iššokančio lango klavišų eilė ir patarimų šaltinis</string>
+    <string name="hint_source">Pasirinkti patarimų šaltinį</string>
+    <string name="popup_order">Pasirinkti iššokančio lango klavišų eilę</string>
+    <string name="show_tld_popup_keys">Rodyti TLD iššokančius klavišus</string>
+    <string name="popup_keys_number" tools:keep="@string/popup_keys_number">Skaičių eilė</string>
+    <string name="popup_keys_language_priority" tools:keep="@string/popup_keys_language_priority">Kalba (eiliškumas)</string>
+    <string name="popup_keys_layout" tools:keep="@string/popup_keys_layout">Išdėstymas</string>
+    <string name="popup_keys_symbols" tools:keep="@string/popup_keys_symbols">Simboliai</string>
+    <string name="toolbar_mode">Įrankių juostos režimas</string>
+    <string name="toolbar_mode_expandable">Įrankių juostos klavišai ir pasiūlymai</string>
+    <string name="toolbar_mode_toolbar_keys">Tik įrankių juostos mygtukai</string>
+    <string name="toolbar_mode_suggestion_strip">Tik pasiūlymai</string>
+    <string name="toolbar_mode_hidden">Paslėpta</string>
+    <string name="toolbar_hiding_global">Paslėpti iškarpinę ir jaustukų įrankių juostą</string>
+    <string name="toolbar_keys">Pasirinkti įrankių juostos mygtukus</string>
+    <string name="clipboard" tools:keep="@string/clipboard">iškarpinė</string>
+    <string name="clear_clipboard" tools:keep="@string/clear_clipboard">Išvalyti iškarpinę</string>
+    <string name="voice" tools:keep="@string/voice">Balso įvestis</string>
+    <string name="select_word" tools:keep="@string/select_word">Pasirinkti žodį</string>
+    <string name="one_handed" tools:keep="@string/one_handed">Vienos rankos režimas</string>
+    <string name="split" tools:keep="@string/split">Perskirta klaviatūra</string>
+    <string name="full_left" tools:keep="@string/full_left">Pilnai kairėj</string>
+    <string name="full_right" tools:keep="@string/full_right">Pilnai dešinėj</string>
+    <string name="page_start" tools:keep="@string/page_start">Puslapio pradžia</string>
+    <string name="page_end" tools:keep="@string/page_end">Puslapio pabaiga</string>
+    <string name="left" tools:keep="@string/left">Kairė</string>
+    <string name="right" tools:keep="@string/right">Dešinė</string>
+    <string name="up" tools:keep="@string/up">Aukštyn</string>
+    <string name="down" tools:keep="@string/down">Žemyn</string>
+    <string name="word_left" tools:keep="@string/word_left">Žodis kairėj</string>
+    <string name="word_right" tools:keep="@string/word_right">Žodis dešinėj</string>
+    <string name="page_up" tools:keep="@string/page_up">Puslapis aukštyn</string>
+    <string name="page_down" tools:keep="@string/page_down">Puslapis žemyn</string>
+    <string name="close_history" tools:keep="@string/close_history">Užverti iškarpinės istoriją</string>
+    <string name="emoji" tools:keep="@string/emoji">Jaustukai</string>
+    <string name="clipboard_toolbar_keys">Pasirinkti iškarpinės įrankių juostos mygtukus</string>
+    <string name="pinned_toolbar_keys">Pasirinkti prisegtus įrankių juostos mygtukus</string>
+    <string name="quick_pin_toolbar_keys">Ilgai paspaudus prisegti įrankių juostos mygtuką</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">Pakeisti įvesties režimą su tarpo klavišu</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">Ilgai paspaudus tarpą atsiras kalbos pasirinkimo meniu</string>
+    <string name="prefs_narrow_key_gaps">Sumažinti klavišų tarpus</string>
+    <string name="prefs_keyboard_height_scale">Klaviatūros dydžio keitimas</string>
+    <string name="prefs_bottom_padding_scale">Apačios dydžio keitimas</string>
+    <string name="subtype_generic_sebeolsik_390">%s (Sebeolsik 390)</string>
+    <string name="subtype_generic_sebeolsik_final">%s (Sebeolsik paskutinis)</string>
+    <string name="button_title_add_custom_layout">Pridėti pasirinktinį išdėstymą</string>
+    <string name="message_add_custom_layout">Pasirinkite failą suderinamu formatu. Informacija apie formatus prieinama čia %s.</string>
+    <string name="file_read_error">Nepavyko perskaityti failo</string>
+    <string name="delete_layout">Tikrai pašalinti pasirinktinį išdėstymą %s?</string>
+    <string name="layout_error">Išdėstymo klaida: %s</string>
+    <string name="edit_layout">Paspauskite norėdami keisti išdėstymą</string>
+    <string name="customize_background_image">Pasirinkti fono paveikslėlį</string>
+    <string name="day_or_night_image">Pasirinkti paveikslėlį dienos ir nakties režimui?</string>
+    <string name="day_or_night_day">Diena</string>
+    <string name="day_or_night_night">Naktis</string>
+    <string name="landscape">Gulsčias</string>
+    <string name="prefs_font_scale">Klaviatūros šrifto dydis</string>
+    <string name="prefs_emoji_skin_tone_neutral">Neutralūs</string>
+    <string name="subtype_mns">Mansi</string>
+    <string name="subtype_xdq">Kaitag</string>
+    <string name="subtype_dag">Dagbani</string>
+    <string name="subtype_st">Sesotho</string>
+    <string name="subtype_dru">Dargwa (Urakhi)</string>
+    <string name="subtype_mhr">Mari (Eastern)</string>
+    <string name="subtype_with_layout_generic">%1$s (%2$s)</string>
+    <string name="subtype_generic_extended">%s (Išplėstinis)</string>
+    <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
+    <string name="subtype_probhat_bn_BD">%s (Probhat)</string>
+    <string name="subtype_baishakhi_bn_IN">%s (Baishakhi)</string>
+    <string name="subtype_khipro_bn">%s (Khipro)</string>
+    <string name="subtype_generic_phonetic">%s (Phonetic)</string>
+    <string name="subtype_generic_student">%s (Studentas)</string>
+    <string name="load">įkelti</string>
+    <string name="button_save_file">Išsaugoti į failą</string>
+    <string name="copy_to_clipboard">Kopijuoti į iškarpinę</string>
+    <string name="layout_in_use">Įspėjimas: išdėstymas naudojamas</string>
+    <string name="settings_screen_secondary_layouts">Papildomi išdėstymai</string>
+    <string name="layout_functional_keys" tools:keep="@string/layout_functional_keys">Funkciniai klavišai</string>
+    <string name="layout_functional_keys_tablet" tools:keep="@string/layout_functional_keys_tablet">Funkciniai klavišai (didelis ekranas)</string>
+    <string name="layout_symbols" tools:keep="@string/layout_symbols">Simboliai</string>
+    <string name="layout_symbols_arabic" tools:keep="@string/layout_symbols_arabic">Simboliai (Arabų)</string>
+    <string name="layout_symbols_shifted" tools:keep="@string/layout_symbols_shifted">Daugiau simbolių</string>
+    <string name="layout_phone" tools:keep="@string/layout_phone">Telefonas</string>
+    <string name="layout_phone_symbols" tools:keep="@string/layout_phone_symbols">Telefono simboliai</string>
+    <string name="layout_number" tools:keep="@string/layout_number">Skaičiai</string>
+    <string name="layout_numpad" tools:keep="@string/layout_numpad">Skaičių įvestis</string>
+    <string name="layout_numpad_landscape" tools:keep="@string/layout_numpad_landscape">Skaičių įvestis (horizontaliai)</string>
+    <string name="layout_number_row" tools:keep="@string/layout_number_row">Skaičių eilė</string>
+    <string name="layout_number_row_basic" tools:keep="@string/layout_number_row_basic">Skaičių eilė (pagrindinis) \\</string>
+    <string name="show_tld_popup_keys_summary">Rašant URL arba el. paštą pakeisti kablelio klavišo iššokantį langą su aukščiausio lygio domenu</string>
+    <string name="quick_pin_toolbar_keys_summary">Bus išjungti kiti(neprisegti) įrankių juostos mygtukai ilgo paspaudimo veiksmai</string>
+    <string name="show_popup_hints">Rodyti funkcinius patarimus</string>
+    <string name="show_popup_hints_summary">Rodyti patarimus jei ilgas paspaudimas iškviečia kitus veiksmus</string>
+    <string name="remove_redundant_popups">Pašalinti pasikartojančius iššokančius langus</string>
+    <string name="remove_redundant_popups_summary">Paslėpti iššokančius mygtukus kurie jau yra</string>
+    <string name="prefs_long_press_symbol_for_numpad">Skaičių įvesčiai ilgai paspausti simbolių mygtuką</string>
+    <string name="prefs_side_padding_scale">Šono dydis</string>
+    <string name="prefs_emoji_font_scale">Jaustukų peržiūros šrifto dydis</string>
+    <string name="prefs_emoji_key_fit">Keisti jaustukų mygtuko dydį kartu su šrifto dydžiu</string>
+    <string name="prefs_emoji_skin_tone">Numatytasis jaustukų temos tonas</string>
+    <string name="prefs_space_bar_text">Pasirinktinis tekstas ant tarpo klavišo</string>
+    <string name="custom_font">Pasirinkti pasirinktinį šriftą iš failo</string>
+    <string name="layout_functional_keys_symbols" tools:keep="@string/layout_functional_keys_symbols">Funkciniai klavišai (Simboliai)</string>
+    <string name="layout_functional_keys_symbols_shifted" tools:keep="@string/layout_functional_keys_symbols_shifted">Funkciniai klavišai (Daugiau simbolių)</string>
+    <string name="layout_emoji_bottom_row" tools:keep="@string/layout_emoji_bottom_row">Jaustukų apatinė eilė</string>
+    <string name="layout_clip_bottom_row" tools:keep="@string/layout_clip_bottom_row">Iškarpinės apatinė eilė</string>
+    <string name="customize_background_image_landscape">Nustatyti fono paveikslėlį (horizontaliai)</string>
+    <string name="summary_customize_background_image_landscape">Jei nenustatyta, bus naudojamas vertikalus paveikslėlis</string>
+    <string name="customize_currencies">Derinti valiutas</string>
+    <string name="customize_currencies_detail">Pasirinkite pagrindinę ir iki 6 papildomų valiutų simbolius, atskirkite tarpu</string>
+    <string name="switch_keyboard_after">Perjungti į pagrindinę klaviatūrą po…</string>
+    <string name="after_emoji">Jaustuko pasirinkimas jaustukų peržiūroje</string>
+    <string name="after_clip">Pasirinkti iškarpinės istorijos elementą</string>
+    <string name="after_symbol_and_space">Paspaudus enter arba tarpą po kitų klavišų simbolių peržiūroje</string>
+    <string name="after_numpad_and_space">Paspaudus enter arba tarpą po kitų klavišų skaičių įvestyje</string>
+    <string name="prefs_key_emoji_max_sdk">Perrašyti Emoji versiją</string>
+    <string name="dictionary_settings_category">Žodynai</string>
+    <string name="internal_dictionary_summary">Vidinis pagrindinis žodynas</string>
+    <string name="add_new_dictionary_title">Pridėti žodyną iš failo</string>
+    <string name="button_select_language">Pasirinkti kalbą</string>
+    <string name="replace_dictionary_message">Tikrai pakeist naudotojo žodyną \"%1$s\"?\n\nDabartinis žodynas:\n%2$s\n\nNaujas žodynas:\n%3$s</string>
+    <string name="replace_dictionary">Pakeisti žodyną</string>
+    <string name="add_dictionary">Pasirinkite žodyną kurį pridėsite. Žodynus .dict formatu galite parsiųsti iš %s.</string>
+    <string name="dictionary_link_text">čia</string>
+    <string name="available_dictionary_experimental">%s (eksperimentinis)</string>
+    <string name="dictionary_file_error">Klaida: pasirinktas failas netinkamas</string>
+    <string name="dictionary_file_wrong_script">Klaida: scenarijus nesuderinamas su šia kalba</string>
+    <string name="dictionary_load_error">Klaida įkeliant žodyno failą</string>
+    <string name="user_dict_settings_add_weight_value">Svoris:</string>
+    <string name="user_dict_word_already_present">Šis žodis jau yra %s naudotojo žodyne. Įrašykite kitą.</string>
+    <string name="theme_style">Stilius</string>
+    <string name="icon_style">Piktogramų stilius</string>
+    <string name="style_name_Rounded" tools:keep="@string/style_name_Rounded">Apvalinta</string>
+    <string name="theme_colors">Spalvos</string>
+    <string name="theme_colors_night">Spalvos (nakties)</string>
+    <string name="key_borders">Klavišų ribos</string>
+    <string name="day_night_mode">Auto dienos/nakties režimas</string>
+    <string name="day_night_mode_summary">Bus pritaikoma sistemos nustatymai</string>
+    <string name="theme_navbar">Spalvų keitimo juosta</string>
+    <string name="theme_name_light" tools:keep="@string/theme_name_light">Šviesi</string>
+    <string name="theme_name_holo_white" tools:keep="@string/theme_name_holo_white">Holo balta</string>
+    <string name="theme_name_dark" tools:keep="@string/theme_name_dark">Tamsi</string>
+    <string name="theme_name_darker" tools:keep="@string/theme_name_darker">Tamsesnė</string>
+    <string name="theme_name_black" tools:keep="@string/theme_name_black">Juoda</string>
+    <string name="theme_name_dynamic" tools:keep="@string/theme_name_dynamic">Dinaminės spalvos</string>
+    <string name="theme_name_blue_gray" tools:keep="@string/theme_name_blue_gray">Mėlynai pilka</string>
+    <string name="theme_name_brown" tools:keep="@string/theme_name_brown">Ruda</string>
+    <string name="theme_name_chocolate" tools:keep="@string/theme_name_chocolate">Šokolado</string>
+    <string name="theme_name_cloudy" tools:keep="@string/theme_name_cloudy">Debesuota</string>
+    <string name="theme_name_forest" tools:keep="@string/theme_name_forest">Miškas</string>
+    <string name="theme_name_indigo" tools:keep="@string/theme_name_indigo">indigo</string>
+    <string name="theme_name_pink" tools:keep="@string/theme_name_pink">Rožinė</string>
+    <string name="theme_name_sand" tools:keep="@string/theme_name_sand">Smėlio</string>
+    <string name="theme_name_violette" tools:keep="@string/theme_name_violette">Violetinė</string>
+    <string name="theme_name_user" tools:keep="@string/theme_name_user">Naudotojo pasirinkta</string>
+    <string name="auto_user_color">Pasirinkti spalvą automatiškai</string>
+    <string name="select_color_background">Klaviatūros fonas</string>
+    <string name="select_color_key">Klavišo tekstas</string>
+    <string name="select_color_key_hint">Klavišo patarimo tekstas</string>
+    <string name="select_color_suggestion">Pasiūlymo pašalinimo tekstas</string>
+    <string name="select_color_key_background">Klavišo fonas</string>
+    <string name="select_color_functional_key_background">Funkcinio klavišo fonas</string>
+    <string name="select_color_spacebar_background">Tarpo fonas</string>
+    <string name="select_color_spacebar_text">Tarpo tekstas</string>
+    <string name="select_color_accent">Kirtis</string>
+    <string name="select_color_gesture">Gestų įvestis</string>
+    <string name="get_colors_message">Galite pasirinkti ir dalintis spalvomis %s.</string>
+    <string name="get_layouts_message">Galite rasti ir dalintis išdėstymais %s.</string>
+    <string name="discussion_section_link">diskusijų vieta</string>
+    <string name="settings_screen_about">Apie</string>
+    <string name="version">Versija</string>
+    <string name="about_github_link">Peržiūrėti GitHub</string>
+    <string name="save_log">Išsaugoti žurnalą</string>
+    <string name="license">Atviro kodo licencija</string>
+    <string name="gnu_gpl">GNU General Public License v3.0</string>
+    <string name="dialog_close">Užverti</string>
+    <string name="text_tap_languages">Paspauskite ant kalbos norėdami atidaryti nustatymus</string>
+    <string name="settings_screen_appearance">Išvaizda</string>
+    <string name="settings_screen_toolbar">Įrankių juosta</string>
+    <string name="hidden_features_title">Paslėptų galimybių aprašymas</string>
+    <string name="hidden_features_summary">Parodyti galimybes kurių galėjote nepastebėti</string>
+    <string name="hidden_features_text">įrenginio apsaugota vieta</string>
+    <string name="label_enter_key" tools:keep="@string/label_enter_key">Įvesti</string>
+    <string name="label_tab_key" tools:keep="@string/label_tab_key">Tab</string>
+    <string name="label_delete_key" tools:keep="@string/label_delete_key">Šalinti</string>
+    <string name="label_shift_key" tools:keep="@string/label_shift_key">Shift</string>
+    <string name="label_shift_key_shifted" tools:keep="@string/label_shift_key_shifted">Shift (shifted)</string>
+    <string name="label_shift_key_locked" tools:keep="@string/label_shift_key_locked">Caps lock</string>
+    <string name="label_space_key_for_number_layout" tools:keep="@string/label_space_key_for_number_layout">Space (skaičių išdėstymas)</string>
+    <string name="label_stop_onehanded_mode_key" tools:keep="@string/label_stop_onehanded_mode_key">Išjungti vienos rankos režimą</string>
+    <string name="label_resize_onehanded_key" tools:keep="@string/label_resize_onehanded_key">Pakeisti vienos rankos režimo dydį</string>
+    <string name="label_switch_onehanded_key" tools:keep="@string/label_switch_onehanded_key">Perjungti vienos rankos režimo pusę</string>
+    <string name="label_shortcut_key_disabled" tools:keep="@string/label_shortcut_key_disabled">Įvestis balsu išjungta</string>
+    <string name="label_toolbar_key" tools:keep="@string/label_toolbar_key">Rodyti / slėpti įrankių juostą</string>
+    <string name="label_zwj_key" tools:keep="@string/label_zwj_key">Nulinio ilgio sujungėjas</string>
+    <string name="label_zwnj_key" tools:keep="@string/label_zwnj_key">Nulinio ilgio nesujungėjas</string>
+    <string name="label_bin" tools:keep="@string/label_bin">Šiukšliadėžė</string>
+    <string name="show_horizontal_space_swipe">Horizontalus tarpo perbraukimo gestas</string>
+    <string name="show_vertical_space_swipe">Vertikalus tarpo perbraukimo gestas</string>
+    <string name="action_none">Joks</string>
+    <string name="space_swipe_move_cursor_entry">Perkelti žymeklį</string>
+    <string name="space_swipe_toggle_numpad_entry">Perjungti skaičių įvedimą</string>
+    <string name="space_swipe_hide_keyboard_entry">Slėpti klaviatūrą</string>
+    <string name="var_toolbar_direction">Pasirinktinė įrankių juostos kryptis</string>
+    <string name="customize_toolbar_key_codes">Derinti įrankių juostos kodus</string>
+    <string name="var_toolbar_direction_summary">Pakeisti kryptį kai pasirenkama klaviatūra iš dešinės į kairę</string>
+    <string name="prefs_language_swipe_distance">Horizontalaus braukimo slenkstis</string>
+    <string name="customize_toolbar_key_code_reset_message">Tikrai pašalinti visus pasirinktinius klavišų kodus?</string>
+    <string name="key_code">Klavišų kodai</string>
+    <string name="long_press_code">Ilgo paspaudimo kodas</string>
+    <string name="auto_show_toolbar_summary">Rodyti įrankių juostą jei pradedamas rašyti tekstas ar tekstas pasirenkamas</string>
+    <string name="auto_hide_toolbar">Automatiškai slėpti įrankių juostą</string>
+    <string name="auto_hide_toolbar_summary">Paslėpti įrankių juostą kai atsiranda pasiūlymas</string>
+    <string name="toast_msg_clipboard_copy">Turinys nukopijuotas</string>
+    <string name="customize_icons">Derinti piktogramas</string>
+    <string name="customize_icons_reset_message">Tikrai atstatyti visas pasirinktines piktogramas?</string>
+    <string name="delete_confirmation">Tikrai pašalinti %s?</string>
+    <string name="name_invalid">Netinkamas vardas</string>
+    <string name="settings_screen_suggestions">Pasiūlymai</string>
+    <string name="settings_category_prediction">Prognozavimas ir mokymasis</string>
+    <string name="settings_category_smart_suggestions">Išmanūs pasiūlymai ir įrankiai</string>
+    <string name="settings_category_configuration">Konfigūracija</string>
+    <string name="settings_category_visuals">Vaizdas ir peržiūra</string>
+    <string name="settings_category_gestures_advanced">Išplėstiniai gestai</string>
+    <string name="add_to_personal_dict_threshold">Mokymosi slenkstis</string>
+    <string name="add_to_personal_dict_threshold_times_1">Pridėti po 1 įvedimo</string>
+    <string name="add_to_personal_dict_threshold_times_many">Pridėti po %d įvedimų</string>
+    <string name="edit_blocked_words">Užblokuoti žodžiai</string>
+    <string name="add_blocked_word">Užblokuoti žodį</string>
+    <string name="blocked_word_already_present">Žodis jau užblokuotas</string>
+    <string name="clear_all_blocked_words_confirmation">Ar tikrai norite atblokuoti visus žodžius?</string>
+    <string name="auto_correction_trigger">Automatinis taisymas įjungtas</string>
+    <string name="auto_correction_trigger_both">Tarpo klavišas ir skyrybos ženklai</string>
+    <string name="auto_correction_trigger_space">Tik tarpo klavišas</string>
+    <string name="auto_correction_trigger_punctuation">Tik skyrybos ženklai</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts">Fizinės klaviatūros pasiūlymų spartieji klavišai</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts_summary">Pasirinkti pasiūlymų kandidatus naudojant klaviatūros sparčiuosius klavišus ir rodyti skaičių ženkliukus</string>
+    <string name="physical_keyboard_shortcut_disabled">Išjungta</string>
+    <string name="physical_keyboard_shortcut_alt">Alt + Skaičius (Alt+1, Alt+2, Alt+3)</string>
+    <string name="physical_keyboard_shortcut_ctrl">Ctrl + Skaičius (Ctrl+1, Ctrl+2, Ctrl+3)</string>
+    <string name="physical_keyboard_shortcut_number">Skaičiaus klavišas (1, 2, 3 renkant tekstą)</string>
+    <string name="auto_correct_aggressiveness_title">Automatinio taisymo agresyvumas</string>
+    <string name="auto_correct_aggressiveness_desc_1">Nuosaikus\nAutomatiškai taiso tik žodžius su labai panašia rašyba standartiniuose įvesties laukuose.</string>
+    <string name="auto_correct_aggressiveness_desc_2">Subalansuotas (Numatytasis)\nStandartinis taisymo pasitikėjimas palaikomuose įvesties laukuose.</string>
+    <string name="auto_correct_aggressiveness_desc_3">Agresyvus\nIšplečia automatinį taisymą daugiau programėlių ir nepadedamuose teksto laukuose.</string>
+    <string name="auto_correct_aggressiveness_desc_4">Labai agresyvus\nBesąlyginis taisymas bet kokiems panašiems atitikmenims visuose laukuose.</string>
+    <string name="prioritize_personal_suggestions">Teikti pirmenybę asmeniniams ir išmoktiems žodžiams</string>
+    <string name="prioritize_personal_suggestions_summary">Suteikti didesnį balo prioritetą asmeniniam žodynui ir išmoktiems žodžiams kito žodžio prognozavimo metu</string>
+    <string name="suggestion_balance_title">Pasiūlymų balansas</string>
+    <string name="suggestion_balance_summary">Reguliuoti balansą tarp žodyno tikslumo ir asmeninės rašymo istorijos</string>
+    <string name="suggestion_balance_desc_1">Orientuotas į žodyną\nTeikia pirmenybę standartiniams kalbos žodynams; sumažina nepatikrintų išmoktų žodžių kiekį.</string>
+    <string name="suggestion_balance_desc_2">Konservatyvus\nLengva pirmenybė standartiniams žodynams su mažu asmeninių žodžių postūmiu.</string>
+    <string name="suggestion_balance_desc_3">Subalansuotas (Numatytasis)\nStandartinis balansas tarp žodyno ir asmeninių rašymo įpročių.</string>
+    <string name="suggestion_balance_desc_4">Suasmenintas\nTeikia pirmenybę žodžiams ir frazėms, kuriuos dažnai rašėte.</string>
+    <string name="suggestion_balance_desc_5">Labai suasmenintas\nStipriai teikia pirmenybę išmoktai istorijai ir asmeniniams žodžiams, o ne standartiniam žodynui.</string>
+    <string name="next_word_strict_ngram">Reikalauti konteksto atitikimo išmoktiems žodžiams</string>
+    <string name="next_word_strict_ngram_summary">Siūlyti išmoktus žodžius tik tada, kai atitinka ankstesnio žodžio kontekstas</string>
+    <string name="immediate_auto_space">Nedelsiamas automatinis tarpas</string>
+    <string name="immediate_auto_space_summary">Iš karto įterpti tarpą pasirinkus pasiūlymą, kad būtų išvengta delsos rašant kitą raidę</string>
+    <string name="suggest_screenshots">Siūlyti naujausias ekrano kopijas</string>
+    <string name="suggest_screenshots_summary">Rodyti neseniai padarytas ekrano kopijas kaip pasiūlymą</string>
+    <string name="compress_screenshots">Suspausti ekrano kopijų pasiūlymus</string>
+    <string name="compress_screenshots_summary">Sumažinti ekrano kopijų pasiūlymų kokybę ir dydį, kad sutaupytumėte vietos</string>
+    <string name="clipboard_fold_pinned">Suskleisti prisegtus elementus pagal numatytuosius nustatymus</string>
+    <string name="clear_clipboard_icon">Išvalyti iškarpinės piktogramą</string>
+    <string name="clear_clipboard_icon_bin">Šiukšliadėžė</string>
+    <string name="clear_clipboard_icon_sweep">Nušluoti / Išvalyti viską</string>
+    <string name="clear_clipboard_icon_sweep_slanted">Pasvirusios linijos</string>
+    <string name="clear_clipboard_icon_clipboard_slash">Iškarpinės kontūras su brūkšniu</string>
+    <string name="clear_clipboard_icon_legacy">Klasikinė iškarpinė</string>
+    <string name="clipboard_pinned">Prisegta</string>
+    <string name="clipboard_search_hint">Ieškoti iškarpų...</string>
+    <string name="clipboard_empty_text">Elementų nerasta</string>
+    <string name="clipboard_item_deleted">Elementas ištrintas</string>
+    <string name="clipboard_no_search_results">Rezultatų nerasta</string>
+    <string name="clear_all">Išvalyti viską</string>
+    <string name="load_gesture_library_downloading">Atsisiunčiama gestų biblioteka…</string>
+    <string name="load_gesture_library_download_success">Atsisiuntimas baigtas! Paleidžiama iš naujo…</string>
+    <string name="load_gesture_library_download_failed">Atsisiuntimas nepavyko: %s</string>
+    <string name="load_handwriting_plugin">Įkelti rankraščio papildinį</string>
+    <string name="load_handwriting_plugin_failed">Nepavyko įkelti rankraščio papildinio APK</string>
+    <string name="load_translation_plugin">Įkelti vertimo papildinį</string>
+    <string name="load_translation_plugin_failed">Nepavyko įkelti vertimo papildinio APK</string>
+    <string name="load_offline_ai_plugin">Neprisijungus AI papildinys</string>
+    <string name="load_offline_ai_plugin_summary">Pateikti APK papildinį, kad būtų įjungti GGUF modeliai įrenginyje</string>
+    <string name="load_offline_ai_plugin_failed">Nepavyko įkelti neprisijungus AI papildinio APK</string>
+    <string name="ocr">Teksto atpažinimas (OCR)</string>
+    <string name="ocr_title">Teksto atpažinimas (OCR)</string>
+    <string name="ocr_settings_title">Teksto atpažinimo nustatymai</string>
+    <string name="load_ocr_plugin">Įkelti OCR papildinį</string>
+    <string name="load_ocr_plugin_success">OCR papildinys sėkmingai importuotas</string>
+    <string name="load_ocr_plugin_failed">Nepavyko įkelti OCR papildinio APK</string>
+    <string name="ocr_plugin_required_title">Reikalingas OCR papildinys</string>
+    <string name="ocr_plugin_required_summary">Įdiekite teksto atpažinimo papildinio APK, kad įjungtumėte kameros ir ekrano kopijų OCR.</string>
+    <string name="ocr_plugin_open_settings">Atidaryti OCR nustatymus</string>
+    <string name="ocr_flash_button_desc">Perjungti kameros blykstę</string>
+    <string name="ocr_shutter_button_desc">Užfiksuoti tekstą iš kameros</string>
+    <string name="ocr_camera_permission_required">Kameros leidimas reikalingas OCR vaizdo ieškikliui</string>
+    <string name="ocr_screenshot_load_failed">Nepavyko įkelti ekrano kopijos vaizdo</string>
+    <string name="ocr_no_text_detected">Tekstas neaptiktas</string>
+    <string name="ocr_keep_line_breaks">Išsaugoti eilučių lūžius</string>
+    <string name="ocr_keep_line_breaks_summary">Išsaugoti eilučių lūžius atpažintuose teksto blokuose</string>
+    <string name="ocr_suggest_screenshot_text">Siūlyti teksto išgavimą iš ekrano kopijų</string>
+    <string name="ocr_suggest_screenshot_text_summary">Rodyti OCR teksto išgavimo parinktį šalia ekrano kopijų pasiūlymų (reikalauja, kad būtų įjungta „Siūlyti naujausias ekrano kopijas“)</string>
+    <string name="ocr_trim_whitespace">Apkirpti perteklinius tarpus</string>
+    <string name="ocr_trim_whitespace_summary">Pašalinti pradžios ir pabaigos tarpus iš atpažintų teksto eilučių</string>
+    <string name="ocr_casing_title">Teksto registras</string>
+    <string name="ocr_casing_as_is">Kaip atpažinta (Originalas)</string>
+    <string name="ocr_casing_sentence">Sakinio registras</string>
+    <string name="ocr_casing_lower">mažosios raidės</string>
+    <string name="ocr_casing_upper">DIDŽIOSIOS RAIDĖS</string>
+    <string name="ocr_casing_title_case">Pavadinimo registras (Žodžiai iš didžiosios raidės)</string>
+    <string name="ocr_line_join_title">Eilučių sujungimo formatas</string>
+    <string name="ocr_line_join_newline">Eilučių lūžiai (Numatytasis)</string>
+    <string name="ocr_line_join_space">Vienas tarpas</string>
+    <string name="ocr_line_join_comma">Kablelis ir tarpas (, )</string>
+    <string name="ocr_line_join_bullet">Sąrašo punktai (• )</string>
+    <string name="ocr_line_join_numbered">Sunumeruotas sąrašas (1. 2. 3.)</string>
+    <string name="ocr_dehyphenate">Pašalinti brūkšnelius iš skaldytų žodžių</string>
+    <string name="ocr_dehyphenate_summary">Vėl sujungti žodžius, padalintus per eilučių lūžius brūkšneliais</string>
+    <string name="ocr_normalize_punctuation">Normalizuoti skyrybą ir kabutes</string>
+    <string name="ocr_normalize_punctuation_summary">Konvertuoti išmaniąsias kabutes į standartines ir pataisyti skyrybos ženklų tarpus</string>
+    <string name="ocr_strip_bullets">Pašalinti sąrašo punktus ir žymeklius</string>
+    <string name="ocr_strip_bullets_summary">Pašalinti pradžios punktus, žymimuosius langelius, brūkšnius ir skaičius iš išgautų eilučių</string>
+    <string name="ocr_remove_noise">Filtruoti atsitiktinius triukšmo simbolius</string>
+    <string name="ocr_remove_noise_summary">Atmesti izoliuotus skyrybos ženklus arba pavienius neraidinius artefaktus</string>
+    <string name="ocr_auto_copy">Automatiškai kopijuoti į iškarpinę</string>
+    <string name="ocr_auto_copy_summary">Automatiškai kopijuoti atpažintą tekstą į sistemos iškarpinę po išgavimo</string>
+    <string name="ocr_auto_insert">Automatiškai įterpti į įvesties lauką</string>
+    <string name="ocr_auto_insert_summary">Automatiškai įterpti išgautą tekstą tiesiai į aktyvų teksto lauką</string>
+    <string name="ocr_persist_flash">Prisiminti blykstės būseną</string>
+    <string name="ocr_persist_flash_summary">Išlaikyti žibintuvėlį įjungtą arba išjungtą tarp vaizdo ieškiklio seansų</string>
+    <string name="ocr_script_title">Atpažinimo raštas</string>
+    <string name="ocr_script_all">Universalus (Visi raštai: Devanagari, Azijos ir Lotynų)</string>
+    <string name="ocr_script_devanagari">Devanagari (Hindi, Marathi, Sanskritas, Nepaliečių)</string>
+    <string name="ocr_script_latin">Lotynų (Anglų, Ispanų, Prancūzų ir kt.)</string>
+    <string name="ocr_script_chinese">Kinų</string>
+    <string name="ocr_script_japanese">Japonų</string>
+    <string name="ocr_script_korean">Korėjiečių</string>
+    <string name="ocr_plugin_category">Papildinių valdymas</string>
+    <string name="ocr_permissions_category">Leidimai</string>
+    <string name="ocr_camera_permission">Kameros leidimas</string>
+    <string name="ocr_camera_permission_granted">Leidimas suteiktas</string>
+    <string name="ocr_camera_permission_desc">Paspauskite, kad suteiktumėte kameros leidimą klaviatūroje esančiam vaizdo ieškikliui</string>
+    <string name="ocr_text_options_category">Teksto išgavimas ir formatavimas</string>
+    <string name="ocr_workflow_category">Darbo eiga ir automatizavimas</string>
+    <string name="ocr_camera_category">Kamera ir vaizdo ieškiklis</string>
+    <string name="screenshot">Ekrano kopija</string>
+    <string name="ocr_extract_text_button">Išgauti tekstą</string>
+    <string name="handwriting">Rankraštis</string>
+    <string name="delete_handwriting_model">Ištrinti atsisiųstą modelį</string>
+    <string name="handwriting_model_deleted">Rankraščio modelis ištrintas</string>
+    <string name="handwriting_plugin_required">Reikalingas rankraščio papildinys</string>
+    <string name="handwriting_plugin_summary_text">Prašome įkelti rankraščio papildinio biblioteką, kad būtų įjungtas piešinių atpažinimas.</string>
+    <string name="handwriting_plugin_load_button">Įkelti papildinį</string>
+    <string name="handwriting_hint_write_here">Rašykite čia</string>
+    <string name="autospace_after_emoji">Automatinis tarpas po jaustuko</string>
+    <string name="autospace_after_emoji_summary">Automatiškai įterpti tarpą po jaustuko rašant naują žodį</string>
+    <string name="preserve_space_before_punctuation">Išsaugoti tarpą prieš skyrybos ženklus</string>
+    <string name="preserve_space_before_punctuation_summary">Neištrinti automatiškai tarpo prieš skyrybos ženklus: ]}):;!?,.</string>
+    <string name="touchpad">Jutiklinis kilimėlis</string>
+    <string name="text_edit">Teksto redagavimas</string>
+    <string name="select_mode">Pasirinkimo režimas</string>
+    <string name="pref_inline_calculator_suggestions">Integruoti matematikos skaičiavimai</string>
+    <string name="pref_inline_calculator_suggestions_summary">Siūlyti apskaičiuotus rezultatus rašant (pvz., 25*4=)</string>
+    <string name="touchpad_fullscreen">Viso ekrano jutiklinis kilimėlis</string>
+    <string name="touchpad_fullscreen_summary">Slėpti pasiūlymų juostą ir įrankių juostą, kai aktyvus jutiklinio kilimėlio režimas</string>
+    <string name="languages_title">Kalbos</string>
+    <string name="number_row_in_symbols">Rodyti skaičių eilutę simbolių rodinyje</string>
+    <string name="compact_number_row_in_symbols">Kompaktiška simbolių skaičių eilutė</string>
+    <string name="compact_number_row_in_symbols_summary">Pakeisti pirmąją simbolių eilutę, užuot pridėjus atskirą eilutę</string>
+    <string name="clipboard_search">Iškarpinės paieška</string>
+    <string name="download">Atsisiųsti</string>
+    <string name="downloading">Atsisiunčiama…</string>
+    <string name="download_failed">Atsisiuntimas nepavyko</string>
+    <string name="installed">Įdiegta</string>
+    <string name="voice_input_title">Balso įvestis</string>
+    <string name="pref_voice_language_title">Balso atpažinimo kalba</string>
+    <string name="voice_lang_follow_keyboard">Sekti klaviatūros kalbą</string>
+    <string name="voice_lang_auto_detect">Automatiškai aptikti šnekamąją kalbą</string>
+    <string name="voice_command_executed">Balso komanda įvykdyta</string>
+    <string name="voice_status_connecting">Jungiamasi prie kalbos variklio…</string>
+    <string name="voice_status_listening">Klausoma… kalbėkite dabar</string>
+    <string name="voice_status_processing">Apdorojama…</string>
+    <string name="voice_action_done">Atlikta</string>
+    <string name="voice_provider_title">Balso įvesties teikėjas</string>
+    <string name="voice_provider_summary">Pasirinkti, kaip apdorojama balso dikcija</string>
+    <string name="voice_provider_offline">Balso įvestis neprisijungus (Papildinys)</string>
+    <string name="voice_provider_online">Internetinė AI balso įvestis</string>
+    <string name="voice_provider_third_party">Sistemos / Trečiosios šalies balso įvestis</string>
+    <string name="voice_provider_none">Išjungta</string>
+    <string name="voice_provider_none_summary">Išjungti balso įvestį ir paslėpti mikrofono klavišą</string>
+    <string name="voice_third_party_app_title">Balso rašymo programėlė</string>
+    <string name="voice_third_party_system_default">Sistemos numatytoji (Automatinis aptikimas)</string>
+    <string name="voice_open_system_settings">Valdyti ekranines klaviatūras</string>
+    <string name="voice_open_system_settings_summary">Įjungti arba konfigūruoti įdiegtas balso rašymo programėles „Android“ nustatymuose</string>
+    <string name="voice_app_not_enabled">Balso rašymo programėlė įdiegta, bet neįjungta. Įjunkite ją „Android“ nustatymuose → Ekraninė klaviatūra.</string>
+    <string name="voice_no_app_found">Balso rašymo programėlė nerasta. Įdiekite tokią programėlę kaip FUTO Voice Input arba įjunkite balso įvestį neprisijungus LeanType nustatymuose.</string>
+    <string name="floating">Plaukiojanti</string>
+    <string name="proofread">Korektūra</string>
+    <string name="api_error_rate_limit">Pasiektas užklausų limitas. Palaukite šiek tiek ir bandykite dar kartą.</string>
+    <string name="api_error_service_unavailable">Paslauga laikinai nepasiekiama. Pabandykite dar kartą vėliau.</string>
+    <string name="gemini_api_key_title">Gemini API raktas</string>
+    <string name="gemini_api_key_summary">Įveskite savo Google Gemini API raktą korektūrai</string>
+    <string name="gemini_api_key_hint">Įveskite API raktą</string>
+    <string name="get_api_key">Gauti API raktą</string>
+    <string name="gemini_model_title">Gemini modelis</string>
+    <string name="gemini_model_summary">Pasirinkite AI modelį korektūrai</string>
+    <string name="gemini_api_key_valid">API raktas galioja!</string>
+    <string name="ai_provider_title">AI teikėjas</string>
+    <string name="ai_provider_summary">Pasirinkti AI paslaugą korektūrai</string>
+    <string name="ai_provider_gemini">Google Gemini</string>
+    <string name="split_toolbar">Padalinta įrankių juosta</string>
+    <string name="split_toolbar_summary">Atskirti pasiūlymus nuo įrankių juostos</string>
+    <string name="auto_span_toolbar_keys">Automatiškai ištempti įrankių juostos klavišus</string>
+    <string name="auto_span_toolbar_keys_summary">Išplėsti įrankių juostos klavišus, kad užpildytų prieinamą laisvą vietą</string>
+    <string name="show_download_button_in_toolbar">Rodyti atsisiuntimo mygtuką įrankių juostoje</string>
+    <string name="show_download_button_in_toolbar_summary">Rodyti žodyno atsisiuntimo piktogramą pasiūlymų juostoje, kai trūksta pagrindinio žodyno</string>
+    <string name="ai_provider_huggingface">Groq</string>
+    <string name="ai_provider_openai">Suderinamas su HF/OpenAI</string>
+    <string name="huggingface_token_title">API prieigos raktas</string>
+    <string name="huggingface_token_summary">Įveskite savo HuggingFace arba su OpenAI suderinamą API raktą</string>
+    <string name="groq_token_title">API prieigos raktas</string>
+    <string name="groq_token_summary">Įveskite savo Groq API raktą</string>
+    <string name="groq_token_hint">Įveskite API raktą</string>
+    <string name="huggingface_token_hint">Įveskite API raktą</string>
+    <string name="get_groq_key">Gauti Groq raktą</string>
+    <string name="get_huggingface_key">Gauti API prieigos raktą</string>
+    <string name="huggingface_no_token">API prieigos raktas nenustatytas. Eikite į Nustatymai → AI integracija.</string>
+    <string name="huggingface_model_title">Modelis</string>
+    <string name="huggingface_model_summary">Pasirinkti Groq modelį</string>
+    <string name="huggingface_model_hint">modelio-pavadinimas</string>
+    <string name="huggingface_no_model">Modelis nesukonfigūruotas. Eikite į Nustatymai → AI integracija.</string>
+    <string name="backup_category_layouts">Išdėstymai</string>
+    <string name="backup_category_theme">Tema ir pasirinktiniai fonai</string>
+    <string name="backup_category_clipboard">Iškarpinės istorija</string>
+    <string name="backup_category_general">Bendrieji nustatymai</string>
+    <string name="backup_select_items">Pasirinkite elementus, kuriuos norite įtraukti:</string>
+    <string name="offline_keep_model_loaded_title">Išlaikyti modelį įkeltą</string>
+    <string name="offline_keep_model_loaded_summary">Išlaikyti AI modelį neprisijungus atmintyje, kad būtų išvengta delsos įkeliant iš naujo (naudoja daugiau RAM)</string>
+    <string name="translate">Versti</string>
+    <string name="translate_error">Vertimas nepavyko: %s</string>
+    <string name="translate_no_text">Nėra teksto vertimui</string>
+    <string name="translate_target_language_title">Vertimo tikslinė kalba</string>
+    <string name="translate_target_language_summary">Pasirinkti kalbą, į kurią versti</string>
+    <string name="translate_model_title">Vertimo modelis</string>
+    <string name="translate_model_summary">Pasirinkti AI modelį vertimui. Palikite tuščią, kad naudotumėte korektūros modelį.</string>
+    <string name="voice_model_title">Balso modelis</string>
+    <string name="voice_model_summary">Pasirinkti AI modelį balso transkripcijai</string>
+    <string name="plugins_title">Papildiniai</string>
+    <string name="translation_settings_title">Vertimas</string>
+    <string name="translation_engine_title">Vertimo variklis</string>
+    <string name="translation_engine_summary">Pasirinkti vertimo posistemę (Papildinys arba AI)</string>
+    <string name="pref_translation_mode_title">Vertimo režimas</string>
+    <string name="pref_translation_mode_auto">Automatinis (Pirmiausia neprisijungus, tada internete)</string>
+    <string name="pref_translation_mode_offline_only">Tik neprisijungus (ML Kit modeliai įrenginyje)</string>
+    <string name="pref_translation_mode_online_only">Tik internete (Google Web)</string>
+    <string name="offline_translation_models_title">Vertimo neprisijungus modeliai</string>
+    <string name="offline_translation_models_summary">Atsisiųsti ir valdyti kalbos modelius įrenginyje (kiekvienas ~30 MB)</string>
+    <string name="translation_model_not_downloaded">Modelis neprisijungus neatsisiųstas. Atsisiųskite Nustatymai → Vertimas.</string>
+    <string name="translation_specific_model_not_downloaded">%s modelis neatsisiųstas. Atsisiųskite Nustatymai → Vertimas.</string>
+    <string name="translation_switching_to_ai">%s modelis papildinyje nerastas. Perjungiama į AI…</string>
+    <string name="translation_plugin_fallback_to_ai">Papildinys nepasiekiamas. Perjungiama į AI…</string>
+    <string name="translate_source_language_title">Vertimo šaltinio kalba</string>
+    <string name="translate_source_language_summary">Pasirinkti šaltinio kalbą arba automatinį aptikimą</string>
+    <string name="translate_language_auto">Automatinis aptikimas</string>
+    <string name="translate_language_keyboard">Numatytoji</string>
+    <string name="translate_language_keyboard_short">Numatytoji</string>
+    <string name="toolbar_keys_alignment">Įrankių juostos klavišų lygiavimas</string>
+    <string name="toolbar_keys_alignment_summary">Lygiuoti klavišus įrankių juostoje ir iškarpinės juostoje</string>
+    <string name="toolbar_keys_alignment_left">Kairėje</string>
+    <string name="toolbar_keys_alignment_center">Centre</string>
+    <string name="toolbar_keys_alignment_right">Dešinėje</string>
+    <string name="toolbar_long_press_hint">Rodyti ilgo paspaudimo patarimų tabletes</string>
+    <string name="toolbar_long_press_hint_summary">Rodyti tabletes ant įrankių juostos klavišų, kurie turi ilgo paspaudimo veiksmą</string>
+    <string name="prefs_popup_keys_vertical_offset">Ilgo paspaudimo iššokančiojo lango pozicija</string>
+    <string name="prefs_narrow_key_gaps_level">Susiaurinimo lygis</string>
+    <string name="custom_emoji_font">Nustatyti pasirinktinį jaustukų šriftą iš failo</string>
+    <string name="prefs_use_system_emoji">Naudoti sistemos jaustukų šriftą</string>
+    <string name="prefs_use_system_emoji_summary">Naudoti sistemos jaustukų šriftą nustatymuose ir paieškoje (paleidžia programėlę iš naujo)</string>
+    <string name="edit">Redaguoti</string>
+    <string name="add_custom_layout">Pridėti pasirinktinį išdėstymą</string>
+    <string name="layout_custom1">Pasirinktinis išdėstymas 1</string>
+    <string name="layout_custom2">Pasirinktinis išdėstymas 2</string>
+    <string name="layout_custom3">Pasirinktinis išdėstymas 3</string>
+    <string name="layout_custom4">Pasirinktinis išdėstymas 4</string>
+    <string name="layout_custom5">Pasirinktinis išdėstymas 5</string>
+    <string name="layout_functional_keys_khipro">Funkciniai klavišai (Khipro)</string>
+    <string name="layout_emoji_bottom_row_with_action">Apatinė jaustukų eilutė su veiksmo klavišu</string>
+    <string name="layout_clip_bottom_row_with_action">Apatinė iškarpinės eilutė su veiksmo klavišu</string>
+    <string name="prefs_keypress_vibration_amplitude_settings">Klavišo paspaudimo vibracijos stiprumas</string>
+    <string name="prefs_keypress_sound_style_settings">Klavišo paspaudimo garso stilius</string>
+    <string name="prefs_keypress_sound_style_system">Sistemos numatytasis</string>
+    <string name="prefs_keypress_sound_style_dialog_title">Klavišo paspaudimo garso stilius</string>
+    <string name="sound_packs_title">Klavišo paspaudimo garsas</string>
+    <string name="prefs_sound_acoustics_category">Akustika ir atkūrimas</string>
+    <string name="prefs_sound_pitch_scale">Garso aukščio poslinkis</string>
+    <string name="prefs_sound_random_pitch">Atsitiktinis garso aukščio svyravimas</string>
+    <string name="prefs_sound_random_pitch_summary">Subtilūs mikro garso aukščio svyravimai kiekvienam paspaudimui, kad būtų išvengta pasikartojančio garso nuovargio</string>
+    <string name="prefs_sound_stereo_pan">Erdvinis stereo panoramavimas</string>
+    <string name="prefs_sound_stereo_pan_summary">Panoramuoti garsą į kairę arba į dešinę, atsižvelgiant į klavišo padėtį klaviatūroje</string>
+    <string name="prefs_sound_dynamic_velocity">Dinaminis rašymo greitis</string>
+    <string name="prefs_sound_dynamic_velocity_summary">Subtiliai paryškina garsumą greito rašymo pliūpsnių metu</string>
+    <string name="prefs_sound_system_category">Sistema ir profiliai</string>
+    <string name="prefs_sound_mute_in_silent">Nutildyti tyliame / vibracijos režime</string>
+    <string name="prefs_sound_mute_in_silent_summary">Slopinti klavišo paspaudimo garsą, kai įrenginio skambutis nustatytas į tylų arba vibraciją</string>
+    <string name="prefs_sound_mute_in_dnd">Nutildyti režime &quot;Netrukdyti&quot;</string>
+    <string name="prefs_sound_mute_in_dnd_summary">Slopinti klavišo paspaudimo garsą, kai aktyvus režimas &quot;Netrukdyti&quot;</string>
+    <string name="prefs_sound_play_over_bluetooth">Groti pasirinktinius garsus per Bluetooth</string>
+    <string name="prefs_sound_play_over_bluetooth_summary">Groti pasirinktinio garso paketo garsus per Bluetooth įrenginius. Kai išjungta, grįžtama prie vietinių sistemos paspaudimų, kad nebūtų pertraukiamas automobilio radijo ar medijos atkūrimas.</string>
+    <string name="prefs_sound_balance_category">Klavišo garso balansas</string>
+    <string name="prefs_sound_vol_space">Tarpo klavišo garsumas</string>
+    <string name="prefs_sound_vol_delete">Naikinimo klavišo garsumas</string>
+    <string name="prefs_sound_vol_enter">Enter klavišo garsumas</string>
+    <string name="prefs_sound_vol_modifiers">Modifikatorių garsumas (Shift ir simboliai)</string>
+    <string name="no_dictionary_message">&quot;Be žodyno gausite pasiūlymų tik anksčiau įvestam tekstui.&lt;br&gt;
+         Galite atsisiųsti žodynus %1$s arba patikrinti, ar &quot;%2$s&quot; žodyną galima atsisiųsti tiesiogiai %3$s.&quot;</string>
+    <string name="user_dict_clear_all_confirmation">Ar tikrai norite išvalyti visus žodžius iš šio žodyno?</string>
+    <string name="key_border_radius">Klavišo kampo spindulys</string>
+    <string name="key_border_radius_functional">Funkcinio klavišo kampo spindulys</string>
+    <string name="key_border_radius_action">Veiksmo klavišo kampo spindulys</string>
+    <string name="key_preview_width_scale">Klavišo iškylančiojo lango plotis</string>
+    <string name="key_preview_height_scale">Klavišo iškylančiojo lango aukštis</string>
+    <string name="key_preview_radius">Klavišo iškylančiojo lango kampo spindulys</string>
+    <string name="theme_name_mint_and_pink">Mėtų ir rožinė</string>
+    <string name="theme_name_leanbitlab_light">LeanBitLab šviesi</string>
+    <string name="theme_name_leanbitlab_dark">LeanBitLab tamsi</string>
+    <string name="sponsor_dialog_title">Remti šį projektą</string>
+    <string name="sponsor_dialog_message">Šis projektas yra visiškai bendruomenės valdomas ir priklauso nuo aukų, kad kūrimas išliktų gyvas. Jei ši klaviatūra jums naudinga, apsvarstykite galimybę paremti!</string>
+    <string name="sponsor_dialog_never_show_again">Daugiau nerodyti</string>
+    <string name="sponsor_dialog_not_now">Ne dabar</string>
+    <string name="about_features_link">Eiti į FEATURES.md</string>
+    <string name="about_features_link_description">Pagrindinių funkcijų sąrašas ir klaviatūros vadovas</string>
+    <string name="settings_screen_updates">Atnaujinimai</string>
+    <string name="updates_check_title">Tikrinti, ar yra atnaujinimų</string>
+    <string name="updates_checking">Tikrinama, ar yra atnaujinimų…</string>
+    <string name="updates_up_to_date">Naudojate naujausią versiją</string>
+    <string name="updates_auto_check_title">Automatiškai tikrinti atnaujinimus</string>
+    <string name="updates_auto_check_summary">Periodiškai fone tikrinti, ar yra naujų leidimų</string>
+    <string name="updates_frequency_title">Tikrinimo dažnumas</string>
+    <string name="updates_support_title">Paremti kūrimą</string>
+    <string name="updates_support_summary" formatted="false">LeanType yra 100% nemokama, atvirojo kodo ir nepriklausoma. Jūsų parama tiesiogiai padeda mums tęsti aktyvų kūrimą!</string>
+    <string name="updates_github_sponsor_title">GitHub Sponsors</string>
+    <string name="updates_github_sponsor_desc">Remkite kas mėnesį arba vieną kartą per GitHub Sponsors</string>
+    <string name="updates_opencollective_title">Paaukoti per Open Collective</string>
+    <string name="updates_opencollective_desc">Paremkite mūsų atvirojo kodo kūrimą per Open Collective</string>
+    <string name="updates_community_title">Bendruomenė ir socialiniai tinklai</string>
+    <string name="updates_community_summary">Prisijunkite prie mūsų oficialių kanalų, kad gautumėte atnaujinimų, atsiliepimų ir dalyvautumėte diskusijose</string>
+    <string name="social_website">Svetainė</string>
+    <string name="social_telegram">Telegram</string>
+    <string name="social_reddit">Reddit</string>
+    <string name="social_x">X</string>
+    <string name="social_youtube">YouTube</string>
+    <string name="libraries_hub_title">Bibliotekos</string>
+    <string name="libraries_hub_emoji_title">Jaustukų bibliotekos</string>
+    <string name="libraries_hub_handwriting_title">Rankraščio įvesties papildinys</string>
+    <string name="pref_handwriting_language_title">Rankraščio kalba</string>
+    <string name="handwriting_lang_follow_keyboard">Sekti klaviatūros kalbą</string>
+    <string name="libraries_status_active">Aktyvi</string>
+    <string name="libraries_status_not_installed">Neįdiegta</string>
+    <string name="log_options_title">Žurnalo parinktys</string>
+    <string name="save_log_to_file">Išsaugoti į failą</string>
+    <string name="clear_log">Išvalyti žurnalą</string>
+    <string name="share_log">Dalintis žurnalu</string>
+    <string name="log_cleared">Žurnalas išvalytas</string>
+    <string name="direct_ime_switch_title">Tiesioginio perjungimo tikslinis IME</string>
+    <string name="direct_ime_switch_summary">Įvesties metodas, į kurį tiesiogiai perjungiama naudojant pasirinktinio klavišo kodo parinktį</string>
+    <string name="direct_ime_switch_none">Nėra</string>
+    <string name="app_language_title">Programėlės kalba</string>
+    <string name="app_language_summary">Pakeisti nustatymų ekrano ir klaviatūros sąsajos kalbą</string>
+    <string name="app_language_system">Sistemos numatytoji</string>
+    <string name="settings_screen_ai_integration">AI integracija</string>
+    <string name="custom_ai_keys_title">Pasirinktiniai AI klavišai</string>
+    <string name="custom_ai_keys_summary">Tinkinti numeruotus įrankių juostos klavišus su savo užklausomis</string>
+    <string name="hidden_features_message">► Ilgas prisegtų įrankių juostos klavišų paspaudimas suteikia papildomų funkcijų: &lt;br&gt;
+ \n\t• iškarpinė &amp;#65515; įklijuoti &lt;br&gt;
+ \n\t• perkelti kairėn/dešinėn &amp;#65515; žodis kairėn/dešinėn &lt;br&gt;
+ \n\t• perkelti aukštyn/žemyn &amp;#65515; puslapis aukštyn/žemyn &lt;br&gt;
+ \n\t• žodis kairėn/dešinėn &amp;#65515; eilutės pradžia/pabaiga &lt;br&gt;
+ \n\t• puslapis aukštyn/žemyn &amp;#65515; puslapio pradžia/pabaiga &lt;br&gt;
+ \n\t• kopijuoti &amp;#65515; iškirpti &lt;br&gt;
+ \n\t• pasirinkti žodį &amp;#8596; pasirinkti viską &lt;br&gt;
+ \n\t• atšaukti &amp;#8596; perdaryti &lt;br&gt; &lt;br&gt;
+ \n► Ilgas klavišų paspaudimas pasiūlymų juostos įrankių juostoje prisega juos prie pasiūlymų juostos. &lt;br&gt; &lt;br&gt;
+ \n► Ilgai paspauskite kablelio klavišą, kad pasiektumėte iškarpinės rodinį, jaustukų rodinį, vienos rankos režimą, nustatymus arba perjungtumėte kalbą: &lt;br&gt;
+ \n\t• Jaustukų rodinys ir kalbos perjungimas išnyks, jei turite įjungtą atitinkamą klavišą; &lt;br&gt;
+ \n\t• Kai kuriuose išdėstymuose tai ne kablelio klavišas, o klavišas toje pačioje pozicijoje (pvz., Dvorak išdėstyme tai \\\'q\\\'). &lt;br&gt; &lt;br&gt;
+ \n► Kai įjungtas incognito režimas, jokie žodžiai nebus mokomi ir jokie jaustukai nebus pridedami prie naujausių. &lt;br&gt; &lt;br&gt;
+ \n► Paspauskite incognito piktogramą, kad pasiektumėte įrankių juostą. &lt;br&gt; &lt;br&gt;
+ \n► Slenkanti klavišų įvestis: Braukite nuo Shift iki kito klavišo, kad įvestumėte vieną didžiąją raidę: &lt;br&gt;
+ \n\t• Tai taip pat veikia \\\'?123\\\' klavišui, kad įvestumėte vieną simbolį iš simbolių klaviatūros, ir susijusiems klavišams. &lt;br&gt; &lt;br&gt;
+ \n► Laikykite Shift arba simbolio klavišą, paspauskite vieną ar daugiau klavišų, tada atleiskite Shift arba simbolio klavišą, kad grįžtumėte į ankstesnę klaviatūrą. &lt;br&gt; &lt;br&gt;
+ \n► Ilgai paspauskite pasiūlymą pasiūlymų juostoje, kad pamatytumėte daugiau pasiūlymų, ir naikinimo mygtuką, kad pašalintumėte šį pasiūlymą. &lt;br&gt; &lt;br&gt;
+ \n► Braukite aukštyn nuo pasiūlymo, kad atidarytumėte daugiau pasiūlymų, ir atleiskite ant pasiūlymo, kad jį pasirinktumėte. &lt;br&gt; &lt;br&gt;
+ \n► Ilgai paspauskite įrašą iškarpinės istorijoje, kad jį prisegtumėte (laikykite iškarpinėje, kol atsegsite). &lt;br&gt; &lt;br&gt;
+ \n► Braukite kairėn iškarpinės rodinyje, kad pašalintumėte įrašą (išskyrus atvejus, kai jis prisegtas) &lt;br&gt; &lt;br&gt;
+ \n► Pasirinkite tekstą ir paspauskite Shift, kad perjungtumėte tarp didžiųjų, mažųjų raidžių ir žodžių rašymo iš didžiosios raidės. &lt;br&gt; &lt;br&gt;
+ \n► Galite pridėti žodynus atidarydami juos failų naršyklėje: &lt;br&gt;
+ \n\t• Tai veikia tik su &lt;i&gt;content-uris&lt;/i&gt;, o ne su &lt;i&gt;file-uris&lt;/i&gt;, o tai reiškia, kad tai gali neveikti su kai kuriomis failų naršyklėmis. &lt;br&gt; &lt;br&gt;
+ \n► Naudotojams, darantiems rankines atsargines kopijas su root prieiga: &lt;br&gt;
+ \n\t• Nuo Android 7, bendrų nustatymų failas nėra numatytojoje vietoje, nes programėlė naudoja %s. Tai būtina, kad nustatymus būtų galima nuskaityti prieš atrakinant įrenginį, pvz., paleidžiant; &lt;br&gt;
+ \n\t• Failas yra /data/user_de/0/package_id/shared_prefs/, nors tai gali priklausyti nuo įrenginio ir Android versijos. &lt;br&gt; &lt;br&gt;
+ \n&lt;i&gt;&lt;b&gt;Derinimo režimas / derinimo APK&lt;/b&gt;&lt;/i&gt; &lt;br&gt; &lt;br&gt;
+ \n► Ilgai paspauskite pasiūlymą, kad pamatytumėte šaltinio žodyną. &lt;br&gt; &lt;br&gt;
+ \n► Naudojant derinimo APK, derinimo nustatymus galite rasti Išplėstiniuose nustatymuose, nors jų naudingumas yra ribotas, išskyrus žodynų iškrovimą į žurnalą. &lt;br&gt;
+ \n\t• Išleidimo APK versijai, reikia kelis kartus paspausti versiją skiltyje &lt;i&gt;Apie&lt;/i&gt;, tada derinimo nustatymus galėsite rasti &lt;i&gt;Išplėstiniuose nustatymuose&lt;/i&gt;. &lt;br&gt;
+ \n\t• Įjungus &lt;i&gt;Rodyti pasiūlymų informaciją&lt;/i&gt;, pasiūlymai turės mažus skaičius viršuje, rodančius vidinį balą ir šaltinio žodyną. &lt;br&gt; &lt;br&gt;
+ \n► Programėlės strigties atveju, atidarius nustatymus, būsite paklausti, ar norite gauti strigčių žurnalus. &lt;br&gt; &lt;br&gt;
+ \n► Naudojant daugiakalbį rašymą, tarpo klavišas rodys pasitikėjimo vertę, naudojamą šiuo metu naudojamos kalbos nustatymui. &lt;br&gt; &lt;br&gt;
+ \n► Pasiūlymai turės mažus skaičius viršuje, rodančius vidinį balą ir šaltinio žodyną (galima išjungti).</string>
+    <string name="space_swipe_touchpad_mode_entry">Jutiklinio kilimėlio režimas</string>
+    <string name="touchpad_sensitivity">Jutiklinio kilimėlio jautrumas</string>
+    <string name="force_auto_caps_title">Priverstinis automatinis didžiųjų raidžių rašymas</string>
+    <string name="force_auto_caps_summary">Priversti rašyti sakinius iš didžiosios raidės visuose teksto laukuose, išskyrus slaptažodžius</string>
+    <string name="toolbar_only_with_hw_keyboard">Rodyti tik įrankių juostą su fizine klaviatūra</string>
+    <string name="toolbar_only_with_hw_keyboard_summary">Vis tiek reikia įjungti virtualios klaviatūros rodymą sistemos nustatymuose</string>
+    <string name="auto_show_toolbar_open">Automatiškai rodyti įrankių juostą atidarant</string>
+    <string name="auto_show_toolbar_select">Automatiškai rodyti įrankių juostą pasirenkant</string>
+    <string name="auto_show_toolbar_select_summary">Rodyti įrankių juostą pasirenkant tekstą</string>
+    <string name="auto_show_toolbar_no_suggestions">Automatiškai rodyti įrankių juostą, kai nėra pasiūlymų</string>
+    <string name="auto_show_toolbar_no_suggestions_summary">Rodyti įrankių juostą, kai nėra žodžių pasiūlymų</string>
+    <string name="auto_hide_pinned_keys">Automatiškai slėpti prisegtus klavišus</string>
+    <string name="auto_hide_pinned_keys_summary">Slėpti prisegtus klavišus, kai įrankių juosta išskleista</string>
+    <string name="remember_toolbar_state">Prisiminti įrankių juostos būseną</string>
+    <string name="remember_toolbar_state_summary">Išlaikyti įrankių juostą išskleistą arba suskleistą tarp seansų ir rašant</string>
+    <string name="close_translate_language_selector">Uždaryti kalbos pasirinkimą</string>
+    <string name="offline_model_title">Modelis neprisijungus</string>
+    <string name="offline_model_summary">Valdyti vietinį LLM</string>
+    <string name="offline_max_tokens_title">Maksimalus AI neprisijungus žetonų skaičius</string>
+    <string name="offline_max_tokens_custom_option">Pasirinktinis…</string>
+    <string name="offline_max_tokens_custom_desc">Pasirinktinis (%1$d žetonų)</string>
+    <string name="offline_temp_title">Temperatūra</string>
+    <string name="offline_top_p_title">Top-P (Branduolio ėmimas)</string>
+    <string name="offline_top_k_title">Top-K</string>
+    <string name="offline_min_p_title">Min-P</string>
+    <string name="offline_show_thinking_title">Rodyti mąstymą</string>
+    <string name="offline_show_thinking_summary">Rodyti samprotavimo procesą ir vidinius mąstymo žetonus, jei modelis juos generuoja</string>
+    <string name="cloud_ai_max_tokens_title">Maksimalus debesijos AI žetonų skaičius</string>
+    <string name="cloud_ai_max_tokens_summary">Maksimalus AI sugeneruotų atsakymų ilgis</string>
+    <string name="cloud_ai_max_tokens_custom_option">Pasirinktinis…</string>
+    <string name="cloud_ai_max_tokens_custom_desc">Pasirinktinis (%1$d žetonų)</string>
+    <string name="image_pasting_not_supported">Ši programėlė nepalaiko vaizdų įklijavimo</string>
+    <string name="clear_emoji_history_title">Išvalyti jaustukų istoriją</string>
+    <string name="floating_keyboard_drag_handle">Vilkite, kad perkeltumėte klaviatūrą</string>
+    <string name="floating_keyboard_resize_handle">Vilkite, kad pakeistumėte klaviatūros dydį</string>
+    <string name="floating_keyboard_dock_handle">Pritvirtinti klaviatūrą</string>
+    <string name="remember_floating_keyboard_title">Prisiminti plaukiojantį režimą</string>
+    <string name="remember_floating_keyboard_summary">Vėl atidaryti klaviatūrą plaukiojančiu režimu, kai rašymas prasideda iš naujo, jei ji buvo plaukiojanti paskutinį kartą</string>
+    <string name="persist_text_edit_mode_title">Išlaikyti teksto redagavimo režimą</string>
+    <string name="persist_text_edit_mode_summary">Neišeiti iš teksto redagavimo režimo, kai įvestis baigiama</string>
+    <string name="disable_multi_word_suggestions_title">Išjungti kelių žodžių pasiūlymus</string>
+    <string name="disable_multi_word_suggestions_summary">Neleisti pasiūlymų, susidedančių iš kelių sujungtų žodžių (rekomenduojama turkų kalbai)</string>
+    <string name="upgrade">Atnaujinti</string>
+    <string name="dictionary_update_available">Yra atnaujinimas</string>
+    <string name="dictionary_source_title">Žodynų saugykla</string>
+    <string name="dictionary_source_summary">Naršyti arba atsisiųsti žodynus tiesiogiai naršyklėje</string>
+    <string name="text_expander_title">Teksto plėtiklis</string>
+    <string name="text_expander_enable_title">Įjungti teksto plėtiklį</string>
+    <string name="text_expander_enable_summary">Automatiškai išplėsti sparčiuosius klavišus po tarpo arba skyrybos ženklo natyviai ir saugiai.</string>
+    <string name="text_expander_immediate_title">Išplėsti iš karto</string>
+    <string name="text_expander_immediate_summary">Išplėsti sparčiuosius klavišus iš karto, nepaspaudžiant tarpo.</string>
+    <string name="text_expander_backspace_undo_title">Naikinimo klavišas atšaukia išplėtimą</string>
+    <string name="text_expander_backspace_undo_summary">Grąžinti išplėstą tekstą atgal į spartųjį klavišą paspaudus naikinimo klavišą.</string>
+    <string name="text_expander_custom_shortcuts_title">Pasirinktiniai spartieji klavišai</string>
+    <string name="text_expander_add_shortcut">Pridėti spartųjį klavišą</string>
+    <string name="text_expander_edit_shortcut">Redaguoti spartųjį klavišą</string>
+    <string name="text_expander_prefix_title">Priešdėlis (neprivaloma)</string>
+    <string name="text_expander_shortcut_title">Spartusis klavišas (pvz., \'brb\')</string>
+    <string name="text_expander_regex_pattern_title">Regex šablonas</string>
+    <string name="text_expander_regex_title">Reguliarusis reiškinys</string>
+    <string name="text_expander_regex_invalid">⚠️ Neteisingas reguliariojo reiškinio šablonas</string>
+    <string name="text_expander_template_title">Šablono išplėtimas</string>
+    <string name="text_expander_template_hint" formatted="false">Tuoj grįšiu! arba Mano el. paštas yra %clipboard%</string>
+    <string name="text_expander_quick_placeholders_title">Greiti užpildai (paspauskite, kad įterptumėte žymekliu):</string>
+    <string name="custom_ai_keys_what_are_keywords">Kas yra raktažodžiai?</string>
+    <string name="custom_ai_keys_keywords_description">Raktažodžiai (pvz., #proofread arba #summarize) veikia kaip greitos instrukcijos AI. Pasirinkite juos konfigūruodami klavišą, kad apibrėžtumėte jo elgesį. Taip pat turite pridėti savo pasirinktinę užklausą, kad sukurtumėte klavišą.</string>
+    <string name="custom_ai_keys_show_tags_title">Rodyti žymas klaviatūroje</string>
+    <string name="custom_ai_keys_show_tags_summary">Kai įjungta, pasirinktinės žymos bus rodomos kaip teminės kapsulės klaviatūros įrankių juostoje, o ne numatytoji AI piktograma.</string>
+    <string name="custom_ai_keys_not_configured">Nesukonfigūruota</string>
+    <string name="custom_ai_keys_configure_title">Konfigūruoti klavišą %1$d</string>
+    <string name="custom_ai_keys_config_instruction">Pasirinkite raktažodžius, kad apibrėžtumėte elgesį, ir sujunkite juos su savo pasirinktinėmis instrukcijomis.\n\nPavyzdys: Pasirinkite #editor ir įveskite &quot;Išversti į prancūzų kalbą&quot;, kad sukurtumėte specializuotą vertimo klavišą.\n\nPastaba: Turite pateikti ir pasirinktinę užklausą, ir pasirinkti bent vieną raktažodį, kad išsaugotumėte.</string>
+    <string name="custom_ai_keys_prompt_label">Pasirinktinė užklausa klavišui %1$d</string>
+    <string name="custom_ai_keys_tag_label">Žyma / Etiketė (pvz., \'Prancūzų\', \'Gramatika\', \'Perrašyti\')</string>
+    <string name="custom_ai_keys_selected_functions">Pasirinktos raktažodžių funkcijos:</string>
+    <string name="settings_category_window_modes">Langų ir plaukiojantys režimai</string>
+    <string name="settings_category_key_appearance">Klavišų išvaizda ir patarimai</string>
+    <string name="app_quirks_title">Programėlių profiliai</string>
+    <string name="app_quirks_summary">Klaviatūros elgsena kiekvienai programėlei, suderinamumas su internetu ir automatinis incognito</string>
+    <string name="app_quirks_force_web_editor">Interneto redaktoriaus suderinamumas</string>
+    <string name="app_quirks_force_web_editor_summary">Priversti saugų interneto naikinimo klavišą, paketinį sinchronizavimą ir talpyklos apėjimą teksto laukams</string>
+    <string name="app_quirks_force_incognito">Automatinis incognito</string>
+    <string name="app_quirks_force_incognito_summary">Niekada nemokyti įvestų žodžių ir neįrašyti istorijos rašant šioje programėlėje</string>
+    <string name="app_quirks_force_non_incognito">Priversti ne incognito</string>
+    <string name="app_quirks_force_non_incognito_summary">Perrašyti incognito žymas (pvz., IME_FLAG_NO_PERSONALIZED_LEARNING), kad būtų įjungti įprasti pasiūlymai ir mokymasis</string>
+    <string name="app_quirks_strip_no_enter">Pašalinti No-Enter žymą</string>
+    <string name="app_quirks_strip_no_enter_summary">Rodyti veiksmo klavišą, net kai programėlė nustato IME_FLAG_NO_ENTER_ACTION (pvz., Pixel Launcher)</string>
+    <string name="app_quirks_enter_action">Veiksmo klavišo perrašymas</string>
+    <string name="app_quirks_enter_action_default">Sistemos numatytasis</string>
+    <string name="app_quirks_enter_action_none">Priversti naują eilutę (Nėra)</string>
+    <string name="app_quirks_enter_action_send">Priversti siųsti</string>
+    <string name="app_quirks_enter_action_search">Priversti ieškoti</string>
+    <string name="app_quirks_enter_action_go">Priversti eiti</string>
+    <string name="app_quirks_enter_action_next">Priversti kitą</string>
+    <string name="app_quirks_enter_action_done">Priversti atlikta</string>
+    <string name="app_quirks_badge_web">Internetas</string>
+    <string name="app_quirks_badge_incognito">Inkognito</string>
+    <string name="app_quirks_badge_non_incognito">Ne inkognito</string>
+    <string name="app_quirks_badge_action">Veiksmas</string>
+    <string name="app_quirks_badge_no_enter">No-Enter pašalinimas</string>
+    <string name="app_quirks_badge_default">Numatytasis profilis</string>
+    <string name="app_quirks_filter_configured">Tik sukonfigūruoti</string>
+    <string name="app_quirks_reset_default">Atstatyti į numatytuosius</string>
+    <string name="app_quirks_force_direct_commit">Priversti tiesioginį teksto fiksavimą</string>
+    <string name="app_quirks_force_direct_commit_summary">Apeiti kuriamus diapazonus ir fiksuoti simbolius tiesiogiai į įvesties ryšį (pataiso sugedusius teksto stebėtojus)</string>
+    <string name="app_quirks_allow_symbol_composing">Leisti simbolių kūrimą</string>
+    <string name="app_quirks_allow_symbol_composing_summary">Išlaikyti simbolius, pvz., pabraukimus, kuriamų žodžių viduje, užuot fiksavus iš karto (pataiso Tasker kintamųjų laukus)</string>
+    <string name="app_quirks_disable_auto_space">Išjungti automatinius tarpus</string>
+    <string name="app_quirks_disable_auto_space_summary">Niekada neįterpti automatinių tarpų prieš arba po skyrybos ženklų ir simbolių</string>
+    <string name="app_quirks_badge_direct_commit">Tiesioginis įvedimas</string>
+    <string name="app_quirks_badge_symbol_composing">Simbolių komponavimas</string>
+    <string name="app_quirks_badge_no_auto_space">Be automatinio tarpo</string>
+    <string name="app_quirks_allow_type_null">Leisti neredaguojamuose laukuose</string>
+    <string name="app_quirks_allow_type_null_summary">Išlaikyti klaviatūrą prieinamą, net kai programėlė nenurodo redaguojamo teksto lauko (InputType.TYPE_NULL)</string>
+    <string name="app_quirks_badge_allow_type_null">TYPE_NULL</string>
+    <string name="app_quirks_autocorrect_title">Automatinis taisymas</string>
+    <string name="app_quirks_autocorrect_default">Sekti globalius nustatymus</string>
+    <string name="app_quirks_autocorrect_enable">Visada įjungta</string>
+    <string name="app_quirks_autocorrect_disable">Visada išjungta</string>
+    <string name="app_quirks_badge_autocorrect_on">Automatinis taisymas ĮJUNGTAS</string>
+    <string name="app_quirks_badge_autocorrect_off">Automatinis taisymas IŠJUNGTAS</string>
+    <string name="huggingface_endpoint_title">API galinis taškas</string>
+    <string name="huggingface_endpoint_summary">API galinio taško URL</string>
+    <string name="huggingface_endpoint_hint">https://api.groq.com/openai/v1/chat/completions</string>
+    <string name="insecure_connection_blocked">Nesaugus HTTP ryšys užblokuotas. Įjunkite \'Leisti nesaugius ryšius\' AI nustatymuose.</string>
+    <string name="ai_allow_insecure_connections_title">Leisti nesaugius ryšius</string>
+    <string name="ai_allow_insecure_connections_summary">Leisti HTTP ryšius ir nepaisyti SSL sertifikato klaidų. Įspėjimas: įvestis tampa pažeidžiama pasiklausymui vietiniame tinkle.</string>
+<string name="suggestions_count_in_strip">Pasiūlymų skaičius</string>
+    <string name="suggestions_count_in_strip_summary">Kiek pasiūlymų žodžių vienu metu rodyti pasiūlymų juostoje</string>
+    <string name="prefs_physical_keyboard_layout">Fizinės klaviatūros išdėstymas</string>
+    <string name="prefs_physical_keyboard_layout_summary">Pasirinkite išdėstymą išorinėms aparatinėms klaviatūroms (pvz., QWERTY, AZERTY, Dvorak)</string>
+    <string name="physical_keyboard_layout_match_soft">Sutapti su ekrano klaviatūra (Automatiškai)</string>
+    <string name="physical_keyboard_layout_system_default">Sistemos numatytasis</string>
+    <string name="delete_swipe_word_by_word">Trinti žodis po žodžio</string>
+    <string name="delete_swipe_word_by_word_summary">Pasirinkite ir ištrinkite visus žodžius braukdami kairėn nuo trynimo klavišo</string>
+    <string name="download_dictionary_for_language">Atsisiųsti %1$s žodyną</string>
+    <string name="download_dictionary_prompt_description">Palieskite, kad atsisiųstumėte žodyną žodžių pasiūlymams ir braukimo rašymui</string>
+    <string name="download_dictionary_chip">Atsisiųsti žodyną</string>
+    <string name="pref_animation_speed_scale">Animacijos mastelis</string>
+    <string name="pref_animation_speed_scale_summary">Valdo iškylančiųjų animacijų ir ekranų perėjimų trukmę</string>
+    <string name="animation_speed_off">Išjungta (Akimirksniu)</string>
+    <string name="layout_editing">Teksto redagavimas (standartinis)</string>
+    <string name="layout_editing_classic">Teksto redagavimas (klasikinis)</string>
+    <string name="layout_editing_gboard">Teksto redagavimas (Gboard)</string>
+    <string name="background_blur">Fono suliejimas</string>
+    <string name="background_blur_summary">Taikyti suliejimo efektą fono paveikslėliui arba ekrano fonui</string>
+    <string name="use_system_wallpaper">Naudoti sistemos ekrano foną</string>
+    <string name="use_system_wallpaper_summary">Naudoti dabartinį pagrindinio ekrano foną kaip klaviatūros foną</string>
+    <string name="system_wallpaper_restricted">Prieiga prie sistemos ekrano fono šioje \"Android\" versijoje yra apribota. Pasirinkite vaizdą rankiniu būdu naudodami \"Nustatyti fono paveikslėlį\".</string>
+    <string name="blur_off">Išjungta</string>
+    <string name="blur_radius">Suliejimas: %d</string>
+    <string name="user_dict_sort_title">Rikiuoti pagal</string>
+    <string name="user_dict_sort_alphabetical">Pagal abėcėlę</string>
+    <string name="user_dict_sort_last_added">Paskutiniai pridėti</string>
+    <string name="user_dict_sort_oldest">Seniausi</string>
+    <string name="show_vertical_down_space_swipe">Braukimo žemyn gestas ant tarpo klavišo</string>
+    <string name="toolbar_swipe_up_gesture">Braukimo aukštyn gestas įrankių juostoje</string>
+    <string name="toolbar_swipe_down_gesture">Braukimo žemyn gestas įrankių juostoje</string>
+    <string name="toolbar_swipe_more_suggestions_entry">Daugiau pasiūlymų</string>
+    <string name="vertical_swipe_threshold">Vertikalaus braukimo slenkstis</string>
+    <string name="vertical_swipe_threshold_summary">Atstumas, reikalingas vertikaliems braukimo gestams suaktyvinti tarpo klaviše ir įrankių juostoje</string>
+
+    <string name="caps_control_on">Įjungta</string>
+    <string name="caps_control_off">Išjungta</string>
+    <string name="caps_control_paused_auto_cap">Išsaugota kaip įjungta; reikalauja automatinio didžiųjų raidžių rašymo</string>
+    <string name="caps_control_no_uppercase">Išsaugota kaip įjungta; šioje kalboje nėra didžiųjų raidžių</string>
+<string name="glide_typing_no_dict_warning_title">Reikalingas žodynas braukimo rašymui</string>
+    <string name="glide_typing_no_dict_warning_summary">Braukimo rašymas negali atpažinti žodžių be įdiegto žodyno. Atsisiųskite arba importuokite savo kalbos žodyną.</string>
+    <string name="glide_typing_no_dict_warning_toast">Braukimo rašymui reikalingas žodynas. Atsisiųskite jį žodyno nustatymuose.</string>
+    <string name="download_dictionaries_button">Atsisiųsti žodyną</string>
+    <string name="pref_voice_auto_retry_title">Automatiškai kartoti nepavykusią balso įvestį</string>
+    <string name="pref_voice_auto_retry_summary">Automatiškai kartoti transkripciją, kai laikinai nutrūksta tinklo ryšys</string>
+    <string name="voice_no_internet_warning">Nėra interneto ryšio</string>
+    <string name="voice_retry_button">Kartoti</string>
+    <string name="select_color_strip_background">Įrankių juostos fonas</string>
+    <string name="select_color_toolbar_key">Įrankių juostos piktogramos</string>
+    <string name="welcome_tagline">Jūsų privati, pritaikoma klaviatūra</string>
+    <string name="setup_step_previous">Ankstesnis</string>
+    <string name="setup_step3_title_languages">Kalbos ir įvesties pasirinkimas</string>
+    <string name="setup_step3_instruction_languages">Sukonfigūruokite savo rašymo kalbas.</string>
+    <string name="setup_typing_languages_title">Rašymo kalbos</string>
+    <string name="setup_enabled_languages_title">Įjungtos kalbos:</string>
+    <string name="setup_choose_languages_button">Pasirinkti kalbas</string>
+    <string name="setup_step4_title_libraries">Bibliotekos</string>
+    <string name="setup_step4_instruction_libraries">Atsisiųskite jaustukų ir gestų bibliotekas, kad pagerintumėte rašymą ir pasiūlymus.</string>
+    <string name="setup_enable_gesture_typing">Įjungti braukimo rašymą</string>
+    <string name="setup_gesture_typing_summary">Braukite per klavišus, kad rašytumėte žodžius</string>
+    <string name="setup_step5_title_offline_ai">AI integravimas neprisijungus</string>
+    <string name="setup_step5_instruction_offline_ai">Sukonfigūruokite įrenginyje esančius GGUF AI modelius vietinei korektūrai ir vertimui be interneto.</string>
+    <string name="setup_step5_title_cloud_ai">AI integracija</string>
+    <string name="setup_step5_instruction_cloud_ai">Sukonfigūruokite debesijos AI paslaugas (Groq, Gemini arba suderinamas su OpenAI) išmaniai korektūrai ir perrašymui.</string>
+    <string name="setup_offline_ai_plugin_active">Papildinys aktyvus (%s versija)</string>
+    <string name="setup_offline_ai_plugin_needed">Reikalingas GGUF išvadoms įrenginyje - palieskite, kad atsisiųstumėte arba įkeltumėte</string>
+    <string name="setup_gguf_model_title">GGUF modelis (.gguf)</string>
+    <string name="setup_gguf_model_summary">Neprivaloma - pasirinkite vietinį GGUF modelio failą</string>
+    <string name="setup_remove_model">Pašalinti modelį</string>
+    <string name="setup_remove_model_summary">Iškelti modelį ir išvalyti pasirinkimą</string>
+    <string name="setup_offline_lite_active">Offline Lite leidimas aktyvus.
+Jokio foninio AI ar tinklo pėdsako.</string>
+    <string name="setup_step6_title_screenshots">Ekrano kopijų pasiūlymai</string>
+    <string name="setup_step6_instruction_screenshots">Pasiūlyti neseniai darytas ekrano kopijas pasiūlymų juostoje. Pastaba: šis leidimas taip pat leidžia išsaugoti ekrano kopijas iškarpinėje.</string>
+    <string name="setup_step7_title_height">Klaviatūros aukštis</string>
+    <string name="setup_step7_instruction_height" formatted="false">Koreguokite klaviatūros aukštį. Rekomenduojama: 77% labiau kvadratiniams klavišams, 100% aukštesniems klavišams.</string>
+    <string name="setup_step0_headline">Sveiki atvykę į geresnę rašymo patirtį</string>
+    <string name="setup_step0_subtitle">LeanType sukurta nuo pagrindų privatumui, greičiui ir giliam pritaikymui.</string>
+    <string name="setup_step0_feature1_title" formatted="false">100% privati ir saugi</string>
+    <string name="setup_step0_feature1_desc">Jokios telemetrijos, tinklo sekimo ar registravimo debesyje. Jūsų rašymas lieka jūsų įrenginyje.</string>
+    <string name="setup_step0_feature2_title">Giliai pritaikoma</string>
+    <string name="setup_step0_feature2_desc">Pritaikykite išdėstymus, klaviatūros temas, dydžius, gestus ir daugiakalbį rašymą pagal savo pageidavimus.</string>
+    <string name="setup_step0_feature3_title">Išmanus produktyvumas</string>
+    <string name="setup_step0_feature3_desc">Greiti žodžių pasiūlymai, iškarpinės tvarkyklė, balso įvestis ir raiškūs redagavimo spartieji klavišai.</string>
+    <string name="text_expander_no_shortcuts_title">Spartieji klavišai dar nesukonfigūruoti.</string>
+    <string name="text_expander_no_shortcuts_desc">Palieskite slankųjį mygtuką „Pridėti spartųjį klavišą“ apatiniame kampe, kad greitai sukurtumėte pirmąjį išmaniojo teksto išplėtimo šabloną.</string>
+    <string name="updates_new_update_title">Prieinamas naujas atnaujinimas</string>
+    <string name="updates_new_update_desc">%s versija paruošta diegti</string>
+    <string name="updates_view_release">Peržiūrėti leidimą</string>
+    <string name="updates_installed_version">Įdiegta: v%1$s (%2$s)</string>
+    <string name="updates_badge_update">Atnaujinimas</string>
+    <string name="updates_badge_latest">Naujausia</string>
+    <string name="updates_badge_current">Dabartinė</string>
+    <string name="updates_whats_new_title">Kas naujo v%s</string>
+    <string name="updates_frequency_daily">Kasdien</string>
+    <string name="updates_frequency_weekly">Kas savaitę</string>
+    <string name="updates_frequency_monthly">Kas mėnesį</string>
+    <string name="updates_network_error">Tinklo klaida tikrinant atnaujinimus</string>
+    <string name="updates_update_available">Prieinamas atnaujinimas: %s</string>
+    <string name="sponsor_github_button">Paremkite per GitHub</string>
+    <string name="sponsor_opencollective_button">Aukokite per Open Collective</string>
+    <string name="emoji_dict_download_desc">Atsisiųskite arba įkelkite jaustukų žodyno failą dabartinei kalbai (%s), kad įjungtumėte jaustukų pasiūlymus.</string>
+    <string name="emoji_dict_loaded_success">Jaustukų žodynas sėkmingai įkeltas</string>
+    <string name="emoji_dict_load_failed">Nepavyko įkelti jaustukų žodyno iš failo</string>
+    <string name="emoji_dict_download_failed">Nepavyko atsisiųsti jaustukų žodyno</string>
+    <string name="word_learning_category">Žodžių mokymasis</string>
+    <string name="dictionary_available_in_repo">Prieinama žodynų saugykloje</string>
+    <string name="dictionary_no_active">Nėra aktyvių žodynų</string>
+    <string name="downloading_in_browser_import">Atsisiunčiama naršyklėje… baigę importuokite žodyną</string>
+    <string name="personal_dict_imported_count">Importuota žodžių: %1$d</string>
+    <string name="personal_dict_import_failed">Importuoti nepavyko: %1$s</string>
+    <string name="libraries_active_engines_title">Aktyvūs varikliai ir galimybės</string>
+    <string name="libraries_storage_category_title">Saugykla ir priežiūra</string>
+    <string name="libraries_documentation_title">Dokumentacija</string>
+    <string name="libraries_features_guide_title">Funkcijų vadovas</string>
+    <string name="libraries_features_guide_desc">Peržiūrėkite išsamų vadovą features.md GitHub saugykloje</string>
+    <string name="libraries_storage_cache_title">Saugykla ir talpykla</string>
+    <string name="libraries_storage_cache_desc">Tikrinkite ir šalinkite papildinius, modelius neprisijungus, žodynus bei talpyklą</string>
+    <string name="libraries_requires_android">Reikalinga Android %s</string>
+    <string name="voice_provider_online_ai">Internetinis AI</string>
+    <string name="voice_provider_system_third_party">Sistemos / trečiosios šalies</string>
+    <string name="storage_overview_title">Saugyklos apžvalga</string>
+    <string name="storage_internal_data">Vidiniai duomenys</string>
+    <string name="storage_cache">Talpykla</string>
+    <string name="storage_total_used">Iš viso naudojama</string>
+    <string name="storage_clear_cache_button">Išvalyti talpyklą</string>
+    <string name="storage_prune_files_button">Pašalinti pasenusius failus</string>
+    <string name="storage_installed_plugins">Įdiegti papildiniai (%d)</string>
+    <string name="storage_no_plugins">Nėra įdiegtų dinaminių papildinių</string>
+    <string name="storage_translation_models">Vertimo modeliai (%d)</string>
+    <string name="storage_no_translation_models">Nėra atsisiųstų vertimo modelių</string>
+    <string name="storage_handwriting_models">Rankraščio modeliai (%d)</string>
+    <string name="storage_no_handwriting_models">Nėra atsisiųstų rankraščio modelių</string>
+    <string name="storage_cached_dictionaries">Žodynai (%d)</string>
+    <string name="storage_no_dictionaries">Nerasta išsaugotų žodynų</string>
+    <string name="storage_cache_temp_files">Talpykla ir laikinieji failai (%d)</string>
+    <string name="storage_cache_clean">Talpykla tuščia</string>
+    <string name="storage_delete_confirm_title">Trynimo patvirtinimas</string>
+    <string name="storage_delete_confirm_message">Ar tikrai norite pašalinti šį %1$s (%2$s)? Tai atlaisvins %3$s.</string>
+    <string name="storage_deleted_item">Ištrinta %s</string>
+    <string name="storage_clear_cache_title">Išvalyti programėlės talpyklą</string>
+    <string name="storage_clear_cache_message">Ar tikrai norite išvalyti laikinąsias atsisiuntimų talpyklas ir paruoštus failus? Tai nepašalins jūsų atsisiųstų modelių ar nustatymų.</string>
+    <string name="storage_cache_cleared_freed">Talpykla išvalyta (atlaisvinta %s)</string>
+    <string name="storage_prune_confirm_title">Išvalyti perteklinius failus</string>
+    <string name="storage_prune_confirm_message">Bus ieškoma perteklinių modelių aplankų kopijų, pasenusių paruošimo .zip archyvų ir nenaudojamų žodynų talpyklų, ir jie bus saugiai pašalinti.</string>
+    <string name="storage_prune_complete_freed">Valymas baigtas (atlaisvinta %s)</string>
+    <string name="storage_button_clear">Valyti</string>
+    <string name="storage_button_prune">Apkarpyti</string>
+    <string name="translation_plugin_management">Papildinių valdymas</string>
+    <string name="translation_offline_models">Modeliai neprisijungus</string>
+    <string name="translation_engine_mlkit">Vertimo papildinys (ML Kit)</string>
+    <string name="translation_engine_local_gguf">Integruotas AI (vietinis GGUF)</string>
+    <string name="translation_engine_cloud_ai">Integruotas AI (Gemini/Groq/OpenAI)</string>
+    <string name="translation_custom_language_button">+ Pasirinktinė kalba</string>
+    <string name="translation_add_custom_language_title">Pridėti pasirinktinę kalbą</string>
+    <string name="translation_custom_lang_name_hint">Kalbos pavadinimas (pvz., Sanskritas)</string>
+    <string name="translation_custom_lang_code_hint">Kalbos kodas (pvz., sa)</string>
+    <string name="translation_plugin_update_available_dialog">Yra prieinamas vertimo papildinio atnaujinimas!
+Vietinė versija: %1$s
+Naujausia versija: %2$s
+
+Ar norite atsisiųsti ir atnaujinti?</string>
+    <string name="translation_plugin_active_warning">Vertimo papildinys aktyvus (%s versija).
+
+Įspėjimas: išorinio kodo įkėlimas gali kelti saugumo riziką. Naudokite papildinį tik iš patikimo šaltinio.</string>
+    <string name="translation_plugin_download_dialog_msg">Atsisiųskite arba įkelkite oficialų LeanType vertimo papildinį (APK), kad įgalintumėte neuroninį mašininį vertimą neprisijungus su ML Kit.
+
+Įspėjimas: išorinio kodo įkėlimas gali kelti saugumo riziką. Naudokite papildinį tik iš patikimo šaltinio.</string>
+    <string name="translation_plugin_loaded_restarting">Vertimo papildinys įkeltas. Paleidžiama iš naujo…</string>
+    <string name="translation_plugin_removed_restarting">Vertimo papildinys pašalintas. Paleidžiama iš naujo…</string>
+    <string name="translation_plugin_open_browser_toast">Atidaromi GitHub leidimai naršyklėje… atsisiųskite APK ir naudokite \'Load from file\'</string>
+    <string name="translation_import_model_title">Importuoti vertimo modelį</string>
+    <string name="translation_imported_model">Importuotas vertimo modelis, skirtas %s</string>
+    <string name="translation_import_failed">Nepavyko importuoti vertimo modelio</string>
+    <string name="translation_model_browser_note">Atsisiųskite modelį naršyklėje, tada importuokite .zip</string>
+    <string name="translation_model_app_note">Atsisiųskite programėlėje arba importuokite .zip</string>
+    <string name="translation_model_builtin">Integruotas</string>
+    <string name="translation_model_downloaded_offline_ready">Atsisiųsta (paruošta naudoti neprisijungus)</string>
+    <string name="translation_model_removed">%s modelis pašalintas</string>
+    <string name="translation_model_remove_failed">Nepavyko pašalinti modelio</string>
+    <string name="translation_model_downloading_in_browser">Atsisiunčiama naršyklėje… baigę importuokite .zip</string>
+    <string name="translation_model_url_not_available">Atsisiuntimo URL nepasiekiamas</string>
+    <string name="handwriting_models_title">Rankraščio modeliai</string>
+    <string name="handwriting_import_model_title">Importuoti rankraščio modelį</string>
+    <string name="handwriting_browser_download_note">Atsisiųskite modelius naršyklėje, tada importuokite</string>
+    <string name="handwriting_app_download_note">Atsisiųskite programėlėje arba importuokite failus</string>
+    <string name="handwriting_status_ready_full">Paruošta (visas: modelis + FST)</string>
+    <string name="handwriting_status_ready">Paruošta</string>
+    <string name="handwriting_status_missing_fst">Trūksta žodyno (FST)</string>
+    <string name="handwriting_status_missing_model">Trūksta neuroninio modelio</string>
+    <string name="handwriting_status_not_downloaded">Neatsisiųsta</string>
+    <string name="handwriting_downloaded_model">Atsisiųsta %s</string>
+    <string name="handwriting_download_failed">Atsisiuntimas nepavyko</string>
+    <string name="handwriting_imported_model">Importuotas rankraščio modelis, skirtas %s</string>
+    <string name="handwriting_import_failed">Nepavyko importuoti modelio failų</string>
+    <string name="background_services_title">Fono paslaugos</string>
+    <string name="background_services_subtitle">Valdykite foninius klausytojus ir atminties fiksavimą.</string>
+    <string name="bg_service_spellchecker_title">Rašybos tikrintuvo paslauga</string>
+    <string name="bg_service_spellchecker_desc">Sistemos rašybos tikrintuvas ir žodyno talpykla.</string>
+    <string name="bg_service_spellchecker_stopped">Rašybos tikrintuvas sustabdytas ir atmintis atlaisvinta</string>
+    <string name="bg_service_clipboard_title">Iškarpinės klausytojas</string>
+    <string name="bg_service_clipboard_desc">Klauso pagrindinės sistemos iškarpinės pasikeitimų.</string>
+    <string name="bg_service_clipboard_stopped">Iškarpinės klausytojas sustabdytas</string>
+    <string name="bg_service_appsync_title">Programų paleidiklio sinchronizavimas</string>
+    <string name="bg_service_appsync_desc">Stebi programų diegimus programų pavadinimų pasiūlymams.</string>
+    <string name="bg_service_appsync_stopped">Programų sinchronizavimo klausytojas sustabdytas</string>
+    <string name="bg_service_stop_free_memory">Sustabdyti ir atlaisvinti atmintį</string>
+    <string name="status_active">AKTYVU</string>
+    <string name="status_listening">KLAUSOMASI</string>
+    <string name="status_disabled">IŠJUNGTA</string>
+    <string name="custom_ai_1">Pasirinktinis AI 1</string>
+    <string name="custom_ai_2">Pasirinktinis AI 2</string>
+    <string name="custom_ai_3">Pasirinktinis AI 3</string>
+    <string name="custom_ai_4">Pasirinktinis AI 4</string>
+    <string name="custom_ai_5">Pasirinktinis AI 5</string>
+    <string name="custom_ai_6">Pasirinktinis AI 6</string>
+    <string name="custom_ai_7">Pasirinktinis AI 7</string>
+    <string name="custom_ai_8">Pasirinktinis AI 8</string>
+    <string name="custom_ai_9">Pasirinktinis AI 9</string>
+    <string name="custom_ai_10">Pasirinktinis AI 10</string>
+    <string name="custom_ai_key_format">Klavišas %1$d</string>
+    <string name="custom_ai_key_not_set">Pasirinktinis AI klavišas nenustatytas. Nuspauskite ir palaikykite, kad sukonfigūruotumėte.</string>
+    <string name="proofread_output_truncated">Modelis sutrumpino korektūros rezultatą; pakeitimas atšauktas.</string>
+    <string name="translation_output_truncated">Modelis sutrumpino vertimo rezultatą; pakeitimas atšauktas.</string>
+    <string name="translation_unchanged">Vertimas nepakito arba yra identiškas šaltinio tekstui.</string>
+    <string name="error_getting_suggestions">Klaida gaunant pasiūlymus</string>
+    <string name="ai_error_format">AI klaida: %s</string>
+    <string name="suggestion_word_removed">\"%1$s\" pašalinta</string>
+    <string name="key_set">Klavišas nustatytas</string>
+    <string name="key_not_set">Nenustatyta</string>
+    <string name="default_proofreading">Numatytasis (korektūra)</string>
+    <string name="search_languages_placeholder">Ieškoti kalbų…</string>
+    <string name="search_placeholder">Ieškoti…</string>
+    <string name="custom_ai_keyword_editor_label">Redaguoti tekstą</string>
+    <string name="custom_ai_keyword_proofread_label">Taisyti gramatiką</string>
+    <string name="custom_ai_keyword_paraphrase_label">Perrašyti</string>
+    <string name="custom_ai_keyword_summarize_label">Apibendrinti</string>
+    <string name="custom_ai_keyword_expand_label">Išplėsti</string>
+    <string name="custom_ai_keyword_toneshift_label">Koreguoti toną</string>
+    <string name="custom_ai_keyword_generate_label">Generuoti</string>
+    <string name="custom_ai_keyword_outputonly_label">Tik rezultatas</string>
+    <string name="custom_ai_keyword_append_label">Pridėti rezultatą</string>
+    <string name="custom_ai_keyword_showthought_label">Rodyti mąstymo eigą</string>
+    <string name="custom_ai_keyword_editor_desc">Laisvas teksto redagavimas ir formatavimas pagal užklausą.</string>
+    <string name="custom_ai_keyword_proofread_desc">Taiso gramatiką, rašybą ir skyrybą.</string>
+    <string name="custom_ai_keyword_paraphrase_desc">Perrašo tekstą išlaikant pradinę prasmę.</string>
+    <string name="custom_ai_keyword_summarize_desc">Sutraukia tekstą iki svarbiausių punktų.</string>
+    <string name="custom_ai_keyword_expand_desc">Išplečia tekstą pridedant daugiau detalių.</string>
+    <string name="custom_ai_keyword_toneshift_desc">Keičia toną (pvz., profesionalus, kasdienis).</string>
+    <string name="custom_ai_keyword_generate_desc">Generuoja naują tekstą visiškai nepaisant pasirinkto teksto.</string>
+    <string name="custom_ai_keyword_outputonly_desc">Grąžina tik modifikuotą tekstą, be pokalbio intarpų.</string>
+    <string name="custom_ai_keyword_append_desc">Prideda rezultatą prie originalaus teksto pabaigos.</string>
+    <string name="custom_ai_keyword_showthought_desc">Kartu su rezultatu pateikia AI samprotavimo procesą.</string>
+    <string name="label_select">Pasirinkti</string>
+    <string name="label_all">Visi</string>
+    <string name="label_word">Žodis</string>
+    <string name="next_step">Kitas</string>
+<string name="handwriting_plugin_update_available_dialog">Yra pasiekiamas rankraščio įskiepio atnaujinimas!
+Vietinė versija: %1$s
+Naujausia versija: %2$s
+
+Ar norite atsisiųsti ir atnaujinti?</string>
+    <string name="handwriting_plugin_active_warning">Rankraščio įskiepis yra aktyvus (%s versija).
+
+Įspėjimas: išorinio kodo įkėlimas gali kelti saugumo pavojų. Naudokite tik patikimų šaltinių įskiepius.</string>
+    <string name="handwriting_plugin_download_dialog_version_msg">Atsisiųskite naujausią rankraščio įskiepį (%s versija) iš GitHub arba įkelkite APK iš vietinės saugyklos.
+
+Įspėjimas: išorinio kodo įkėlimas gali kelti saugumo pavojų. Naudokite tik patikimų šaltinių įskiepius.</string>
+    <string name="handwriting_plugin_download_dialog_msg">Atsisiųskite rankraščio įskiepį iš GitHub arba įkelkite APK iš vietinės saugyklos.
+
+Įspėjimas: išorinio kodo įkėlimas gali kelti saugumo pavojų. Naudokite tik patikimų šaltinių įskiepius.</string>
+    <string name="handwriting_plugin_loaded_restarting">Rankraščio įskiepis įkeltas. Paleidžiama iš naujo...</string>
+    <string name="handwriting_plugin_removed_restarting">Rankraščio įskiepis pašalintas. Paleidžiama iš naujo...</string>
+    <string name="handwriting_plugin_open_browser_toast">Atidaromi GitHub leidimai naršyklėje… atsisiųskite APK ir pasirinkite \'Įkelti iš failo\'</string>
+    <string name="ocr_plugin_update_available_dialog">Yra pasiekiamas OCR įskiepio atnaujinimas!
+Vietinė versija: %1$s
+Naujausia versija: %2$s
+
+Ar norite atsisiųsti ir atnaujinti?</string>
+    <string name="ocr_plugin_active_warning">OCR įskiepis yra aktyvus (%s versija).
+
+Įspėjimas: išorinio kodo įkėlimas gali kelti saugumo pavojų. Naudokite tik patikimų šaltinių įskiepius.</string>
+    <string name="ocr_plugin_download_dialog_version_msg">Atsisiųskite naujausią OCR įskiepį (%s versija) iš GitHub arba įkelkite APK iš vietinės saugyklos.
+
+Įspėjimas: išorinio kodo įkėlimas gali kelti saugumo pavojų. Naudokite tik patikimų šaltinių įskiepius.</string>
+    <string name="ocr_plugin_download_dialog_msg">Atsisiųskite OCR įskiepį iš GitHub arba įkelkite APK iš vietinės saugyklos.
+
+Įspėjimas: išorinio kodo įkėlimas gali kelti saugumo pavojų. Naudokite tik patikimų šaltinių įskiepius.</string>
+    <string name="ocr_plugin_button_update_version">Atnaujinti į %s</string>
+    <string name="ocr_plugin_button_download_version">Atsisiųsti įskiepį (%s)</string>
+    <string name="ocr_plugin_removed_restarting">OCR įskiepis pašalintas. Paleidžiama iš naujo...</string>
+    <string name="ocr_plugin_open_browser_toast">Atidaromi GitHub leidimai naršyklėje… atsisiųskite APK ir pasirinkite \'Įkelti APK iš saugyklos\'</string>
+    <string name="ocr_plugin_downloading">Atsisiunčiamas įskiepis...</string>
+    <string name="ocr_plugin_active_status">Aktyvus</string>
+    <string name="ocr_plugin_active_version_status">Aktyvus v%s</string>
+    <string name="offline_ai_plugin_update_available_dialog">Yra pasiekiamas AI neprisijungus įskiepio atnaujinimas!
+Vietinė versija: %1$s
+Naujausia versija: %2$s
+
+Ar norite atnaujinti?</string>
+    <string name="offline_ai_plugin_active_desc">AI neprisijungus įskiepis yra aktyvus (%s versija).
+
+Įgalina GGUF / llama.cpp išvadų darymą įrenginyje korektūrai ir perrašymui.</string>
+    <string name="offline_ai_plugin_download_dialog_version_msg">Atsisiųskite naujausią AI neprisijungus įskiepį (%s versija) iš GitHub arba įkelkite APK iš vietinės saugyklos.</string>
+    <string name="offline_ai_plugin_download_dialog_msg">Atsisiųskite AI neprisijungus įskiepį iš GitHub arba įkelkite APK iš vietinės saugyklos, kad įgalintumėte vietinę GGUF korektūrą.</string>
+    <string name="offline_ai_plugin_loaded_restarting">AI neprisijungus įskiepis įkeltas. Paleidžiama iš naujo...</string>
+    <string name="offline_ai_plugin_removed_restarting">AI neprisijungus įskiepis pašalintas. Paleidžiama iš naujo...</string>
+    <string name="offline_ai_plugin_open_browser_toast">Atidaromi GitHub leidimai naršyklėje… atsisiųskite APK ir pasirinkite \'Įkelti iš failo\'</string>
+    <string name="gesture_lib_loaded_restarting">Gestų biblioteka įkelta. Paleidžiama iš naujo...</string>
+    <string name="gesture_lib_removed_restarting">Gestų biblioteka pašalinta. Paleidžiama iš naujo...</string>
+    <string name="gesture_lib_open_browser_toast">Atidaroma naršyklė bibliotekai atsisiųsti… atsisiuntę pasirinkite \'Įkelti iš failo\'</string>
+    <string name="button_download_in_browser">Atsisiųsti naršyklėje</string>
+    <string name="plugin_download_failed_format">Atsisiuntimas nepavyko: %s</string>
+    <string name="open_browser_failed_format">Nepavyko atidaryti naršyklės: %s</string>
+    <string name="storage_item_temporary_cache_name">Laikinoji talpykla</string>
+    <string name="storage_item_temporary_cache_desc">Modelių atsisiuntimo paruošimas, laikini ištraukimai ir klaidų žurnalai</string>
+    <string name="storage_item_code_cache_name">Kodo talpykla</string>
+    <string name="storage_item_code_cache_desc">Optimizuotas dex kodas ir kompiliavimo talpyklos</string>
+    <string name="storage_item_plugin_translation_name">Vertimo įskiepis</string>
+    <string name="storage_item_plugin_translation_desc">Dinaminė vykdymo aplinka ML Kit vertimui neprisijungus</string>
+    <string name="storage_item_plugin_handwriting_name">Rankraščio įskiepis</string>
+    <string name="storage_item_plugin_handwriting_desc">Digital Ink atpažinimo variklis</string>
+    <string name="storage_item_plugin_ocr_name">Teksto atpažinimo (OCR) įskiepis</string>
+    <string name="storage_item_plugin_ocr_desc">Kameros ir vaizdo OCR atpažinimo variklis</string>
+    <string name="storage_item_plugin_offline_ai_name">AI neprisijungus įskiepis</string>
+    <string name="storage_item_plugin_offline_ai_desc">Įrenginyje veikiantis LLM korektūros variklis</string>
+    <string name="storage_item_trans_model_desc">Vertimo neprisijungus modelio failai</string>
+    <string name="storage_item_hw_model_desc">Digital Ink atpažinimo modelis</string>
+    <string name="storage_item_dict_desc">Talpykloje esantis žodžių sąrašo žodynas</string>
+    <string name="storage_type_plugin">įskiepis</string>
+    <string name="storage_type_translation_model">vertimo modelis</string>
+    <string name="storage_type_handwriting_model">rankraščio modelis</string>
+    <string name="storage_type_dictionary">žodynas</string>
+    <string name="storage_type_cache">talpyklos elementas</string>
+    <string name="voice_plugin_not_installed">Balso įskiepis neįdiegtas. Pirmiausia įdiekite balso įskiepį.</string>
+    <string name="voice_model_installed_success">%s modelis sėkmingai įdiegtas!</string>
+    <string name="voice_plugin_import_failed">Nepavyko importuoti modelio į balso įskiepį. Įsitikinkite, kad balso įskiepis yra atnaujintas.</string>
+    <string name="voice_opening_browser_for">Atidaroma naršyklė modeliui %s</string>
+    <string name="voice_whisper_models_title">Whisper modeliai</string>
+    <string name="voice_custom_model_title">Tinkintas GGML modelis</string>
+    <string name="voice_loaded_external_model">Įkeltas išorinis modelis</string>
+    <string name="voice_imported_and_ready">Importuota ir paruošta</string>
+    <string name="voice_load_external_bin">Įkelti išorinį .bin failą</string>
+    <string name="voice_custom_model_removed">Tinkintas modelis pašalintas</string>
+    <string name="voice_model_replace">Pakeisti</string>
+    <string name="voice_model_removed">%s modelis pašalintas</string>
+    <string name="voice_model_name_format">%s modelis</string>
+    <string name="voice_model_downloaded_format">Atsisiųsta (%s)</string>
+    <string name="button_import">Importuoti</string>
+    <string name="sound_pack_browser_note">Atsisiųskite naršyklėje, tada importuokite .zip</string>
+    <string name="sound_pack_app_note">Atsisiųskite programėlėje arba importuokite .zip</string>
+    <string name="search_sound_pack_placeholder">Ieškoti garso paketo…</string>
+    <string name="sound_pack_default_system_desc">Numatytasis sistemos klavišų paspaudimo garsas</string>
+    <string name="sound_pack_installed_title">Įdiegti garso paketai</string>
+    <string name="sound_pack_available_title">Prieinami garso paketai</string>
+    <string name="sound_pack_imported_success">Garso paketas sėkmingai importuotas</string>
+    <string name="sound_pack_import_failed">Nepavyko importuoti garso paketo (turi būti galiojantys garso failai arba pack.json)</string>
+    <string name="sound_pack_downloaded_activated">%s atsisiųstas ir suaktyvintas</string>
+    <string name="sound_pack_download_failed">Atsisiuntimas nepavyko paketui %s</string>
+    <string name="sound_pack_deleted_format">%s ištrintas</string>
+    <string name="sound_pack_downloading_in_browser_toast">Atsisiunčiama naršyklėje… baigę importuokite .zip</string>
+    <string name="sound_pack_preview">Peržiūra</string>
+<string name="app_slogan">Atvirojo kodo klaviatūra su pažangiomis funkcijomis.</string>
+    <string name="debug_settings_title">Derinimo nustatymai</string>
+    <string name="prefs_show_debug_settings">Įjungti derinimo nustatymus</string>
+    <string name="prefs_debug_settings_enabled">Derinimo nustatymai įjungti. Juos rasite išplėstiniuose nustatymuose.</string>
+    <string name="prefs_debug_mode">Derinimo režimas</string>
+    <string name="prefs_show_suggestion_infos">Rodyti pasiūlymų informaciją</string>
+    <string name="prefs_force_non_distinct_multitouch">Priverstinis neatskirtas kelių palietimų režimas</string>
+    <string name="sliding_key_input_preview">Rodyti slinkimo indikatorių</string>
+    <string name="sliding_key_input_preview_summary">Rodyti vaizdinę užuominą slenkant nuo lygio keitimo arba simbolių klavišų</string>
+    <string name="prefs_dump_dynamic_dicts">Išskleisti žodyną</string>
+    <string name="debug_dump_dict_format">Išskleisti %s žodyną</string>
+    <string name="debug_dumping_dict_toast_format">Išskleidžiamas %s žodynas į logcat…</string>
+    <string name="background_services_summary">Tvarkyti aktyvias fono paslaugas, atminties užraktus ir stebėtojus</string>
+    <string name="sound_pack_category_title">Garsų paketas</string>
+    <string name="sound_pack_active_info_title">Aktyvaus paketo informacija</string>
+    <string name="plugin_management_category">Papildinių valdymas</string>
+    <string name="handwriting_plugin_title">Rankraščio papildinys</string>
+    <string name="configuration_category">Konfigūracija</string>
+    <string name="offline_models_category">Modeliai neprisijungus</string>
+    <string name="handwriting_models_management_desc">Atsisiųskite ir tvarkykite atpažinimo neprisijungus modelius</string>
+    <string name="ocr_plugin_title">OCR papildinio APK</string>
+    <string name="plugin_active_version_format">Papildinys aktyvus (versija %s)</string>
+    <string-array name="cloud_ai_max_tokens_entries">
+        <item>Kompaktiškas (1024 leksemų)</item>
+        <item>Standartinis (2048 leksemų)</item>
+        <item>Didelis (4096 leksemų)</item>
+        <item>Ypač didelis (8192 leksemų)</item>
+    </string-array>
+    <string-array name="offline_max_tokens_entries">
+        <item>Ypatingai greitas (12 leksemų)</item>
+        <item>Greitas (20 leksemų)</item>
+        <item>Subalansuotas (32 leksemų)</item>
+        <item>Tikslus (64 leksemų)</item>
+        <item>Išsamus (128 leksemų)</item>
+    </string-array>
+    <string name="prefs_haptic_engine">Haptic grįžtamojo ryšio variklis</string>
+    <string name="haptic_engine_system">Numatytasis sistemos vaizdas (savasis rodinys)</string>
+    <string name="haptic_engine_primitives">Šiuolaikiniai primityvai (vibracijos efektai)</string>
+    <string name="haptic_engine_oneshot">Senas vienkartinis šūvis (impulsinė vibracija)</string>
+    <string name="center_typed_word">Įvestą žodį visada rodyti viduryje</string>
+    <string name="center_typed_word_summary">Žodis, kurį rašote, lieka viduryje, šalia rodomas automatinis taisymas</string>
+    <string name="clipboard_select_items">Pasirinkite klipus</string>
+    <string name="clipboard_selected_count">%1$d pasirinkta</string>
+    <string name="clipboard_action_select_all">Pasirinkite viską</string>
+    <string name="clipboard_action_deselect_all">Panaikinkite visų pasirinkimą</string>
+    <string name="clipboard_action_pin">Smeigtukas</string>
+    <string name="clipboard_action_unpin">Atsegti</string>
+    <string name="clipboard_action_select">Pasirinkite</string>
+    <string name="clipboard_items_deleted">%1$d elementai ištrinti</string>
+    <string name="shift_recapitalizes_word">Shift pakeičia įvesto žodžio didžiąsias raides</string>
+    <string name="shift_recapitalizes_word_summary">Paspaudus „Shift“ žodžio pabaigoje, rašomos mažosios, didžiosios ir didžiosios raidės (su didžiųjų raidžių užraktu)</string>
+    <string name="action_back">Atgal</string>
+    <string name="touchpad_close">Uždaryti jutiklinės dalies režimą</string>
+    <string name="text_expander_greeting_morning">Labas rytas</string>
+    <string name="text_expander_greeting_afternoon">Laba diena</string>
+    <string name="text_expander_greeting_evening">Labas vakaras</string>
+    <string name="text_expander_greeting_night">Labanakt</string>
+    <string name="dictionaries_screen_summary">Tvarkykite pagrindinius, asmeninius ir atsisiunčiamus žodynus</string>
+    <string name="crash_reports_dialog_title">Rasta avarijų ataskaitos</string>
+    <string name="crash_reports_dialog_message">Avarijos ataskaitos failai buvo rasti iš ankstesnės sesijos.</string>
+    <string name="crash_report_save">Išsaugoti faile</string>
+    <string name="crash_report_share">Bendrinti</string>
+    <string name="button_ignore">Ignoruoti</string>
+    <string name="voice_plugin_title">Balso įskiepis</string>
+    <string name="voice_plugin_view_update_github">Peržiūrėkite naujinį „GitHub“.</string>
+    <string name="voice_plugin_download_github">Atsisiųskite papildinį iš „GitHub“.</string>
+    <string name="voice_plugin_connect">Prisijunkite</string>
+    <string name="voice_plugin_uninstall">Pašalinkite</string>
+    <string name="voice_plugin_update_available_msg">Galimas balso papildinio naujinys!\nĮdiegta versija:%1$s\nNaujausia versija:%2$s\n\nApsilankykite „GitHub“ leidimo puslapyje, kad atsisiųstumėte ir atnaujintumėte.</string>
+    <string name="voice_plugin_active_msg">Balso įskiepis aktyvus (versija%1$s).\n\nLeanType Voice Plugin tvarko didelio našumo įrenginyje Whisper kalbos į tekstą išvadą.</string>
+    <string name="voice_plugin_disconnected_msg">Balso papildinys įdiegtas šiame įrenginyje, bet šiuo metu atjungtas.\n\nPalieskite Prisijungti, kad užmegztumėte ryšį.</string>
+    <string name="voice_plugin_download_latest_msg">Atsisiųskite naujausią balso papildinį (versija%1$s) iš „GitHub“, kad įgalintumėte privatų, greitą rašymą balsu neprisijungus.</string>
+    <string name="voice_plugin_download_required_msg">Balso įvestis neprisijungus reikalingas „LeanType Voice Plugin“ (com.leanbitlab.leantype.voice.offline).\n\nAtsisiųskite balso papildinį iš „GitHub“, kad įgalintumėte privatų, greitą rašymą balsu neprisijungus.</string>
+    <string name="voice_plugin_status_update_available">Galimas naujinys (%1$s→%2$s)</string>
+    <string name="voice_plugin_status_active">Aktyvus (%1$s)</string>
+    <string name="voice_plugin_status_disconnected">Įdiegta (atjungta)</string>
+    <string name="voice_plugin_status_not_installed">Neįdiegta</string>
+    <string name="voice_open_settings_error">Nepavyko atidaryti nustatymų:%s</string>
+    <string name="permissions_category">Leidimai</string>
+    <string name="mic_permission_title">Mikrofono leidimas</string>
+    <string name="mic_permission_granted">Leidimas suteiktas</string>
+    <string name="mic_permission_prompt">Palieskite, kad suteiktumėte mikrofono leidimą diktuoti balsu</string>
+    <string name="voice_engine_models_category">Variklis ir modeliai</string>
+    <string name="voice_speech_language_category">Kalbos kalba</string>
+    <string name="voice_badge_ready">Paruošta</string>
+    <string name="voice_badge_loading">Įkeliama…</string>
+    <string name="voice_badge_error">Klaida</string>
+    <string name="voice_badge_no_model">Nėra modelio</string>
+    <string name="voice_badge_connecting">Jungiamasi…</string>
+    <string name="voice_badge_disconnected">Atjungtas</string>
+    <string name="voice_manage_download_models">Tvarkykite ir atsisiųskite modelius</string>
+    <string name="voice_dictation_behavior_category">Diktantas ir elgesys</string>
+    <string name="voice_smart_punctuation_setting_title">Išmanioji skyryba</string>
+    <string name="voice_smart_punctuation_setting_desc">Automatiškai pridėti skyrybos ženklus ir sakinio didžiąsias raides</string>
+    <string name="voice_silence_timeout_title">Tylos skirtasis laikas</string>
+    <string name="voice_silence_timeout_2s">2 sekundės (greičiausias)</string>
+    <string name="voice_silence_timeout_3s">3 sekundes</string>
+    <string name="voice_silence_timeout_5s">5 sekundės (rekomenduojama)</string>
+    <string name="voice_silence_timeout_7s">7 sekundes</string>
+    <string name="voice_silence_timeout_10s">10 sekundžių</string>
+    <string name="voice_silence_timeout_15s">15 sekundžių</string>
+    <string name="voice_silence_timeout_never">Niekada (klausykite, kol nepaliečiamas mikrofonas)</string>
+    <string name="voice_mic_sensitivity_title">Mikrofono jautrumas</string>
+    <string name="voice_mic_sensitivity_high">Aukštas (tylūs kambariai / šnabždesys)</string>
+    <string name="voice_mic_sensitivity_normal">Standartinis (rekomenduojama)</string>
+    <string name="voice_mic_sensitivity_low">Žemas (triukšminga aplinka / automobilyje)</string>
+    <string name="voice_max_duration_title">Maksimali įrašymo trukmė</string>
+    <string name="voice_max_duration_15s">15 sekundžių</string>
+    <string name="voice_max_duration_30s">30 sekundžių (numatytasis)</string>
+    <string name="voice_max_duration_60s">60 sekundžių</string>
+    <string name="voice_max_duration_unlimited">Neribota</string>
+    <string name="voice_performance_advanced_category">Performance &amp; Advanced</string>
+    <string name="voice_cpu_threads_title">CPU išvadų gijos</string>
+    <string name="voice_cpu_threads_2">2 gijos (akumuliatoriaus tausojimo priemonė)</string>
+    <string name="voice_cpu_threads_4">4 gijos (rekomenduojama)</string>
+    <string name="voice_cpu_threads_6">6 gijos (didelis našumas)</string>
+    <string name="voice_cpu_threads_8">8 siūlai (didžiausias greitis)</string>
+    <string name="voice_custom_prompt_title">Žodynas ir konteksto raginimas</string>
+    <string name="voice_custom_prompt_desc">Vadovas šnabždesys su techniniais terminais, pavadinimais, žargonu ar žargonu</string>
+    <string name="voice_whisper_keep_loaded_title">Laikykite šnabždesį įkrautą</string>
+    <string name="voice_keep_loaded_always">Visada išsaugokite atmintyje</string>
+    <string name="voice_keep_loaded_15m">Laikykite atmintyje 15 minučių</string>
+    <string name="voice_keep_loaded_5m">Palikite atmintyje 5 minutes</string>
+    <string name="voice_keep_loaded_1m">Palaikykite atmintyje 1 minutę</string>
+    <string name="voice_keep_loaded_never">Iškraukite iš karto po seanso</string>
+    <string name="voice_ai_provider_model_title">AI teikėjas ir balso modelis</string>
+    <string name="voice_whisper_import_dispatched">Whisper modelio importas išsiųstas</string>
+    <string name="voice_model_import_failed_format">Nepavyko importuoti modelio:%s</string>
+    <string name="voice_model_multilingual">Daugiakalbis</string>
+    <string name="app_quirks_hide_suggestion_strip">Slėpti pasiūlymų juostą</string>
+    <string name="app_quirks_hide_suggestion_strip_summary">Slėpkite žodžių pasiūlymus ir kandidato juostelę, kai rašote šioje programoje</string>
+    <string name="app_quirks_hide_toolbar">Slėpti įrankių juostą</string>
+    <string name="app_quirks_hide_toolbar_summary">Slėpti įrankių juostos klavišus, veiksmus ir išplėtimo mygtuką, kai rašote šioje programoje</string>
+    <string name="app_quirks_badge_no_suggestions">Jokių pasiūlymų</string>
+    <string name="app_quirks_badge_no_toolbar">Be juostos</string>
+    <string name="app_quirks_always_show_suggestions">Visada rodyti pasiūlymus</string>
+    <string name="app_quirks_always_show_suggestions_summary">Nepaisykite šios programos užklausų išjungti pasiūlymus</string>
+    <string name="app_quirks_badge_always_suggestions">Visada Pasiūlymai</string>
+    <string name="app_quirks_use_selection_replacement">Pasirinkimu pagrįstas žodžių keitimas</string>
+    <string name="app_quirks_use_selection_replacement_summary">Pakeiskite žodžius pasirinkdami ir įsipareigodami, o ne kurdami intervalus (pataiso „Chrome Omnibox“)</string>
+    <string name="app_quirks_badge_selection_replacement">Pasirinkimas Pakeisti</string>
+    <string name="gif">GIF</string>
+    <string name="gif_search_hint">Ieškoti GIF</string>
+    <string name="gif_no_results">Jokių rezultatų</string>
+    <string name="gif_error_plugin_not_installed">GIF papildinys neįdiegtas</string>
+    <string name="gif_error_untrusted">GIF papildinio parašas nepatikimas</string>
+    <string name="gif_error_host_too_old">Atnaujinkite klaviatūrą</string>
+    <string name="gif_error_plugin_too_old">Atnaujinkite GIF papildinį</string>
+    <string name="gif_error_unavailable">GIF įskiepis nereaguoja</string>
+    <string name="gif_error_not_configured">Nustatymuose pridėkite savo API raktą</string>
+    <string name="gif_error_rate_limited">Įvertinimas ribotas, netrukus bandykite dar kartą</string>
+    <string name="gif_error_timeout">Baigėsi laikas</string>
+    <string name="gif_error_busy">GIF papildinys užimtas, bandykite dar kartą</string>
+    <string name="gif_error_generic">Nepavyko įkelti GIF</string>
+    <string name="gif_settings_title">GIF paieška</string>
+    <string name="gif_plugin_status_title">Papildinio būsena</string>
+    <string name="gif_plugin_not_installed_desc">GIF papildinys suteikia GIPHY, Klipy ir kitų teikėjų paiešką ir įterpimą nesuteikdamas tinklo prieigos prie klaviatūros.</string>
+    <string name="gif_plugin_untrusted_desc">Įdiegto GIF papildinio parašas neatitinka patikimo sertifikato.</string>
+    <string name="gif_plugin_unavailable_desc">GIF papildinio paslauga nereaguoja. Vieną kartą paleiskite papildinį arba patikrinkite jo leidimus.</string>
+    <string name="gif_providers_title">Galimi tiekėjai</string>
+    <string name="gif_dialog_title">Konfigūruoti API raktą</string>
+    <string name="gif_provider_configured">Sukonfigūruota</string>
+    <string name="gif_provider_not_configured">Reikalingas API raktas</string>
+    <string name="gif_enter_api_key">Įveskite API raktą</string>
+    <string name="gif_connecting">Jungiamasi…</string>
+    <string name="gif_api_key_saved">API raktas išsaugotas</string>
+    <string name="gif_api_key_cleared">API raktas išvalytas</string>
+    <string name="gif_provider_active">Aktyvus</string>
+    <string name="gif_search_clear">Išvalyti paiešką</string>
+    <string name="gif_retry">Bandykite dar kartą</string>
+    <string name="gif_open_settings">Atidarykite Nustatymai</string>
+    <string name="gif_no_results_query">Nerasta \"%s\" GIF failų</string>
+    <string name="gif_category_gifs">GIF</string>
+    <string name="gif_category_stickers">Lipdukai</string>
+    <string name="gif_category_memes">Memai</string>
+    <string name="gif_category_emojis">Jaustukai</string>
+    <string name="gif_enable">Įjungti</string>
+    <string name="gif_disable">Išjungti</string>
+    <string name="gif_switched_to">Perjungta į %s</string>
+    <string name="gif_disabled_message">GIF paieška išjungta</string>
+    <string name="app_quirks_filter_all">Rodyti visas programas</string>
+    <string name="app_quirks_badge_custom">Tinkintas</string>
+    <string name="label_forward_delete_key">Šalinti į priekį</string>
+    <string name="forward_delete">Šalinti į priekį</string>
+    <string name="openai_use_max_completion_tokens_title">Naudoti max_completion_tokens</string>
+    <string name="openai_use_max_completion_tokens_summary">Siųsti max_completion_tokens vietoj max_tokens naujesniems modeliams (pvz., o1, o3, GPT-5/6)</string>
+    <string name="voice_keep_screen_on_title">Laikykite ekraną įjungtą</string>
+    <string name="voice_keep_screen_on_summary">Užkirsti kelią ekrano skirtajam laikui, kai aktyvus įvesties balsu</string>
+    <string name="gif_category_recent">Paskutiniai</string>
+    <string name="gif_no_recent_items">Nėra paskutinių elementų</string>
+    <string name="gif_manage_local_media">Tvarkyti vietinę mediją</string>
+
+    <string name="full_keyboard_swipe_gesture">Visos klaviatūros braukimo gestas</string>
+    <string name="full_keyboard_swipe_gesture_summary">Braukite horizontaliai per klaviatūrą, kad atliktumėte veiksmą (automatiškai išjungia rašymą braukiant)</string>
+    <string name="backup_category_dictionaries">Žodynai</string>
+    <string name="backup_category_typing_history">Rašymo istorija</string>
+    <string name="backup_category_api_keys">API raktai</string>
+    <string name="backup_api_keys_warning_title">Saugumo įspėjimas</string>
+    <string name="backup_api_keys_warning_message">API raktai yra jautrūs kredencialai. Įtraukus juos atsarginės kopijos faile jie bus saugomi kaip nešifruotas paprastas tekstas. Kiekvienas, turintis prieigą prie šio failo, turės prieigą prie jūsų API raktų.</string>
+    <string name="backup_api_keys_warning_confirm">Įtraukti API raktus</string>
+    <string name="gif_get_api_key">Gaukite API raktą</string>
+    <string name="gif_provider_disabled">Išjungta</string>
+    <string name="translation_custom_language_label">Kalbos pavadinimas arba kodas (pvz., esperanto, malajalių, de)</string>
+    <string name="translation_custom_target_language_title">Tinkinta tikslinė kalba</string>
+    <string name="offline_system_instruction_title">Sistemos instrukcija</string>
+    <string name="offline_translate_system_instruction_title">Išversti sistemos instrukcijas</string>
+    <string name="cjk_candidate_prev_page">Ankstesni kandidatai</string>
+    <string name="cjk_candidate_next_page">Kiti kandidatai</string>
+    <string name="cjk_settings_title">CJK įvestis</string>
+    <string name="cjk_plugin_management">Papildinių valdymas</string>
+    <string name="load_cjk_plugin">Įkelti CJK papildinį</string>
+    <string name="load_cjk_plugin_success">CJK papildinys sėkmingai importuotas</string>
+    <string name="load_cjk_plugin_failed">Nepavyko įkelti CJK papildinio APK</string>
+    <string name="cjk_plugin_active_status">Papildinys aktyvus</string>
+    <string name="cjk_plugin_active_version_status">Papildinys aktyvus (v%s)</string>
+    <string name="cjk_plugin_downloading">Atsisiunčiamas CJK papildinys…</string>
+    <string name="cjk_plugin_update_available_dialog">Yra CJK papildinio naujinimas!\nVietinė versija:%1$s\nNaujausia versija:%2$s\n\nAr norite atsisiųsti ir atnaujinti?</string>
+    <string name="cjk_plugin_active_warning">CJK papildomas įskiepis aktyvus (versija%s).\n\nĮspėjimas: išorinio kodo įkėlimas gali kelti pavojų saugumui. Naudokite tik papildinį iš šaltinio, kuriuo pasitikite.</string>
+    <string name="cjk_plugin_download_dialog_msg">Atsisiųskite arba įkelkite oficialų LeanType CJK papildinį (APK), kad įgalintumėte kinų Pinyin ir japonų Romaji-Kana-Kanji įvestį.\n\nĮspėjimas: išorinio kodo įkėlimas gali kelti pavojų saugumui. Naudokite tik papildinį iš šaltinio, kuriuo pasitikite.</string>
+    <string name="cjk_plugin_download_dialog_version_msg">Atsisiųskite arba įkelkite LeanType CJK papildinį (%s), kad įgalintumėte kinų Pinyin ir japonų Romaji-Kana-Kanji įvestį.\n\nĮspėjimas: išorinio kodo įkėlimas gali kelti pavojų saugumui. Naudokite tik papildinį iš šaltinio, kuriuo pasitikite.</string>
+    <string name="cjk_plugin_button_download_version">Atsisiųskite ir įdiekite (%s)</string>
+    <string name="cjk_plugin_button_update_version">Atnaujinti į%s</string>
+    <string name="cjk_plugin_loaded_restarting">CJK įskiepis įkeltas. Paleidžiama iš naujo...</string>
+    <string name="cjk_plugin_removed_restarting">CJK įskiepis pašalintas. Paleidžiama iš naujo...</string>
+    <string name="cjk_plugin_open_browser_toast">Naršyklėje atidaromi „GitHub“ leidimai… atsisiųskite APK ir naudokite \'Įkelti iš saugyklos\'</string>
+    <string name="cjk_supported_languages_title">Palaikomos kalbos</string>
+    <string name="cjk_lang_chinese_title">kinų (pinyin)</string>
+    <string name="cjk_lang_chinese_summary">Visas sakinys Pinyin dekodavimas su kelių simbolių kandidato skiriamąja geba</string>
+    <string name="cjk_lang_japanese_title">Japonų (romai į Kana / Kanji)</string>
+    <string name="cjk_lang_japanese_summary">Hepburn / Kunrei Romaji transliteracija su 297 tūkst. žodžių SKK žodynu</string>
+    <string name="cjk_lang_korean_title">Korėjiečių (hangul)</string>
+    <string name="cjk_lang_korean_summary">Native Hangul kombinatorius, skirtas 2-Bulshik ir Sebeolsik maketams</string>
+    <string name="cjk_engine_options_title">Variklio komunalinės paslaugos</string>
+    <string name="cjk_mock_engine_title">Įgalinti netikrą variklį (derinti)</string>
+    <string name="cjk_mock_engine_summary">Naudokite įtaisytą imitacinį variklį, kai neįdiegtas papildomas papildinys</string>
+    <string name="cjk_clear_user_dict_title">Išvalykite CJK vartotojo istoriją</string>
+    <string name="cjk_clear_user_dict_summary">Iš naujo nustatykite išmoktų kandidatų reitingus ir vartotojo žodyno talpyklą</string>
+    <string name="cjk_clear_user_dict_success">CJK vartotojo istorija išvalyta</string>
+    <string name="backspace_repeat_deletes_words">Laikant ištrynimą pašalinami visi žodžiai</string>
+    <string name="backspace_repeat_deletes_words_summary">Kurį laiką palaikę trynimo klavišą, vis greičiau ištrinkite žodį po žodžio</string>
+    <string name="clipboard_skip_sensitive">Nelaikykite slaptažodžių ir kodų</string>
+    <string name="clipboard_skip_sensitive_summary">Įrašai, pažymėti kaip konfidencialūs (pvz., iš slaptažodžių tvarkytuvų), ir vienkartiniai kodai su 4–8 skaitmenimis į istoriją neįtraukiami. Įklijavimas vis dar veikia</string>
+    <string name="prefs_secondary_font_scale">Antrinio simbolio šrifto skalė</string>
+    <string name="clipboard_font_scale">Iškarpinės istorijos šrifto skalė</string>
+    <string name="openai_omit_temperature_title">Praleiskite temperatūrą</string>
+    <string name="openai_omit_temperature_summary">Nesiųsti temperatūros parametro (būtina naujesniuose Claude ir argumentavimo modeliuose)</string>
+    <string name="floating_keyboard_landscape_title">Plūduriuojantis režimas kraštovaizdyje</string>
+    <string name="floating_keyboard_landscape_summary">Automatiškai perjunkite į slankiąją klaviatūrą, kai yra horizontalioje padėtyje</string>
+    <string name="keycodes_reference_title">Klavišų kodų ir veiksmų nuoroda</string>
+    <string name="keycodes_reference_summary">Peržiūrėkite visas pasirinktinių išdėstymų ir įrankių juostos sparčiųjų klavišų raktų kodų reikšmes</string>
+    <string name="keycodes_reference_button">Klavišų kodai</string>
+    <string name="keycodes_link_text">Keycodes vadovas</string>
+    <string name="message_keycodes_reference">Klavišų kodų ir veiksmų nuoroda:%s</string>
+    <string name="updates_plugins_title">Papildomi papildiniai</string>
+    <string name="updates_plugin_update_available">Yra nauja versija%s</string>
+    <string name="fine_tune_foldable_title">Sulankstomas ir didelis ekranas</string>
+    <string name="unfolded_keyboard_height_scale">Išskleistos klaviatūros aukštis</string>
+    <string name="unfolded_bottom_padding_scale">Išskleistas apatinis paminkštinimas</string>
+    <string name="unfolded_split_keyboard">Išskleista klaviatūra padalinta</string>
+    <string name="unfolded_split_spacer_scale">Išskleista padalinta tarpinė skalė</string>
+    <string name="fine_tune_key_previews_title">Pagrindiniai iššokantys langai ir peržiūros</string>
+    <string name="fine_tune_toolbar_title">Įrankių juostos elgsena</string>
+    <string name="fine_tune_gesture_title">Rašymas gestais</string>
+    <string name="fine_tune_swipes_title">Braukimo gestai ir jutiklinė dalis</string>
+    <string name="fine_tune_advanced_title">Fizinės klaviatūros ir eksperimentinės</string>
+    <string name="layout_symbols_cjk">Simboliai (kinų / CJK)</string>
+    <string name="import_blocked_words">Importuoti užblokuotus žodžius</string>
+    <string name="export_blocked_words">Eksportuoti užblokuotus žodžius</string>
+    <string name="blocked_words_imported_count">Importuota%1$dužblokuotų žodžių (%2$ddublikatai praleisti)</string>
+    <string name="blocked_words_exported_count">Eksportuota%1$dužblokuotų žodžių</string>
+    <string name="blocked_words_no_words_to_export">Nėra užblokuotų žodžių, kuriuos būtų galima eksportuoti</string>
+    <string name="blocked_words_import_failed">Nepavyko importuoti užblokuotų žodžių:%1$s</string>
+    <string name="blocked_words_export_failed">Nepavyko eksportuoti užblokuotų žodžių:%1$s</string>
+    <string name="select_import_language">Pasirinkite numatytąją kalbą importuojamiems žodžiams be kalbos žymų:</string>
+    <string name="clear_learned_words_title">Aiškūs išmokti žodžiai</string>
+    <string name="clear_learned_words_success">Išmokti žodžiai išvalyti</string>
+    <string name="space_swipe_delete_word_entry">Ištrinti žodį</string>
+    <string name="personal_dict_export">Eksportuoti žodyną</string>
+    <string name="personal_dict_exported_count">Eksportuota%1$džodžių</string>
+    <string name="personal_dict_export_failed">Eksportuoti nepavyko:%1$s</string>
+    <string name="auto_pair_symbols_title">Automatinio susiejimo simboliai</string>
+    <string name="auto_pair_symbols_summary">Automatiškai įterpkite uždaromuosius skliaustus, kabutes ir pavadinimo ženklus</string>
+    <string name="font_style">Šrifto stilius</string>
+    <string name="style_active_indicator">Aktyvus stilius:%s</string>
+    <string name="style_active_none">Nėra (paprastas tekstas)</string>
+    <string name="style_plain">Normalus</string>
+    <string name="setup_skip_action">Pereiti prie nustatymų</string>
+    <string name="setup_wizard_title">Sąrankos vedlys</string>
+    <string name="setup_not_active_title">Įgalinti %s</string>
+    <string name="setup_not_active_summary">Bakstelėkite, kad užbaigtumėte klaviatūros sąranką</string>
+    <string name="setup_welcome_summary">Paleiskite pradinį sąrankos ir konfigūravimo vedlį</string>
+    <string name="localized_numbers_in_popups">Lokalizuoti numeriai iššokančiuose languose</string>
+    <string name="localized_numbers_in_popups_summary">Rodyti lokalizuotus skaitmenis skaičių eilutės iššokančiuose languose, kai skaičių eilutėje naudojami lotyniški skaitmenys</string>
+    <string name="text_expander_suggestions_title">Rodyti pasiūlymuose</string>
+    <string name="text_expander_suggestions_summary">Vedant pasiūlymų juostoje rodyti išplečiamus teksto fragmentus.</string>
+    <string name="text_expander_suggestions_only_title">Tik pasiūlymas (be automatinio išplėtimo)</string>
+    <string name="text_expander_suggestions_only_summary">Išskleisti tekstą tik tada, kai pasirinktas iš pasiūlymų, taip išvengiant automatinio įterpimo.</string>
+    <string name="portrait">Portretas</string>
+    <string name="proofread_error">Korektūra nepavyko:%s</string>
+    <string name="proofread_no_text">Nėra teksto, kurį būtų galima perskaityti</string>
+    <string name="proofread_no_api_key">Gemini API raktas nenustatytas. Eikite į Nustatymai → AI integravimas.</string>
+    <string name="restart_ime_title">Iš naujo paleiskite klaviatūrą</string>
+    <string name="restart_ime_summary">Iš naujo įkelkite visus modelius, papildinius ir fonines paslaugas</string>
+    <string name="restart_ime_dialog_title">Proceso įkėlimas iš naujo</string>
+    <string name="restart_ime_dialog_message">Tai nutrauks klaviatūros procesą ir iš naujo paleis nustatymus. Visi modeliai, papildiniai ir foninės paslaugos bus švariai įkelti iš naujo.</string>
+    <string name="restart_ime_confirm">Paleiskite iš naujo dabar</string>
+    <string name="text_expander_all_as_text">Masinis redaktorius</string>
+    <string name="text_expander_all_title">Masinis redaktorius</string>
+    <string name="text_expander_shortcuts_count">%d spartieji klavišai</string>
+    <string name="text_expander_all_hint">Formatas: === spartusis klavišas === po kurio eina išplėtimo tekstas</string>
+    <string name="text_expander_save_file">Išsaugoti kaip failą</string>
+    <string name="text_expander_file_name">text_shortcuts.txt</string>
+    <string name="text_expander_file_error">Nepavyko nuskaityti ar parašyti failo</string>
+    <string name="text_expander_restore_previous">Atkurti ankstesnį</string>
+    <string name="text_expander_restore_previous_confirm">Atkurti sparčiuosius klavišus, kurie buvo prieš paskutinį išsaugojimą? Dabartinė būsena išlaikoma, todėl galite grįžti atgal.</string>
+    <string name="text_expander_no_changes">Jokių pakeitimų</string>
+    <string name="text_expander_saved">Išsaugota</string>
+    <string name="text_expander_save_question">Išsaugoti pakeitimus?</string>
+    <string name="text_expander_changes">%1$dnaujas,%2$dpakeistas,%3$dištrintas</string>
+    <string name="text_expander_changes_deleted">Ištrinta:%s</string>
+    <string name="text_expander_errors_title">Prašau pataisyti</string>
+    <string name="text_expander_error_text_before">%deilutė: tekstas prieš pirmą === spartųjį klavišą === eilutę</string>
+    <string name="text_expander_error_empty_shortcut">%deilutė: trūksta nuorodos</string>
+    <string name="text_expander_error_space">%1$deilutė: tarpai neleidžiami \"%2$s\"</string>
+    <string name="text_expander_error_empty_text">%1$deilutė: nėra teksto \"%2$s\"</string>
+    <string name="text_expander_error_duplicate">%1$deilutė: \"%2$s\" pasirodo du kartus</string>
+    <string name="text_expander_error_regex">%1$deilutė: netinkamas reguliarusis reiškinys \"%2$s\"</string>
+    <string name="text_expander_discard_title">Atmesti pakeitimus?</string>
+    <string name="text_expander_discard">Išmesti</string>
+    <string name="text_expander_options_category">Konfigūracija</string>
+    <string name="text_expander_tools_category">Valdymas ir įrankiai</string>
+    <string name="text_expander_guide_title">Internetinis vadovas ir sintaksės nuoroda</string>
+    <string name="text_expander_guide_summary">Išsamus dinaminių rezervuotųjų ženklų, reguliariųjų reiškinių šablonų ir modifikatorių vadovas</string>
+    <string name="text_expander_all_as_text_summary">Redaguoti, eksportuoti ir importuoti sparčiuosius klavišus paprastuoju tekstu</string>
+    <string name="text_expander_attach_image">Pridėkite nuotrauką ar paveikslėlį</string>
+    <string name="text_expander_attach_image_desc">Pasirinkite nuotrauką, diagramą arba vaizdą iš saugyklos</string>
+    <string name="text_expander_change_image">Keisti nuotrauką</string>
+    <string name="text_expander_remove_image">Pašalinti nuotrauką</string>
+    <string name="text_expander_image_shortcut_badge">Nuotrauka</string>
+    <string name="text_expander_image_optional_label">Neprivaloma antraštė arba etiketė</string>
+    <string name="text_expander_delete_confirm_title">Ištrinti nuorodą</string>
+    <string name="text_expander_delete_confirm_message">Ar tikrai norite ištrinti \"%s\"?</string>
+    <string name="text_expander_create_first_button">Sukurti nuorodą</string>
+    <string name="text_expander_file_too_large">Pasirinktas vaizdas viršija didžiausio dydžio limitą (20 MB)</string>
+    <string name="text_expander_image_attached">Pridedama nuotrauka</string>
+    <string name="active_keyboards_title">Aktyvios klaviatūros</string>
+    <string name="add_language_title">Pridėti kalbą</string>
+    <string name="add_language_summary">Tvarkykite ir įgalinkite spausdinimo kalbas</string>
+    <string name="auto_correct_indicator_underline_title">Automatinio taisymo indikatorius pabrauktas</string>
+    <string name="auto_correct_indicator_underline_summary">Rodyti pabraukimą po žodžiais, kurie bus automatiškai pataisyti įvedant</string>
+    <string name="after_keyboard_reopen">Klaviatūros atidarymas iš naujo</string>
+    <string name="text_expander_image_missing">Vaizdo failas nerastas. Redaguokite spartųjį klavišą, kad jį vėl pridėtumėte.</string>
+    <string name="text_expander_image_missing_short">Trūksta vaizdo – palieskite, kad pridėtumėte iš naujo</string>
+    <string name="text_expander_image_load_failed">Nepavyko įkelti arba apdoroti pasirinkto vaizdo</string>
+    <string name="text_expander_image_processing">Ruošiamas vaizdas…</string>
+    <string name="voice_max_duration_10m">10 minučių</string>
+    <string name="text_expander_prefix_autocomplete_title">Automatinio užbaigimo spartieji klavišai</string>
+    <string name="text_expander_prefix_autocomplete_summary">Įvedus daugiau nei 2 simbolius, pasiūlykite dalines teksto ir vaizdo nuorodų be priešdėlinių atitikčių (su priešdėliu pažymėti spartieji klavišai taip pat užpildomi automatiškai).</string>
+    <string name="unfolded_side_padding_scale">Išskleistas šoninis paminkštinimas</string>
+    <string name="voice_futo_models_title">FUTO balso modeliai (ACFT)</string>
+    <string name="button_browse">Naršyti</string>
+    <string name="voice_transcribe_while_speaking_title">Transkribuokite kalbėdami</string>
+    <string name="voice_piecewise_field_changed">Diktavimas sustabdytas: pasikeitė teksto laukas, likusi dalis neįterpta</string>
+    <string name="settings_search_show_in_screen">Rodyti jo ekrane</string>
+    <string name="custom_text_styles_title">Pasirinktiniai teksto stiliai</string>
+    <string name="custom_text_styles_summary">Vienas stilius eilutėje. Formatas: pavadinimas: stilius A-Z a-z 0-9 (52 arba 62 simboliai).</string>
+    <string name="voice_transcribe_while_speaking_summary">Trumpesnis laukimas ilgiems diktantams</string>
+    <string name="backup_category_personal_dictionary">Asmeninis žodynas</string>
+    <string name="backup_category_text_expander">Teksto plėtiklis</string>
+    <string name="gif_pack_close">Uždaryti paketą</string>
+    <string name="settings_screen_gestures_swipes">Gestai ir perbraukimai</string>
+    <string name="settings_category_input_sound_vibration">Įvestis, garsas ir vibracija</string>
+    <string name="settings_category_size_layout_fonts">Dydis, išdėstymas ir šriftai</string>
+    <string name="settings_group_keyboard">Klaviatūra</string>
+    <string name="settings_group_typing">Rašymas</string>
+    <string name="settings_group_extras">Priedai</string>
+    <string name="settings_group_system">Sistema</string>
+    <string-array name="translate_language_names">
+        <item>Anglų</item>
+        <item>Ispanų</item>
+        <item>Prancūzų</item>
+        <item>Vokiečių</item>
+        <item>Italų</item>
+        <item>Portugalų</item>
+        <item>Kinų (supaprastinti)</item>
+        <item>Kinų (tradiciniai)</item>
+        <item>Japonų</item>
+        <item>Korėjiečių</item>
+        <item>Arabų</item>
+        <item>Rusų</item>
+        <item>Hindi</item>
+        <item>Bengalų</item>
+        <item>Indoneziečių</item>
+        <item>Olandų</item>
+        <item>Turkų</item>
+        <item>Lenkų</item>
+        <item>Ukrainiečių</item>
+        <item>Švedų</item>
+        <item>Danų</item>
+        <item>Norvegų</item>
+        <item>Suomių</item>
+        <item>Graikų</item>
+        <item>Hebrajų</item>
+        <item>Tajų</item>
+        <item>Vietnamiečių</item>
+        <item>Tamilų</item>
+        <item>Telugų</item>
+        <item>Maratų</item>
+        <item>Gudžaratų</item>
+        <item>Kanadų</item>
+        <item>Malajalių</item>
+        <item>Urdų</item>
+        <item>Persų</item>
+        <item>Suahilių</item>
+        <item>Rumunų</item>
+        <item>Čekų</item>
+        <item>Vengrų</item>
+        <item>Filipiniečių (tagalogų)</item>
+        <item>Malajiečių</item>
+        <item>Serbų</item>
+        <item>Kroatų</item>
+        <item>Bulgarų</item>
+        <item>Slovakų</item>
+        <item>Slovėnų</item>
+        <item>Lietuvių</item>
+        <item>Latvių</item>
+        <item>Estų</item>
+        <item>Katalonų</item>
+        <item>Baskų</item>
+    </string-array>
+    <string name="language_pack_title">Programos vertimas</string>
+    <string name="language_pack_installed">%s: įdiegta</string>
+    <string name="language_pack_missing">%s: neįdiegta, programa rodoma anglų kalba</string>
+    <string name="language_pack_dialog_title">%s vertimas</string>
+    <string name="language_pack_dialog_message">Kad programa būtų mažesnė, jos vertimai atsisiunčiami atskirai. Atsisiųskite %s vertimą arba importuokite jį iš failo.</string>
+    <string name="language_pack_download_failed">Atsisiuntimas nepavyko. Šiai programos versijai vertimo dar nėra.</string>
+    <string name="language_pack_wrong_build">Šis vertimo failas skirtas kitai programos versijai.</string>
+    <string name="language_pack_invalid">Šis failas nėra vertimo failas.</string>
+    <string name="storage_language_packs">Programos vertimai (%d)</string>
+    <string name="storage_item_language_pack_desc">Atsisiųstas programos vertimas (vartotojo sąsajos tekstai)</string>
+    <string name="storage_type_language_pack">programos vertimas</string>
+    <string name="ocr_camera_failed">Nepavyko paleisti kameros. Palieskite, kad bandytumėte dar kartą.</string>
+    <string name="handwriting_not_recognized">Nepavyko atpažinti rašysenos. Bandykite dar kartą.</string>
+    <string name="cursor_swipe_step">Žymeklio perbraukimo atstumas</string>
+    <string name="cursor_swipe_step_summary">Piršto nuotolis kiekvienam simboliui braukiant per tarpo klavišą ar trynimo klavišą. Didesnė reikšmė reiškia lėtesnį judėjimą</string>
+    <string name="ai_cancelled">AI užklausa atšaukta</string>
+    <string name="learned_words">Išmokti žodžiai</string>
+    <string name="learned_words_summary">Peržiūrėkite ir ištrinkite atskirus žodžius, išmoktus rašant</string>
+    <string name="learned_words_empty">Klaviatūros dabartinėms kalboms dar nėra išmoktų žodžių</string>
+    <string name="clear_learned_words_details">Tai ištrina visus žodžius ir kito žodžio pasiūlymus, išmoktus iš jūsų rašymo, visomis kalbomis. Jūsų asmeninis žodynas ir užblokuoti žodžiai išliks. Šio veiksmo atšaukti negalima.</string>
+    <string name="auto_add_learned_words">Automatiškai pridėti išmoktus žodžius</string>
+    <string name="auto_add_learned_words_summary">Įrenginio asmeniniame žodyne išsaugoti žodžius, kuriuos klaviatūra išmoksta iš jūsų rašymo</string>
+    <string name="prefs_physical_key_long_press_popup">Laikyti fizinius klavišus, kad būtų rodomi papildomi simboliai</string>
+    <string name="prefs_physical_key_long_press_popup_summary">Laikant nuspaustą fizinį klavišą, įrankių juostoje rodomi jo papildomo meniu simboliai. Pasirinkite vieną, kad pakeistumėte įvestą raidę</string>
+    <string name="clipboard_history_retention">Istorijos saugojimas</string>
+    <string name="abbreviation_unit_hours">%s val.</string>
+    <string name="abbreviation_unit_days">%s d.</string>
+    <string name="abbreviation_unit_months">%s mėn.</string>
+    <string name="abbreviation_unit_years">%s m.</string>
+    <string name="theme_name_dynamic_vivid">Dinaminės spalvos (ryškios)</string>
+    <string name="theme_name_warm_night">Šilta naktis</string>
+    <string name="theme_name_high_contrast_light">Aukštas kontrastas, šviesi</string>
+    <string name="theme_name_high_contrast_dark">Aukštas kontrastas, tamsi</string>
+    <string name="theme_name_arctic">Arktika</string>
+    <string name="theme_name_solar_light">Saulėta šviesi</string>
+    <string name="theme_name_solar_dark">Saulėta tamsi</string>
+    <string name="theme_name_ocean">Vandenynas</string>
+    <string name="theme_name_dynamic_subtle">Dinaminės spalvos (subtilios)</string>
+    <string name="theme_name_clean_light">Švari šviesi</string>
+    <string name="theme_name_clean_dark">Švari tamsi</string>
+    <string name="theme_name_graphite">Grafitas</string>
+    <string name="theme_name_pure_black">Grynai juoda (prigesinta)</string>
+    <string name="theme_name_deep_sea">Gilioji jūra</string>
+    <string name="theme_name_pastel">Pastelinė</string>
+    <string name="auto">Auto</string>
+    <string name="layout_handwriting_bottom_row">Apatinė rankraščio eilutė</string>
+    <string name="layout_handwriting_bottom_row_with_action">Apatinė rankraščio eilutė su veiksmo klavišu</string>
+    <string name="fade_unavailable_toolbar_keys">Išblukinti nepasiekiamus klavišus</string>
+</resources>

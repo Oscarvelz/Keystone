@@ -1,0 +1,1779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2008 The Android Open Source Project
+    modified
+    SPDX-License-Identifier: Apache-2.0 AND GPL-3.0-only
+--><resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
+    <string name="vibrate_on_keypress">"Trillen bij toetsaanslag"</string>
+    <string name="sound_on_keypress">"Geluid bij toetsaanslag"</string>
+    <string name="popup_on_keypress">"Pop-up bij toetsaanslag"</string>
+    <string name="settings_screen_preferences">Instellingen</string>
+    <string name="settings_screen_correction">"Tekstcorrectie"</string>
+    <string name="settings_screen_advanced">"Geavanceerd"</string>
+    <string name="settings_screen_theme">"Thema"</string>
+    <string name="enable_split_keyboard">Gesplitst toetsenbord</string>
+    <string name="language_switch_key_switch_input_method">Andere invoermethode</string>
+    <string name="show_language_switch_key">Taalkeuzetoets</string>
+    <string name="abbreviation_unit_milliseconds">%s ms</string>
+    <string name="settings_system_default">"Systeemstandaard"</string>
+    <string name="use_personalized_dicts">"Gepersonaliseerde suggesties"</string>
+    <string name="use_double_space_period">Dubbel-spatie punt</string>
+    <string name="use_double_space_period_summary">Dubbele tik op spatiebalk voor een punt gevolgd door een spatie</string>
+    <string name="auto_cap">Automatische hoofdletters</string>
+    <string name="auto_cap_summary">Het eerste woord van elke zin met een hoofdletter</string>
+    <string name="edit_personal_dictionary">"Persoonlijk woordenboek"</string>
+    <string name="main_dictionary">Hoofdwoordenboek</string>
+    <string name="prefs_show_suggestions">"Correctievoorstellen weergeven"</string>
+    <string name="prefs_show_suggestions_summary">"Voorgestelde woorden weergeven tijdens typen"</string>
+    <string name="prefs_block_potentially_offensive_title">"Grof taalgebruik blokkeren"</string>
+    <string name="prefs_block_potentially_offensive_summary">"Geen potentieel aanstootgevende woorden voorstellen"</string>
+    <string name="autocorrect">"Autocorrectie"</string>
+    <string name="auto_correction_summary">"Met spatiebalk en interpunctie worden verkeerd gespelde woorden automatisch gecorrigeerd"</string>
+    <string name="auto_correction_threshold_mode_modest">Bescheiden</string>
+    <string name="auto_correction_threshold_mode_aggressive">"Agressief"</string>
+    <string name="auto_correction_threshold_mode_very_aggressive">"Zeer agressief"</string>
+    <string name="bigram_prediction">"Suggesties voor volgend woord"</string>
+    <string name="bigram_prediction_summary">"Het vorige woord gebruiken bij het doen van suggesties"</string>
+    <string name="gesture_input">Typen met gebaren inschakelen</string>
+    <string name="gesture_input_summary">Voer een woord in door van letter naar letter te vegen</string>
+    <string name="gesture_preview_trail">Veegspoor weergeven</string>
+    <string name="gesture_floating_preview_text">"Dynamisch zwevend voorbeeld"</string>
+    <string name="gesture_space_aware">Woordgroepen gebaren</string>
+    <string name="gesture_space_aware_summary">Spaties invoeren door te vegen over de spatiebalk</string>
+    <string name="subtype_en_GB">Engels (VK)</string>
+    <string name="subtype_en_US">"Engels (VS)"</string>
+    <string name="subtype_es_US">"Spaans (VS)"</string>
+    <string name="subtype_hi_Latn">"Hindi-Engels"</string>
+    <string name="subtype_sr_Latn">"Servisch (Latijns)"</string>
+    <string name="subtype_generic_traditional">%s (Traditional)</string>
+    <string name="subtype_generic_compact">%s (Compact)</string>
+    <string name="subtype_no_language">"Geen taal"</string>
+    <string name="subtype_emoji">"Emoji"</string>
+    <string name="add">"Toevoegen"</string>
+    <string name="save">"Opslaan"</string>
+    <string name="subtype_locale">"Taal"</string>
+    <string name="keyboard_layout_set">"Lay-out"</string>
+    <string name="prefs_keypress_vibration_duration_settings">"Trilingsduur bij toetsgebruik"</string>
+    <string name="prefs_keypress_sound_volume_settings">"Geluidsvolume bij toetsgebruik"</string>
+    <string name="prefs_key_longpress_timeout_settings">Vertraging bij lang drukken</string>
+    <string name="prefs_enable_emoji_alt_physical_key">"Emoji voor fysiek toetsenbord"</string>
+    <string name="prefs_enable_emoji_alt_physical_key_summary">Emoji-palet weergeven bij fysieke Alt-toets</string>
+    <string name="button_default">"Standaard"</string>
+    <string name="setup_welcome_title">Welkom bij %s</string>
+    <string name="setup_start_action">"Aan de slag"</string>
+    <string name="setup_steps_title">%s instellen</string>
+    <string name="setup_step1_title">%s inschakelen</string>
+    <string name="setup_step1_instruction">Selecteer %s in de instellingen bij \'Talen &amp; invoer\'. De app kan dan worden uitgevoerd op dit apparaat.</string>
+    <string name="setup_step1_action">"Inschakelen in \'Instellingen\'"</string>
+    <string name="setup_step2_title">Overschakelen naar %s</string>
+    <string name="setup_step2_instruction">Selecteer vervolgens %s als actieve methode voor tekstinvoer.</string>
+    <string name="setup_step2_action">"Schakelen tussen invoermethoden"</string>
+    <string name="setup_step3_title">Gefeliciteerd, je kunt nu aan de slag!</string>
+    <string name="setup_step3_instruction">Je kunt nu in al je favoriete apps typen met %s.</string>
+    <string name="setup_finish_action">"Voltooid"</string>
+    <string name="dictionary_category_title">Aanvullende woordenboeken</string>
+    <string name="dictionary_available">"Woordenboek beschikbaar"</string>
+    <string name="settings">"Instellingen"</string>
+    <string name="delete">"Verwijderen"</string>
+    <string name="version_text">Versie %s</string>
+    <string name="user_dict_settings_add_shortcut_option_name">"Sneltoets:"</string>
+    <string name="user_dict_settings_add_locale_option_name">"Taal:"</string>
+    <string name="user_dict_settings_add_word_hint">"Typ een woord"</string>
+    <string name="user_dict_settings_add_shortcut_hint">"Optionele snelkoppeling"</string>
+    <string name="user_dict_settings_edit_dialog_title">"Woord bewerken"</string>
+    <string name="user_dict_settings_all_languages">"Voor alle talen"</string>
+    <string name="autospace_after_punctuation">Automatische spatie na interpunctie</string>
+    <string name="select_input_method">"Invoermethode selecteren"</string>
+    <string name="day_night_mode">Automatische dag/nachtmodus</string>
+    <string name="day_night_mode_summary">Het uiterlijk volgt de systeeminstellingen</string>
+    <string name="settings_category_clipboard_history">Klembordgeschiedenis</string>
+    <string name="settings_category_experimental">Experimenteel</string>
+    <string name="settings_no_limit">Geen limiet</string>
+    <string name="delete_swipe">Verwijderen met veegbeweging</string>
+    <string name="enable_clipboard_history">Klembordgeschiedenis inschakelen</string>
+    <string name="more_keys_strip_description">Meer toetsen</string>
+    <string name="number_row_summary">Cijferregel altijd weergeven</string>
+    <string name="delete_swipe_summary">Veeg vanaf de delete-toets om grotere stukken tekst in één keer te selecteren en verwijderen</string>
+    <string name="spell_checker_service_name">LeanType-spellingcontrole</string>
+    <string name="android_spell_checker_settings">LeanType-spellingcontrole-instellingen</string>
+    <string name="number_row">Cijferregel</string>
+    <string name="incognito">Incognito-modus afdwingen</string>
+    <string name="show_emoji_key">Emojitoets</string>
+    <string name="settings_category_correction">Correcties</string>
+    <string name="settings_category_suggestions">Suggesties</string>
+    <string name="abbreviation_unit_minutes">%s min</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">Druk lang op de spatietoets voor het selectiemenu van de invoermethode</string>
+    <string name="auto_correction_confidence">Betrouwbaarheid autocorrectie</string>
+    <string name="enable_clipboard_history_summary">Indien uitgeschakeld, plakt de klembord-toets de inhoud van het klembord</string>
+    <string name="show_hints">Hints bij toetsen weergeven</string>
+    <string name="prefs_force_incognito_mode_summary">Het leren van nieuwe woorden uitschakelen</string>
+    <string name="show_hints_summary">Hints bij lang indrukken weergeven</string>
+    <string name="prefs_keyboard_height_scale">Toetsenbordhoogte schaal</string>
+    <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">Invoermethode schakelen met spatietoets</string>
+    <string name="key_borders">Toetsranden</string>
+    <string name="autospace_after_punctuation_summary">Automatisch spatie invoegen na interpunctie en het typen van een nieuw woord</string>
+    <string name="ime_settings">LeanType</string>
+    <string name="settings_category_additional_keys">Extra toetsen</string>
+    <string name="undo">"Ongedaan maken"</string>
+    <string name="redo">"Opnieuw"</string>
+    <string name="use_personalized_dicts_summary">Suggesties verbeteren op basis van je communicatie en getypte gegevens</string>
+    <string name="label_go_key">Gaan</string>
+    <string name="label_next_key">Volgende</string>
+    <string name="label_previous_key">Vorige</string>
+    <string name="label_done_key">"Gereed"</string>
+    <string name="label_send_key">Verzenden</string>
+    <string name="label_search_key">"Zoeken"</string>
+    <string name="label_pause_key">"Pauze"</string>
+    <string name="label_wait_key">"Wacht"</string>
+    <string name="one_handed" tools:keep="@string/one_handed">Bediening met één hand</string>
+    <string name="theme_name_pink" tools:keep="@string/theme_name_pink">Roze</string>
+    <string name="theme_name_sand" tools:keep="@string/theme_name_sand">Zand</string>
+    <string name="theme_name_violette" tools:keep="@string/theme_name_violette">Violet</string>
+    <string name="prefs_narrow_key_gaps">Smalle toetsruimte</string>
+    <string name="split_spacer_scale">Scheidingsruimte</string>
+    <string name="language_switch_key_switch_both">Beide</string>
+    <string name="prefs_always_show_suggestions">Altijd suggesties tonen</string>
+    <string name="more_autocorrect_summary">Automatisch corrigeren, zelfs als dit niet expliciet wordt gevraagd door het invoerveld</string>
+    <string name="more_autocorrect">Meer autocorrectie</string>
+    <string name="backup_error">Fout bij back-up: %s</string>
+    <string name="replace_dictionary">Woordenboek vervangen</string>
+    <string name="replace_dictionary_message">Gebruikerswoordenboek \"%1$s\" vervangen\"?
+\n
+\nHuidig woordenboek:
+\n%2$s
+\n
+\nNieuw woordenboek:
+\n%3$s</string>
+    <string name="subtype_xdq">Kaitag</string>
+    <string name="center_suggestion_text_to_enter">Altijd middelste suggestie gebruiken</string>
+    <string name="center_suggestion_text_to_enter_summary">Bij spatie of interpunctie wordt de middelste suggestie ingevoerd</string>
+    <string name="load_gesture_library">Bibliotheek laden voor typen met gebaren</string>
+    <string name="button_backup">Back-up</string>
+    <string name="button_restore">Terugzetten</string>
+    <string name="backup_restore_message">Opslaan of laden vanuit bestand. Waarschuwing: terugzetten overschrijft bestaande gegevens</string>
+    <string name="backup_restore_title">Back-up en terugzetten</string>
+    <string name="secondary_locale">Meertalig typen</string>
+    <string name="checksum_mismatch_message">Onbekend bibliotheekbestand. Komt het van een vertrouwde bron en is het geschikt voor \'%s\'?</string>
+    <string name="show_popup_keys_title">Meer letters met diakritische tekens weergeven in pop-up</string>
+    <string name="show_popup_keys_more">Algemene varianten toevoegen</string>
+    <string name="show_popup_keys_all">Alle beschikbare varianten toevoegen</string>
+    <string name="url_detection_title">URL-detectie</string>
+    <string name="url_detection_summary">Probeer URL\'s en dergelijke als één woord te detecteren</string>
+    <string name="language_and_layouts_title">Talen &amp; lay-outs</string>
+    <string name="localized_number_row">Aangepaste Cijferregel</string>
+    <string name="localized_number_row_summary">Voorkeur voor regionale cijfers i.p.v. latijns</string>
+    <string name="hint_source">Bron voor hints kiezen</string>
+    <string name="show_popup_hints_summary">Hints tonen als lang drukken op een toets extra functionaliteit activeert</string>
+    <string name="popup_order">Volgorde pop-up toets kiezen</string>
+    <string name="popup_keys_number" tools:keep="@string/popup_keys_number">Cijferregel</string>
+    <string name="prefs_bottom_padding_scale">Bodemafstand schaal</string>
+    <string name="delete_layout">Aangepaste lay-out %s verwijderen?</string>
+    <string name="layout_symbols_arabic" tools:keep="@string/layout_symbols_arabic">Symbolen (Arabisch)</string>
+    <string name="theme_name_user" tools:keep="@string/theme_name_user">Aangepast</string>
+    <string name="show_horizontal_space_swipe">Horizontaal veeggebaar over spatiebalk</string>
+    <string name="close_history" tools:keep="@string/close_history">Klembordgeschiedenis sluiten</string>
+    <string name="clipboard_toolbar_keys">Klembord-werkbalktoetsen kiezen</string>
+    <string name="prefs_long_press_symbol_for_numpad">Druk lang op de toets symbolen voor het numpad</string>
+    <string name="file_read_error">Kan bestand niet lezen</string>
+    <string name="theme_name_black" tools:keep="@string/theme_name_black">Zwart</string>
+    <string name="layout_symbols" tools:keep="@string/layout_symbols">Symbolen</string>
+    <string name="available_dictionary_experimental">%s (experimenteel)</string>
+    <string name="dictionary_file_wrong_script">Fout: script niet compatibel met dit toetsenbord</string>
+    <string name="user_dict_settings_add_weight_value">Gewicht:</string>
+    <string name="theme_name_cloudy" tools:keep="@string/theme_name_cloudy">Bewolkt</string>
+    <string name="subtype_generic_extended">%s (Extended)</string>
+    <string name="button_select_language">Taal kiezen</string>
+    <string name="user_dict_word_already_present">Dit woord is al aanwezig in het gebruikerswoordenboek van %s. Typ er nog een.</string>
+    <string name="switch_language">Taal wisselen</string>
+    <string name="popup_keys_language_priority" tools:keep="@string/popup_keys_language_priority">Taal (prioriteit)</string>
+    <string name="popup_keys_layout" tools:keep="@string/popup_keys_layout">Lay-out</string>
+    <string name="popup_keys_symbols" tools:keep="@string/popup_keys_symbols">Symbolen</string>
+    <string name="clipboard" tools:keep="@string/clipboard">Klembord</string>
+    <string name="clear_clipboard" tools:keep="@string/clear_clipboard">Klembord wissen</string>
+    <string name="select_word" tools:keep="@string/select_word">Woord selecteren</string>
+    <string name="toolbar_keys">Werkbalktoetsen kiezen</string>
+    <string name="full_left" tools:keep="@string/full_left">Geheel links</string>
+    <string name="full_right" tools:keep="@string/full_right">Geheel rechts</string>
+    <string name="left" tools:keep="@string/left">Links</string>
+    <string name="right" tools:keep="@string/right">Rechts</string>
+    <string name="up" tools:keep="@string/up">Omhoog</string>
+    <string name="down" tools:keep="@string/down">Omlaag</string>
+    <string name="voice" tools:keep="@string/voice">Spraakinvoer</string>
+    <string name="customize_background_image">Achtergrondafbeelding instellen</string>
+    <string name="day_or_night_image">Afbeelding voor dag/nachtmodus instellen?</string>
+    <string name="day_or_night_day">Dag</string>
+    <string name="day_or_night_night">Nacht</string>
+    <string name="layout_number" tools:keep="@string/layout_number">Cijfers</string>
+    <string name="layout_numpad" tools:keep="@string/layout_numpad">Numpad</string>
+    <string name="layout_numpad_landscape" tools:keep="@string/layout_numpad_landscape">Numpad (liggend)</string>
+    <string name="subtype_probhat_bn_BD">%s (Probhat)</string>
+    <string name="internal_dictionary_summary">Intern hoofdwoordenboek</string>
+    <string name="settings_screen_about">Over</string>
+    <string name="version">Versie</string>
+    <string name="about_github_link">Bekijk op GitHub</string>
+    <string name="save_log">Logbestand opslaan</string>
+    <string name="license">Open-source licentie</string>
+    <string name="text_tap_languages">Tik op de taal om instellingen te openen</string>
+    <string name="dictionary_file_error">Fout: Geselecteerd bestand is geen geldig woordenboekbestand</string>
+    <string name="layout_phone_symbols" tools:keep="@string/layout_phone_symbols">Telefoonsymbolen</string>
+    <string name="subtype_mns">Mansi</string>
+    <string name="subtype_generic_sebeolsik_390">%s (Sebeolsik 390)</string>
+    <string name="subtype_generic_sebeolsik_final">%s (Sebeolsik Final)</string>
+    <string name="subtype_generic_student">%s (Student)</string>
+    <string name="button_title_add_custom_layout">Aangepaste lay-out toevoegen</string>
+    <string name="message_add_custom_layout">Selecteer een bestand in een compatibel formaat. Informatie over de formaten is beschikbaar %s.</string>
+    <string name="layout_error">Fout bij lay-out: %s</string>
+    <string name="edit_layout">Tik om lay-out te bewerken</string>
+    <string name="layout_symbols_shifted" tools:keep="@string/layout_symbols_shifted">Meer symbolen</string>
+    <string name="layout_phone" tools:keep="@string/layout_phone">Telefoon</string>
+    <string name="dictionary_settings_category">Woordenboeken</string>
+    <string name="add_new_dictionary_title">Woordenboek toevoegen vanuit bestand</string>
+    <string name="dictionary_link_text">hier</string>
+    <string name="dictionary_load_error">Fout bij laden van woordenboekbestand</string>
+    <string name="theme_style">Stijl</string>
+    <string name="style_name_Rounded" tools:keep="@string/style_name_Rounded">Afgerond</string>
+    <string name="theme_colors">Kleuren</string>
+    <string name="theme_name_light" tools:keep="@string/theme_name_light">Licht</string>
+    <string name="theme_name_holo_white" tools:keep="@string/theme_name_holo_white">Holo Wit</string>
+    <string name="theme_name_dark" tools:keep="@string/theme_name_dark">Donker</string>
+    <string name="theme_name_darker" tools:keep="@string/theme_name_darker">Donkerder</string>
+    <string name="theme_name_dynamic" tools:keep="@string/theme_name_dynamic">Dynamische kleuren</string>
+    <string name="theme_name_blue_gray" tools:keep="@string/theme_name_blue_gray">Blauwgrijs</string>
+    <string name="theme_name_brown" tools:keep="@string/theme_name_brown">Bruin</string>
+    <string name="theme_name_chocolate" tools:keep="@string/theme_name_chocolate">Chocolade</string>
+    <string name="theme_name_forest" tools:keep="@string/theme_name_forest">Bos</string>
+    <string name="theme_navbar">Navigatiebalk kleuren</string>
+    <string name="auto_user_color">Kleuren automatisch kiezen</string>
+    <string name="select_color_background">Toetsenbord-achtergrond</string>
+    <string name="select_color_key">Toetstekst</string>
+    <string name="select_color_key_background">Toets-achtergrond</string>
+    <string name="select_color_spacebar_background">Spatiebalk-achtergrond</string>
+    <string name="select_color_spacebar_text">Spatiebalk-tekst</string>
+    <string name="select_color_accent">Accent</string>
+    <string name="gnu_gpl">GNU General Public License v3.0</string>
+    <string name="dialog_close">Sluiten</string>
+    <string name="settings_screen_appearance">Uiterlijk</string>
+    <string name="hidden_features_title">Beschrijving van verborgen functies</string>
+    <string name="hidden_features_summary">Toon functies die mogelijk onopgemerkt blijven</string>
+    <string name="hidden_features_text">apparaatbeveiligde opslag</string>
+    <string name="select_color_key_hint">Toetshint-tekst</string>
+    <string name="select_color_suggestion">Suggestieregel-tekst</string>
+    <string name="select_color_functional_key_background">Functietoets achtergrond</string>
+    <string name="select_color_gesture">Gebaren-invoer</string>
+    <string name="action_none">Geen</string>
+    <string name="space_swipe_move_cursor_entry">Cursor verplaatsen</string>
+    <string name="var_toolbar_direction">Variabele werkbalkrichting</string>
+    <string name="var_toolbar_direction_summary">Omgekeerde richting wanneer een rechts-naar-links toetsenbord-subtype is geselecteerd</string>
+    <string name="show_vertical_space_swipe">Verticaal veeggebaar over spatiebalk</string>
+    <string name="load_gesture_library_message">Een bibliotheek is nodig voor \'%s\'. Incompatibele bibliotheken kunnen crashen bij het typen van gebaren.
+\n
+\nWaarschuwing: het laden van externe code kan een veiligheidsrisico vormen. Gebruik alleen een bibliotheek van een vertrouwde bron.</string>
+    <string name="no_dictionary_message">Zonder woordenboek krijg je alleen suggesties voor tekst die eerder is ingevoerd.&lt;br&gt;
+\nJe kunt woordenboeken %1$s downloaden, of een woordenboek voor \"%2$s\" %3$s direct downloaden.</string>
+    <string name="show_popup_keys_normal">Varianten gedefinieerd in toetsenbordtalen weergeven</string>
+    <string name="show_popup_hints">Functionele hints weergeven</string>
+    <string name="restore_error">Fout bij terugzetten van de back-up: %s</string>
+    <string name="add_dictionary">Selecteer een woordenboek om toe te voegen. Woordenboeken in .dict-indeling kunnen %s worden gedownload.</string>
+    <string name="theme_colors_night">Kleuren (nacht)</string>
+    <string name="theme_name_indigo" tools:keep="@string/theme_name_indigo">Indigo</string>
+    <string name="hidden_features_message">► Lang drukken van vastgezette werkbalktoetsen resulteert in extra functionaliteit: &lt;br&gt;
+\n\t• klembord &amp;#65515; plakken&lt;br&gt;
+\n\t• links/rechts verplaatsen &amp;#65515; woord links/rechts verplaatsen &lt;br&gt;
+\n\t• omhoog/omlaag verplaatsen &amp;#65515; pagina omhoog/omlaag &lt;br&gt;
+\n\t• woord links/rechts &amp;#65515; regel begin/einde &lt;br&gt;
+\n\t• pagina omhoog/omlaag &amp;#65515; pagina begin/einde &lt;br&gt;
+\n\t• kopiëren &amp;#65515; knippen &lt;br&gt;
+\n\t• woord selecteren &amp;#8596; alles selecteren&lt;br&gt;
+\n\t• ongedaan maken &amp;#8596; opnieuw &lt;br&gt; &lt;br&gt;
+\n► Lang drukken van toetsen in de suggestieregel zet deze daarin vast. &lt;br&gt; &lt;br&gt;
+\n► Lang drukken van de komma-toets om de klembordweergave, Emoji-weergave, Bediening met één hand, Instellingen, of de taal te wisselen: &lt;br&gt;
+\n\t• Emoji-weergave en taal-schakelaar verdwijnen wanneer de corresponderende toets is geactiveerd; &lt;br&gt;
+\n\t• Voor sommige lay-outs is het niet de komma-toets, maar de toets op dezelfde positie (bijvoorbeeld \\\'q\\\' bij een Dvorak-lay-out). &lt;br&gt; &lt;br&gt;
+\n► Wanneer incognitomodus is ingeschakeld, worden er geen woorden geleerd en worden er geen emoji\'s aan de lijst recent toegevoegd.&lt;br&gt; &lt;br&gt;
+\n► Druk op het Incognito-pictogram om toegang te krijgen tot de werkbalk. &lt;br&gt; &lt;br&gt;
+\n► Vegende toetsinvoer: Veeg van shift naar een andere toets om een enkele hoofdletter te typen: &lt;br&gt;
+\n\t• Dit werkt ook voor de \\\'?123\\\'-toets om een enkel symbool te typen vanaf het toetsenbord van de symbolen en voor gerelateerde toetsen. &lt;br&gt; &lt;br&gt;
+\n► Houd de shift- of symbolentoets ingedrukt, druk op een of meer toetsen en laat vervolgens de shift- of symbolentoets los om terug te keren naar het vorige toetsenbord. &lt;br&gt; &lt;br&gt;
+\n► Druk lang op een suggestie in de suggestiestrip om meer suggesties te tonen en een verwijderknop om deze suggestie te verwijderen. &lt;br&gt; &lt;br&gt;
+\n► Veeg omhoog van een suggestie om meer suggesties te openen en geef de suggestie om het te selecteren vrij. &lt;br&gt; &lt;br&gt;
+\n► Druk lang op een item in de klembordgeschiedenis om het vast te pinnen (in het klembord bewaren totdat je het losmaakt). &lt;br&gt; &lt;br&gt;
+\n► Veeg links in de klembordweergave om een item te verwijderen (behalve wanneer het vastgemaakt is) &lt;br&gt; &lt;br&gt;
+\n► Selecteer tekst en druk op shift om te schakelen tussen hoofdletters, kleine letters en hoofdletters. &lt;br&gt; &lt;br&gt;
+\n► Je kunt woordenboeken toevoegen door ze te openen in een bestandsverkenner: &lt;br&gt;
+\n\t• Dit werkt alleen met &lt;i&gt;inhoud-uris&lt;/i&gt; en niet met &lt;i&gt;bestand-uris&lt;/i&gt;, wat betekent dat het mogelijk niet werkt met sommige bestandsverkenners. &lt;br&gt; &lt;br&gt;
+\n► Voor gebruikers die handmatige back-ups maken met roottoegang: &lt;br&gt;
+\n\t• Vanaf Android 7 bevindt het bestand met gedeelde voorkeuren zich niet op de standaardlocatie, omdat de app %s gebruikt. Dit is nodig zodat de instellingen kunnen worden gelezen voordat het apparaat wordt ontgrendeld, bv. bij het opstarten; &lt;br&gt;
+\n\t• Het bestand bevindt zich in /data/user_de/0/package_id/shared_prefs/ hoewel dit kan afhangen van het apparaat en de Android-versie. &lt;br&gt; &lt;br&gt;
+\n&lt;i&gt;&lt;b&gt;Debug mode / debug APK&lt;/b&gt;&lt;/i&gt; &lt;br&gt; &lt;br&gt;
+\n► Druk lang op een suggestie om het bronwoordenboek te tonen. &lt;br&gt; &lt;br&gt;
+\n► Bij gebruik van een Debug APK, kunt u foutopsporingsinstellingen vinden in de geavanceerde voorkeuren, hoewel het nut beperkt is, behalve voor het dumpen van woordenboeken in het logboek. &lt;br&gt;
+\n\t• Voor een release-APK moet je meermaals op de versie tikken in &lt;i&gt;Over&lt;/i&gt;, dan kunt u debug-instellingen vinden in&lt;i&gt;Geavanceerde voorkeuren&lt;/i&gt;. &lt;br&gt;
+\n\t• Bij het inschakelen van &lt;i&gt;Suggestie-informatie tonen&lt;/i&gt;, zullen suggesties enkele kleine cijfers bevatten met een interne score en een bronwoordenboek. &lt;br&gt; &lt;br&gt;
+\n► In het geval van een applicatiecrash, wordt u gevraagd of u de crashlogboeken wilt wanneer u de instellingen opent. &lt;br&gt; &lt;br&gt;
+\n► Bij het gebruik van meertalig typen zal de spatiebalk een betrouwbaarheidswaarde tonen die wordt gebruikt voor het bepalen van de momenteel gebruikte taal. &lt;br&gt; &lt;br&gt;
+\n► Suggesties hebben een aantal kleine cijfers bovenaan met een interne score en een bronwoordenboek (kan worden uitgeschakeld).</string>
+    <string name="prefs_always_show_suggestions_summary">Verzoeken van andere apps om suggesties uit te schakelen negeren (kan problemen veroorzaken)</string>
+    <string name="layout_functional_keys" tools:keep="@string/layout_functional_keys">Functietoetsen</string>
+    <string name="layout_functional_keys_symbols" tools:keep="@string/layout_functional_keys_symbols">Functietoetsen (symbolen)</string>
+    <string name="layout_functional_keys_symbols_shifted" tools:keep="@string/layout_functional_keys_symbols_shifted">Functietoetsen (meer symbolen)</string>
+    <string name="pinned_toolbar_keys">Vastgezette werkbalktoetsen selecteren</string>
+    <string name="quick_pin_toolbar_keys">Werkbalktoets vastzetten bij lang indrukken</string>
+    <string name="quick_pin_toolbar_keys_summary">Hiermee worden andere lang indrukkenacties uitgeschakeld voor werkbalktoetsen die niet zijn vastgezet</string>
+    <string name="settings_screen_toolbar">Werkbalk</string>
+    <string name="toast_msg_clipboard_copy">Inhoud gekopieerd</string>
+    <string name="auto_hide_toolbar">Werkbalk automatisch verbergen</string>
+    <string name="auto_hide_toolbar_summary">Verberg de werkbalk wanneer er suggesties beschikbaar komen</string>
+    <string name="auto_show_toolbar_summary">Toon de werkbalk bij invoer of selectie van tekst</string>
+    <string name="language_switch_key_behavior">Gedrag van taalkeuzetoets</string>
+    <string name="emoji" tools:keep="@string/emoji">Emoji</string>
+    <string name="gesture_fast_typing_cooldown_instant">Altijd direct starten</string>
+    <string name="gesture_fast_typing_cooldown">Afkoelperiode bij snel typen</string>
+    <string name="customize_currencies_detail">Stel tot 6 valutasymbolen in, gescheiden door spatie</string>
+    <string name="customize_currencies">Valuta aanpassen</string>
+    <string name="button_save_file">Opslaan naar bestand</string>
+    <string name="copy_to_clipboard">Kopiëren naar klembord</string>
+    <string name="load">Laden</string>
+    <string name="page_end" tools:keep="@string/page_end">Pagina-einde</string>
+    <string name="page_start" tools:keep="@string/page_start">Pagina-begin</string>
+    <string name="word_left" tools:keep="@string/word_left">Woord links</string>
+    <string name="word_right" tools:keep="@string/word_right">Woord rechts</string>
+    <string name="page_up" tools:keep="@string/page_up">Pagina omhoog</string>
+    <string name="page_down" tools:keep="@string/page_down">Pagina omlaag</string>
+    <string name="suggest_clipboard_content">Inhoud van het klembord voorstellen</string>
+    <string name="suggest_clipboard_content_summary">Recent gekopieerde inhoud van het klembord tonen als suggestie</string>
+    <string name="space_swipe_toggle_numpad_entry">Numpad omschakelen</string>
+    <string name="after_emoji">Emoji selecteren in de emoji-weergave</string>
+    <string name="after_clip">Vermelding in de klembordgeschiedenis selecteren</string>
+    <string name="switch_keyboard_after">Schakel over naar het hoofdtoetsenbord na…</string>
+    <string name="after_symbol_and_space">Drukken op enter of spatie na andere toetsen in de symbolenweergave</string>
+    <string name="show_popup_keys_main">Zeer veelgebruikte varianten toevoegen (standaard)</string>
+    <string name="remove_redundant_popups_summary">Pop-uptoetsen onderdrukken die al aanwezig zijn in de basislay-out</string>
+    <string name="remove_redundant_popups">Overbodige pop-ups verwijderen</string>
+    <string name="gesture_floating_preview_dynamic_summary">Voorbeeld verplaatsen tijdens het gebaar</string>
+    <string name="gesture_trail_fadeout_duration">Levensduur van het veegspoor</string>
+    <string name="gesture_floating_preview_static">Zwevend voorbeeld</string>
+    <string name="gesture_floating_preview_static_summary">Zie het voorgestelde woord tijdens het gebaar</string>
+    <string name="icon_style">Pictogramstijl</string>
+    <string name="layout_number_row" tools:keep="@string/layout_number_row">Cijferregel</string>
+    <string name="prefs_space_bar_text">Aangepaste tekst op spatiebalk</string>
+    <string name="layout_clip_bottom_row" tools:keep="@string/layout_clip_bottom_row">Klembord onderste regel</string>
+    <string name="layout_emoji_bottom_row" tools:keep="@string/layout_emoji_bottom_row">Emoji onderste regel</string>
+    <string name="label_enter_key" tools:keep="@string/label_enter_key">Enter</string>
+    <string name="label_tab_key" tools:keep="@string/label_tab_key">Tab</string>
+    <string name="label_delete_key" tools:keep="@string/label_delete_key">Del</string>
+    <string name="label_shift_key" tools:keep="@string/label_shift_key">Shift</string>
+    <string name="label_shift_key_locked" tools:keep="@string/label_shift_key_locked">Caps lock</string>
+    <string name="label_space_key_for_number_layout" tools:keep="@string/label_space_key_for_number_layout">Space (nummer-lay-out)</string>
+    <string name="label_stop_onehanded_mode_key" tools:keep="@string/label_stop_onehanded_mode_key">Bediening met één hand stoppen</string>
+    <string name="label_resize_onehanded_key" tools:keep="@string/label_resize_onehanded_key">Bediening met één hand schalen</string>
+    <string name="key_code">Toetscode</string>
+    <string name="label_shortcut_key_disabled" tools:keep="@string/label_shortcut_key_disabled">Spraakinvoer uitgeschakeld</string>
+    <string name="label_toolbar_key" tools:keep="@string/label_toolbar_key">Werkbalk weergeven/verbergen</string>
+    <string name="label_zwj_key" tools:keep="@string/label_zwj_key">Verbindingsstuk met breedte nul</string>
+    <string name="label_zwnj_key" tools:keep="@string/label_zwnj_key">Niet-verbindingsstuk met breedte nul</string>
+    <string name="customize_toolbar_key_codes">Werkbalktoetscodes aanpassen</string>
+    <string name="long_press_code">Code voor lang drukken</string>
+    <string name="customize_icons">Pictogrammen aanpassen</string>
+    <string name="label_shift_key_shifted" tools:keep="@string/label_shift_key_shifted">Shift (ingedrukt)</string>
+    <string name="label_switch_onehanded_key" tools:keep="@string/label_switch_onehanded_key">Bediening met één hand wisselen</string>
+    <string name="label_bin" tools:keep="@string/label_bin">Vuilnisbak</string>
+    <string name="customize_icons_reset_message">Alle aangepaste pictogrammen herstellen?</string>
+    <string name="vibrate_in_dnd_mode">Trillen in de niet storen-modus</string>
+    <string name="prefs_key_emoji_max_sdk">Emoji-versie overschrijven</string>
+    <string name="subtype_generic_phonetic">%s (Phonetic)</string>
+    <string name="subtype_dru">Dargwa (Urakhi)</string>
+    <string name="auto_correct_shortcuts">Sneltoetsen autom. corrigeren</string>
+    <string name="auto_correct_shortcuts_summary">Indien ingeschakeld, kunnen sneltoetsen worden uitgebreid met autocorrectie</string>
+    <string name="custom_font">Aangepast lettertype instellen vanuit bestand</string>
+    <string name="customize_background_image_landscape">Achtergrondafbeelding instellen (liggend)</string>
+    <string name="summary_customize_background_image_landscape">Als deze niet is ingesteld, wordt de staande afbeelding gebruikt</string>
+    <string name="customize_toolbar_key_code_reset_message">Alle aangepaste toetscodes wissen?</string>
+    <string name="prefs_font_scale">Schaal van toetsenbordlettertype</string>
+    <string name="prefs_emoji_font_scale">Schaal van Emoji-weergave</string>
+    <string name="prefs_side_padding_scale">Schaal van vulling zijkanten</string>
+    <string name="number_row_hints">Hints weergeven bij cijferregel</string>
+    <string name="prefs_language_swipe_distance">Drempelwaarde voor horizontaal vegen</string>
+    <string name="enable_split_keyboard_landscape">Gesplitst toetsenbord inschakelen (liggend)</string>
+    <string name="split" tools:keep="@string/split">Gesplitst toetsenbord</string>
+    <string name="delete_confirmation">%s echt verwijderen?</string>
+    <string name="layout_functional_keys_tablet" tools:keep="@string/layout_functional_keys_tablet">Functionele toetsen (groot scherm)</string>
+    <string name="settings_screen_secondary_layouts">Secundaire lay-outs</string>
+    <string name="name_invalid">Ongeldige naam</string>
+    <string name="locales_with_dict">Talen met woordenboeken</string>
+    <string name="layout_in_use">Waarschuwing: lay-out is momenteel in gebruik</string>
+    <string name="get_colors_message">Je kunt kleuren zoeken en delen in de %s.</string>
+    <string name="get_layouts_message">Je kunt lay-outs zoeken en delen in de %s.</string>
+    <string name="discussion_section_link">discussiesectie</string>
+    <string name="subtype_baishakhi_bn_IN">%s (Baishakhi)</string>
+    <string name="show_tld_popup_keys">TLD-opties weergeven</string>
+    <string name="show_tld_popup_keys_summary">Vervang pop-ups met interpunctie door topleveldomeinen bij het typen van URL\'s en e-mailadressen</string>
+    <string name="after_numpad_and_space">Druk op enter of spatie na andere toetsen in het numpad</string>
+    <string name="layout_number_row_basic" tools:keep="@string/layout_number_row_basic">Cijferregel (basis)</string>
+    <string name="prefs_always_show_suggestions_except_web_text">Suggesties voor webbewerkingsvelden niet altijd weergeven</string>
+    <string name="prefs_always_show_suggestions_except_web_text_summary">Webbewerkingsvelden (meestal te vinden in browsers) zijn een veel voorkomende oorzaak van problemen met de instelling Altijd suggesties weergeven</string>
+    <string name="settings_category_space">Spatie</string>
+    <string name="autospace_after_suggestion">Autom. spatie na keuze van suggestie</string>
+    <string name="autospace_before_gesture_typing">Autom. spatie voor typen van woord met gebaren</string>
+    <string name="autospace_after_gesture_typing">Autom. spatie na typen van woord met gebaren</string>
+    <string name="shift_removes_autospace">Geen autom. spatie bij indrukken van shift</string>
+    <string name="shift_removes_autospace_summary">Shift verwijdert autom. spatie in afwachting</string>
+    <string name="backspace_reverts_autocorrect">Backspace draait autocorrectie terug</string>
+    <string name="timestamp_format_title">Formaat voor tijdstempeltoetd</string>
+    <string name="subtype_dag">Dagbani</string>
+    <string name="subtype_st">Sesotho</string>
+    <string name="prefs_emoji_key_fit">Emoji-toetsgrootte schalen met lettergrootte</string>
+    <string name="backup_restored">Back-up hersteld</string>
+    <string name="use_apps_dict">App-namen opzoeken</string>
+    <string name="use_apps_dict_summary">Gebruik de namen van geïnstalleerde apps voor suggesties en correcties</string>
+    <string name="prefs_emoji_skin_tone_neutral">Neutraal</string>
+    <string name="prefs_emoji_skin_tone">Standaard emoji-huidskleur</string>
+    <string name="subtype_with_layout_generic">%1$s (%2$s)</string>
+    <string name="toolbar_mode">Werkbalk-modus</string>
+    <string name="toolbar_mode_expandable">Werkbalktoetsen en suggesties</string>
+    <string name="toolbar_mode_toolbar_keys">Alleen werkbalktoetsen</string>
+    <string name="toolbar_mode_suggestion_strip">Alleen suggesties</string>
+    <string name="toolbar_mode_hidden">Verborgen</string>
+    <string name="toolbar_hiding_global">Klembord- en emoji-werkbalken ook verbergen</string>
+    <string name="popup_order_and_hint_source">Popup toetsvolgorde en bron van hints</string>
+    <string name="landscape">Liggend</string>
+    <string name="show_emoji_descriptions">Toon emoji-beschrijving bij lang indrukken</string>
+    <string name="suggest_emojis">Emoji\'s voorstellen</string>
+    <string name="suggest_emojis_summary">Emoji-woordenboek gebruiken in normale suggesties</string>
+    <string name="space_swipe_hide_keyboard_entry">Toetsenbord verbergen</string>
+    <string name="suggest_punctuation">Interpunctie-suggesties</string>
+    <string name="suggest_punctuation_summary">Toon interpunctie wanneer er geen andere suggesties beschikbaar zijn</string>
+    <string name="inline_emoji_search">Inline emoji zoeken</string>
+    <string name="inline_emoji_search_summary">Alleen emoji\'s voorstellen als een woord wordt voorafgegaan door een dubbele punt</string>
+    <string name="emoji_dictionary_required">Voor deze functie is een emoji-woordenboek vereist. Download woordenboeken in .dict formaat %s.</string>
+    <string name="clipboard_history_pinned_first">Vastgezette items bovenaan tonen</string>
+    <string name="number_row_in_symbols">Getallenrij tonen in symbolenweergave</string>
+    <string name="save_subtype_per_app">Taal onthouden per app</string>
+    <string name="custom_emoji_font">Aangepast emoji-lettertype instellen vanuit bestand</string>
+    <string name="subtype_mhr">Mari (Eastern)</string>
+    <string name="subtype_khipro_bn">%s (Khipro)</string>
+    <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">Functionele toetsen (Khipro)</string>
+    <string name="layout_emoji_bottom_row_with_action" tools:keep="@string/layout_emoji_bottom_row_with_action">Emoji onderste rij met actietoets</string>
+    <string name="layout_clip_bottom_row_with_action" tools:keep="@string/layout_clip_bottom_row_with_action">Klembord onderste rij met actietoets</string>
+<string name="add_to_personal_dict_threshold">Leerdrempel</string>
+    <string name="add_to_personal_dict_threshold_times_1">Toevoegen na 1 keer typen</string>
+    <string name="add_to_personal_dict_threshold_times_many">Toevoegen na %d keer typen</string>
+    <string name="auto_correct_aggressiveness_title">Agressiviteit van autocorrectie</string>
+    <string name="auto_correct_aggressiveness_desc_1">Bescheiden\nCorrigeert alleen woorden met zeer vergelijkbare spelling in standaard invoervelden.</string>
+    <string name="auto_correct_aggressiveness_desc_2">Uitgewogen (Standaard)\nStandaard correctiebetrouwbaarheid in ondersteunde invoervelden.</string>
+    <string name="auto_correct_aggressiveness_desc_3">Agressief\nBreidt autocorrectie uit naar meer apps en niet-ondersteunde tekstvelden.</string>
+    <string name="auto_correct_aggressiveness_desc_4">Zeer agressief\nOnvoorwaardelijke correctie voor elke nabije overeenkomst in alle velden.</string>
+    <string name="suggestion_balance_title">Suggestiebalans</string>
+    <string name="suggestion_balance_summary">Pas de balans aan tussen woordenboeknauwkeurigheid en persoonlijke typgeschiedenis</string>
+    <string name="suggestion_balance_desc_1">Woordenboek-gefocusseerd\nGeeft prioriteit aan standaard taalwoordenboeken; minimaliseert ongeverifieerde geleerde woorden.</string>
+    <string name="suggestion_balance_desc_2">Conservatief\nLichte voorkeur voor standaard woordenboeken met lage boost voor persoonlijke woorden.</string>
+    <string name="suggestion_balance_desc_3">Uitgewogen (Standaard)\nStandaard balans tussen woordenboekwoordenschat en persoonlijke typgewoonten.</string>
+    <string name="suggestion_balance_desc_4">Gepersonaliseerd\nGeeft prioriteit aan woorden en zinnen die u vaak heeft getypt.</string>
+    <string name="suggestion_balance_desc_5">Sterk gepersonaliseerd\nGeeft sterk de voorkeur aan geleerde geschiedenis en persoonlijke woorden boven standaard woordenschat.</string>
+    <string name="next_word_strict_ngram">Contextovereenkomst vereisen voor geleerde woorden</string>
+    <string name="next_word_strict_ngram_summary">Stel alleen geleerde woorden voor als de context van het voorgaande woord overeenkomt</string>
+    <string name="immediate_auto_space">Directe automatische spatie</string>
+    <string name="immediate_auto_space_summary">Spatie direct invoegen bij het kiezen van een suggestie om vertraging bij de volgende getypte letter te voorkomen</string>
+    <string name="suggest_screenshots">Recente screenshots voorstellen</string>
+    <string name="suggest_screenshots_summary">Recent gemaakte screenshots tonen als suggestie</string>
+    <string name="compress_screenshots">Screenshot-suggesties comprimeren</string>
+    <string name="compress_screenshots_summary">Verminder kwaliteit en grootte van screenshot-suggesties om ruimte te besparen</string>
+    <string name="clipboard_fold_pinned">Vastgezette items standaard samenvouwen</string>
+    <string name="clear_clipboard_icon">Pictogram voor klembord wissen</string>
+    <string name="clear_clipboard_icon_bin">Prullenbak</string>
+    <string name="clear_clipboard_icon_sweep">Vegen / Alles wissen</string>
+    <string name="clear_clipboard_icon_sweep_slanted">Schuine lijnen</string>
+    <string name="clear_clipboard_icon_clipboard_slash">Klembord omtrek met slash</string>
+    <string name="clear_clipboard_icon_legacy">Klassiek klembord</string>
+    <string name="clipboard_pinned">Vastgezet</string>
+    <string name="clipboard_search_hint">Clips zoeken...</string>
+    <string name="clipboard_empty_text">Geen items gevonden</string>
+    <string name="clipboard_item_deleted">Item verwijderd</string>
+    <string name="clipboard_no_search_results">Geen resultaten gevonden</string>
+    <string name="clear_all">Alles wissen</string>
+    <string name="load_gesture_library_downloading">Bibliotheek voor gebaren downloaden…</string>
+    <string name="load_gesture_library_download_success">Download voltooid! Opnieuw starten…</string>
+    <string name="load_gesture_library_download_failed">Download mislukt: %s</string>
+    <string name="load_handwriting_plugin">Handschrift-plugin laden</string>
+    <string name="load_handwriting_plugin_failed">Laden van handschrift-plugin APK mislukt</string>
+    <string name="load_translation_plugin">Vertaalplugin laden</string>
+    <string name="load_translation_plugin_failed">Laden van vertaalplugin APK mislukt</string>
+    <string name="load_offline_ai_plugin">Offline AI Plugin</string>
+    <string name="load_offline_ai_plugin_summary">Bied een APK-plugin aan om lokale GGUF-modellen op het apparaat in te schakelen</string>
+    <string name="load_offline_ai_plugin_failed">Laden van Offline AI-plugin APK mislukt</string>
+    <string name="ocr">Tekstherkenning (OCR)</string>
+    <string name="ocr_title">Tekstherkenning (OCR)</string>
+    <string name="ocr_settings_title">Instellingen voor tekstherkenning</string>
+    <string name="load_ocr_plugin">OCR-plugin laden</string>
+    <string name="load_ocr_plugin_success">OCR-plugin succesvol geïmporteerd</string>
+    <string name="load_ocr_plugin_failed">Laden van OCR-plugin APK mislukt</string>
+    <string name="ocr_plugin_required_title">OCR-plugin vereist</string>
+    <string name="ocr_plugin_required_summary">Installeer de tekstherkennings-plugin APK om camera- en screenshot-OCR in te schakelen.</string>
+    <string name="ocr_plugin_open_settings">OCR-instellingen openen</string>
+    <string name="ocr_flash_button_desc">Cameraflits in- of uitschakelen</string>
+    <string name="ocr_shutter_button_desc">Tekst vastleggen met camera</string>
+    <string name="ocr_camera_permission_required">Cameratoestemming is vereist voor de OCR-zoeker</string>
+    <string name="ocr_screenshot_load_failed">Laden van screenshot-afbeelding mislukt</string>
+    <string name="ocr_no_text_detected">Geen tekst gedetecteerd</string>
+    <string name="ocr_keep_line_breaks">Regeleinden behouden</string>
+    <string name="ocr_keep_line_breaks_summary">Regeleinden behouden in herkende tekstblokken</string>
+    <string name="ocr_suggest_screenshot_text">Tekstextractie uit screenshots voorstellen</string>
+    <string name="ocr_suggest_screenshot_text_summary">OCR-tekstextractie-optie tonen naast screenshot-suggesties (vereist \"Recente screenshots voorstellen\")</string>
+    <string name="ocr_trim_whitespace">Extra witruimte trimmen</string>
+    <string name="ocr_trim_whitespace_summary">Voorloop- en volgspaties verwijderen uit herkende tekstregels</string>
+    <string name="ocr_casing_title">Hoofdlettergebruik van tekst</string>
+    <string name="ocr_casing_as_is">Zoals herkend (Origineel)</string>
+    <string name="ocr_casing_sentence">Zinshoofdletters</string>
+    <string name="ocr_casing_lower">kleine letters</string>
+    <string name="ocr_casing_upper">HOOFDLETTERS</string>
+    <string name="ocr_casing_title_case">Beginletters hoofdletter (Titel hoofdletters)</string>
+    <string name="ocr_line_join_title">Formaat voor regel samenvoegen</string>
+    <string name="ocr_line_join_newline">Regeleinden (Standaard)</string>
+    <string name="ocr_line_join_space">Enkele spatie</string>
+    <string name="ocr_line_join_comma">Komma &amp; spatie (, )</string>
+    <string name="ocr_line_join_bullet">Opsommingstekens (• )</string>
+    <string name="ocr_line_join_numbered">Genummerde lijst (1. 2. 3.)</string>
+    <string name="ocr_dehyphenate">Afgebroken woorden ontkoppelen</string>
+    <string name="ocr_dehyphenate_summary">Woorden die over regeleinden zijn gesplitst door koppeltekens weer samenvoegen</string>
+    <string name="ocr_normalize_punctuation">Interpunctie &amp; aanhalingstekens normaliseren</string>
+    <string name="ocr_normalize_punctuation_summary">Slimme aanhalingstekens omzetten naar standaard aanhalingstekens en spaties rond interpunctie corrigeren</string>
+    <string name="ocr_strip_bullets">Lijst opsommingstekens &amp; markeringen verwijderen</string>
+    <string name="ocr_strip_bullets_summary">Voorloop opsommingstekens, selectievakjes, streepjes en nummers verwijderen uit geëxtraheerde regels</string>
+    <string name="ocr_remove_noise">Verdwaalde ruis-karakters filteren</string>
+    <string name="ocr_remove_noise_summary">Geïsoleerde interpunctietekens of losse niet-letter artefacten weggooien</string>
+    <string name="ocr_auto_copy">Automatisch naar klembord kopiëren</string>
+    <string name="ocr_auto_copy_summary">Herkende tekst automatisch naar systeemklembord kopiëren bij extractie</string>
+    <string name="ocr_auto_insert">Automatisch in invoerveld invoegen</string>
+    <string name="ocr_auto_insert_summary">Geëxtraheerde tekst direct in het actieve tekstveld invoegen</string>
+    <string name="ocr_persist_flash">Flitsstatus onthouden</string>
+    <string name="ocr_persist_flash_summary">Zaklampstatus aan of uit houden tussen zoeker-sessies</string>
+    <string name="ocr_script_title">Herkenningsscript</string>
+    <string name="ocr_script_all">Universeel (Alle scripts: Devanagari, Aziatisch &amp; Latijn)</string>
+    <string name="ocr_script_devanagari">Devanagari (Hindi, Marathi, Sanskriet, Nepalees)</string>
+    <string name="ocr_script_latin">Latijn (Engels, Spaans, Frans, enz.)</string>
+    <string name="ocr_script_chinese">Chinees</string>
+    <string name="ocr_script_japanese">Japans</string>
+    <string name="ocr_script_korean">Koreaans</string>
+    <string name="ocr_plugin_category">Pluginbeheer</string>
+    <string name="ocr_permissions_category">Toestemmingen</string>
+    <string name="ocr_camera_permission">Cameratoestemming</string>
+    <string name="ocr_camera_permission_granted">Toestemming verleend</string>
+    <string name="ocr_camera_permission_desc">Tik om cameratoestemming te verlenen voor de toetsenbordzoeker</string>
+    <string name="ocr_text_options_category">Tekstextractie &amp; opmaak</string>
+    <string name="ocr_workflow_category">Workflow &amp; automatisering</string>
+    <string name="ocr_camera_category">Camera &amp; zoeker</string>
+    <string name="screenshot">Screenshot</string>
+    <string name="ocr_extract_text_button">Tekst extraheren</string>
+    <string name="handwriting">Handschrift</string>
+    <string name="delete_handwriting_model">Gedownload model verwijderen</string>
+    <string name="handwriting_model_deleted">Handschriftmodel verwijderd</string>
+    <string name="handwriting_plugin_required">Handschrift-plugin vereist</string>
+    <string name="handwriting_plugin_summary_text">Laad de handschrift-pluginbibliotheek om tekenherkenning in te schakelen.</string>
+    <string name="handwriting_plugin_load_button">Plugin laden</string>
+    <string name="handwriting_hint_write_here">Schrijf hier</string>
+    <string name="autospace_after_emoji">Automatische spatie na emoji</string>
+    <string name="autospace_after_emoji_summary">Automatisch spatie invoegen na emoji bij het typen van een nieuw woord</string>
+    <string name="preserve_space_before_punctuation">Spatie voor interpunctie behouden</string>
+    <string name="preserve_space_before_punctuation_summary">Spaties voor interpunctietekens niet automatisch verwijderen: \]}):;!?,.</string>
+    <string name="touchpad">Touchpad</string>
+    <string name="text_edit">Tekst bewerken</string>
+    <string name="select_mode">Selectiemodus</string>
+    <string name="touchpad_fullscreen">Touchpad op volledig scherm</string>
+    <string name="touchpad_fullscreen_summary">Suggestiestrip en werkbalk verbergen wanneer touchpad-modus actief is</string>
+    <string name="languages_title">Talen</string>
+    <string name="compact_number_row_in_symbols">Compacte symbolen cijferregel</string>
+    <string name="compact_number_row_in_symbols_summary">Eerste rij symbolen vervangen in plaats van een aparte rij toe te voegen</string>
+    <string name="paste">Plakken</string>
+    <string name="copy">Kopiëren</string>
+    <string name="cut">Knippen</string>
+    <string name="clipboard_search">Klembord zoeken</string>
+    <string name="download">Downloaden</string>
+    <string name="downloading">Downloaden…</string>
+    <string name="download_failed">Download mislukt</string>
+    <string name="installed">Geïnstalleerd</string>
+    <string name="numpad">Numpad</string>
+    <string name="select_all">Alles selecteren</string>
+    <string name="floating">Zweven</string>
+    <string name="proofread">Proeflezen</string>
+    <string name="api_error_rate_limit">Limiet bereikt. Wacht even en probeer het opnieuw.</string>
+    <string name="api_error_service_unavailable">Service tijdelijk niet beschikbaar. Probeer het later opnieuw.</string>
+    <string name="gemini_api_key_title">Gemini API-sleutel</string>
+    <string name="gemini_api_key_summary">Voer uw Google Gemini API-sleutel in voor proeflezen</string>
+    <string name="gemini_api_key_hint">Voer API-sleutel in</string>
+    <string name="get_api_key">API-sleutel ophalen</string>
+    <string name="gemini_model_title">Gemini-model</string>
+    <string name="gemini_model_summary">Selecteer het AI-model voor proeflezen</string>
+    <string name="gemini_api_key_valid">API-sleutel is geldig!</string>
+    <string name="ai_provider_title">AI-provider</string>
+    <string name="ai_provider_summary">Selecteer AI-service voor proeflezen</string>
+    <string name="ai_provider_gemini">Google Gemini</string>
+    <string name="split_toolbar">Gesplitste werkbalk</string>
+    <string name="split_toolbar_summary">Suggesties scheiden van werkbalk</string>
+    <string name="auto_span_toolbar_keys">Werkbalktoetsen automatisch uitrekken</string>
+    <string name="auto_span_toolbar_keys_summary">Werkbalktoetsen vergroten om de beschikbare vrije ruimte te vullen</string>
+    <string name="show_download_button_in_toolbar">Downloadknop in werkbalk tonen</string>
+    <string name="show_download_button_in_toolbar_summary">Downloadpictogram voor woordenboek in suggestiestrip tonen wanneer hoofdwoordenboek ontbreekt</string>
+    <string name="ai_provider_huggingface">Groq</string>
+    <string name="ai_provider_openai">HF/OpenAI-compatibel</string>
+    <string name="huggingface_token_title">API-token</string>
+    <string name="huggingface_token_summary">Voer uw Hugging Face of OpenAI-compatibele API-sleutel in</string>
+    <string name="groq_token_title">API-token</string>
+    <string name="groq_token_summary">Voer uw Groq API-sleutel in</string>
+    <string name="groq_token_hint">Voer API-sleutel in</string>
+    <string name="huggingface_token_hint">Voer API-sleutel in</string>
+    <string name="get_groq_key">Groq-sleutel ophalen</string>
+    <string name="get_huggingface_key">API-token ophalen</string>
+    <string name="huggingface_no_token">API-token niet ingesteld. Ga naar Instellingen → AI-integratie.</string>
+    <string name="huggingface_model_title">Model</string>
+    <string name="huggingface_model_summary">Selecteer Groq-model</string>
+    <string name="huggingface_model_hint">modelnaam</string>
+    <string name="huggingface_no_model">Geen model geconfigureerd. Ga naar Instellingen → AI-integratie.</string>
+    <string name="huggingface_endpoint_title">API-eindpunt</string>
+    <string name="huggingface_endpoint_summary">API-eindpunt-URL</string>
+    <string name="huggingface_endpoint_hint">https://api.groq.com/openai/v1/chat/completions</string>
+    <string name="insecure_connection_blocked">Onveilige HTTP-verbinding geblokkeerd. Schakel \'Onveilige verbindingen toestaan\' in AI-instellingen in.</string>
+    <string name="ai_allow_insecure_connections_title">Onveilige verbindingen toestaan</string>
+    <string name="ai_allow_insecure_connections_summary">HTTP-verbindingen toestaan en SSL-certificaatfouten negeren. Waarschuwing: stelt invoer bloot aan afluisteren op het lokale netwerk.</string>
+    <string name="backup_category_layouts">Lay-outs</string>
+    <string name="backup_category_theme">Thema &amp; Aangepaste achtergronden</string>
+    <string name="backup_category_clipboard">Klembordgeschiedenis</string>
+    <string name="backup_category_general">Algemene instellingen</string>
+    <string name="backup_select_items">Selecteer items om op te nemen:</string>
+    <string name="offline_keep_model_loaded_title">Model geladen houden</string>
+    <string name="offline_keep_model_loaded_summary">Houd het offline AI-model in het geheugen om vertraging bij het opnieuw laden te voorkomen (gebruikt meer RAM)</string>
+    <string name="offline_model_title">Offline model</string>
+    <string name="offline_model_summary">Lokaal LLM beheren</string>
+    <string name="offline_max_tokens_title">Offline AI Max Tokens</string>
+    <string name="offline_max_tokens_custom_option">Aangepast…</string>
+    <string name="offline_max_tokens_custom_desc">Aangepast (%1$d tokens)</string>
+    <string name="offline_temp_title">Temperatuur</string>
+    <string name="offline_top_p_title">Top-P (Nucleus Sampling)</string>
+    <string name="offline_top_k_title">Top-K</string>
+    <string name="offline_min_p_title">Min-P</string>
+    <string name="offline_show_thinking_title">Denken tonen</string>
+    <string name="offline_show_thinking_summary">Redeneerproces en interne denktokens weergeven als het model ze genereert</string>
+    <string name="translate">Vertalen</string>
+    <string name="translate_error">Vertaling mislukt: %s</string>
+    <string name="translate_no_text">Geen tekst om te vertalen</string>
+    <string name="translate_target_language_title">Doeltaal voor vertaling</string>
+    <string name="translate_target_language_summary">Selecteer de taal om naar te vertalen</string>
+    <string name="translate_model_title">Vertaalmodel</string>
+    <string name="translate_model_summary">Selecteer het AI-model voor vertaling. Laat leeg om het proefleesmodel te gebruiken.</string>
+    <string name="translation_settings_title">Vertaling</string>
+    <string name="translation_engine_title">Vertaalengine</string>
+    <string name="translation_engine_summary">Selecteer backend voor vertaling (Plugin of AI)</string>
+    <string name="pref_translation_mode_title">Vertaalmodus</string>
+    <string name="pref_translation_mode_auto">Auto (Offline eerst, Online als terugval)</string>
+    <string name="pref_translation_mode_offline_only">Alleen Offline (ML Kit-modellen op apparaat)</string>
+    <string name="pref_translation_mode_online_only">Alleen Online (Google Web)</string>
+    <string name="offline_translation_models_title">Offline vertaalmodellen</string>
+    <string name="offline_translation_models_summary">Download en beheer taalmodellen op het apparaat (ongeveer 30 MB per stuk)</string>
+    <string name="translation_model_not_downloaded">Offline model niet gedownload. Download in Instellingen → Vertaling.</string>
+    <string name="translation_specific_model_not_downloaded">%s-model niet gedownload. Download in Instellingen → Vertaling.</string>
+    <string name="translation_switching_to_ai">%s-model niet gevonden in plugin. Overschakelen naar AI…</string>
+    <string name="translation_plugin_fallback_to_ai">Plugin niet beschikbaar. Overschakelen naar AI…</string>
+    <string name="translate_source_language_title">Brontaal voor vertaling</string>
+    <string name="translate_source_language_summary">Selecteer de brontaal of automatisch detecteren</string>
+    <string name="translate_language_auto">Automatisch detecteren</string>
+    <string name="translate_language_keyboard">Standaard</string>
+    <string name="translate_language_keyboard_short">Standaard</string>
+    <string name="voice_model_title">Spraakmodel</string>
+    <string name="voice_model_summary">Selecteer het AI-model voor spraaktranscriptie</string>
+    <string name="plugins_title">Plugins</string>
+    <string name="toolbar_keys_alignment">Uitlijning van werkbalktoetsen</string>
+    <string name="toolbar_keys_alignment_summary">Toetsen in de werkbalk en klembordbalk uitlijnen</string>
+    <string name="toolbar_keys_alignment_left">Links</string>
+    <string name="toolbar_keys_alignment_center">Gecentreerd</string>
+    <string name="toolbar_keys_alignment_right">Rechts</string>
+    <string name="prefs_popup_keys_vertical_offset">Verticale pop-up positie bij lang indrukken</string>
+    <string name="edit">Bewerken</string>
+    <string name="auto_hide_pinned_keys">Vastgezette toetsen automatisch verbergen</string>
+    <string name="auto_hide_pinned_keys_summary">Verberg vastgezette toetsen wanneer de werkbalk wordt uitgevouwen</string>
+    <string name="remember_toolbar_state">Werkbalkstatus onthouden</string>
+    <string name="remember_toolbar_state_summary">Houd de werkbalk uitgevouwen of samengevouwen tussen sessies en tijdens het typen</string>
+    <string name="close_translate_language_selector">Taalkiezer sluiten</string>
+    <string name="auto_show_toolbar_open">Werkbalk automatisch tonen bij openen</string>
+    <string name="auto_show_toolbar_select">Werkbalk automatisch tonen bij selecteren</string>
+    <string name="auto_show_toolbar_select_summary">Toon de werkbalk bij het selecteren van tekst</string>
+    <string name="auto_show_toolbar_no_suggestions">Werkbalk automatisch tonen bij geen suggesties</string>
+    <string name="auto_show_toolbar_no_suggestions_summary">Toon de werkbalk wanneer er geen woordsuggesties beschikbaar zijn</string>
+    <string name="toolbar_only_with_hw_keyboard">Alleen werkbalk tonen met fysiek toetsenbord</string>
+    <string name="toolbar_only_with_hw_keyboard_summary">U moet het virtuele toetsenbord nog steeds inschakelen in de systeeminstellingen</string>
+    <string name="prefs_keypress_sound_style_settings">Stijl van toetsaanslaggeluid</string>
+    <string name="prefs_keypress_sound_style_system">Systeemstandaard</string>
+    <string name="prefs_keypress_sound_style_dialog_title">Stijl van toetsaanslaggeluid</string>
+    <string name="sound_packs_title">Toetsaanslag audio</string>
+    <string name="prefs_sound_acoustics_category">Akoestiek &amp; Afspelen</string>
+    <string name="prefs_sound_pitch_scale">Toonhoogte verschuiving</string>
+    <string name="prefs_sound_random_pitch">Willekeurige toonhoogtevariatie</string>
+    <string name="prefs_sound_random_pitch_summary">Subtiele micro-toonhoogtevariaties per toetsaanslag om repetitieve audiovermoeidheid te voorkomen</string>
+    <string name="prefs_sound_stereo_pan">Ruimtelijke stereo panning</string>
+    <string name="prefs_sound_stereo_pan_summary">Panned audio naar links of rechts op basis van de toetspositie op het toetsenbord</string>
+    <string name="prefs_sound_dynamic_velocity">Dynamische typsnelheid</string>
+    <string name="prefs_sound_dynamic_velocity_summary">Accentueert subtiel het volume tijdens snelle typbursts</string>
+    <string name="prefs_sound_system_category">Systeem &amp; Profielen</string>
+    <string name="prefs_sound_mute_in_silent">Dempen in stille/trilstand</string>
+    <string name="prefs_sound_mute_in_silent_summary">Onderdruk toetsaanslaggeluid wanneer de beltoon van het apparaat op stil of trillen staat</string>
+    <string name="prefs_sound_mute_in_dnd">Dempen in DND</string>
+    <string name="prefs_sound_mute_in_dnd_summary">Onderdruk toetsaanslaggeluid wanneer DND actief is</string>
+    <string name="prefs_sound_play_over_bluetooth">Aangepaste geluiden afspelen via Bluetooth</string>
+    <string name="prefs_sound_play_over_bluetooth_summary">Speel audio van geluidspakketten af via Bluetooth-apparaten. Wanneer uitgeschakeld, valt het terug op native systeemklikken om autoradio\'s of het afspelen van media niet te onderbreken.</string>
+    <string name="prefs_sound_balance_category">Toetsgeluid Balans</string>
+    <string name="prefs_sound_vol_space">Volume spatiebalk</string>
+    <string name="prefs_sound_vol_delete">Volume backspace</string>
+    <string name="prefs_sound_vol_enter">Volume enter-toets</string>
+    <string name="prefs_sound_vol_modifiers">Volume modifiers (Shift &amp; Symbolen)</string>
+    <string name="prefs_keypress_vibration_amplitude_settings">Trillingssterkte bij toetsaanslag</string>
+    <string name="key_border_radius">Hoekradius van toetsen</string>
+    <string name="key_border_radius_functional">Hoekradius van functietoetsen</string>
+    <string name="key_border_radius_action">Hoekradius van actietoets</string>
+    <string name="key_preview_width_scale">Breedte van toets-pop-up</string>
+    <string name="key_preview_height_scale">Hoogte van toets-pop-up</string>
+    <string name="key_preview_radius">Hoekradius van toets-pop-up</string>
+    <string name="settings_category_key_appearance">Toetsuiterlijk &amp; hints</string>
+    <string name="settings_screen_updates">Updates</string>
+    <string name="updates_check_title">Controleren op updates</string>
+    <string name="updates_checking">Controleren op updates…</string>
+    <string name="updates_up_to_date">U gebruikt de nieuwste versie</string>
+    <string name="updates_auto_check_title">Automatisch controleren op updates</string>
+    <string name="updates_auto_check_summary">Periodiek op de achtergrond controleren op nieuwe releases</string>
+    <string name="updates_frequency_title">Controlefrequentie</string>
+    <string name="updates_support_title">Ontwikkeling ondersteunen</string>
+    <string name="updates_support_summary" formatted="false">LeanType is 100% gratis, open-source en onafhankelijk. Uw steun helpt ons direct om de actieve ontwikkeling voort te zetten!</string>
+    <string name="updates_github_sponsor_title">GitHub Sponsors</string>
+    <string name="updates_github_sponsor_desc">Maandelijks of eenmalig sponsoren via GitHub Sponsors</string>
+    <string name="updates_opencollective_title">Doneren op Open Collective</string>
+    <string name="updates_opencollective_desc">Ondersteun onze open-source ontwikkeling via Open Collective</string>
+    <string name="updates_community_title">Community &amp; Socials</string>
+    <string name="updates_community_summary">Word lid van onze officiële kanalen voor updates, feedback en discussies</string>
+    <string name="social_website">Website</string>
+    <string name="social_telegram">Telegram</string>
+    <string name="social_reddit">Reddit</string>
+    <string name="social_x">X</string>
+    <string name="social_youtube">YouTube</string>
+    <string name="sponsor_dialog_title">Sponsor dit project</string>
+    <string name="sponsor_dialog_message">Dit project is volledig community-gedreven en vertrouwt op donaties om de ontwikkeling levend te houden. Als u dit toetsenbord nuttig vindt, overweeg dan om te sponsoren!</string>
+    <string name="sponsor_dialog_never_show_again">Nooit meer tonen</string>
+    <string name="sponsor_dialog_not_now">Niet nu</string>
+    <string name="about_features_link">Ga naar FEATURES.md</string>
+    <string name="about_features_link_description">Lijst met belangrijkste functies en toetsenbordhandleiding</string>
+    <string name="theme_name_mint_and_pink">Mint &amp; Roze</string>
+    <string name="theme_name_leanbitlab_light">LeanBitLab Licht</string>
+    <string name="theme_name_leanbitlab_dark">LeanBitLab Donker</string>
+    <string name="libraries_hub_title">Bibliotheken</string>
+    <string name="libraries_hub_emoji_title">Emoji-bibliotheken</string>
+    <string name="libraries_hub_handwriting_title">Plugin voor handschriftinvoer</string>
+    <string name="pref_handwriting_language_title">Handschrifttaal</string>
+    <string name="handwriting_lang_follow_keyboard">Toetsenbordtaal volgen</string>
+    <string name="libraries_status_active">Actief</string>
+    <string name="libraries_status_not_installed">Niet geïnstalleerd</string>
+    <string name="log_options_title">Log-opties</string>
+    <string name="save_log_to_file">Opslaan naar bestand</string>
+    <string name="clear_log">Logboek wissen</string>
+    <string name="share_log">Logboek delen</string>
+    <string name="log_cleared">Logboek gewist</string>
+    <string name="settings_category_window_modes">Venster- &amp; zweefmodi</string>
+    <string name="app_quirks_title">App-profielen</string>
+    <string name="app_quirks_summary">App-specifiek toetsenbordgedrag, webcompatibiliteit en auto-incognito</string>
+    <string name="app_quirks_force_web_editor">Web-editor compatibiliteit</string>
+    <string name="app_quirks_force_web_editor_summary">Forceer web-veilige backspace, batch-synchronisatie en cache-omzeiling voor tekstvelden</string>
+    <string name="app_quirks_force_incognito">Automatisch incognito</string>
+    <string name="app_quirks_force_incognito_summary">Nooit getypte woorden leren of geschiedenis vastleggen bij het typen in deze app</string>
+    <string name="app_quirks_force_non_incognito">Niet-incognito forceren</string>
+    <string name="app_quirks_force_non_incognito_summary">Incognito-vlaggen overschrijven (zoals IME_FLAG_NO_PERSONALIZED_LEARNING) om normale suggesties en leren in te schakelen</string>
+    <string name="app_quirks_strip_no_enter">No-Enter vlag verwijderen</string>
+    <string name="app_quirks_strip_no_enter_summary">Actietoets tonen zelfs wanneer de app IME_FLAG_NO_ENTER_ACTION instelt (bijv. Pixel Launcher)</string>
+    <string name="app_quirks_enter_action">Actietoets overschrijven</string>
+    <string name="app_quirks_enter_action_default">Systeemstandaard</string>
+    <string name="app_quirks_enter_action_none">Nieuwe regel forceren (Geen)</string>
+    <string name="app_quirks_enter_action_send">Verzenden forceren</string>
+    <string name="app_quirks_enter_action_search">Zoeken forceren</string>
+    <string name="app_quirks_enter_action_go">Gaan forceren</string>
+    <string name="app_quirks_enter_action_next">Volgende forceren</string>
+    <string name="app_quirks_enter_action_done">Klaar forceren</string>
+    <string name="app_quirks_badge_web">Web</string>
+    <string name="app_quirks_badge_incognito">Incognito</string>
+    <string name="app_quirks_badge_non_incognito">Niet-incognito</string>
+    <string name="app_quirks_badge_action">Actie</string>
+    <string name="app_quirks_badge_no_enter">Geen Enter-strip</string>
+    <string name="app_quirks_badge_default">Standaardprofiel</string>
+    <string name="app_quirks_filter_configured">Alleen geconfigureerd</string>
+    <string name="app_quirks_reset_default">Terugzetten naar standaard</string>
+    <string name="app_quirks_force_direct_commit">Directe tekstcommit forceren</string>
+    <string name="app_quirks_force_direct_commit_summary">Composing-spans omzeilen en tekens direct doorvoeren naar de invoerverbinding (lost kapotte tekstwatchers op)</string>
+    <string name="app_quirks_allow_symbol_composing">Symbool composing toestaan</string>
+    <string name="app_quirks_allow_symbol_composing_summary">Symbolen zoals underscores binnen composing woorden behouden in plaats van ze direct door te voeren (lost Tasker variabele velden op)</string>
+    <string name="app_quirks_disable_auto_space">Automatische spatiëring uitschakelen</string>
+    <string name="app_quirks_disable_auto_space_summary">Nooit automatische spaties invoegen voor of na interpunctie en symbolen</string>
+    <string name="app_quirks_badge_direct_commit">Directe invoer</string>
+    <string name="app_quirks_badge_symbol_composing">Symboolopbouw</string>
+    <string name="app_quirks_badge_no_auto_space">Geen automatische spatie</string>
+    <string name="app_quirks_allow_type_null">Toestaan op niet-bewerkbare velden</string>
+    <string name="app_quirks_allow_type_null_summary">Toetsenbord beschikbaar houden zelfs wanneer de app geen bewerkbaar tekstveld specificeert (InputType.TYPE_NULL)</string>
+    <string name="app_quirks_badge_allow_type_null">TYPE_NULL</string>
+    <string name="app_quirks_autocorrect_title">Autocorrectie</string>
+    <string name="app_quirks_autocorrect_default">Globale instellingen volgen</string>
+    <string name="app_quirks_autocorrect_enable">Altijd ingeschakeld</string>
+    <string name="app_quirks_autocorrect_disable">Altijd uitgeschakeld</string>
+    <string name="app_quirks_badge_autocorrect_on">Autocorrectie AAN</string>
+    <string name="app_quirks_badge_autocorrect_off">Autocorrectie UIT</string>
+    <string name="text_expander_title">Tekstuitbreider</string>
+    <string name="text_expander_enable_title">Tekstuitbreider inschakelen</string>
+    <string name="text_expander_enable_summary">Snelkoppelingen automatisch uitbreiden bij spatie of interpunctie, native en veilig.</string>
+    <string name="text_expander_immediate_title">Onmiddellijk uitbreiden</string>
+    <string name="text_expander_immediate_summary">Snelkoppelingen onmiddellijk uitbreiden zonder op spatie te drukken.</string>
+    <string name="text_expander_backspace_undo_title">Backspace maakt uitbreiding ongedaan</string>
+    <string name="text_expander_backspace_undo_summary">Uitgebreide tekst terugzetten naar snelkoppeling bij backspace.</string>
+    <string name="text_expander_custom_shortcuts_title">Aangepaste snelkoppelingen</string>
+    <string name="text_expander_add_shortcut">Snelkoppeling toevoegen</string>
+    <string name="text_expander_edit_shortcut">Snelkoppeling bewerken</string>
+    <string name="text_expander_prefix_title">Voorvoegsel (optioneel)</string>
+    <string name="text_expander_shortcut_title">Snelkoppeling (bijv. \'brb\')</string>
+    <string name="text_expander_regex_pattern_title">Regex-patroon</string>
+    <string name="text_expander_regex_title">Reguliere expressie</string>
+    <string name="text_expander_regex_invalid">⚠️ Ongeldig reguliere expressie patroon</string>
+    <string name="text_expander_template_title">Sjabloonuitbreiding</string>
+    <string name="text_expander_template_hint" formatted="false">Ben zo terug! of Mijn e-mail is %clipboard%</string>
+    <string name="text_expander_quick_placeholders_title">Snelle placeholders (tik om in te voegen bij cursor):</string>
+    <string name="settings_screen_ai_integration">AI-integratie</string>
+    <string name="custom_ai_keys_title">Aangepaste AI-toetsen</string>
+    <string name="custom_ai_keys_summary">Pas genummerde werkbalktoetsen aan met uw eigen prompts</string>
+    <string name="custom_ai_keys_what_are_keywords">Wat zijn trefwoorden?</string>
+    <string name="custom_ai_keys_keywords_description">Trefwoorden (zoals #proofread of #summarize) fungeren als snelle instructies voor de AI. Selecteer ze bij het configureren van een toets om het gedrag te definiëren. U moet ook uw eigen aangepaste prompt toevoegen om de toets te maken.</string>
+    <string name="custom_ai_keys_show_tags_title">Tags op toetsenbord tonen</string>
+    <string name="custom_ai_keys_show_tags_summary">Indien ingeschakeld, worden aangepaste tags weergegeven als thematische capsules in de toetsenbordwerkbalk in plaats van het standaard AI-pictogram.</string>
+    <string name="custom_ai_keys_not_configured">Niet geconfigureerd</string>
+    <string name="custom_ai_keys_configure_title">Toets %1$d configureren</string>
+    <string name="custom_ai_keys_config_instruction">Selecteer trefwoorden om gedrag te definiëren en combineer ze met uw aangepaste instructies.\n\nVoorbeeld: Kies #editor en typ \"Vertalen naar Frans\" om een gespecialiseerde vertaaltoets te maken.\n\nLet op: U moet zowel een aangepaste prompt opgeven als ten minste één trefwoord selecteren om op te slaan.</string>
+    <string name="custom_ai_keys_prompt_label">Aangepaste prompt voor toets %1$d</string>
+    <string name="custom_ai_keys_tag_label">Tag / Label (bijv. \'Frans\', \'Grammatica\', \'Herschrijven\')</string>
+    <string name="custom_ai_keys_selected_functions">Geselecteerde trefwoordfuncties:</string>
+    <string name="pref_inline_calculator_suggestions">Inline wiskundeberekening</string>
+    <string name="pref_inline_calculator_suggestions_summary">Stel berekende resultaten voor terwijl u typt (bijv. 25*4=)</string>
+    <string name="space_swipe_touchpad_mode_entry">Touchpad-modus</string>
+    <string name="touchpad_sensitivity">Touchpad-gevoeligheid</string>
+    <string name="force_auto_caps_title">Automatische hoofdletters forceren</string>
+    <string name="force_auto_caps_summary">Zinshoofdletters forceren in alle tekstvelden behalve wachtwoorden</string>
+    <string name="image_pasting_not_supported">Deze app ondersteunt het plakken van afbeeldingen niet</string>
+    <string name="clear_emoji_history_title">Emoji-geschiedenis wissen</string>
+    <string name="floating_keyboard_drag_handle">Sleep om toetsenbord te verplaatsen</string>
+    <string name="floating_keyboard_resize_handle">Sleep om toetsenbordformaat te wijzigen</string>
+    <string name="floating_keyboard_dock_handle">Toetsenbord docken</string>
+    <string name="remember_floating_keyboard_title">Zweefmodus onthouden</string>
+    <string name="remember_floating_keyboard_summary">Toetsenbord opnieuw openen in zweefmodus wanneer het typen weer begint als het de vorige keer zweefde</string>
+    <string name="persist_text_edit_mode_title">Tekstbewerkingsmodus behouden</string>
+    <string name="persist_text_edit_mode_summary">Tekstbewerkingsmodus niet verlaten wanneer invoer eindigt</string>
+    <string name="disable_multi_word_suggestions_title">Multi-woord suggesties uitschakelen</string>
+    <string name="disable_multi_word_suggestions_summary">Voorkom suggesties die bestaan uit meerdere gecombineerde woorden (aanbevolen voor Turks)</string>
+    <string name="upgrade">Upgraden</string>
+    <string name="dictionary_update_available">Update beschikbaar</string>
+    <string name="dictionary_source_title">Woordenboekrepository</string>
+    <string name="dictionary_source_summary">Blader door of download woordenboeken rechtstreeks in uw browser</string>
+    <string name="settings_category_configuration">Configuratie</string>
+    <string name="settings_category_visuals">Visueel &amp; Voorbeeld</string>
+    <string name="settings_category_gestures_advanced">Geavanceerde gebaren</string>
+    <string name="edit_blocked_words">Geblokkeerde woorden</string>
+    <string name="add_blocked_word">Een woord blokkeren</string>
+    <string name="blocked_word_already_present">Woord is al geblokkeerd</string>
+    <string name="clear_all_blocked_words_confirmation">Weet u zeker dat u alle woorden wilt deblokkeren?</string>
+    <string name="auto_correction_trigger">Autocorrectie aan</string>
+    <string name="auto_correction_trigger_both">Spatiebalk en interpunctie</string>
+    <string name="auto_correction_trigger_space">Alleen spatiebalk</string>
+    <string name="auto_correction_trigger_punctuation">Alleen interpunctie</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts">Suggestiesnelkoppelingen voor fysiek toetsenbord</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts_summary">Selecteer suggestiekandidaten met sneltoetsen en toon nummerbadges</string>
+    <string name="physical_keyboard_shortcut_disabled">Uitgeschakeld</string>
+    <string name="physical_keyboard_shortcut_alt">Alt + Nummer (Alt+1, Alt+2, Alt+3)</string>
+    <string name="physical_keyboard_shortcut_ctrl">Ctrl + Nummer (Ctrl+1, Ctrl+2, Ctrl+3)</string>
+    <string name="physical_keyboard_shortcut_number">Nummertoets (1, 2, 3 tijdens het opstellen)</string>
+    <string name="prioritize_personal_suggestions">Prioriteit geven aan persoonlijke &amp; geleerde woorden</string>
+    <string name="prioritize_personal_suggestions_summary">Geef hogere scoreprioriteit aan persoonlijk woordenboek en geleerde woorden tijdens voorspelling van het volgende woord</string>
+    <string name="label_language_switch_key">Taalkeuzetoets</string>
+    <string name="direct_ime_switch_title">Directe schakeldoel-IME</string>
+    <string name="direct_ime_switch_summary">Invoermethode om direct naar over te schakelen bij gebruik van de aangepaste toetscode-optie</string>
+    <string name="direct_ime_switch_none">Geen</string>
+    <string name="app_language_title">App-taal</string>
+    <string name="app_language_summary">Wijzig de taal van het instellingenscherm en de toetsenbordinterface</string>
+    <string name="app_language_system">Systeemstandaard</string>
+    <string name="add_custom_layout">Aangepaste lay-out toevoegen</string>
+    <string name="layout_custom1">Aangepaste lay-out 1</string>
+    <string name="layout_custom2">Aangepaste lay-out 2</string>
+    <string name="layout_custom3">Aangepaste lay-out 3</string>
+    <string name="layout_custom4">Aangepaste lay-out 4</string>
+    <string name="layout_custom5">Aangepaste lay-out 5</string>
+    <string name="user_dict_clear_all_confirmation">Weet u zeker dat u alle woorden uit dit woordenboek wilt wissen?</string>
+    <string name="toolbar_long_press_hint">Hint voor lang indrukken op werkbalk</string>
+    <string name="toolbar_long_press_hint_summary">Toon hints bij lang indrukken op werkbalktoetsen</string>
+    <string name="prefs_narrow_key_gaps_level">Niveau van smalle toetsruimte</string>
+    <string name="prefs_use_system_emoji">Systeem-emoji gebruiken</string>
+    <string name="prefs_use_system_emoji_summary">Gebruik de standaard emoji-kiezer van het systeem in plaats van de ingebouwde</string>
+    <string name="cloud_ai_max_tokens_title">Cloud AI Max Tokens</string>
+    <string name="cloud_ai_max_tokens_summary">Maximale lengte van door AI gegenereerde antwoorden</string>
+    <string name="cloud_ai_max_tokens_custom_option">Aangepast…</string>
+    <string name="cloud_ai_max_tokens_custom_desc">Aangepast (%1$d tokens)</string>
+    <string name="voice_input_title">Spraakinvoer</string>
+    <string name="pref_voice_language_title">Spraakherkenningstaal</string>
+    <string name="voice_lang_follow_keyboard">Toetsenbordtaal volgen</string>
+    <string name="voice_lang_auto_detect">Gesproken taal automatisch detecteren</string>
+    <string name="voice_command_executed">Spraakopdracht uitgevoerd</string>
+    <string name="voice_status_connecting">Spraakengine verbinden…</string>
+    <string name="voice_status_listening">Luisteren… spreek nu</string>
+    <string name="voice_status_processing">Verwerken…</string>
+    <string name="voice_action_done">Klaar</string>
+    <string name="voice_provider_title">Spraakinvoeraanbieder</string>
+    <string name="voice_provider_summary">Selecteer hoe spraakdicteren wordt verwerkt</string>
+    <string name="voice_provider_offline">Offline Spraakinvoer (Plugin)</string>
+    <string name="voice_provider_online">Online AI Spraakinvoer</string>
+    <string name="voice_provider_third_party">Systeem / Spraakinvoer van derden</string>
+    <string name="voice_provider_none">Uitgeschakeld</string>
+    <string name="voice_provider_none_summary">Spraakinvoer uitschakelen en microfoontoets verbergen</string>
+    <string name="voice_third_party_app_title">App voor spraaktypen</string>
+    <string name="voice_third_party_system_default">Systeemstandaard (Automatisch detecteren)</string>
+    <string name="voice_open_system_settings">Toetsenborden op scherm beheren</string>
+    <string name="voice_open_system_settings_summary">Schakel geïnstalleerde apps voor spraaktypen in of configureer ze in Android-instellingen</string>
+    <string name="voice_app_not_enabled">App voor spraaktypen is geïnstalleerd maar niet ingeschakeld. Schakel deze in via Android-instellingen → Toetsenbord op scherm.</string>
+    <string name="voice_no_app_found">Geen app voor spraaktypen gevonden. Installeer een app zoals FUTO Voice Input of schakel Offline Spraak in via LeanType-instellingen.</string>
+    <string name="settings_screen_suggestions">Suggesties</string>
+    <string name="settings_category_prediction">Voorspelling &amp; leren</string>
+    <string name="settings_category_smart_suggestions">Slimme suggesties &amp; tools</string>
+<string name="suggestions_count_in_strip">Aantal suggesties</string>
+    <string name="suggestions_count_in_strip_summary">Hoeveel suggestiewoorden tegelijkertijd op de suggestiebalk worden weergegeven</string>
+    <string name="prefs_physical_keyboard_layout">Fysieke toetsenbordindeling</string>
+    <string name="prefs_physical_keyboard_layout_summary">Kies toetsenbordindeling voor externe hardwaretoetsenborden (bijv. QWERTY, AZERTY, Dvorak)</string>
+    <string name="physical_keyboard_layout_match_soft">Schermtoetsenbord volgen (Automatisch)</string>
+    <string name="physical_keyboard_layout_system_default">Systeemstandaard</string>
+    <string name="delete_swipe_word_by_word">Woord voor woord verwijderen</string>
+    <string name="delete_swipe_word_by_word_summary">Selecteer en verwijder hele woorden bij naar links vegen vanaf de wistoets</string>
+    <string name="download_dictionary_for_language">%1$s woordenboek downloaden</string>
+    <string name="download_dictionary_prompt_description">Tik om woordenboek te downloaden voor woordsuggesties en veegtypen</string>
+    <string name="download_dictionary_chip">Download wb</string>
+    <string name="pref_animation_speed_scale">Animatieschaal</string>
+    <string name="pref_animation_speed_scale_summary">Bepaalt de duur van pop-upanimaties en schermovergangen</string>
+    <string name="animation_speed_off">Uit (Direct)</string>
+    <string name="layout_editing">Tekstbewerking (standaard)</string>
+    <string name="layout_editing_classic">Tekstbewerking (klassiek)</string>
+    <string name="layout_editing_gboard">Tekstbewerking (Gboard)</string>
+    <string name="background_blur">Achtergrondvervaging</string>
+    <string name="background_blur_summary">Vervagingseffect toepassen op de achtergrondafbeelding of achtergrond</string>
+    <string name="use_system_wallpaper">Systeemachtergrond gebruiken</string>
+    <string name="use_system_wallpaper_summary">Huidige startschermachtergrond als toetsenbordachtergrond gebruiken</string>
+    <string name="system_wallpaper_restricted">Toegang tot systeemachtergrond is beperkt op deze Android-versie. Selecteer uw afbeelding handmatig via \"Achtergrondafbeelding instellen\".</string>
+    <string name="blur_off">Uit</string>
+    <string name="blur_radius">Vervaging: %d</string>
+    <string name="user_dict_sort_title">Sorteren op</string>
+    <string name="user_dict_sort_alphabetical">Alfabetisch</string>
+    <string name="user_dict_sort_last_added">Laatst toegevoegd</string>
+    <string name="user_dict_sort_oldest">Oudste</string>
+    <string name="show_vertical_down_space_swipe">Veeggebaar omlaag op de spatiebalk</string>
+    <string name="toolbar_swipe_up_gesture">Veeggebaar omhoog op de werkbalk</string>
+    <string name="toolbar_swipe_down_gesture">Veeggebaar omlaag op de werkbalk</string>
+    <string name="toolbar_swipe_more_suggestions_entry">Meer suggesties</string>
+    <string name="vertical_swipe_threshold">Drempelwaarde voor verticaal vegen</string>
+    <string name="vertical_swipe_threshold_summary">Vereiste afstand om verticale veeggebaren op spatiebalk en werkbalk te activeren</string>
+
+    <string name="caps_control_on">Aan</string>
+    <string name="caps_control_off">Uit</string>
+    <string name="caps_control_paused_auto_cap">Opgeslagen als ingeschakeld; vereist automatische hoofdletters</string>
+    <string name="caps_control_no_uppercase">Opgeslagen als ingeschakeld; deze taal heeft geen hoofdletters</string>
+<string name="glide_typing_no_dict_warning_title">Woordenboek vereist voor veegtypen</string>
+    <string name="glide_typing_no_dict_warning_summary">Veegtypen kan geen woorden herkennen zonder een geïnstalleerd woordenboek. Download of importeer een woordenboek voor je taal.</string>
+    <string name="glide_typing_no_dict_warning_toast">Veegtypen vereist een woordenboek. Download er een in de woordenboekinstellingen.</string>
+    <string name="download_dictionaries_button">Woordenboek downloaden</string>
+    <string name="pref_voice_auto_retry_title">Mislukt spraaktypen automatisch opnieuw proberen</string>
+    <string name="pref_voice_auto_retry_summary">Transcriptie automatisch opnieuw proberen bij een tijdelijke netwerkonderbreking</string>
+    <string name="voice_no_internet_warning">Geen internetverbinding</string>
+    <string name="voice_retry_button">Opnieuw proberen</string>
+    <string name="select_color_strip_background">Werkbalkachtergrond</string>
+    <string name="select_color_toolbar_key">Werkbalkpictogrammen</string>
+    <string name="welcome_tagline">Je privé, aanpasbare toetsenbord</string>
+    <string name="setup_step_previous">Vorige</string>
+    <string name="setup_step3_title_languages">Taal- en invoerselectie</string>
+    <string name="setup_step3_instruction_languages">Configureer je typetalen.</string>
+    <string name="setup_typing_languages_title">Typetalen</string>
+    <string name="setup_enabled_languages_title">Ingeschakelde talen:</string>
+    <string name="setup_choose_languages_button">Talen kiezen</string>
+    <string name="setup_step4_title_libraries">Bibliotheken</string>
+    <string name="setup_step4_instruction_libraries">Download emoji- en gebarenbibliotheken om typen en suggesties te verbeteren.</string>
+    <string name="setup_enable_gesture_typing">Veegtypen inschakelen</string>
+    <string name="setup_gesture_typing_summary">Glij over toetsen om woorden te typen</string>
+    <string name="setup_step5_title_offline_ai">Offline AI-integratie</string>
+    <string name="setup_step5_instruction_offline_ai">Configureer GGUF AI-modellen op het apparaat voor lokale proeflezing en vertaling zonder internet.</string>
+    <string name="setup_step5_title_cloud_ai">AI-integratie</string>
+    <string name="setup_step5_instruction_cloud_ai">Configureer cloud-AI-services (compatibel met Groq, Gemini of OpenAI) voor slimme proeflezing en herschrijven.</string>
+    <string name="setup_offline_ai_plugin_active">Plug-in actief (versie %s)</string>
+    <string name="setup_offline_ai_plugin_needed">Vereist voor GGUF-inferentie op het apparaat - tik om te downloaden of te laden</string>
+    <string name="setup_gguf_model_title">GGUF-model (.gguf)</string>
+    <string name="setup_gguf_model_summary">Optioneel - selecteer lokaal GGUF-modelbestand</string>
+    <string name="setup_remove_model">Model verwijderen</string>
+    <string name="setup_remove_model_summary">Model ontladen en selectie wissen</string>
+    <string name="setup_offline_lite_active">Offline Lite-editie actief.
+Geen AI op de achtergrond of netwerkgebruik.</string>
+    <string name="setup_step6_title_screenshots">Screenshotsuggesties</string>
+    <string name="setup_step6_instruction_screenshots">Stel recent gemaakte screenshots voor in de suggestiebalk. Opmerking: Deze machtiging staat ook het opslaan van screenshots op het klembord toe.</string>
+    <string name="setup_step7_title_height">Toetsenbordhoogte</string>
+    <string name="setup_step7_instruction_height" formatted="false">Pas de hoogte van het toetsenbord aan. Aanbevolen: 77% voor meer vierkante toetsen, 100% voor hogere toetsen.</string>
+    <string name="setup_step0_headline">Welkom bij een betere typervaring</string>
+    <string name="setup_step0_subtitle">LeanType is van de grond af ontworpen voor privacy, snelheid en diepe aanpasbaarheid.</string>
+    <string name="setup_step0_feature1_title" formatted="false">100% Privé en veilig</string>
+    <string name="setup_step0_feature1_desc">Geen telemetrie, netwerktracking of cloudregistratie. Je getypte tekst blijft op je apparaat.</string>
+    <string name="setup_step0_feature2_title">Diep aanpasbaar</string>
+    <string name="setup_step0_feature2_desc">Pas lay-outs, toetsenbordthema\'s, groottes, gebaren en meertalig typen aan jouw voorkeuren aan.</string>
+    <string name="setup_step0_feature3_title">Slimme productiviteit</string>
+    <string name="setup_step0_feature3_desc">Snelle woordsuggesties, klembordbeheer, spraakinvoer en uitgebreide bewerkingssnelkoppelingen.</string>
+    <string name="text_expander_no_shortcuts_title">Nog geen snelkoppelingen geconfigureerd.</string>
+    <string name="text_expander_no_shortcuts_desc">Tik op de zwevende knop \'Snelkoppeling toevoegen\' onderaan om snel je eerste slimme tekstuitbreidingssjabloon te maken.</string>
+    <string name="updates_new_update_title">Nieuwe update beschikbaar</string>
+    <string name="updates_new_update_desc">Versie %s is klaar om te installeren</string>
+    <string name="updates_view_release">Versie bekijken</string>
+    <string name="updates_installed_version">Geïnstalleerd: v%1$s (%2$s)</string>
+    <string name="updates_badge_update">Bijwerken</string>
+    <string name="updates_badge_latest">Nieuwste</string>
+    <string name="updates_badge_current">Huidig</string>
+    <string name="updates_whats_new_title">Wat is er nieuw in v%s</string>
+    <string name="updates_frequency_daily">Dagelijks</string>
+    <string name="updates_frequency_weekly">Wekelijks</string>
+    <string name="updates_frequency_monthly">Maandelijks</string>
+    <string name="updates_network_error">Netwerkfout bij controleren van updates</string>
+    <string name="updates_update_available">Update beschikbaar: %s</string>
+    <string name="sponsor_github_button">Sponsor op GitHub</string>
+    <string name="sponsor_opencollective_button">Doneer op Open Collective</string>
+    <string name="emoji_dict_download_desc">Download of laad een emoji-woordenboekbestand voor de huidige taal (%s) om emoji-suggesties in te schakelen.</string>
+    <string name="emoji_dict_loaded_success">Emoji-woordenboek succesvol geladen</string>
+    <string name="emoji_dict_load_failed">Laden van emoji-woordenboek uit bestand mislukt</string>
+    <string name="emoji_dict_download_failed">Downloaden van emoji-woordenboek mislukt</string>
+    <string name="word_learning_category">Woorden leren</string>
+    <string name="dictionary_available_in_repo">Beschikbaar in woordenboekrepository</string>
+    <string name="dictionary_no_active">Geen actieve woordenboeken</string>
+    <string name="downloading_in_browser_import">Downloaden in browser… importeer woordenboek na afronding</string>
+    <string name="personal_dict_imported_count">%1$d woorden geïmporteerd</string>
+    <string name="personal_dict_import_failed">Importeren mislukt: %1$s</string>
+    <string name="libraries_active_engines_title">Actieve engines en mogelijkheden</string>
+    <string name="libraries_storage_category_title">Opslag en onderhoud</string>
+    <string name="libraries_documentation_title">Documentatie</string>
+    <string name="libraries_features_guide_title">Functiegids</string>
+    <string name="libraries_features_guide_desc">Bekijk de gedetailleerde features.md-gids op GitHub</string>
+    <string name="libraries_storage_cache_title">Opslag en cache</string>
+    <string name="libraries_storage_cache_desc">Inspecteer en verwijder plug-ins, offline modellen, woordenboeken en cache</string>
+    <string name="libraries_requires_android">Vereist Android %s</string>
+    <string name="voice_provider_online_ai">Online AI</string>
+    <string name="voice_provider_system_third_party">Systeem / Externe partij</string>
+    <string name="storage_overview_title">Opslagoverzicht</string>
+    <string name="storage_internal_data">Interne gegevens</string>
+    <string name="storage_cache">Cache</string>
+    <string name="storage_total_used">Totaal gebruikt</string>
+    <string name="storage_clear_cache_button">Cache wissen</string>
+    <string name="storage_prune_files_button">Verouderde bestanden opruimen</string>
+    <string name="storage_installed_plugins">Geïnstalleerde plug-ins (%d)</string>
+    <string name="storage_no_plugins">Geen dynamische plug-ins geïnstalleerd</string>
+    <string name="storage_translation_models">Vertaalmodellen (%d)</string>
+    <string name="storage_no_translation_models">Geen vertaalmodellen gedownload</string>
+    <string name="storage_handwriting_models">Handschriftmodellen (%d)</string>
+    <string name="storage_no_handwriting_models">Geen handschriftmodellen gedownload</string>
+    <string name="storage_cached_dictionaries">Woordenboeken (%d)</string>
+    <string name="storage_no_dictionaries">Geen gecachte woordenboeken gevonden</string>
+    <string name="storage_cache_temp_files">Cache en tijdelijke bestanden (%d)</string>
+    <string name="storage_cache_clean">Cache is schoon</string>
+    <string name="storage_delete_confirm_title">Verwijdering bevestigen</string>
+    <string name="storage_delete_confirm_message">Weet je zeker dat je %1$s (%2$s) wilt verwijderen? Dit maakt %3$s vrij.</string>
+    <string name="storage_deleted_item">%s verwijderd</string>
+    <string name="storage_clear_cache_title">App-cache wissen</string>
+    <string name="storage_clear_cache_message">Weet je zeker dat je tijdelijke downloadcaches en klaargezette bestanden wilt wissen? Dit verwijdert je gedownloade modellen of instellingen niet.</string>
+    <string name="storage_cache_cleared_freed">Cache gewist (%s vrijgemaakt)</string>
+    <string name="storage_prune_confirm_title">Overtollige bestanden opruimen</string>
+    <string name="storage_prune_confirm_message">Dit scant op dubbele modelmappen, verouderde staging-zips en ongebruikte woordenboekcaches en verwijdert ze veilig.</string>
+    <string name="storage_prune_complete_freed">Opschonen voltooid (%s vrijgemaakt)</string>
+    <string name="storage_button_clear">Wissen</string>
+    <string name="storage_button_prune">Opruimen</string>
+    <string name="translation_plugin_management">Plug-inbeheer</string>
+    <string name="translation_offline_models">Offline modellen</string>
+    <string name="translation_engine_mlkit">Vertaalplug-in (ML Kit)</string>
+    <string name="translation_engine_local_gguf">Ingebouwde AI (Lokale GGUF)</string>
+    <string name="translation_engine_cloud_ai">Ingebouwde AI (Gemini/Groq/OpenAI)</string>
+    <string name="translation_custom_language_button">+ Aangepaste taal</string>
+    <string name="translation_add_custom_language_title">Aangepaste taal toevoegen</string>
+    <string name="translation_custom_lang_name_hint">Taalnaam (bijv. Sanskriet)</string>
+    <string name="translation_custom_lang_code_hint">Taalcode (bijv. sa)</string>
+    <string name="translation_plugin_update_available_dialog">Er is een update beschikbaar voor de vertaalplug-in!
+Lokale versie: %1$s
+Nieuwste versie: %2$s
+
+Wil je downloaden en bijwerken?</string>
+    <string name="translation_plugin_active_warning">Vertaalplug-in is actief (versie %s).
+
+Waarschuwing: het laden van externe code kan een beveiligingsrisico vormen. Gebruik alleen een plug-in van een bron die je vertrouwt.</string>
+    <string name="translation_plugin_download_dialog_msg">Download of laad de officiële LeanType-vertaalplug-in (APK) om offline neurale machinevertaling mogelijk te maken via ML Kit.
+
+Waarschuwing: het laden van externe code kan een beveiligingsrisico vormen. Gebruik alleen een plug-in van een bron die je vertrouwt.</string>
+    <string name="translation_plugin_loaded_restarting">Vertaalplug-in geladen. Herstarten...</string>
+    <string name="translation_plugin_removed_restarting">Vertaalplug-in verwijderd. Herstarten...</string>
+    <string name="translation_plugin_open_browser_toast">GitHub-releases openen in browser… download de APK en gebruik \'Laden uit bestand\'</string>
+    <string name="translation_import_model_title">Vertaalmodel importeren</string>
+    <string name="translation_imported_model">Vertaalmodel geïmporteerd voor %s</string>
+    <string name="translation_import_failed">Importeren van vertaalmodel mislukt</string>
+    <string name="translation_model_browser_note">Download model in browser en importeer .zip</string>
+    <string name="translation_model_app_note">Download in de app of importeer .zip</string>
+    <string name="translation_model_builtin">Ingebouwd</string>
+    <string name="translation_model_downloaded_offline_ready">Gedownload (Offline gereed)</string>
+    <string name="translation_model_removed">%s-model verwijderd</string>
+    <string name="translation_model_remove_failed">Verwijderen van model mislukt</string>
+    <string name="translation_model_downloading_in_browser">Downloaden in browser… importeer .zip na afronding</string>
+    <string name="translation_model_url_not_available">Download-URL niet beschikbaar</string>
+    <string name="handwriting_models_title">Handschriftmodellen</string>
+    <string name="handwriting_import_model_title">Handschriftmodel importeren</string>
+    <string name="handwriting_browser_download_note">Download modellen in browser en importeer</string>
+    <string name="handwriting_app_download_note">Download in app of importeer bestanden</string>
+    <string name="handwriting_status_ready_full">Gereed (Volledig: Model + FST)</string>
+    <string name="handwriting_status_ready">Gereed</string>
+    <string name="handwriting_status_missing_fst">Ontbrekend woordenboek (FST)</string>
+    <string name="handwriting_status_missing_model">Ontbrekend neuraal model</string>
+    <string name="handwriting_status_not_downloaded">Niet gedownload</string>
+    <string name="handwriting_downloaded_model">%s gedownload</string>
+    <string name="handwriting_download_failed">Downloaden mislukt</string>
+    <string name="handwriting_imported_model">Handschriftmodel geïmporteerd voor %s</string>
+    <string name="handwriting_import_failed">Importeren van modelbestanden mislukt</string>
+    <string name="background_services_title">Achtergrondservices</string>
+    <string name="background_services_subtitle">Beheer achtergrond-listeners en geheugenvergrendelingen.</string>
+    <string name="bg_service_spellchecker_title">Spellingcontroleservice</string>
+    <string name="bg_service_spellchecker_desc">Systeemspellingcontrole en woordenboekcache.</string>
+    <string name="bg_service_spellchecker_stopped">Spellingcontrole gestopt en geheugen gewist</string>
+    <string name="bg_service_clipboard_title">Klembord-listener</string>
+    <string name="bg_service_clipboard_desc">Luistert naar wijzigingen in het primaire systeemklembord.</string>
+    <string name="bg_service_clipboard_stopped">Klembord-listener gestopt</string>
+    <string name="bg_service_appsync_title">App-starter-synchronisatie</string>
+    <string name="bg_service_appsync_desc">Monitort app-installaties voor app-naamsuggesties.</string>
+    <string name="bg_service_appsync_stopped">App-sync-listener gestopt</string>
+    <string name="bg_service_stop_free_memory">Stoppen en geheugen vrijmaken</string>
+    <string name="status_active">ACTIEF</string>
+    <string name="status_listening">LUISTEREND</string>
+    <string name="status_disabled">UITGESCHAKELD</string>
+    <string name="custom_ai_1">Aangepaste AI 1</string>
+    <string name="custom_ai_2">Aangepaste AI 2</string>
+    <string name="custom_ai_3">Aangepaste AI 3</string>
+    <string name="custom_ai_4">Aangepaste AI 4</string>
+    <string name="custom_ai_5">Aangepaste AI 5</string>
+    <string name="custom_ai_6">Aangepaste AI 6</string>
+    <string name="custom_ai_7">Aangepaste AI 7</string>
+    <string name="custom_ai_8">Aangepaste AI 8</string>
+    <string name="custom_ai_9">Aangepaste AI 9</string>
+    <string name="custom_ai_10">Aangepaste AI 10</string>
+    <string name="custom_ai_key_format">Toets %1$d</string>
+    <string name="custom_ai_key_not_set">Aangepaste AI-toets is niet ingesteld. Houd ingedrukt om te configureren.</string>
+    <string name="proofread_output_truncated">Proefleesuitvoer afgebroken door model; vervanging geannuleerd.</string>
+    <string name="translation_output_truncated">Vertaaluitvoer afgebroken door model; vervanging geannuleerd.</string>
+    <string name="translation_unchanged">Vertaling ongewijzigd of identiek aan brontekst.</string>
+    <string name="error_getting_suggestions">Fout bij ophalen van suggesties</string>
+    <string name="ai_error_format">AI-fout: %s</string>
+    <string name="suggestion_word_removed">\"%1$s\" verwijderd</string>
+    <string name="key_set">Toets ingesteld</string>
+    <string name="key_not_set">Niet ingesteld</string>
+    <string name="default_proofreading">Standaard (Proeflezen)</string>
+    <string name="search_languages_placeholder">Talen zoeken…</string>
+    <string name="search_placeholder">Zoeken…</string>
+    <string name="custom_ai_keyword_editor_label">Tekst bewerken</string>
+    <string name="custom_ai_keyword_proofread_label">Grammatica corrigeren</string>
+    <string name="custom_ai_keyword_paraphrase_label">Herschrijven</string>
+    <string name="custom_ai_keyword_summarize_label">Samenvatten</string>
+    <string name="custom_ai_keyword_expand_label">Uitbreiden</string>
+    <string name="custom_ai_keyword_toneshift_label">Toon aanpassen</string>
+    <string name="custom_ai_keyword_generate_label">Genereren</string>
+    <string name="custom_ai_keyword_outputonly_label">Alleen resultaat</string>
+    <string name="custom_ai_keyword_append_label">Resultaat toevoegen</string>
+    <string name="custom_ai_keyword_showthought_label">Redenering tonen</string>
+    <string name="custom_ai_keyword_editor_desc">Vrije tekstbewerking en opmaak volgens opdracht.</string>
+    <string name="custom_ai_keyword_proofread_desc">Corrigeert grammatica, spelling en interpunctie.</string>
+    <string name="custom_ai_keyword_paraphrase_desc">Herschrijft tekst met behoud van de oorspronkelijke betekenis.</string>
+    <string name="custom_ai_keyword_summarize_desc">Vat tekst samen tot de belangrijkste punten.</string>
+    <string name="custom_ai_keyword_expand_desc">Licht de tekst toe door meer details toe te voegen.</string>
+    <string name="custom_ai_keyword_toneshift_desc">Verandert de toon (bijv. professioneel, informeel).</string>
+    <string name="custom_ai_keyword_generate_desc">Genereert nieuwe tekst en negeert de geselecteerde tekst volledig.</string>
+    <string name="custom_ai_keyword_outputonly_desc">Geeft alleen de gewijzigde tekst terug, zonder opvulwoorden.</string>
+    <string name="custom_ai_keyword_append_desc">Voegt het resultaat toe aan het einde van de oorspronkelijke tekst.</string>
+    <string name="custom_ai_keyword_showthought_desc">Bevat het redeneerproces van de AI samen met het resultaat.</string>
+    <string name="label_select">Selecteren</string>
+    <string name="label_all">Alles</string>
+    <string name="label_word">Woord</string>
+    <string name="next_step">Volgende</string>
+<string name="handwriting_plugin_update_available_dialog">Er is een update beschikbaar voor de handschrift-plug-in!
+Lokale versie: %1$s
+Nieuwste versie: %2$s
+
+Wilt u downloaden en bijwerken?</string>
+    <string name="handwriting_plugin_active_warning">Handschrift-plug-in is actief (versie %s).
+
+Waarschuwing: het laden van externe code kan een beveiligingsrisico vormen. Gebruik alleen plug-ins van vertrouwde bronnen.</string>
+    <string name="handwriting_plugin_download_dialog_version_msg">Download de nieuwste handschrift-plug-in (versie %s) van GitHub of laad een APK van lokale opslag.
+
+Waarschuwing: het laden van externe code kan een beveiligingsrisico vormen. Gebruik alleen plug-ins van vertrouwde bronnen.</string>
+    <string name="handwriting_plugin_download_dialog_msg">Download de handschrift-plug-in van GitHub of laad een APK van lokale opslag.
+
+Waarschuwing: het laden van externe code kan een beveiligingsrisico vormen. Gebruik alleen plug-ins van vertrouwde bronnen.</string>
+    <string name="handwriting_plugin_loaded_restarting">Handschrift-plug-in geladen. Herstarten...</string>
+    <string name="handwriting_plugin_removed_restarting">Handschrift-plug-in verwijderd. Herstarten...</string>
+    <string name="handwriting_plugin_open_browser_toast">GitHub-releases openen in browser… download de APK en gebruik \'Laden uit bestand\'</string>
+    <string name="ocr_plugin_update_available_dialog">Er is een update beschikbaar voor de OCR-plug-in!
+Lokale versie: %1$s
+Nieuwste versie: %2$s
+
+Wilt u downloaden en bijwerken?</string>
+    <string name="ocr_plugin_active_warning">OCR-plug-in is actief (versie %s).
+
+Waarschuwing: het laden van externe code kan een beveiligingsrisico vormen. Gebruik alleen plug-ins van vertrouwde bronnen.</string>
+    <string name="ocr_plugin_download_dialog_version_msg">Download de nieuwste OCR-plug-in (versie %s) van GitHub of laad een APK van lokale opslag.
+
+Waarschuwing: het laden van externe code kan een beveiligingsrisico vormen. Gebruik alleen plug-ins van vertrouwde bronnen.</string>
+    <string name="ocr_plugin_download_dialog_msg">Download de OCR-plug-in van GitHub of laad een APK van lokale opslag.
+
+Waarschuwing: het laden van externe code kan een beveiligingsrisico vormen. Gebruik alleen plug-ins van vertrouwde bronnen.</string>
+    <string name="ocr_plugin_button_update_version">Bijwerken naar %s</string>
+    <string name="ocr_plugin_button_download_version">Plug-in downloaden (%s)</string>
+    <string name="ocr_plugin_removed_restarting">OCR-plug-in verwijderd. Herstarten...</string>
+    <string name="ocr_plugin_open_browser_toast">GitHub-releases openen in browser… download de APK en gebruik \'APK laden uit opslag\'</string>
+    <string name="ocr_plugin_downloading">Plug-in downloaden...</string>
+    <string name="ocr_plugin_active_status">Actief</string>
+    <string name="ocr_plugin_active_version_status">Actief v%s</string>
+    <string name="offline_ai_plugin_update_available_dialog">Er is een update beschikbaar voor de Offline AI-plug-in!
+Lokale versie: %1$s
+Nieuwste versie: %2$s
+
+Wilt u bijwerken?</string>
+    <string name="offline_ai_plugin_active_desc">Offline AI-plug-in is actief (versie %s).
+
+Maakt GGUF / llama.cpp-inferentie op het apparaat mogelijk voor proeflezen en herschrijven.</string>
+    <string name="offline_ai_plugin_download_dialog_version_msg">Download de nieuwste Offline AI-plug-in (versie %s) van GitHub of laad een APK van lokale opslag.</string>
+    <string name="offline_ai_plugin_download_dialog_msg">Download de Offline AI-plug-in van GitHub of laad een APK van lokale opslag om lokaal GGUF-proeflezen in te schakelen.</string>
+    <string name="offline_ai_plugin_loaded_restarting">Offline AI-plug-in geladen. Herstarten...</string>
+    <string name="offline_ai_plugin_removed_restarting">Offline AI-plug-in verwijderd. Herstarten...</string>
+    <string name="offline_ai_plugin_open_browser_toast">GitHub-releases openen in browser… download de APK en gebruik \'Laden uit bestand\'</string>
+    <string name="gesture_lib_loaded_restarting">Gebaar-bibliotheek geladen. Herstarten...</string>
+    <string name="gesture_lib_removed_restarting">Gebaar-bibliotheek verwijderd. Herstarten...</string>
+    <string name="gesture_lib_open_browser_toast">Browser openen om bibliotheek te downloaden… gebruik na het downloaden \'Laden uit bestand\'</string>
+    <string name="button_download_in_browser">Downloaden in browser</string>
+    <string name="plugin_download_failed_format">Download mislukt: %s</string>
+    <string name="open_browser_failed_format">Openen van browser mislukt: %s</string>
+    <string name="storage_item_temporary_cache_name">Tijdelijke cache</string>
+    <string name="storage_item_temporary_cache_desc">Modeldownload-staging, tijdelijke extracties en crashlogboeken</string>
+    <string name="storage_item_code_cache_name">Codecache</string>
+    <string name="storage_item_code_cache_desc">Geoptimaliseerde dex-code en compilatiecaches</string>
+    <string name="storage_item_plugin_translation_name">Vertaal-plug-in</string>
+    <string name="storage_item_plugin_translation_desc">Dynamische runtime voor offline ML Kit-vertaling</string>
+    <string name="storage_item_plugin_handwriting_name">Handschrift-plug-in</string>
+    <string name="storage_item_plugin_handwriting_desc">Digital Ink-herkenningsmotor</string>
+    <string name="storage_item_plugin_ocr_name">Tekstherkennings-plug-in (OCR)</string>
+    <string name="storage_item_plugin_ocr_desc">Camera- en beeld-OCR-herkenningsmotor</string>
+    <string name="storage_item_plugin_offline_ai_name">Offline AI-plug-in</string>
+    <string name="storage_item_plugin_offline_ai_desc">LLM-proefleesmotor op het apparaat</string>
+    <string name="storage_item_trans_model_desc">Bestanden voor offline vertaalmodel</string>
+    <string name="storage_item_hw_model_desc">Digital Ink-herkenningsmodel</string>
+    <string name="storage_item_dict_desc">Gecachet woordenlijst-woordenboek</string>
+    <string name="storage_type_plugin">plug-in</string>
+    <string name="storage_type_translation_model">vertaalmodel</string>
+    <string name="storage_type_handwriting_model">handschriftmodel</string>
+    <string name="storage_type_dictionary">woordenboek</string>
+    <string name="storage_type_cache">cache-item</string>
+    <string name="voice_plugin_not_installed">Spraak-plug-in is niet geïnstalleerd. Installeer eerst de spraak-plug-in.</string>
+    <string name="voice_model_installed_success">%s-model succesvol geïnstalleerd!</string>
+    <string name="voice_plugin_import_failed">Importeren van model in spraak-plug-in mislukt. Zorg ervoor dat de spraak-plug-in is bijgewerkt.</string>
+    <string name="voice_opening_browser_for">Browser openen voor %s</string>
+    <string name="voice_whisper_models_title">Whisper-modellen</string>
+    <string name="voice_custom_model_title">Aangepast GGML-model</string>
+    <string name="voice_loaded_external_model">Extern model geladen</string>
+    <string name="voice_imported_and_ready">Geïmporteerd en klaar</string>
+    <string name="voice_load_external_bin">Extern .bin-bestand laden</string>
+    <string name="voice_custom_model_removed">Aangepast model verwijderd</string>
+    <string name="voice_model_replace">Vervangen</string>
+    <string name="voice_model_removed">%s-model verwijderd</string>
+    <string name="voice_model_name_format">%s-model</string>
+    <string name="voice_model_downloaded_format">Gedownload (%s)</string>
+    <string name="button_import">Importeren</string>
+    <string name="sound_pack_browser_note">Download in browser, importeer daarna .zip</string>
+    <string name="sound_pack_app_note">Download in app of importeer .zip</string>
+    <string name="search_sound_pack_placeholder">Geluidspakket zoeken…</string>
+    <string name="sound_pack_default_system_desc">Standaard systeemklikgeluid voor toetsaanslag</string>
+    <string name="sound_pack_installed_title">Geïnstalleerde geluidspakketten</string>
+    <string name="sound_pack_available_title">Beschikbare geluidspakketten</string>
+    <string name="sound_pack_imported_success">Geluidspakket succesvol geïmporteerd</string>
+    <string name="sound_pack_import_failed">Importeren van geluidspakket mislukt (moet geldige audiobestanden of pack.json bevatten)</string>
+    <string name="sound_pack_downloaded_activated">%s gedownload en geactiveerd</string>
+    <string name="sound_pack_download_failed">Download mislukt voor %s</string>
+    <string name="sound_pack_deleted_format">%s verwijderd</string>
+    <string name="sound_pack_downloading_in_browser_toast">Downloaden in browser… importeer .zip na voltooiing</string>
+    <string name="sound_pack_preview">Voorbeeld</string>
+<string name="app_slogan">Open-source toetsenbord met geavanceerde functies.</string>
+    <string name="debug_settings_title">Foutopsporingsinstellingen</string>
+    <string name="prefs_show_debug_settings">Foutopsporingsinstellingen inschakelen</string>
+    <string name="prefs_debug_settings_enabled">Foutopsporingsinstellingen ingeschakeld. Te vinden in geavanceerde instellingen.</string>
+    <string name="prefs_debug_mode">Foutopsporingsmodus</string>
+    <string name="prefs_show_suggestion_infos">Suggestie-informatie tonen</string>
+    <string name="prefs_force_non_distinct_multitouch">Niet-afzonderlijke multitouch forceren</string>
+    <string name="sliding_key_input_preview">Glij-indicator tonen</string>
+    <string name="sliding_key_input_preview_summary">Visuele aanwijzing tonen tijdens glijden vanaf Shift- of Symbooltoetsen</string>
+    <string name="prefs_dump_dynamic_dicts">Woordenboek dumpen</string>
+    <string name="debug_dump_dict_format">%s-woordenboek dumpen</string>
+    <string name="debug_dumping_dict_toast_format">%s-woordenboek dumpen naar logcat…</string>
+    <string name="background_services_summary">Actieve achtergronddiensten, geheugenvergrendelingen en waarnemers beheren</string>
+    <string name="sound_pack_category_title">Geluidspakket</string>
+    <string name="sound_pack_active_info_title">Info over actief pakket</string>
+    <string name="plugin_management_category">Pluginbeheer</string>
+    <string name="handwriting_plugin_title">Handschriftplugin</string>
+    <string name="configuration_category">Configuratie</string>
+    <string name="offline_models_category">Offline modellen</string>
+    <string name="handwriting_models_management_desc">Offline herkenningsmodellen downloaden en beheren</string>
+    <string name="ocr_plugin_title">OCR-plugin-APK</string>
+    <string name="plugin_active_version_format">Plugin actief (versie %s)</string>
+    <string-array name="cloud_ai_max_tokens_entries">
+        <item>Compact (1024 tokens)</item>
+        <item>Standaard (2048 tokens)</item>
+        <item>Groot (4096 tokens)</item>
+        <item>Extra groot (8192 tokens)</item>
+    </string-array>
+    <string-array name="offline_max_tokens_entries">
+        <item>Ultrasnel (12 tokens)</item>
+        <item>Snel (20 tokens)</item>
+        <item>Gebalanceerd (32 tokens)</item>
+        <item>Nauwkeurig (64 tokens)</item>
+        <item>Grondig (128 tokens)</item>
+    </string-array>
+    <string name="prefs_haptic_engine">Haptische feedback-engine</string>
+    <string name="haptic_engine_system">Systeemstandaard (native weergave)</string>
+    <string name="haptic_engine_primitives">Moderne primitieven (trillingseffecten)</string>
+    <string name="haptic_engine_oneshot">Legacy one-shot (pulsvibratie)</string>
+    <string name="center_typed_word">Toon het getypte woord altijd in het midden</string>
+    <string name="center_typed_word_summary">Het woord dat u typt, blijft in het midden staan, de autocorrectie wordt ernaast weergegeven</string>
+    <string name="clipboard_select_items">Selecteer clips</string>
+    <string name="clipboard_selected_count">%1$d geselecteerd</string>
+    <string name="clipboard_action_select_all">Selecteer alles</string>
+    <string name="clipboard_action_deselect_all">Deselecteer alles</string>
+    <string name="clipboard_action_pin">Pin</string>
+    <string name="clipboard_action_unpin">Losmaken</string>
+    <string name="clipboard_action_select">Selecteer</string>
+    <string name="clipboard_items_deleted">%1$d items verwijderd</string>
+    <string name="shift_recapitalizes_word">Shift wijzigt het hoofdlettergebruik van getypte woorden</string>
+    <string name="shift_recapitalizes_word_summary">Door aan het einde van een woord op Shift te drukken, bladert u door kleine letters, hoofdletters en HOOFDLETTERS (met caps lock)</string>
+    <string name="action_back">Rug</string>
+    <string name="touchpad_close">Sluit de touchpad-modus</string>
+    <string name="text_expander_greeting_morning">Goedemorgen</string>
+    <string name="text_expander_greeting_afternoon">Goedemiddag</string>
+    <string name="text_expander_greeting_evening">Goedeavond</string>
+    <string name="text_expander_greeting_night">Welterusten</string>
+    <string name="dictionaries_screen_summary">Beheer hoofd-, persoonlijke en downloadbare woordenboeken</string>
+    <string name="crash_reports_dialog_title">Crashrapporten gevonden</string>
+    <string name="crash_reports_dialog_message">Er zijn crashrapportbestanden gevonden van een eerdere sessie.</string>
+    <string name="crash_report_save">Opslaan in bestand</string>
+    <string name="crash_report_share">Delen</string>
+    <string name="button_ignore">Negeren</string>
+    <string name="voice_plugin_title">Spraakplug-in</string>
+    <string name="voice_plugin_view_update_github">Bekijk de update op GitHub</string>
+    <string name="voice_plugin_download_github">Plug-in downloaden van GitHub</string>
+    <string name="voice_plugin_connect">Verbinden</string>
+    <string name="voice_plugin_uninstall">Verwijderen</string>
+    <string name="voice_plugin_update_available_msg">Er is een update beschikbaar voor de stemplug-in!\nGeïnstalleerde versie:%1$s\nNieuwste versie:%2$s\n\nGa naar de GitHub-releasepagina om te downloaden en bij te werken.</string>
+    <string name="voice_plugin_active_msg">Spraakplug-in is actief (versie%1$s).\n\nLeanType Voice Plugin verwerkt hoogwaardige Whisper-spraak-naar-tekst-inferentie op het apparaat.</string>
+    <string name="voice_plugin_disconnected_msg">De spraakplug-in is op dit apparaat geïnstalleerd, maar momenteel niet verbonden.\n\nTik op Verbinden om verbinding te maken.</string>
+    <string name="voice_plugin_download_latest_msg">Download de nieuwste stemplug-in (versie%1$s) van GitHub om privé, snel offline spraaktypen mogelijk te maken.</string>
+    <string name="voice_plugin_download_required_msg">Voor offline spraakinvoer is de LeanType Voice Plugin vereist (com.leanbitlab.leantype.voice.offline).\n\nDownload de spraakplug-in van GitHub om privé, snel offline spraaktypen mogelijk te maken.</string>
+    <string name="voice_plugin_status_update_available">Update beschikbaar (%1$s→%2$s)</string>
+    <string name="voice_plugin_status_active">Actief (%1$s)</string>
+    <string name="voice_plugin_status_disconnected">Geïnstalleerd (niet verbonden)</string>
+    <string name="voice_plugin_status_not_installed">Niet geïnstalleerd</string>
+    <string name="voice_open_settings_error">Kan instellingen niet openen:%s</string>
+    <string name="permissions_category">Machtigingen</string>
+    <string name="mic_permission_title">Microfoontoestemming</string>
+    <string name="mic_permission_granted">Toestemming verleend</string>
+    <string name="mic_permission_prompt">Tik om microfoontoestemming te verlenen voor spraakdictatie</string>
+    <string name="voice_engine_models_category">Motor en modellen</string>
+    <string name="voice_speech_language_category">Spraak Taal</string>
+    <string name="voice_badge_ready">Klaar</string>
+    <string name="voice_badge_loading">Laden...</string>
+    <string name="voice_badge_error">Fout</string>
+    <string name="voice_badge_no_model">Geen model</string>
+    <string name="voice_badge_connecting">Verbinden…</string>
+    <string name="voice_badge_disconnected">Verbinding verbroken</string>
+    <string name="voice_manage_download_models">Modellen beheren en downloaden</string>
+    <string name="voice_dictation_behavior_category">Dicteren en gedrag</string>
+    <string name="voice_smart_punctuation_setting_title">Slimme interpunctie</string>
+    <string name="voice_smart_punctuation_setting_desc">Voeg automatisch interpunctie en hoofdlettergebruik toe</string>
+    <string name="voice_silence_timeout_title">Time-out voor stilte</string>
+    <string name="voice_silence_timeout_2s">2 seconden (snelste)</string>
+    <string name="voice_silence_timeout_3s">3 seconden</string>
+    <string name="voice_silence_timeout_5s">5 seconden (aanbevolen)</string>
+    <string name="voice_silence_timeout_7s">7 seconden</string>
+    <string name="voice_silence_timeout_10s">10 seconden</string>
+    <string name="voice_silence_timeout_15s">15 seconden</string>
+    <string name="voice_silence_timeout_never">Nooit (luister totdat je op de microfoon tikt)</string>
+    <string name="voice_mic_sensitivity_title">Microfoongevoeligheid</string>
+    <string name="voice_mic_sensitivity_high">Hoog (Stille kamers / Fluisteren)</string>
+    <string name="voice_mic_sensitivity_normal">Standaard (aanbevolen)</string>
+    <string name="voice_mic_sensitivity_low">Laag (luidruchtige omgevingen / in de auto)</string>
+    <string name="voice_max_duration_title">Maximale opnameduur</string>
+    <string name="voice_max_duration_15s">15 seconden</string>
+    <string name="voice_max_duration_30s">30 seconden (standaard)</string>
+    <string name="voice_max_duration_60s">60 seconden</string>
+    <string name="voice_max_duration_unlimited">Onbeperkt</string>
+    <string name="voice_performance_advanced_category">Prestaties en geavanceerd</string>
+    <string name="voice_cpu_threads_title">CPU-inferentiethreads</string>
+    <string name="voice_cpu_threads_2">2 draden (Batterijbesparing)</string>
+    <string name="voice_cpu_threads_4">4 draden (aanbevolen)</string>
+    <string name="voice_cpu_threads_6">6 draden (hoge prestaties)</string>
+    <string name="voice_cpu_threads_8">8 draden (maximale snelheid)</string>
+    <string name="voice_custom_prompt_title">Woordenschat en contextprompt</string>
+    <string name="voice_custom_prompt_desc">Gids Whisper met technische termen, namen, jargon of jargon</string>
+    <string name="voice_whisper_keep_loaded_title">Houd Whisper geladen</string>
+    <string name="voice_keep_loaded_always">Altijd in het geheugen bewaren</string>
+    <string name="voice_keep_loaded_15m">Houd het geheugen gedurende 15 minuten vast</string>
+    <string name="voice_keep_loaded_5m">Houd 5 minuten in het geheugen</string>
+    <string name="voice_keep_loaded_1m">Houd het geheugen gedurende 1 minuut vast</string>
+    <string name="voice_keep_loaded_never">Onmiddellijk na de sessie uitladen</string>
+    <string name="voice_ai_provider_model_title">AI-provider en spraakmodel</string>
+    <string name="voice_whisper_import_dispatched">Import van Whisper-modellen verzonden</string>
+    <string name="voice_model_import_failed_format">Modelimport mislukt:%s</string>
+    <string name="voice_model_multilingual">Meertalig</string>
+    <string name="app_quirks_hide_suggestion_strip">Suggestiestrook verbergen</string>
+    <string name="app_quirks_hide_suggestion_strip_summary">Verberg woordsuggesties en kandidatenstrook tijdens het typen in deze app</string>
+    <string name="app_quirks_hide_toolbar">Werkbalk verbergen</string>
+    <string name="app_quirks_hide_toolbar_summary">Verberg werkbalktoetsen, acties en uitvouwknop tijdens het typen in deze app</string>
+    <string name="app_quirks_badge_no_suggestions">Geen suggesties</string>
+    <string name="app_quirks_badge_no_toolbar">Geen werkbalk</string>
+    <string name="app_quirks_always_show_suggestions">Laat altijd suggesties zien</string>
+    <string name="app_quirks_always_show_suggestions_summary">Negeer de verzoeken van deze app om suggesties uit te schakelen</string>
+    <string name="app_quirks_badge_always_suggestions">Altijd suggesties</string>
+    <string name="app_quirks_use_selection_replacement">Op selectie gebaseerde woordvervanging</string>
+    <string name="app_quirks_use_selection_replacement_summary">Vervang woorden door te selecteren en vast te leggen in plaats van reeksen samen te stellen (probleem Chrome Omnibox opgelost)</string>
+    <string name="app_quirks_badge_selection_replacement">Selectie Vervangen</string>
+    <string name="gif">GIF</string>
+    <string name="gif_search_hint">Zoek GIF\'s</string>
+    <string name="gif_no_results">Geen resultaten</string>
+    <string name="gif_error_plugin_not_installed">GIF-plug-in niet geïnstalleerd</string>
+    <string name="gif_error_untrusted">Handtekening van GIF-plug-in niet vertrouwd</string>
+    <string name="gif_error_host_too_old">Werk het toetsenbord bij</string>
+    <string name="gif_error_plugin_too_old">Update de GIF-plug-in</string>
+    <string name="gif_error_unavailable">GIF-plug-in reageert niet</string>
+    <string name="gif_error_not_configured">Voeg uw API-sleutel toe in de instellingen</string>
+    <string name="gif_error_rate_limited">Tarief beperkt. Probeer het binnenkort opnieuw</string>
+    <string name="gif_error_timeout">Time-out</string>
+    <string name="gif_error_busy">GIF-plug-in bezet, probeer het opnieuw</string>
+    <string name="gif_error_generic">Kan GIF\'s niet laden</string>
+    <string name="gif_settings_title">GIF-zoekopdracht</string>
+    <string name="gif_plugin_status_title">Plug-instatus</string>
+    <string name="gif_plugin_not_installed_desc">De GIF-plug-in biedt zoeken en invoegen voor GIPHY, Klipy en andere providers zonder netwerktoegang tot het toetsenbord te verlenen.</string>
+    <string name="gif_plugin_untrusted_desc">De geïnstalleerde handtekening van de GIF-plug-in komt niet overeen met het vertrouwde certificaat.</string>
+    <string name="gif_plugin_unavailable_desc">De GIF-plug-inservice reageert niet. Start de plug-in één keer of controleer de rechten ervan.</string>
+    <string name="gif_providers_title">Beschikbare aanbieders</string>
+    <string name="gif_dialog_title">Configureer API-sleutel</string>
+    <string name="gif_provider_configured">Geconfigureerd</string>
+    <string name="gif_provider_not_configured">API-sleutel vereist</string>
+    <string name="gif_enter_api_key">Voer de API-sleutel in</string>
+    <string name="gif_connecting">Verbinden…</string>
+    <string name="gif_api_key_saved">API-sleutel opgeslagen</string>
+    <string name="gif_api_key_cleared">API-sleutel gewist</string>
+    <string name="gif_provider_active">Actief</string>
+    <string name="gif_search_clear">Duidelijke zoekopdracht</string>
+    <string name="gif_retry">Opnieuw proberen</string>
+    <string name="gif_open_settings">Instellingen openen</string>
+    <string name="gif_no_results_query">Geen GIF\'s gevonden voor \"%s\"</string>
+    <string name="gif_category_gifs">GIF\'s</string>
+    <string name="gif_category_stickers">Stickers</string>
+    <string name="gif_category_memes">Memes</string>
+    <string name="gif_category_emojis">Emoji\'s</string>
+    <string name="gif_enable">Inschakelen</string>
+    <string name="gif_disable">Uitschakelen</string>
+    <string name="gif_switched_to">Overgeschakeld naar %s</string>
+    <string name="gif_disabled_message">GIF-zoeken is uitgeschakeld</string>
+    <string name="app_quirks_filter_all">Alle apps weergeven</string>
+    <string name="app_quirks_badge_custom">Aangepast</string>
+    <string name="label_forward_delete_key">Voorwaarts verwijderen</string>
+    <string name="forward_delete">Voorwaarts verwijderen</string>
+    <string name="openai_use_max_completion_tokens_title">max_completion_tokens gebruiken</string>
+    <string name="openai_use_max_completion_tokens_summary">max_completion_tokens verzenden in plaats van max_tokens voor nieuwere modellen (bijv. o1, o3, GPT-5/6)</string>
+    <string name="voice_keep_screen_on_title">Houd het scherm ingeschakeld</string>
+    <string name="voice_keep_screen_on_summary">Voorkom een ​​time-out van het scherm terwijl spraakgestuurd typen actief is</string>
+    <string name="gif_category_recent">Recent</string>
+    <string name="gif_no_recent_items">Geen recente items</string>
+    <string name="gif_manage_local_media">Lokale media beheren</string>
+
+    <string name="full_keyboard_swipe_gesture">Veeggebaar over het hele toetsenbord</string>
+    <string name="full_keyboard_swipe_gesture_summary">Veeg horizontaal over het toetsenbord om een actie uit te voeren (schakelt veegtypen automatisch uit)</string>
+    <string name="backup_category_dictionaries">Woordenboeken</string>
+    <string name="backup_category_typing_history">Geschiedenis typen</string>
+    <string name="backup_category_api_keys">API-sleutels</string>
+    <string name="backup_api_keys_warning_title">Beveiligingswaarschuwing</string>
+    <string name="backup_api_keys_warning_message">API-sleutels zijn gevoelige inloggegevens. Als u ze opneemt, worden ze als niet-gecodeerde platte tekst in het back-upbestand opgeslagen. Iedereen met toegang tot dit bestand heeft toegang tot uw API-sleutels.</string>
+    <string name="backup_api_keys_warning_confirm">Inclusief API-sleutels</string>
+    <string name="gif_get_api_key">API-sleutel ophalen</string>
+    <string name="gif_provider_disabled">Uitgeschakeld</string>
+    <string name="translation_custom_language_label">Taalnaam of code (bijv. Esperanto, Malayalam, de)</string>
+    <string name="translation_custom_target_language_title">Aangepaste doeltaal</string>
+    <string name="offline_system_instruction_title">Systeeminstructie</string>
+    <string name="offline_translate_system_instruction_title">Vertaal systeeminstructie</string>
+    <string name="cjk_candidate_prev_page">Eerdere kandidaten</string>
+    <string name="cjk_candidate_next_page">Volgende kandidaten</string>
+    <string name="cjk_settings_title">CJK-invoer</string>
+    <string name="cjk_plugin_management">Beheer van plug-ins</string>
+    <string name="load_cjk_plugin">Laad de CJK-companion-plug-in</string>
+    <string name="load_cjk_plugin_success">CJK-plug-in is succesvol geïmporteerd</string>
+    <string name="load_cjk_plugin_failed">Kan CJK-plugin-APK niet laden</string>
+    <string name="cjk_plugin_active_status">Plug-in actief</string>
+    <string name="cjk_plugin_active_version_status">Plug-in actief (v%s)</string>
+    <string name="cjk_plugin_downloading">CJK-plug-in downloaden…</string>
+    <string name="cjk_plugin_update_available_dialog">Er is een update beschikbaar voor de CJK-plug-in!\nLokale versie:%1$s\nNieuwste versie:%2$s\n\nWil je downloaden en updaten?</string>
+    <string name="cjk_plugin_active_warning">CJK begeleidende plug-in is actief (versie%s).\n\nWaarschuwing: het laden van externe code kan een veiligheidsrisico vormen. Gebruik alleen een plug-in van een bron die u vertrouwt.</string>
+    <string name="cjk_plugin_download_dialog_msg">Download of laad de officiële LeanType CJK Companion Plugin (APK) om Chinese Pinyin- en Japanse Romaji-Kana-Kanji-invoer mogelijk te maken.\n\nWaarschuwing: het laden van externe code kan een veiligheidsrisico vormen. Gebruik alleen een plug-in van een bron die u vertrouwt.</string>
+    <string name="cjk_plugin_download_dialog_version_msg">Download of laad de LeanType CJK-plug-in (%s) om Chinese Pinyin- en Japanse Romaji-Kana-Kanji-invoer mogelijk te maken.\n\nWaarschuwing: het laden van externe code kan een veiligheidsrisico vormen. Gebruik alleen een plug-in van een bron die u vertrouwt.</string>
+    <string name="cjk_plugin_button_download_version">Downloaden en installeren (%s)</string>
+    <string name="cjk_plugin_button_update_version">Update naar%s</string>
+    <string name="cjk_plugin_loaded_restarting">CJK-plug-in geladen. Opnieuw opstarten...</string>
+    <string name="cjk_plugin_removed_restarting">CJK-plug-in verwijderd. Opnieuw opstarten...</string>
+    <string name="cjk_plugin_open_browser_toast">GitHub-releases openen in de browser… download de APK en gebruik \'Laden uit opslag\'</string>
+    <string name="cjk_supported_languages_title">Ondersteunde talen</string>
+    <string name="cjk_lang_chinese_title">Chinees (Pinyin)</string>
+    <string name="cjk_lang_chinese_summary">Pinyin-decodering van volledige zinnen met kandidaat-resolutie van meerdere tekens</string>
+    <string name="cjk_lang_japanese_title">Japans (Romaji tot Kana/Kanji)</string>
+    <string name="cjk_lang_japanese_summary">Hepburn/Kunrei Romaji-transliteratie met SKK-woordenboek van 297.000 woorden</string>
+    <string name="cjk_lang_korean_title">Koreaans (Hangul)</string>
+    <string name="cjk_lang_korean_summary">Native Hangul-combiner voor 2-Bulshik- en Sebeolsik-lay-outs</string>
+    <string name="cjk_engine_options_title">Motorhulpprogramma\'s</string>
+    <string name="cjk_mock_engine_title">Mock-engine inschakelen (foutopsporing)</string>
+    <string name="cjk_mock_engine_summary">Gebruik de ingebouwde nep-engine als de begeleidende plug-in niet is geïnstalleerd</string>
+    <string name="cjk_clear_user_dict_title">CJK-gebruikersgeschiedenis wissen</string>
+    <string name="cjk_clear_user_dict_summary">Reset de geleerde kandidatenranglijst en de cache van het gebruikerswoordenboek</string>
+    <string name="cjk_clear_user_dict_success">CJK-gebruikersgeschiedenis gewist</string>
+    <string name="backspace_repeat_deletes_words">Door het ingedrukt houden van verwijderen worden hele woorden verwijderd</string>
+    <string name="backspace_repeat_deletes_words_summary">Nadat u de delete-toets even ingedrukt hebt gehouden, verwijdert u woord voor woord met toenemende snelheid</string>
+    <string name="clipboard_skip_sensitive">Bewaar geen wachtwoorden en codes</string>
+    <string name="clipboard_skip_sensitive_summary">Invoer die als vertrouwelijk is gemarkeerd (bijvoorbeeld van wachtwoordbeheerders) en eenmalige codes met 4 tot 8 cijfers worden niet aan de geschiedenis toegevoegd. Plakken werkt nog steeds</string>
+    <string name="prefs_secondary_font_scale">Lettergrootte van secundaire tekens</string>
+    <string name="clipboard_font_scale">Lettergrootte van klembordgeschiedenis</string>
+    <string name="openai_omit_temperature_title">Laat temperatuur achterwege</string>
+    <string name="openai_omit_temperature_summary">Stuur de temperatuurparameter niet (vereist voor nieuwere Claude- en redeneermodellen)</string>
+    <string name="floating_keyboard_landscape_title">Zwevende modus in landschap</string>
+    <string name="floating_keyboard_landscape_summary">Schakel automatisch over naar zwevend toetsenbord in liggende stand</string>
+    <string name="keycodes_reference_title">Referentiecodes en acties</string>
+    <string name="keycodes_reference_summary">Bekijk de volledige sleutelcodewaarden voor aangepaste lay-outs en snelkoppelingen op de werkbalk</string>
+    <string name="keycodes_reference_button">Sleutelcodes</string>
+    <string name="keycodes_link_text">Gids voor sleutelcodes</string>
+    <string name="message_keycodes_reference">Referentie van sleutelcodes en acties:%s</string>
+    <string name="updates_plugins_title">Companion-plug-ins</string>
+    <string name="updates_plugin_update_available">Nieuwe versie%sbeschikbaar</string>
+    <string name="fine_tune_foldable_title">Opvouwbaar en groot display</string>
+    <string name="unfolded_keyboard_height_scale">Uitgevouwen toetsenbordhoogte</string>
+    <string name="unfolded_bottom_padding_scale">Uitgevouwen bodemvulling</string>
+    <string name="unfolded_split_keyboard">Gesplitst toetsenbord wanneer uitgeklapt</string>
+    <string name="unfolded_split_spacer_scale">Uitgevouwen gedeelde afstandsschaal</string>
+    <string name="fine_tune_key_previews_title">Belangrijkste pop-ups en voorbeelden</string>
+    <string name="fine_tune_toolbar_title">Werkbalkgedrag</string>
+    <string name="fine_tune_gesture_title">Typen met gebaren</string>
+    <string name="fine_tune_swipes_title">Veeggebaren en touchpad</string>
+    <string name="fine_tune_advanced_title">Fysieke toetsenborden en experimenteel</string>
+    <string name="layout_symbols_cjk">Symbolen (Chinees / CJK)</string>
+    <string name="import_blocked_words">Importeer geblokkeerde woorden</string>
+    <string name="export_blocked_words">Exporteer geblokkeerde woorden</string>
+    <string name="blocked_words_imported_count">Geïmporteerde%1$dgeblokkeerde woorden (%2$dduplicaten overgeslagen)</string>
+    <string name="blocked_words_exported_count">%1$dgeblokkeerde woorden geëxporteerd</string>
+    <string name="blocked_words_no_words_to_export">Geen geblokkeerde woorden om te exporteren</string>
+    <string name="blocked_words_import_failed">Kan geblokkeerde woorden niet importeren:%1$s</string>
+    <string name="blocked_words_export_failed">Kan geblokkeerde woorden niet exporteren:%1$s</string>
+    <string name="select_import_language">Selecteer de standaardtaal voor geïmporteerde woorden zonder taaltags:</string>
+    <string name="clear_learned_words_title">Duidelijke geleerde woorden</string>
+    <string name="clear_learned_words_success">Geleerde woorden gewist</string>
+    <string name="space_swipe_delete_word_entry">Woord verwijderen</string>
+    <string name="personal_dict_export">Woordenboek exporteren</string>
+    <string name="personal_dict_exported_count">%1$dwoorden geëxporteerd</string>
+    <string name="personal_dict_export_failed">Exporteren mislukt:%1$s</string>
+    <string name="auto_pair_symbols_title">Symbolen voor automatisch koppelen</string>
+    <string name="auto_pair_symbols_summary">Voeg automatisch sluithaakjes, aanhalingstekens en titelmarkeringen in</string>
+    <string name="font_style">Lettertypestijl</string>
+    <string name="style_active_indicator">Actieve stijl:%s</string>
+    <string name="style_active_none">Geen (platte tekst)</string>
+    <string name="style_plain">Normaal</string>
+    <string name="setup_skip_action">Ga naar instellingen</string>
+    <string name="setup_wizard_title">Installatiewizard</string>
+    <string name="setup_not_active_title">Schakel %s in</string>
+    <string name="setup_not_active_summary">Tik om de toetsenbordconfiguratie te voltooien</string>
+    <string name="setup_welcome_summary">Voer de initiële installatie- en configuratiewizard uit</string>
+    <string name="localized_numbers_in_popups">Gelokaliseerde nummers in pop-ups</string>
+    <string name="localized_numbers_in_popups_summary">Toon gelokaliseerde cijfers in pop-ups met getallenrijen wanneer de getallenrij Latijnse cijfers gebruikt</string>
+    <string name="text_expander_suggestions_title">Toon in suggesties</string>
+    <string name="text_expander_suggestions_summary">Toon uitvouwbare tekstfragmenten in de suggestiestrook tijdens het typen.</string>
+    <string name="text_expander_suggestions_only_title">Alleen suggestie (niet automatisch uitvouwen)</string>
+    <string name="text_expander_suggestions_only_summary">Vouw tekst alleen uit als deze is geselecteerd uit suggesties, waardoor automatische invoeging wordt voorkomen.</string>
+    <string name="portrait">Portret</string>
+    <string name="proofread_error">Proeflezen mislukt:%s</string>
+    <string name="proofread_no_text">Geen tekst om te proeflezen</string>
+    <string name="proofread_no_api_key">Gemini API-sleutel niet ingesteld. Ga naar Instellingen → AI-integratie.</string>
+    <string name="restart_ime_title">Start het toetsenbord opnieuw</string>
+    <string name="restart_ime_summary">Laad alle modellen, plug-ins en achtergrondservices opnieuw</string>
+    <string name="restart_ime_dialog_title">Proces herladen</string>
+    <string name="restart_ime_dialog_message">Hiermee wordt het toetsenbordproces beëindigd en wordt Instellingen opnieuw gestart. Alle modellen, plug-ins en achtergrondservices worden netjes opnieuw geladen.</string>
+    <string name="restart_ime_confirm">Start nu opnieuw op</string>
+    <string name="text_expander_all_as_text">Bulk-editor</string>
+    <string name="text_expander_all_title">Bulk-editor</string>
+    <string name="text_expander_shortcuts_count">%d snelkoppelingen</string>
+    <string name="text_expander_all_hint">Formaat: === snelkoppeling === gevolgd door uitbreidingstekst</string>
+    <string name="text_expander_save_file">Opslaan als bestand</string>
+    <string name="text_expander_file_name">tekst_snelkoppelingen.txt</string>
+    <string name="text_expander_file_error">Kan het bestand niet lezen of schrijven</string>
+    <string name="text_expander_restore_previous">Vorige herstellen</string>
+    <string name="text_expander_restore_previous_confirm">De snelkoppelingen herstellen zoals ze waren vóór de laatste keer opslaan? De huidige status blijft behouden, zodat u terug kunt schakelen.</string>
+    <string name="text_expander_no_changes">Geen wijzigingen</string>
+    <string name="text_expander_saved">Opgeslagen</string>
+    <string name="text_expander_save_question">Wijzigingen opslaan?</string>
+    <string name="text_expander_changes">%1$dnieuw,%2$dgewijzigd,%3$dverwijderd</string>
+    <string name="text_expander_changes_deleted">Verwijderd:%s</string>
+    <string name="text_expander_errors_title">Corrigeer alstublieft</string>
+    <string name="text_expander_error_text_before">Regel%d: tekst vóór de eerste === sneltoets === regel</string>
+    <string name="text_expander_error_empty_shortcut">Regel%d: snelkoppeling ontbreekt</string>
+    <string name="text_expander_error_space">Regel%1$d: geen spaties toegestaan ​​in \"%2$s\"</string>
+    <string name="text_expander_error_empty_text">Regel%1$d: geen tekst voor \"%2$s\"</string>
+    <string name="text_expander_error_duplicate">Regel%1$d: \"%2$s\" verschijnt tweemaal</string>
+    <string name="text_expander_error_regex">Regel%1$d: ongeldige regex \"%2$s\"</string>
+    <string name="text_expander_discard_title">Uw wijzigingen annuleren?</string>
+    <string name="text_expander_discard">Weggooien</string>
+    <string name="text_expander_options_category">Configuratie</string>
+    <string name="text_expander_tools_category">Beheer en hulpmiddelen</string>
+    <string name="text_expander_guide_title">Onlinegids en syntaxisreferentie</string>
+    <string name="text_expander_guide_summary">Volledige gids voor dynamische tijdelijke aanduidingen, regex-patronen en modifiers</string>
+    <string name="text_expander_all_as_text_summary">Snelkoppelingen in platte tekst bewerken, exporteren en importeren</string>
+    <string name="text_expander_attach_image">Foto of afbeelding bijvoegen</string>
+    <string name="text_expander_attach_image_desc">Selecteer een foto, diagram of afbeelding uit de opslag</string>
+    <string name="text_expander_change_image">Foto wijzigen</string>
+    <string name="text_expander_remove_image">Foto verwijderen</string>
+    <string name="text_expander_image_shortcut_badge">Foto</string>
+    <string name="text_expander_image_optional_label">Optioneel bijschrift of label</string>
+    <string name="text_expander_delete_confirm_title">Snelkoppeling verwijderen</string>
+    <string name="text_expander_delete_confirm_message">Weet u zeker dat u \"%s\" wilt verwijderen?</string>
+    <string name="text_expander_create_first_button">Snelkoppeling maken</string>
+    <string name="text_expander_file_too_large">Geselecteerde afbeelding overschrijdt de maximale groottelimiet (20 MB)</string>
+    <string name="text_expander_image_attached">Foto bijgevoegd</string>
+    <string name="active_keyboards_title">Actieve toetsenborden</string>
+    <string name="add_language_title">Taal toevoegen</string>
+    <string name="add_language_summary">Typetalen beheren en inschakelen</string>
+    <string name="auto_correct_indicator_underline_title">Autocorrectie-indicator onderstreept</string>
+    <string name="auto_correct_indicator_underline_summary">Toon een onderstreping onder woorden die tijdens het typen automatisch worden gecorrigeerd</string>
+    <string name="after_keyboard_reopen">Het toetsenbord opnieuw openen</string>
+    <string name="text_expander_image_missing">Afbeeldingsbestand niet gevonden. Bewerk de snelkoppeling om deze opnieuw te koppelen.</string>
+    <string name="text_expander_image_missing_short">Afbeelding ontbreekt - tik om opnieuw bij te voegen</string>
+    <string name="text_expander_image_load_failed">Kan de geselecteerde afbeelding niet laden of verwerken</string>
+    <string name="text_expander_image_processing">Afbeelding voorbereiden…</string>
+    <string name="voice_max_duration_10m">10 minuten</string>
+    <string name="text_expander_prefix_autocomplete_title">Snelkoppelingen voor automatisch aanvullen</string>
+    <string name="text_expander_prefix_autocomplete_summary">Gedeeltelijke overeenkomsten voorstellen voor niet-voorgevoegde tekst- en afbeeldingssnelkoppelingen na het typen van meer dan twee tekens (voorafgezette snelkoppelingen worden ook automatisch aangevuld).</string>
+    <string name="unfolded_side_padding_scale">Uitgevouwen zijvulling</string>
+    <string name="voice_futo_models_title">FUTO-stemmodellen (ACFT)</string>
+    <string name="button_browse">Blader</string>
+    <string name="voice_transcribe_while_speaking_title">Transcribeer terwijl u spreekt</string>
+    <string name="voice_piecewise_field_changed">Dicteren gestopt: het tekstveld is gewijzigd, de rest is niet ingevoegd</string>
+    <string name="settings_search_show_in_screen">Toon in het scherm</string>
+    <string name="custom_text_styles_title">Aangepaste tekststijlen</string>
+    <string name="custom_text_styles_summary">Eén stijl per regel. Formaat: Naam: opgemaakt A-Z a-z 0-9 (52 of 62 tekens).</string>
+    <string name="voice_transcribe_while_speaking_summary">Kortere wachttijd voor lange dictaten</string>
+    <string name="backup_category_personal_dictionary">Persoonlijk woordenboek</string>
+    <string name="backup_category_text_expander">Tekstuitbreider</string>
+    <string name="gif_pack_close">Pakket sluiten</string>
+    <string name="settings_screen_gestures_swipes">Gebaren en veegbewegingen</string>
+    <string name="settings_category_input_sound_vibration">Invoer, geluid en trillingen</string>
+    <string name="settings_category_size_layout_fonts">Grootte, lay-out en lettertypen</string>
+    <string name="settings_group_keyboard">Toetsenbord</string>
+    <string name="settings_group_typing">Typen</string>
+    <string name="settings_group_extras">Extra\'s</string>
+    <string name="settings_group_system">Systeem</string>
+    <string-array name="translate_language_names">
+        <item>Engels</item>
+        <item>Spaans</item>
+        <item>Frans</item>
+        <item>Duits</item>
+        <item>Italiaans</item>
+        <item>Portugees</item>
+        <item>Chinees (vereenvoudigd)</item>
+        <item>Chinees (traditioneel)</item>
+        <item>Japans</item>
+        <item>Koreaans</item>
+        <item>Arabisch</item>
+        <item>Russisch</item>
+        <item>Hindi</item>
+        <item>Bengaals</item>
+        <item>Indonesisch</item>
+        <item>Nederlands</item>
+        <item>Turks</item>
+        <item>Pools</item>
+        <item>Oekraïens</item>
+        <item>Zweeds</item>
+        <item>Deens</item>
+        <item>Noors</item>
+        <item>Fins</item>
+        <item>Grieks</item>
+        <item>Hebreeuws</item>
+        <item>Thai</item>
+        <item>Vietnamees</item>
+        <item>Tamil</item>
+        <item>Telugu</item>
+        <item>Marathi</item>
+        <item>Gujarati</item>
+        <item>Kannada</item>
+        <item>Malayalam</item>
+        <item>Urdu</item>
+        <item>Perzisch</item>
+        <item>Swahili</item>
+        <item>Roemeens</item>
+        <item>Tsjechisch</item>
+        <item>Hongaars</item>
+        <item>Filipijns (Tagalog)</item>
+        <item>Maleis</item>
+        <item>Servisch</item>
+        <item>Kroatisch</item>
+        <item>Bulgaars</item>
+        <item>Slowaaks</item>
+        <item>Sloveens</item>
+        <item>Litouws</item>
+        <item>Lets</item>
+        <item>Estisch</item>
+        <item>Catalaans</item>
+        <item>Baskisch</item>
+    </string-array>
+    <string name="language_pack_title">App-vertaling</string>
+    <string name="language_pack_installed">%s: geïnstalleerd</string>
+    <string name="language_pack_missing">%s: niet geïnstalleerd, de app toont Engels</string>
+    <string name="language_pack_dialog_title">Vertaling voor %s</string>
+    <string name="language_pack_dialog_message">Om de app klein te houden, worden de vertalingen apart gedownload. Download de vertaling voor %s of importeer deze uit een bestand.</string>
+    <string name="language_pack_download_failed">Downloaden mislukt. Er is nog geen vertaling beschikbaar voor deze appversie.</string>
+    <string name="language_pack_wrong_build">Dit vertalingsbestand is gemaakt voor een andere appversie.</string>
+    <string name="language_pack_invalid">Dit bestand is geen vertalingsbestand.</string>
+    <string name="storage_language_packs">App-vertalingen (%d)</string>
+    <string name="storage_item_language_pack_desc">Gedownloade app-vertaling (UI-teksten)</string>
+    <string name="storage_type_language_pack">app-vertaling</string>
+    <string name="ocr_camera_failed">Camera kon niet worden gestart. Tik om opnieuw te proberen.</string>
+    <string name="handwriting_not_recognized">Het handschrift kon niet worden herkend. Probeer het opnieuw.</string>
+    <string name="cursor_swipe_step">Veegafstand cursor</string>
+    <string name="cursor_swipe_step_summary">Vingerbeweging per teken bij vegen op de spatiebalk of verwijdertoets. Hoger is trager</string>
+    <string name="ai_cancelled">AI-verzoek geannuleerd</string>
+    <string name="learned_words">Geleerde woorden</string>
+    <string name="learned_words_summary">Bekijk en verwijder afzonderlijke woorden die zijn geleerd tijdens het typen</string>
+    <string name="learned_words_empty">Nog geen geleerde woorden voor de huidige talen van het toetsenbord</string>
+    <string name="clear_learned_words_details">Hiermee worden alle woorden en volgende-woordsuggesties verwijderd die uit je typgedrag zijn geleerd, in alle talen. Je persoonlijke woordenlijst en geblokkeerde woorden blijven behouden. Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="auto_add_learned_words">Geleerde woorden automatisch toevoegen</string>
+    <string name="auto_add_learned_words_summary">Woorden die het toetsenbord leert uit je typen opslaan in het persoonlijke woordenboek van het apparaat</string>
+    <string name="prefs_physical_key_long_press_popup">Fysieke toetsen ingedrukt houden voor pop-uptekens</string>
+    <string name="prefs_physical_key_long_press_popup_summary">Als je een fysieke toets ingedrukt houdt, worden de tekens van de pop-up in de suggestiebalk getoond. Kies er een om de getypte letter te vervangen</string>
+    <string name="clipboard_history_retention">Geschiedenis bewaren</string>
+    <string name="abbreviation_unit_hours">%s u</string>
+    <string name="abbreviation_unit_days">%s d</string>
+    <string name="abbreviation_unit_months">%s mnd</string>
+    <string name="abbreviation_unit_years">%s j</string>
+    <string name="theme_name_dynamic_vivid">Dynamische kleuren (levendig)</string>
+    <string name="theme_name_warm_night">Warme nacht</string>
+    <string name="theme_name_high_contrast_light">Hoog contrast licht</string>
+    <string name="theme_name_high_contrast_dark">Hoog contrast donker</string>
+    <string name="theme_name_arctic">Arctisch</string>
+    <string name="theme_name_solar_light">Zonnig licht</string>
+    <string name="theme_name_solar_dark">Zonnig donker</string>
+    <string name="theme_name_ocean">Oceaan</string>
+    <string name="theme_name_dynamic_subtle">Dynamische kleuren (subtiel)</string>
+    <string name="theme_name_clean_light">Schoon licht</string>
+    <string name="theme_name_clean_dark">Schoon donker</string>
+    <string name="theme_name_graphite">Grafiet</string>
+    <string name="theme_name_pure_black">Puur zwart (gedimd)</string>
+    <string name="theme_name_deep_sea">Diepzee</string>
+    <string name="theme_name_pastel">Pastel</string>
+    <string name="auto">Auto</string>
+    <string name="layout_handwriting_bottom_row">Handschrift onderste rij</string>
+    <string name="layout_handwriting_bottom_row_with_action">Handschrift onderste rij met actietoets</string>
+    <string name="fade_unavailable_toolbar_keys">Onbeschikbare toetsen vervagen</string>
+</resources>

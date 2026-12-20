@@ -1,0 +1,1766 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2008 The Android Open Source Project
+    modified
+    SPDX-License-Identifier: Apache-2.0 AND GPL-3.0-only
+--><resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
+    <string name="vibrate_on_keypress">"Vibrare la apăsarea tastei"</string>
+    <string name="sound_on_keypress">"Sunet la apăsarea tastei"</string>
+    <string name="popup_on_keypress">"Pop-up la apăsarea tastei"</string>
+    <string name="settings_screen_preferences">"Preferințe"</string>
+    <string name="settings_screen_correction">"Corectarea textului"</string>
+    <string name="settings_screen_advanced">"Avansate"</string>
+    <string name="settings_screen_theme">"Temă"</string>
+    <string name="enable_split_keyboard">Activează tastatura divizată</string>
+    <string name="language_switch_key_switch_input_method">Comută la alte metode de introducere</string>
+    <string name="show_language_switch_key">"Tastă comutare limbi"</string>
+    <string name="abbreviation_unit_milliseconds">%s ms</string>
+    <string name="settings_system_default">"Valoare prestabilită"</string>
+    <string name="use_personalized_dicts">"Sugestii personalizate"</string>
+    <string name="use_double_space_period">"Inserează punct spațiu"</string>
+    <string name="use_double_space_period_summary">"Dubla atingere a barei de spațiu inserează punct urmat de spațiu"</string>
+    <string name="auto_cap">"Scriere automată cu majuscule"</string>
+    <string name="auto_cap_summary">"Scrie cu majusculă primul cuvânt din fiecare propoziție"</string>
+    <string name="edit_personal_dictionary">"Dicționar personal"</string>
+    <string name="main_dictionary">"Dicționar principal"</string>
+    <string name="prefs_show_suggestions">Afișează sugestii de corectare</string>
+    <string name="prefs_show_suggestions_summary">"Afișează sugestii de cuvinte în timpul introducerii textului"</string>
+    <string name="prefs_block_potentially_offensive_title">Blochează cuvintele jignitoare</string>
+    <string name="prefs_block_potentially_offensive_summary">"Nu se sugerează cuvinte potențial jignitoare"</string>
+    <string name="autocorrect">"Autocorectare"</string>
+    <string name="auto_correction_summary">"Corectare automată cuvinte prin bară spațiu/semne punctuație"</string>
+    <string name="auto_correction_threshold_mode_modest">"Moderată"</string>
+    <string name="auto_correction_threshold_mode_aggressive">"Exigentă"</string>
+    <string name="auto_correction_threshold_mode_very_aggressive">"Foarte agresivă"</string>
+    <string name="bigram_prediction">"Sugestii pentru cuvântul următor"</string>
+    <string name="bigram_prediction_summary">"Utilizează cuvântul anterior pentru sugestii"</string>
+    <string name="gesture_input">Activează tastarea gestuală</string>
+    <string name="gesture_input_summary">Introdu un cuvânt glisând ușor între litere</string>
+    <string name="gesture_preview_trail">"Se afișează urma gestului"</string>
+    <string name="gesture_floating_preview_text">"Sugestie flotantă dinamică"</string>
+    <string name="gesture_space_aware">"Gest expresie"</string>
+    <string name="gesture_space_aware_summary">Introdu spații în timpul gesturilor, glisând pe tasta spațiu</string>
+    <string name="subtype_en_GB">"engleză (Regatul Unit)"</string>
+    <string name="subtype_en_US">"engleză (S.U.A.)"</string>
+    <string name="subtype_es_US">"spaniolă (S.U.A.)"</string>
+    <string name="subtype_hi_Latn">"Hinglish"</string>
+    <string name="subtype_sr_Latn">"Sârbă (caractere latine)"</string>
+    <string name="subtype_generic_traditional">"%s (tradițională)"</string>
+    <string name="subtype_generic_compact">"%s (Compact)"</string>
+    <string name="subtype_no_language">"Nicio limbă"</string>
+    <string name="subtype_emoji">"Emoji"</string>
+    <string name="add">Adaugă</string>
+    <string name="save">Salvează</string>
+    <string name="subtype_locale">"Limbă"</string>
+    <string name="keyboard_layout_set">"Aspect"</string>
+    <string name="prefs_keypress_vibration_duration_settings">"Vibrare după apăsarea tastei"</string>
+    <string name="prefs_keypress_sound_volume_settings">"Sunet la apăsarea tastelor"</string>
+    <string name="prefs_key_longpress_timeout_settings">"Timpul apăsării lungi a tastei"</string>
+    <string name="prefs_enable_emoji_alt_physical_key">"Emoji pentru tastatura fizică"</string>
+    <string name="prefs_enable_emoji_alt_physical_key_summary">"Tasta fizică Alt afișează panoul de emoji"</string>
+    <string name="button_default">"Prestabilit"</string>
+    <string name="setup_welcome_title">"Bun venit la %s"</string>
+    <string name="setup_start_action">Începe</string>
+    <string name="setup_steps_title">Se configurează %s</string>
+    <string name="setup_step1_title">Activează %s</string>
+    <string name="setup_step1_instruction">Bifează %s în „Limbi și introducerea textului”. Astfel, o vei autoriza să ruleze pe dispozitiv.</string>
+    <string name="setup_step1_action">Activează în Setări</string>
+    <string name="setup_step2_title">Comută la %s</string>
+    <string name="setup_step2_instruction">Apoi, selectează \"%s\" ca metodă de introducere a textului.</string>
+    <string name="setup_step2_action">Comută între metodele de introducere a textului</string>
+    <string name="setup_step3_title">Felicitări, ai finalizat!</string>
+    <string name="setup_step3_instruction">Acum, poți introduce text în toate aplicațiile preferate, utilizând %s.</string>
+    <string name="setup_finish_action">"Finalizat"</string>
+    <string name="dictionary_category_title">"Dicționare suplimentare"</string>
+    <string name="dictionary_available">"Dicționar disponibil"</string>
+    <string name="settings">"Setări"</string>
+    <string name="delete">Șterge</string>
+    <string name="version_text">Versiune %s</string>
+    <string name="user_dict_settings_add_shortcut_option_name">"Comandă rapidă:"</string>
+    <string name="user_dict_settings_add_locale_option_name">"Limbă:"</string>
+    <string name="user_dict_settings_add_word_hint">Introdu un cuvânt</string>
+    <string name="user_dict_settings_add_shortcut_hint">"Comandă rapidă opțională"</string>
+    <string name="user_dict_settings_edit_dialog_title">Editează cuvântul</string>
+    <string name="user_dict_settings_all_languages">"Pentru toate limbile"</string>
+    <string name="select_input_method">"Alege metoda de introducere de text"</string>
+    <string name="settings_screen_appearance">"Aspect"</string>
+    <string name="undo">Anulează</string>
+    <string name="redo">Refă</string>
+    <string name="use_personalized_dicts_summary">"Utilizează mesajele și datele introduse pt. a îmbunătăți sugestiile"</string>
+    <string name="label_go_key">"Start"</string>
+    <string name="label_next_key">Înainte</string>
+    <string name="label_previous_key">Înapoi</string>
+    <string name="label_done_key">"Gata"</string>
+    <string name="label_send_key">Trimite</string>
+    <string name="label_search_key">Caută</string>
+    <string name="label_pause_key">"Pauză"</string>
+    <string name="label_wait_key">Așteaptă</string>
+    <string name="ime_settings">LeanType</string>
+    <string name="settings_category_additional_keys">Chei suplimentare</string>
+    <string name="settings_category_correction">Corectări</string>
+    <string name="settings_category_suggestions">Sugestii</string>
+    <string name="settings_category_experimental">Experimental</string>
+    <string name="split_spacer_scale">Distanță divizare</string>
+    <string name="language_switch_key_switch_both">Comută ambele</string>
+    <string name="show_emoji_key">Tasta Emoji</string>
+    <string name="abbreviation_unit_minutes">%s min</string>
+    <string name="settings_no_limit">Fără limită</string>
+    <string name="prefs_always_show_suggestions">Afișează sugestii întotdeauna</string>
+    <string name="more_autocorrect">Mai multă auto-corecție</string>
+    <string name="auto_correction_confidence">Încrederea în corecție automată</string>
+    <string name="spell_checker_service_name">Verificator ortografic LeanType</string>
+    <string name="android_spell_checker_settings">Setări pentru verificarea ortografică LeanType</string>
+    <string name="settings_category_clipboard_history">Istoric clipboard</string>
+    <string name="enable_clipboard_history">Activează istoricul clipboardului</string>
+    <string name="prefs_always_show_suggestions_summary">Ignoră solicitarea altor aplicații de a dezactiva sugestiile (poate cauza probleme)</string>
+    <string name="more_autocorrect_summary">Corectează automat chiar și atunci când nu este solicitat în mod explicit de câmpul de intrare</string>
+    <string name="enable_clipboard_history_summary">Dacă este dezactivată, tasta de clipboard va lipi conținutul clipboardului, dacă acesta există</string>
+    <string name="switch_language">Comută limba</string>
+    <string name="backup_restore_message">Salvează sau încarcă din fișier. Avertisment: restaurarea va suprascrie datele existente</string>
+    <string name="backup_error">Eroare copie de rezervă: %s</string>
+    <string name="restore_error">Eroare la restaurarea copiei de rezervă: %s</string>
+    <string name="button_backup">Copie de rezervă</string>
+    <string name="delete_swipe">Ștergere prin glisare</string>
+    <string name="delete_swipe_summary">Efectuează o glisare de la tasta de ștergere pentru a selecta și a elimina simultan porțiuni mai mari de text</string>
+    <string name="backup_restore_title">Copie de rezervă și restaurare</string>
+    <string name="popup_order">Selectează ordinea tastelor pop-up</string>
+    <string name="number_row">Rând de numere</string>
+    <string name="number_row_summary">Se afișează întotdeauna rândul de numere</string>
+    <string name="localized_number_row">Localizează rândul de numere</string>
+    <string name="localized_number_row_summary">Preferă numerele localizate în detrimentul celor latine</string>
+    <string name="show_hints">Se afișează indicii tastelor</string>
+    <string name="show_hints_summary">Afișare sugestii la apăsarea lungă</string>
+    <string name="button_restore">Restaurare</string>
+    <string name="secondary_locale">Tastare multilingvă</string>
+    <string name="load_gesture_library">Încarcă biblioteca de tastare prin gesturi</string>
+    <string name="show_popup_keys_more">Adaugă variante comune</string>
+    <string name="show_popup_keys_all">Adaugă toate variantele disponibile</string>
+    <string name="url_detection_title">Detectare URL</string>
+    <string name="url_detection_summary">Încearcă să detectezi adrese URL și similare ca un singur cuvânt</string>
+    <string name="incognito">Forțează modul incognito</string>
+    <string name="prefs_force_incognito_mode_summary">Dezactivează învățarea cuvintelor noi</string>
+    <string name="more_keys_strip_description">Mai multe taste</string>
+    <string name="language_and_layouts_title">Limbi și aspecte</string>
+    <string name="popup_keys_number" tools:keep="@string/popup_keys_number">Rând de numere</string>
+    <string name="popup_keys_language_priority" tools:keep="@string/popup_keys_language_priority">Limbă (prioritate)</string>
+    <string name="popup_keys_layout" tools:keep="@string/popup_keys_layout">Aspect</string>
+    <string name="popup_keys_symbols" tools:keep="@string/popup_keys_symbols">Simboluri</string>
+    <string name="clipboard" tools:keep="@string/clipboard">Clipboard</string>
+    <string name="clear_clipboard" tools:keep="@string/clear_clipboard">Șterge clipboardul</string>
+    <string name="voice" tools:keep="@string/voice">Introducere vocală</string>
+    <string name="one_handed" tools:keep="@string/one_handed">Modul cu o singură mână</string>
+    <string name="select_word" tools:keep="@string/select_word">Selectare cuvânt</string>
+    <string name="left" tools:keep="@string/left">Stânga</string>
+    <string name="right" tools:keep="@string/right">Dreapta</string>
+    <string name="up" tools:keep="@string/up">Sus</string>
+    <string name="down" tools:keep="@string/down">Jos</string>
+    <string name="show_popup_hints_summary">Afișează sugestii dacă apăsarea lungă a unei taste declanșează funcționalități suplimentare</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">Schimbă metoda de introducere cu tasta spațiu</string>
+    <string name="prefs_narrow_key_gaps">Goluri înguste ale tastelor</string>
+    <string name="load_gesture_library_message">Vei avea nevoie de biblioteca pentru „%s”. Bibliotecile incompatibile se pot bloca atunci când utilizezi tastarea prin gesturi.
+\n
+\nAtenție: încărcarea codului extern poate reprezenta un risc de securitate. Utilizează doar o bibliotecă dintr-o sursă în care ai încredere.</string>
+    <string name="toolbar_keys">Selectează tastele barei de instrumente</string>
+    <string name="show_popup_hints">Afișează sugestii funcționale</string>
+    <string name="hint_source">Selectează sursa indicilor</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">Apăsarea lungă a tastei spațiu va solicita meniul de selectare a metodei de introducere</string>
+    <string name="var_toolbar_direction_summary">Inversează direcția când este selectat un subtip de tastatură de la dreapta la stânga</string>
+    <string name="var_toolbar_direction">Direcție variabilă a barei de instrumente</string>
+    <string name="prefs_long_press_symbol_for_numpad">Apasă lung tasta simbol pentru tastatura numerică</string>
+    <string name="button_title_add_custom_layout">Adaugă un aspect personalizat</string>
+    <string name="message_add_custom_layout">Selectează un fișier într-un format compatibil. Informațiile despre formate sunt disponibile %s.</string>
+    <string name="file_read_error">Nu se poate citi fișierul</string>
+    <string name="edit_layout">Atinge pentru a edita aspectul brut</string>
+    <string name="layout_symbols" tools:keep="@string/layout_symbols">Simboluri</string>
+    <string name="layout_symbols_arabic" tools:keep="@string/layout_symbols_arabic">Simboluri (Arabă)</string>
+    <string name="layout_symbols_shifted" tools:keep="@string/layout_symbols_shifted">Mai multe simboluri</string>
+    <string name="layout_phone" tools:keep="@string/layout_phone">Telefon</string>
+    <string name="layout_phone_symbols" tools:keep="@string/layout_phone_symbols">Simboluri ale telefonului</string>
+    <string name="layout_number" tools:keep="@string/layout_number">Numere</string>
+    <string name="layout_numpad" tools:keep="@string/layout_numpad">Tastatură numerică</string>
+    <string name="layout_numpad_landscape" tools:keep="@string/layout_numpad_landscape">Tastatură numerică (peisaj)</string>
+    <string name="button_select_language">Selectează limba</string>
+    <string name="replace_dictionary">Înlocuiește dicționarul</string>
+    <string name="dictionary_link_text">aici</string>
+    <string name="dictionary_file_error">Eroare: fișierul selectat nu este un fișier de dicționar valid</string>
+    <string name="theme_name_black" tools:keep="@string/theme_name_black">Neagră</string>
+    <string name="theme_name_dynamic" tools:keep="@string/theme_name_dynamic">Culori dinamice</string>
+    <string name="theme_name_blue_gray" tools:keep="@string/theme_name_blue_gray">Gri albastru</string>
+    <string name="theme_name_brown" tools:keep="@string/theme_name_brown">Maro</string>
+    <string name="theme_name_chocolate" tools:keep="@string/theme_name_chocolate">Ciocolată</string>
+    <string name="theme_name_cloudy" tools:keep="@string/theme_name_cloudy">Noros</string>
+    <string name="theme_name_forest" tools:keep="@string/theme_name_forest">Pădure</string>
+    <string name="theme_name_indigo" tools:keep="@string/theme_name_indigo">Indigo</string>
+    <string name="select_color_background">Fundalul tastaturii</string>
+    <string name="hidden_features_title">Descrierea caracteristicilor ascunse</string>
+    <string name="hidden_features_summary">Afișează caracteristici care pot trece neobservate</string>
+    <string name="show_horizontal_space_swipe">Gest de glisare pe bara de spațiu orizontală</string>
+    <string name="subtype_xdq">Kaitag</string>
+    <string name="available_dictionary_experimental">%s (experimental)</string>
+    <string name="dictionary_load_error">Eroare la încărcarea fișierului dicționar</string>
+    <string name="dictionary_file_wrong_script">Eroare: scriptul nu este compatibil cu această tastatură</string>
+    <string name="user_dict_word_already_present">Acest cuvânt este deja prezent în dicționarul utilizatorului %s. Introdu altul.</string>
+    <string name="theme_colors">Culori</string>
+    <string name="theme_navbar">Bară de navigare colorată</string>
+    <string name="theme_name_light" tools:keep="@string/theme_name_light">Luminoasă</string>
+    <string name="theme_name_holo_white" tools:keep="@string/theme_name_holo_white">Holo alb</string>
+    <string name="theme_colors_night">Culori (noapte)</string>
+    <string name="key_borders">Chenar taste</string>
+    <string name="day_night_mode">Mod automat zi/noapte</string>
+    <string name="day_night_mode_summary">Aspectul va urma setările sistemului</string>
+    <string name="theme_name_pink" tools:keep="@string/theme_name_pink">Roz</string>
+    <string name="theme_name_sand" tools:keep="@string/theme_name_sand">Nisip</string>
+    <string name="auto_user_color">Alege culoarea automat</string>
+    <string name="gnu_gpl">Licență GNU General Public v3.0</string>
+    <string name="layout_error">Eroare de aspect: %s</string>
+    <string name="theme_name_violette" tools:keep="@string/theme_name_violette">Violet</string>
+    <string name="add_new_dictionary_title">Adaugă dicționar din fișier</string>
+    <string name="delete_layout">Ștergi cu adevărat aspectul personalizat %s?</string>
+    <string name="no_dictionary_message">"Fără un dicționar, vei primi doar sugestii pentru textele introduse anterior.&lt;br&gt;\n        Poți descărca dicționare %1$s sau poți verifica dacă un dicționar pentru \"%2$s\" poate fi descărcat direct %3$s."</string>
+    <string name="user_dict_settings_add_weight_value">Greutate:</string>
+    <string name="theme_name_user" tools:keep="@string/theme_name_user">Definită de utilizator</string>
+    <string name="dictionary_settings_category">Dicționare</string>
+    <string name="internal_dictionary_summary">Dicționar principal intern</string>
+    <string name="select_color_suggestion">Text bandă de sugestii</string>
+    <string name="hidden_features_text">stocarea protejată a dispozitivului</string>
+    <string name="replace_dictionary_message">Înlocuiești cu adevărat dicționarul adăugat de utilizator „%1$s”? \n \nDicționarul curent: \n%2$s \n \nDicționarul nou: \n%3$s</string>
+    <string name="theme_name_darker" tools:keep="@string/theme_name_darker">Mai întunecată</string>
+    <string name="style_name_Rounded" tools:keep="@string/style_name_Rounded">Rotunjit</string>
+    <string name="theme_style">Stil</string>
+    <string name="select_color_gesture">Introducere prin gesturi</string>
+    <string name="settings_screen_about">Despre</string>
+    <string name="version">Versiune</string>
+    <string name="select_color_accent">Accent</string>
+    <string name="checksum_mismatch_message">Fișier de bibliotecă necunoscut. Ești sigur că l-ai luat dintr-o sursă de încredere și este pentru „%s”?</string>
+    <string name="autospace_after_punctuation">Spațiu automat după punctuație</string>
+    <string name="autospace_after_punctuation_summary">Se introduce automat spațiu după semnul de punctuație atunci când introduci un cuvânt nou</string>
+    <string name="show_popup_keys_title">Afișează mai multe litere cu semne diacritice în pop-up</string>
+    <string name="show_popup_keys_normal">Afișează variantele definite în limbile tastaturii</string>
+    <string name="prefs_keyboard_height_scale">Scala de înălțime a tastaturii</string>
+    <string name="prefs_bottom_padding_scale">Scala de umplere inferioară</string>
+    <string name="full_left" tools:keep="@string/full_left">Stânga integral</string>
+    <string name="full_right" tools:keep="@string/full_right">Dreapta integral</string>
+    <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
+    <string name="add_dictionary">Selectează un dicționar de adăugat. Dicționarele în format .dict pot fi descărcate %s.</string>
+    <string name="theme_name_dark" tools:keep="@string/theme_name_dark">Întunecată</string>
+    <string name="subtype_probhat_bn_BD">%s (Probhat)</string>
+    <string name="subtype_generic_sebeolsik_390">%s (Sebeolsik 390)</string>
+    <string name="subtype_generic_sebeolsik_final">%s (Sebeolsik Final)</string>
+    <string name="customize_background_image">Setează imaginea de fundal</string>
+    <string name="day_or_night_image">Setezi imaginea pentru modul zi sau noapte?</string>
+    <string name="day_or_night_day">Zi</string>
+    <string name="day_or_night_night">Noapte</string>
+    <string name="dialog_close">Închide</string>
+    <string name="text_tap_languages">Atinge limba pentru a deschide setările</string>
+    <string name="select_color_key">Textul tastelor</string>
+    <string name="select_color_key_hint">Textul indicilor tastelor</string>
+    <string name="select_color_key_background">Fundal taste</string>
+    <string name="select_color_functional_key_background">Fundal tastă funcțională</string>
+    <string name="select_color_spacebar_background">Fundal bară de spațiu</string>
+    <string name="select_color_spacebar_text">Text bară de spațiu</string>
+    <string name="about_github_link">Vezi pe GitHub</string>
+    <string name="save_log">Salvează jurnalul</string>
+    <string name="license">Licență open-source</string>
+    <string name="show_vertical_space_swipe">Gest de glisare pe bara de spațiu verticală</string>
+    <string name="action_none">Fără</string>
+    <string name="space_swipe_move_cursor_entry">Mută cursorul</string>
+    <string name="subtype_generic_student">%s (Student)</string>
+    <string name="gesture_fast_typing_cooldown_instant">Începe întotdeauna instantaneu</string>
+    <string name="prefs_space_bar_text">Text personalizat pe bara de spațiu</string>
+    <string name="customize_currencies">Personalizează monedele</string>
+    <string name="customize_currencies_detail">Setează simboluri valutare principale și până la 6 secundare, separate prin spațiu</string>
+    <string name="quick_pin_toolbar_keys_summary">Aceasta va dezactiva alte acțiuni de apăsare lungă pentru tastele barei de instrumente care nu sunt fixate</string>
+    <string name="settings_screen_toolbar">Bara de instrumente</string>
+    <string name="center_suggestion_text_to_enter">Folosește întotdeauna sugestia de mijloc</string>
+    <string name="center_suggestion_text_to_enter_summary">La apăsarea pe spațiu sau pe semnul de punctuație, va fi introdusă sugestia din mijloc</string>
+    <string name="layout_emoji_bottom_row" tools:keep="@string/layout_emoji_bottom_row">Rândul Emoji de jos</string>
+    <string name="layout_clip_bottom_row" tools:keep="@string/layout_clip_bottom_row">Rândul de jos al clipboardului</string>
+    <string name="auto_hide_toolbar">Ascundere automată a barei de instrumente</string>
+    <string name="auto_hide_toolbar_summary">Ascunde bara de instrumente când sugestiile devin disponibile</string>
+    <string name="subtype_generic_extended">%s (Extins)</string>
+    <string name="copy_to_clipboard">Copiază în clipboard</string>
+    <string name="load">Încarcă</string>
+    <string name="button_save_file">Salvează în fișier</string>
+    <string name="emoji" tools:keep="@string/emoji">Emoji</string>
+    <string name="page_start" tools:keep="@string/page_start">Începutul paginii</string>
+    <string name="auto_show_toolbar_summary">Afișează bara de instrumente dacă începe introducerea sau este selectat un text</string>
+    <string name="vibrate_in_dnd_mode">Vibrare în modul nu deranjați</string>
+    <string name="language_switch_key_behavior">Comportamentul tastei comutatorului de limbă</string>
+    <string name="gesture_floating_preview_static_summary">Afișează cuvântul sugerat când utilizezi gesturi</string>
+    <string name="gesture_floating_preview_dynamic_summary">Mută previzualizarea în timpul unui gest</string>
+    <string name="gesture_trail_fadeout_duration">Durata de viață a traseului gesturilor</string>
+    <string name="pinned_toolbar_keys">Selectează tastele fixate din bara de instrumente</string>
+    <string name="layout_number_row" tools:keep="@string/layout_number_row">Rând de numere</string>
+    <string name="subtype_generic_phonetic">%s (Fonetic)</string>
+    <string name="subtype_dru">Dargwa (Urakhi)</string>
+    <string name="key_code">Cod tastă</string>
+    <string name="long_press_code">Cod apăsare lungă</string>
+    <string name="toast_msg_clipboard_copy">Conținut copiat</string>
+    <string name="customize_icons">Personalizează pictogramele</string>
+    <string name="prefs_key_emoji_max_sdk">Suprascrie versiunea Emoji</string>
+    <string name="gesture_floating_preview_static">Previzualizare plutitoare</string>
+    <string name="icon_style">Stilul pictogramei</string>
+    <string name="customize_toolbar_key_codes">Personalizează codurile tastelor din bara de instrumente</string>
+    <string name="suggest_clipboard_content">Sugerează conținut din clipboard</string>
+    <string name="suggest_clipboard_content_summary">Afișează conținutul clipboardului copiat recent ca sugestie</string>
+    <string name="page_end" tools:keep="@string/page_end">Sfârșitul paginii</string>
+    <string name="word_left" tools:keep="@string/word_left">Cuvântul din stânga</string>
+    <string name="word_right" tools:keep="@string/word_right">Cuvântul din dreapta</string>
+    <string name="page_up" tools:keep="@string/page_up">Pagină sus</string>
+    <string name="page_down" tools:keep="@string/page_down">Pagină jos</string>
+    <string name="quick_pin_toolbar_keys">Fixează tasta din bara de instrumente la apăsarea lungă</string>
+    <string name="close_history" tools:keep="@string/close_history">Închide istoricul clipboardului</string>
+    <string name="clipboard_toolbar_keys">Selectează tastele barei de instrumente clipboard</string>
+    <string name="switch_keyboard_after">Comutare la tastatura principală după…</string>
+    <string name="after_emoji">Se selectează emoji în vizualizarea emoji</string>
+    <string name="after_clip">Selectarea unei intrări din istoricul clipboardului</string>
+    <string name="after_symbol_and_space">Apăsând enter sau spațiu după alte taste în vizualizarea simbolurilor</string>
+    <string name="space_swipe_toggle_numpad_entry">Comută tastatura numerică</string>
+    <string name="show_popup_keys_main">Adaugă variante foarte comune (implicit)</string>
+    <string name="remove_redundant_popups">Elimină ferestrele pop-up redundante</string>
+    <string name="subtype_mns">Mansi</string>
+    <string name="layout_functional_keys" tools:keep="@string/layout_functional_keys">Taste funcționale</string>
+    <string name="layout_functional_keys_symbols" tools:keep="@string/layout_functional_keys_symbols">Taste funcționale (Simboluri)</string>
+    <string name="layout_functional_keys_symbols_shifted" tools:keep="@string/layout_functional_keys_symbols_shifted">Taste funcționale (Mai multe simboluri)</string>
+    <string name="label_enter_key" tools:keep="@string/label_enter_key">Enter</string>
+    <string name="label_tab_key" tools:keep="@string/label_tab_key">Tab</string>
+    <string name="label_delete_key" tools:keep="@string/label_delete_key">Şterge</string>
+    <string name="label_shift_key" tools:keep="@string/label_shift_key">Shift</string>
+    <string name="label_shift_key_shifted" tools:keep="@string/label_shift_key_shifted">Shift (activat)</string>
+    <string name="label_shift_key_locked" tools:keep="@string/label_shift_key_locked">Caps lock</string>
+    <string name="label_space_key_for_number_layout" tools:keep="@string/label_space_key_for_number_layout">Spațiu (dispunerea numerelor)</string>
+    <string name="label_stop_onehanded_mode_key" tools:keep="@string/label_stop_onehanded_mode_key">Încheie modul cu o singură mână</string>
+    <string name="label_resize_onehanded_key" tools:keep="@string/label_resize_onehanded_key">Redimensionează modul cu o singură mână</string>
+    <string name="label_switch_onehanded_key" tools:keep="@string/label_switch_onehanded_key">Schimbă partea modului cu o singură mână</string>
+    <string name="label_shortcut_key_disabled" tools:keep="@string/label_shortcut_key_disabled">Introducere vocală dezactivată</string>
+    <string name="label_toolbar_key" tools:keep="@string/label_toolbar_key">Afișează/ascunde bara de instrumente</string>
+    <string name="customize_icons_reset_message">Resetezi cu adevărat toate pictogramele personalizate?</string>
+    <string name="name_invalid">Nume greșit</string>
+    <string name="subtype_baishakhi_bn_IN">%s (Baishakhi)</string>
+    <string name="locales_with_dict">Limbi cu dicționare</string>
+    <string name="split" tools:keep="@string/split">Tastatură împărțită</string>
+    <string name="layout_in_use">AVERTIZARE: Aspectul este utilizat în prezent</string>
+    <string name="customize_background_image_landscape">Setează imaginea de fundal (peisaj)</string>
+    <string name="summary_customize_background_image_landscape">Dacă nu este setat, se va folosi imaginea portret</string>
+    <string name="get_layouts_message">Poți găsi și împărtăși aspecte în %s.</string>
+    <string name="label_zwj_key" tools:keep="@string/label_zwj_key">Îmbinare fără spațiu</string>
+    <string name="customize_toolbar_key_code_reset_message">Ștergi cu adevărat toate codurile cheie personalizate?</string>
+    <string name="enable_split_keyboard_landscape">Activează tastatura divizată (peisaj)</string>
+    <string name="gesture_fast_typing_cooldown">Timp de restabilire a tastării rapide</string>
+    <string name="auto_correct_shortcuts">Comenzi rapide corectare automată</string>
+    <string name="auto_correct_shortcuts_summary">Dacă este activat, comenzile rapide pot fi extinse prin corecție automată</string>
+    <string name="delete_confirmation">Chiar ștergi %s?</string>
+    <string name="custom_font">Setează font personalizat din fișier</string>
+    <string name="remove_redundant_popups_summary">Suprimă tastele pop-up care sunt deja prezente pe aspectul de bază</string>
+    <string name="layout_functional_keys_tablet" tools:keep="@string/layout_functional_keys_tablet">Taste funcționale (ecran mare)</string>
+    <string name="settings_screen_secondary_layouts">Aspecte secundare</string>
+    <string name="prefs_font_scale">Scală font tastatură</string>
+    <string name="prefs_emoji_font_scale">Scală font vizualizare emoji</string>
+    <string name="label_bin" tools:keep="@string/label_bin">Coș</string>
+    <string name="prefs_side_padding_scale">Scală umplutură laterală</string>
+    <string name="number_row_hints">Afișează indicii pe rândul cu numere</string>
+    <string name="prefs_language_swipe_distance">Prag de glisare orizontală</string>
+    <string name="get_colors_message">Poți găsi și împărtăși culori în %s.</string>
+    <string name="discussion_section_link">secțiunea de discuții</string>
+    <string name="prefs_always_show_suggestions_except_web_text">Nu afișa întotdeauna sugestii pentru câmpurile de editare web</string>
+    <string name="prefs_always_show_suggestions_except_web_text_summary">Câmpurile de editare web (mai ales în browser-e) sunt o cauză foarte frecventă pentru problemele cu setarea de afișare a sugestiilor întotdeauna</string>
+    <string name="timestamp_format_title">Format pentru tasta Timestamp</string>
+    <string name="show_tld_popup_keys">Afișează tastele pop-up TLD</string>
+    <string name="backspace_reverts_autocorrect">Backspace anulează autocorectarea</string>
+    <string name="autospace_after_gesture_typing">Spațiu automat după tastarea unui cuvânt prin gesturi</string>
+    <string name="shift_removes_autospace">Fără spațiu automat la apăsarea tastei Shift</string>
+    <string name="shift_removes_autospace_summary">Shift elimină în spațiul automat în așteptare</string>
+    <string name="use_apps_dict">Folosește numele aplicațiilor</string>
+    <string name="autospace_after_suggestion">Spațiu automat după ce s-a ales o sugestie</string>
+    <string name="settings_category_space">Spațiu</string>
+    <string name="autospace_before_gesture_typing">Spațiu automat înainte de tastarea unui cuvânt prin gesturi</string>
+    <string name="layout_number_row_basic" tools:keep="@string/layout_number_row_basic">Rândul cu numere (de bază)</string>
+    <string name="prefs_emoji_key_fit">Scalarea dimensiunii tastelor emoji împreună cu dimensiunea fontului</string>
+    <string name="backup_restored">Copie de rezervă restabilită</string>
+    <string name="after_numpad_and_space">Apăsarea tastei Enter sau a barei de spațiu după alte taste de pe tastatura numerică</string>
+    <string name="use_apps_dict_summary">Utilizează numele aplicațiilor instalate pentru sugestii și corecții</string>
+    <string name="prefs_emoji_skin_tone">Tonul implicit al pielii pentru emoji</string>
+    <string name="prefs_emoji_skin_tone_neutral">Neutru</string>
+    <string name="space_swipe_hide_keyboard_entry">Ascunde tastatura</string>
+    <string name="show_tld_popup_keys_summary">Înlocuiește pop-up-urile tastei punct cu domenii de nivel superior atunci când scrii URL-uri și adrese de e-mail</string>
+    <string name="suggest_emojis">Sugerează emoji-uri</string>
+    <string name="show_emoji_descriptions">Afișează descrierea emoji-urilor la apăsare lungă</string>
+    <string name="suggest_emojis_summary">Utilizează dicționarul de emoji-uri în sugestiile normale</string>
+    <string name="suggest_punctuation">Sugestii de punctuație</string>
+    <string name="suggest_punctuation_summary">Afișează semnele de punctuație când nu sunt disponibile alte sugestii</string>
+    <string name="popup_order_and_hint_source">Ordinea tastelor pop-up și sursa de indicii</string>
+    <string name="toolbar_mode">Mod bară de instrumente</string>
+    <string name="toolbar_mode_expandable">Taste bară de instrumente și sugestii</string>
+    <string name="toolbar_mode_toolbar_keys">Doar tastele barei de instrumente</string>
+    <string name="toolbar_mode_suggestion_strip">Doar sugestii</string>
+    <string name="toolbar_mode_hidden">Ascuns</string>
+    <string name="toolbar_hiding_global">Ascunde și barele de instrumente pentru clipboard și emoji-uri</string>
+    <string name="landscape">Peisaj</string>
+    <string name="label_zwnj_key" tools:keep="@string/label_zwnj_key">Separare fără spațiu</string>
+    <string name="inline_emoji_search">Căutare emoji inline</string>
+    <string name="inline_emoji_search_summary">Sugerează doar emoji-uri atunci când un cuvânt este precedat de două puncte</string>
+    <string name="emoji_dictionary_required">Este necesar un dicționar de emoji-uri pentru ca această funcție să funcționeze. Dicționarele în format .dict pot fi descărcate %s.</string>
+    <string name="settings_screen_suggestions">Sugestii</string>
+    <string name="settings_category_prediction">Predicție și învățare</string>
+    <string name="settings_category_smart_suggestions">Sugestii și instrumente inteligente</string>
+    <string name="settings_category_configuration">Configurație</string>
+    <string name="settings_category_visuals">Vizual și previzualizare</string>
+    <string name="settings_category_gestures_advanced">Gesturi avansate</string>
+    <string name="add_to_personal_dict_threshold">Prag de învățare</string>
+    <string name="add_to_personal_dict_threshold_times_1">Adaugă după ce ai tastat de 1 ori</string>
+    <string name="add_to_personal_dict_threshold_times_many">Adaugă după ce ai tastat de %d ori</string>
+    <string name="edit_blocked_words">Cuvinte blocate</string>
+    <string name="add_blocked_word">Blochează un cuvânt</string>
+    <string name="blocked_word_already_present">Cuvântul este deja blocat</string>
+    <string name="clear_all_blocked_words_confirmation">Ești sigur că vrei să deblochezi toate cuvintele?</string>
+    <string name="auto_correction_trigger">Corectare automată activată</string>
+    <string name="auto_correction_trigger_both">Bara de spațiu și punctuația</string>
+    <string name="auto_correction_trigger_space">Doar bara de spațiu</string>
+    <string name="auto_correction_trigger_punctuation">Doar punctuația</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts">Comenzi rapide pentru sugestii pe tastatura fizică</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts_summary">Selectează candidații pentru sugestii folosind comenzi rapide de la tastatură și afișează insigne numerice</string>
+    <string name="physical_keyboard_shortcut_disabled">Dezactivat</string>
+    <string name="physical_keyboard_shortcut_alt">Alt + Număr (Alt+1, Alt+2, Alt+3)</string>
+    <string name="physical_keyboard_shortcut_ctrl">Ctrl + Număr (Ctrl+1, Ctrl+2, Ctrl+3)</string>
+    <string name="physical_keyboard_shortcut_number">Tasta numerică (1, 2, 3 în timpul compunerii)</string>
+    <string name="auto_correct_aggressiveness_title">Agresivitatea corectării automate</string>
+    <string name="auto_correct_aggressiveness_desc_1">Modestă\nCorectează automat doar cuvintele cu ortografie foarte apropiată în câmpurile de introducere standard.</string>
+    <string name="auto_correct_aggressiveness_desc_2">Echilibrată (Implicit)\nÎncredere standard de corectare în câmpurile de introducere acceptate.</string>
+    <string name="auto_correct_aggressiveness_desc_3">Agresivă\nExtinde corectarea automată la mai multe aplicații și câmpuri text neasistate.</string>
+    <string name="auto_correct_aggressiveness_desc_4">Foarte agresivă\nCorectare necondiționată pentru orice potrivire apropiată în toate câmpurile.</string>
+    <string name="prioritize_personal_suggestions">Prioritizează cuvintele personale și învățate</string>
+    <string name="prioritize_personal_suggestions_summary">Acordă o prioritate mai mare a scorului dicționarului personal și cuvintelor învățate în timpul predicției următorului cuvânt</string>
+    <string name="suggestion_balance_title">Echilibrul sugestiilor</string>
+    <string name="suggestion_balance_summary">Ajustează echilibrul între acuratețea dicționarului și istoricul personal de tastare</string>
+    <string name="suggestion_balance_desc_1">Concentrat pe dicționar\nPrioritizează dicționarele standard de limbă; minimizează cuvintele învățate neverificate.</string>
+    <string name="suggestion_balance_desc_2">Conservator\nPreferință ușoară pentru dicționarele standard cu un impuls redus al cuvintelor personale.</string>
+    <string name="suggestion_balance_desc_3">Echilibrat (Implicit)\nEchilibru standard între vocabularul dicționarului și obiceiurile personale de tastare.</string>
+    <string name="suggestion_balance_desc_4">Personalizat\nPrioritizează cuvintele și expresiile pe care le-ai tastat frecvent.</string>
+    <string name="suggestion_balance_desc_5">Foarte personalizat\nFavorizează puternic istoricul învățat și cuvintele personale în detrimentul vocabularului standard.</string>
+    <string name="next_word_strict_ngram">Cere potrivirea contextului pentru cuvintele învățate</string>
+    <string name="next_word_strict_ngram_summary">Sugerează cuvinte învățate doar atunci când contextul cuvântului precedent se potrivește</string>
+    <string name="immediate_auto_space">Spațiere automată imediată</string>
+    <string name="immediate_auto_space_summary">Confirmă spațiul instantaneu la alegerea unei sugestii pentru a preveni întârzierea la următoarea literă tastată</string>
+    <string name="suggest_screenshots">Sugerează capturi de ecran recente</string>
+    <string name="suggest_screenshots_summary">Afișează capturile de ecran făcute recent ca sugestie</string>
+    <string name="compress_screenshots">Comprimă sugestiile de capturi de ecran</string>
+    <string name="compress_screenshots_summary">Reduc calitatea și dimensiunea sugestiilor de capturi de ecran pentru a economisi spațiu</string>
+    <string name="clipboard_history_pinned_first">Afișează elementele fixate în partea de sus</string>
+    <string name="clipboard_fold_pinned">Pliază elementele fixate în mod implicit</string>
+    <string name="clear_clipboard_icon">Pictogramă ștergere clipboard</string>
+    <string name="clear_clipboard_icon_bin">Coș de gunoi</string>
+    <string name="clear_clipboard_icon_sweep">Mătură / Șterge tot</string>
+    <string name="clear_clipboard_icon_sweep_slanted">Linii înclinate</string>
+    <string name="clear_clipboard_icon_clipboard_slash">Contur clipboard cu bară oblică</string>
+    <string name="clear_clipboard_icon_legacy">Clipboard clasic</string>
+    <string name="clipboard_pinned">Fixat</string>
+    <string name="clipboard_search_hint">Caută clipuri...</string>
+    <string name="clipboard_empty_text">Nu au fost găsite elemente</string>
+    <string name="clipboard_item_deleted">Element șters</string>
+    <string name="clipboard_no_search_results">Nu au fost găsite rezultate</string>
+    <string name="clear_all">Șterge tot</string>
+    <string name="load_gesture_library_downloading">Se descarcă biblioteca de gesturi…</string>
+    <string name="load_gesture_library_download_success">Descărcare completă! Se repornește…</string>
+    <string name="load_gesture_library_download_failed">Descărcarea a eșuat: %s</string>
+    <string name="load_handwriting_plugin">Încarcă plugin-ul pentru scris de mână</string>
+    <string name="load_handwriting_plugin_failed">Nu s-a putut încărca APK-ul plugin-ului pentru scris de mână</string>
+    <string name="load_translation_plugin">Încarcă plugin-ul de traducere</string>
+    <string name="load_translation_plugin_failed">Nu s-a putut încărca APK-ul plugin-ului de traducere</string>
+    <string name="load_offline_ai_plugin">Plugin AI Offline</string>
+    <string name="load_offline_ai_plugin_summary">Furnizează un plugin APK pentru a activa modelele GGUF pe dispozitiv</string>
+    <string name="load_offline_ai_plugin_failed">Nu s-a putut încărca APK-ul plugin-ului AI Offline</string>
+    <string name="ocr">Recunoașterea textului (OCR)</string>
+    <string name="ocr_title">Recunoașterea textului (OCR)</string>
+    <string name="ocr_settings_title">Setări de recunoaștere a textului</string>
+    <string name="load_ocr_plugin">Încarcă plugin-ul OCR</string>
+    <string name="load_ocr_plugin_success">Plugin-ul OCR a fost importat cu succes</string>
+    <string name="load_ocr_plugin_failed">Nu s-a putut încărca APK-ul plugin-ului OCR</string>
+    <string name="ocr_plugin_required_title">Plugin OCR necesar</string>
+    <string name="ocr_plugin_required_summary">Instalează APK-ul plugin-ului de recunoaștere a textului pentru a activa OCR pentru cameră și capturi de ecran.</string>
+    <string name="ocr_plugin_open_settings">Deschide setările OCR</string>
+    <string name="ocr_flash_button_desc">Comută blițul camerei</string>
+    <string name="ocr_shutter_button_desc">Capturează text din cameră</string>
+    <string name="ocr_camera_permission_required">Permisiunea pentru cameră este necesară pentru vizorul OCR</string>
+    <string name="ocr_screenshot_load_failed">Nu s-a putut încărca imaginea capturii de ecran</string>
+    <string name="ocr_no_text_detected">Nu a fost detectat niciun text</string>
+    <string name="ocr_keep_line_breaks">Păstrează salturile de linie</string>
+    <string name="ocr_keep_line_breaks_summary">Păstrează salturile de linie în blocurile de text recunoscute</string>
+    <string name="ocr_suggest_screenshot_text">Sugerează extragerea textului din capturi de ecran</string>
+    <string name="ocr_suggest_screenshot_text_summary">Afișează opțiunea de extragere a textului OCR alături de sugestiile de capturi de ecran (necesită ca \"Sugerează capturi de ecran recente\" să fie activat)</string>
+    <string name="ocr_trim_whitespace">Decupează spațiile albe suplimentare</string>
+    <string name="ocr_trim_whitespace_summary">Elimină spațiile de la început și de la sfârșit din liniile de text recunoscute</string>
+    <string name="ocr_casing_title">Capitalizarea textului</string>
+    <string name="ocr_casing_as_is">Așa cum a fost recunoscut (Original)</string>
+    <string name="ocr_casing_sentence">Majusculă la început de propoziție</string>
+    <string name="ocr_casing_lower">litere mici</string>
+    <string name="ocr_casing_upper">MAJUSCULE</string>
+    <string name="ocr_casing_title_case">Majuscule la fiecare cuvânt (Title Case)</string>
+    <string name="ocr_line_join_title">Format de unire a liniilor</string>
+    <string name="ocr_line_join_newline">Salturi de linie (Implicit)</string>
+    <string name="ocr_line_join_space">Spațiu simplu</string>
+    <string name="ocr_line_join_comma">Virgulă și spațiu (, )</string>
+    <string name="ocr_line_join_bullet">Buline (• )</string>
+    <string name="ocr_line_join_numbered">Listă numerotată (1. 2. 3.)</string>
+    <string name="ocr_dehyphenate">Elimină cratimele din cuvintele întrerupte</string>
+    <string name="ocr_dehyphenate_summary">Reunește cuvintele despărțite la capăt de linie prin cratime</string>
+    <string name="ocr_normalize_punctuation">Normalizează punctuația și ghilimelele</string>
+    <string name="ocr_normalize_punctuation_summary">Convertește ghilimelele inteligente în ghilimele standard și corectează spațierea punctuației</string>
+    <string name="ocr_strip_bullets">Elimină bulinele și marcajele listelor</string>
+    <string name="ocr_strip_bullets_summary">Elimină bulinele de la început, căsuțele de validare, cratimele și numerele din liniile extrase</string>
+    <string name="ocr_remove_noise">Filtrează caracterele de zgomot rătăcite</string>
+    <string name="ocr_remove_noise_summary">Elimină semnele de punctuație izolate sau artefactele individuale non-literale</string>
+    <string name="ocr_auto_copy">Copiere automată în clipboard</string>
+    <string name="ocr_auto_copy_summary">Copiază automat textul recunoscut în clipboard-ul sistemului la extragere</string>
+    <string name="ocr_auto_insert">Inserare automată în câmpul de introducere</string>
+    <string name="ocr_auto_insert_summary">Inserează automat textul extras direct în câmpul text activ</string>
+    <string name="ocr_persist_flash">Reține starea blițului</string>
+    <string name="ocr_persist_flash_summary">Păstrează lanterna aprinsă sau stinsă pe parcursul sesiunilor vizorului</string>
+    <string name="ocr_script_title">Script de recunoaștere</string>
+    <string name="ocr_script_all">Universal (Toate scripturile: Devanagari, Asian și Latin)</string>
+    <string name="ocr_script_devanagari">Devanagari (Hindi, Marathi, Sanscrită, Nepaleză)</string>
+    <string name="ocr_script_latin">Latin (Engleză, Spaniolă, Franceză etc.)</string>
+    <string name="ocr_script_chinese">Chineză</string>
+    <string name="ocr_script_japanese">Japoneză</string>
+    <string name="ocr_script_korean">Coreeană</string>
+    <string name="ocr_plugin_category">Gestionarea plugin-urilor</string>
+    <string name="ocr_permissions_category">Permisiuni</string>
+    <string name="ocr_camera_permission">Permisiune cameră</string>
+    <string name="ocr_camera_permission_granted">Permisiune acordată</string>
+    <string name="ocr_camera_permission_desc">Atinge pentru a acorda permisiunea pentru cameră pentru vizorul din tastatură</string>
+    <string name="ocr_text_options_category">Extragerea și formatarea textului</string>
+    <string name="ocr_workflow_category">Flux de lucru și automatizare</string>
+    <string name="ocr_camera_category">Cameră și vizor</string>
+    <string name="screenshot">Captură de ecran</string>
+    <string name="ocr_extract_text_button">Extrage textul</string>
+    <string name="handwriting">Scris de mână</string>
+    <string name="delete_handwriting_model">Șterge modelul descărcat</string>
+    <string name="handwriting_model_deleted">Modelul de scris de mână a fost șters</string>
+    <string name="handwriting_plugin_required">Plugin pentru scris de mână necesar</string>
+    <string name="handwriting_plugin_summary_text">Te rugăm să încarci biblioteca plugin-ului pentru scris de mână pentru a activa recunoașterea desenelor.</string>
+    <string name="handwriting_plugin_load_button">Încarcă plugin-ul</string>
+    <string name="handwriting_hint_write_here">Scrie aici</string>
+    <string name="autospace_after_emoji">Spațiere automată după emoji</string>
+    <string name="autospace_after_emoji_summary">Inserează automat un spațiu după emoji atunci când tastezi un cuvânt nou</string>
+    <string name="preserve_space_before_punctuation">Păstrează spațiul înainte de punctuație</string>
+    <string name="preserve_space_before_punctuation_summary">Nu șterge automat spațiul înainte de semnele de punctuație: ]}):;!?,.</string>
+    <string name="touchpad">Touchpad</string>
+    <string name="text_edit">Editare text</string>
+    <string name="select_mode">Mod de selectare</string>
+    <string name="pref_inline_calculator_suggestions">Calcul matematic inline</string>
+    <string name="pref_inline_calculator_suggestions_summary">Sugerează rezultate calculate pe măsură ce tastezi (de ex. 25*4=)</string>
+    <string name="touchpad_fullscreen">Touchpad pe tot ecranul</string>
+    <string name="touchpad_fullscreen_summary">Ascunde bara de sugestii și bara de instrumente când modul touchpad este activ</string>
+    <string name="languages_title">Limbi</string>
+    <string name="number_row_in_symbols">Afișează rândul de numere în vizualizarea simbolurilor</string>
+    <string name="compact_number_row_in_symbols">Rând compact de numere pentru simboluri</string>
+    <string name="compact_number_row_in_symbols_summary">Înlocuiește primul rând de simboluri în loc să adaugi un rând separat</string>
+    <string name="save_subtype_per_app">Reține limba per aplicație</string>
+    <string name="clipboard_search">Căutare clipboard</string>
+    <string name="download">Descarcă</string>
+    <string name="downloading">Se descarcă…</string>
+    <string name="download_failed">Descărcarea a eșuat</string>
+    <string name="installed">Instalat</string>
+    <string name="voice_input_title">Introducere vocală</string>
+    <string name="pref_voice_language_title">Limba de recunoaștere vocală</string>
+    <string name="voice_lang_follow_keyboard">Urmează limba tastaturii</string>
+    <string name="voice_lang_auto_detect">Detectare automată a limbii vorbite</string>
+    <string name="voice_command_executed">Comanda vocală a fost executată</string>
+    <string name="voice_status_connecting">Se conectează motorul de vorbire…</string>
+    <string name="voice_status_listening">Ascult… vorbește acum</string>
+    <string name="voice_status_processing">Se procesează…</string>
+    <string name="voice_action_done">Gata</string>
+    <string name="voice_provider_title">Furnizor de introducere vocală</string>
+    <string name="voice_provider_summary">Selectează cum este procesată dictarea vocală</string>
+    <string name="voice_provider_offline">Introducere vocală offline (Plugin)</string>
+    <string name="voice_provider_online">Introducere vocală AI Online</string>
+    <string name="voice_provider_third_party">Introducere vocală de sistem / terță parte</string>
+    <string name="voice_provider_none">Dezactivat</string>
+    <string name="voice_provider_none_summary">Dezactivează introducerea vocală și ascunde tasta microfonului</string>
+    <string name="voice_third_party_app_title">Aplicație de tastare vocală</string>
+    <string name="voice_third_party_system_default">Implicit sistem (Detectare automată)</string>
+    <string name="voice_open_system_settings">Gestionează tastaturile pe ecran</string>
+    <string name="voice_open_system_settings_summary">Activează sau configurează aplicațiile de tastare vocală instalate în Setările Android</string>
+    <string name="voice_app_not_enabled">Aplicația de tastare vocală este instalată, dar nu este activată. Activeaz-o în Setări Android → Tastatură pe ecran.</string>
+    <string name="voice_no_app_found">Nu a fost găsită nicio aplicație de tastare vocală. Instalează o aplicație precum FUTO Voice Input sau activează Voce Offline în Setările LeanType.</string>
+    <string name="floating">Plutitor</string>
+    <string name="proofread">Corectură</string>
+    <string name="api_error_rate_limit">Limita de rată a fost atinsă. Te rugăm să aștepți un moment și să încerci din nou.</string>
+    <string name="api_error_service_unavailable">Serviciul este temporar indisponibil. Te rugăm să încerci din nou mai târziu.</string>
+    <string name="gemini_api_key_title">Cheie API Gemini</string>
+    <string name="gemini_api_key_summary">Introdu cheia API Google Gemini pentru corectură</string>
+    <string name="gemini_api_key_hint">Introdu cheia API</string>
+    <string name="get_api_key">Obține cheia API</string>
+    <string name="gemini_model_title">Model Gemini</string>
+    <string name="gemini_model_summary">Selectează modelul AI pentru corectură</string>
+    <string name="gemini_api_key_valid">Cheia API este validă!</string>
+    <string name="ai_provider_title">Furnizor AI</string>
+    <string name="ai_provider_summary">Selectează serviciul AI pentru corectură</string>
+    <string name="ai_provider_gemini">Google Gemini</string>
+    <string name="split_toolbar">Bară de instrumente divizată</string>
+    <string name="split_toolbar_summary">Separă sugestiile de bara de instrumente</string>
+    <string name="auto_span_toolbar_keys">Întinde automat tastele barei de instrumente</string>
+    <string name="auto_span_toolbar_keys_summary">Extinde tastele barei de instrumente pentru a umple spațiul liber disponibil</string>
+    <string name="show_download_button_in_toolbar">Afișează butonul de descărcare în bara de instrumente</string>
+    <string name="show_download_button_in_toolbar_summary">Afișează pictograma de descărcare a dicționarului în bara de sugestii când dicționarul principal lipsește</string>
+    <string name="ai_provider_huggingface">Groq</string>
+    <string name="ai_provider_openai">Compatibil cu HF/OpenAI</string>
+    <string name="huggingface_token_title">Token API</string>
+    <string name="huggingface_token_summary">Introdu cheia API compatibilă cu HuggingFace sau OpenAI</string>
+    <string name="groq_token_title">Token API</string>
+    <string name="groq_token_summary">Introdu cheia API Groq</string>
+    <string name="groq_token_hint">Introdu cheia API</string>
+    <string name="huggingface_token_hint">Introdu cheia API</string>
+    <string name="get_groq_key">Obține cheia Groq</string>
+    <string name="get_huggingface_key">Obține Token API</string>
+    <string name="huggingface_no_token">Tokenul API nu este setat. Mergi la Setări → integrare AI.</string>
+    <string name="huggingface_model_title">Model</string>
+    <string name="huggingface_model_summary">Selectează modelul Groq</string>
+    <string name="huggingface_model_hint">nume-model</string>
+    <string name="huggingface_no_model">Niciun model configurat. Mergi la Setări → integrare AI.</string>
+    <string name="huggingface_endpoint_title">Punct final API</string>
+    <string name="huggingface_endpoint_summary">URL-ul punctului final API</string>
+    <string name="huggingface_endpoint_hint">https://api.groq.com/openai/v1/chat/completions</string>
+    <string name="insecure_connection_blocked">Conexiune HTTP nesigură blocată. Activează \'Permite conexiuni nesigure\' în setările AI.</string>
+    <string name="ai_allow_insecure_connections_title">Permite conexiuni nesigure</string>
+    <string name="ai_allow_insecure_connections_summary">Permite conexiunile HTTP și ignoră erorile de certificat SSL. Avertisment: expune introducerea la ascultarea rețelei locale.</string>
+    <string name="backup_category_layouts">Aspecte</string>
+    <string name="backup_category_theme">Temă și fundaluri personalizate</string>
+    <string name="backup_category_clipboard">Istoric clipboard</string>
+    <string name="backup_category_general">Setări generale</string>
+    <string name="backup_select_items">Selectează elementele de inclus:</string>
+    <string name="offline_keep_model_loaded_title">Păstrează modelul încărcat</string>
+    <string name="offline_keep_model_loaded_summary">Păstrează modelul AI offline în memorie pentru a evita întârzierea reîncărcării (folosește mai mult RAM)</string>
+    <string name="translate">Traduce</string>
+    <string name="translate_error">Traducerea a eșuat: %s</string>
+    <string name="translate_no_text">Nu există text de tradus</string>
+    <string name="translate_target_language_title">Limba țintă a traducerii</string>
+    <string name="translate_target_language_summary">Selectează limba în care să se traducă</string>
+    <string name="translate_model_title">Model de traducere</string>
+    <string name="translate_model_summary">Selectează modelul AI pentru traducere. Lasă gol pentru a folosi modelul de corectură.</string>
+    <string name="voice_model_title">Model vocal</string>
+    <string name="voice_model_summary">Selectează modelul AI pentru transcrierea vocală</string>
+    <string name="plugins_title">Plugin-uri</string>
+    <string name="translation_settings_title">Traducere</string>
+    <string name="translation_engine_title">Motor de traducere</string>
+    <string name="translation_engine_summary">Selectează backend-ul pentru traducere (Plugin sau AI)</string>
+    <string name="pref_translation_mode_title">Mod de traducere</string>
+    <string name="pref_translation_mode_auto">Automat (Offline mai întâi, Online ca rezervă)</string>
+    <string name="pref_translation_mode_offline_only">Doar Offline (Modele ML Kit pe dispozitiv)</string>
+    <string name="pref_translation_mode_online_only">Doar Online (Google Web)</string>
+    <string name="offline_translation_models_title">Modele de traducere Offline</string>
+    <string name="offline_translation_models_summary">Descarcă și gestionează modelele de limbă pe dispozitiv (~30 MB fiecare)</string>
+    <string name="translation_model_not_downloaded">Modelul offline nu este descărcat. Descarcă în Setări → Traducere.</string>
+    <string name="translation_specific_model_not_downloaded">Modelul %s nu este descărcat. Descarcă în Setări → Traducere.</string>
+    <string name="translation_switching_to_ai">Modelul %s nu a fost găsit în plugin. Se trece la AI…</string>
+    <string name="translation_plugin_fallback_to_ai">Plugin indisponibil. Se trece la AI…</string>
+    <string name="translate_source_language_title">Limba sursă a traducerii</string>
+    <string name="translate_source_language_summary">Selectează limba sursă sau detectare automată</string>
+    <string name="translate_language_auto">Detectare automată</string>
+    <string name="translate_language_keyboard">Implicit</string>
+    <string name="translate_language_keyboard_short">Implicit</string>
+    <string name="toolbar_keys_alignment">Alinierea tastelor barei de instrumente</string>
+    <string name="toolbar_keys_alignment_summary">Aliniază tastele în bara de instrumente și bara clipboard-ului</string>
+    <string name="toolbar_keys_alignment_left">Stânga</string>
+    <string name="toolbar_keys_alignment_center">Centru</string>
+    <string name="toolbar_keys_alignment_right">Dreapta</string>
+    <string name="toolbar_long_press_hint">Afișează bule de indiciu la apăsarea lungă</string>
+    <string name="toolbar_long_press_hint_summary">Afișează bule pe tastele barei de instrumente care au o acțiune la apăsare lungă</string>
+    <string name="prefs_popup_keys_vertical_offset">Poziția ferestrei pop-up la apăsare lungă</string>
+    <string name="prefs_narrow_key_gaps_level">Nivelul de îngustare</string>
+    <string name="custom_emoji_font">Setează font emoji personalizat din fișier</string>
+    <string name="prefs_use_system_emoji">Folosește fontul emoji al sistemului</string>
+    <string name="prefs_use_system_emoji_summary">Folosește fontul emoji al sistemului în setări și căutare (repornește aplicația)</string>
+    <string name="subtype_dag">Dagbani</string>
+    <string name="subtype_st">Sesotho</string>
+    <string name="subtype_mhr">Mari (Estică)</string>
+    <string name="subtype_with_layout_generic">%1$s (%2$s)</string>
+    <string name="subtype_khipro_bn">%s (Khipro)</string>
+    <string name="edit">Editează</string>
+    <string name="add_custom_layout">Adaugă aspect personalizat</string>
+    <string name="layout_custom1">Aspect personalizat 1</string>
+    <string name="layout_custom2">Aspect personalizat 2</string>
+    <string name="layout_custom3">Aspect personalizat 3</string>
+    <string name="layout_custom4">Aspect personalizat 4</string>
+    <string name="layout_custom5">Aspect personalizat 5</string>
+    <string name="layout_functional_keys_khipro">Taste funcționale (Khipro)</string>
+    <string name="layout_emoji_bottom_row_with_action">Rândul de jos pentru emoji cu tasta de acțiune</string>
+    <string name="layout_clip_bottom_row_with_action">Rândul de jos pentru clipboard cu tasta de acțiune</string>
+    <string name="prefs_keypress_vibration_amplitude_settings">Puterea vibrației la apăsarea tastei</string>
+    <string name="prefs_keypress_sound_style_settings">Stilul sunetului la apăsarea tastei</string>
+    <string name="prefs_keypress_sound_style_system">Implicit sistem</string>
+    <string name="prefs_keypress_sound_style_dialog_title">Stilul sunetului la apăsarea tastei</string>
+    <string name="sound_packs_title">Audio la apăsarea tastei</string>
+    <string name="prefs_sound_acoustics_category">Acustică și redare</string>
+    <string name="prefs_sound_pitch_scale">Schimbarea înălțimii sunetului</string>
+    <string name="prefs_sound_random_pitch">Variație aleatorie a înălțimii sunetului</string>
+    <string name="prefs_sound_random_pitch_summary">Variații subtile de micro-înălțime la fiecare apăsare de tastă pentru a preveni oboseala audio repetitivă</string>
+    <string name="prefs_sound_stereo_pan">Panoramică stereo spațială</string>
+    <string name="prefs_sound_stereo_pan_summary">Panează sunetul la stânga sau la dreapta pe baza poziției tastei pe tastatură</string>
+    <string name="prefs_sound_dynamic_velocity">Viteză dinamică de tastare</string>
+    <string name="prefs_sound_dynamic_velocity_summary">Accentează subtil volumul în timpul exploziilor rapide de tastare</string>
+    <string name="prefs_sound_system_category">Sistem și profiluri</string>
+    <string name="prefs_sound_mute_in_silent">Dezactivează sunetul în modul silențios/vibrații</string>
+    <string name="prefs_sound_mute_in_silent_summary">Suprimă sunetul apăsării tastei când soneria dispozitivului este setată pe silențios sau vibrații</string>
+    <string name="prefs_sound_mute_in_dnd">Dezactivează sunetul în modul Nu deranja</string>
+    <string name="prefs_sound_mute_in_dnd_summary">Suprimă sunetul apăsării tastei când modul Nu deranja este activ</string>
+    <string name="prefs_sound_play_over_bluetooth">Redă sunete personalizate prin Bluetooth</string>
+    <string name="prefs_sound_play_over_bluetooth_summary">Redă audio din pachetul de sunete personalizat prin dispozitive Bluetooth. Când este dezactivat, revine la clicurile native ale sistemului pentru a evita întreruperea radiourilor auto sau a redării media.</string>
+    <string name="prefs_sound_balance_category">Echilibrul sunetului tastelor</string>
+    <string name="prefs_sound_vol_space">Volumul barei de spațiu</string>
+    <string name="prefs_sound_vol_delete">Volumul tastei Backspace</string>
+    <string name="prefs_sound_vol_enter">Volumul tastei Enter</string>
+    <string name="prefs_sound_vol_modifiers">Volumul modificatorilor (Shift și Simboluri)</string>
+    <string name="user_dict_clear_all_confirmation">Ești sigur că vrei să ștergi toate cuvintele din acest dicționar?</string>
+    <string name="key_border_radius">Raza colțului tastei</string>
+    <string name="key_border_radius_functional">Raza colțului tastei funcționale</string>
+    <string name="key_border_radius_action">Raza colțului tastei de acțiune</string>
+    <string name="key_preview_width_scale">Lățimea ferestrei pop-up a tastei</string>
+    <string name="key_preview_height_scale">Înălțimea ferestrei pop-up a tastei</string>
+    <string name="key_preview_radius">Raza colțului ferestrei pop-up a tastei</string>
+    <string name="theme_name_mint_and_pink">Mentă și Roz</string>
+    <string name="theme_name_leanbitlab_light">LeanBitLab Light</string>
+    <string name="theme_name_leanbitlab_dark">LeanBitLab Dark</string>
+    <string name="sponsor_dialog_title">Sponsorizează acest proiect</string>
+    <string name="sponsor_dialog_message">Acest proiect este complet condus de comunitate și se bazează pe donații pentru a menține dezvoltarea activă. Dacă găsești această tastatură utilă, te rugăm să iei în considerare sponsorizarea!</string>
+    <string name="sponsor_dialog_never_show_again">Nu mai afișa niciodată</string>
+    <string name="sponsor_dialog_not_now">Nu acum</string>
+    <string name="about_features_link">Mergi la FEATURES.md</string>
+    <string name="about_features_link_description">Lista funcțiilor principale și manualul tastaturii</string>
+    <string name="settings_screen_updates">Actualizări</string>
+    <string name="updates_check_title">Verifică actualizările</string>
+    <string name="updates_checking">Se verifică actualizările…</string>
+    <string name="updates_up_to_date">Folosești cea mai recentă versiune</string>
+    <string name="updates_auto_check_title">Verificare automată a actualizărilor</string>
+    <string name="updates_auto_check_summary">Verifică periodic noile lansări în fundal</string>
+    <string name="updates_frequency_title">Frecvența verificării</string>
+    <string name="updates_support_title">Susține dezvoltarea</string>
+    <string name="updates_support_summary" formatted="false">LeanType este 100% gratuit, open-source și independent. Sprijinul tău ne ajută direct să continuăm dezvoltarea activă!</string>
+    <string name="updates_github_sponsor_title">GitHub Sponsors</string>
+    <string name="updates_github_sponsor_desc">Sponsorizează lunar sau o singură dată prin GitHub Sponsors</string>
+    <string name="updates_opencollective_title">Donează pe Open Collective</string>
+    <string name="updates_opencollective_desc">Susține dezvoltarea noastră open-source prin Open Collective</string>
+    <string name="updates_community_title">Comunitate și Rețele Sociale</string>
+    <string name="updates_community_summary">Alătură-te canalelor noastre oficiale pentru actualizări, feedback și discuții</string>
+    <string name="social_website">Site web</string>
+    <string name="social_telegram">Telegram</string>
+    <string name="social_reddit">Reddit</string>
+    <string name="social_x">X</string>
+    <string name="social_youtube">YouTube</string>
+    <string name="libraries_hub_title">Biblioteci</string>
+    <string name="libraries_hub_emoji_title">Biblioteci de emoji-uri</string>
+    <string name="libraries_hub_handwriting_title">Plugin de introducere a scrisului de mână</string>
+    <string name="pref_handwriting_language_title">Limba scrisului de mână</string>
+    <string name="handwriting_lang_follow_keyboard">Urmează limba tastaturii</string>
+    <string name="libraries_status_active">Activ</string>
+    <string name="libraries_status_not_installed">Neinstalat</string>
+    <string name="log_options_title">Opțiuni jurnal</string>
+    <string name="save_log_to_file">Salvează în fișier</string>
+    <string name="clear_log">Șterge jurnalul</string>
+    <string name="share_log">Partajează jurnalul</string>
+    <string name="log_cleared">Jurnal șters</string>
+    <string name="direct_ime_switch_title">IME țintă pentru comutare directă</string>
+    <string name="direct_ime_switch_summary">Metoda de introducere la care se comută direct atunci când se folosește opțiunea de cod de tastă personalizat</string>
+    <string name="direct_ime_switch_none">Niciunul</string>
+    <string name="app_language_title">Limba aplicației</string>
+    <string name="app_language_summary">Schimbă limba ecranului de setări și a interfeței tastaturii</string>
+    <string name="app_language_system">Implicit sistem</string>
+    <string name="settings_screen_ai_integration">Integrare AI</string>
+    <string name="custom_ai_keys_title">Taste AI personalizate</string>
+    <string name="custom_ai_keys_summary">Personalizează tastele numerotate ale barei de instrumente cu propriile prompt-uri</string>
+    <string name="hidden_features_message">► Apăsarea lungă a tastelor fixate din bara de instrumente duce la funcționalități suplimentare: &lt;br&gt;
+ \n\t• clipboard &amp;#65515; lipește &lt;br&gt;
+ \n\t• mută stânga/dreapta &amp;#65515; cuvânt stânga/dreapta &lt;br&gt;
+ \n\t• mută sus/jos &amp;#65515; pagină sus/jos &lt;br&gt;
+ \n\t• cuvânt stânga/dreapta &amp;#65515; început/sfârșit de linie &lt;br&gt;
+ \n\t• pagină sus/jos &amp;#65515; început/sfârșit de pagină &lt;br&gt;
+ \n\t• copiază &amp;#65515; decupează &lt;br&gt;
+ \n\t• selectează cuvânt &amp;#8596; selectează tot &lt;br&gt;
+ \n\t• anulează &amp;#8596; refă &lt;br&gt; &lt;br&gt;
+ \n► Apăsarea lungă a tastelor din bara de sugestii le fixează în bara de sugestii. &lt;br&gt; &lt;br&gt;
+ \n► Apasă lung tasta Virgulă pentru a accesa Vizualizarea Clipboard, Vizualizarea Emoji, Modul cu o singură mână, Setări sau Schimbare Limbă: &lt;br&gt;
+ \n\t• Vizualizarea Emoji și Schimbarea Limbii vor dispărea dacă ai tasta corespunzătoare activată; &lt;br&gt;
+ \n\t• Pentru unele aspecte nu este tasta Virgulă, ci tasta din aceeași poziție (de ex. este \\\'q\\\' pentru aspectul Dvorak). &lt;br&gt; &lt;br&gt;
+ \n► Când modul incognito este activat, nu vor fi învățate cuvinte și nu vor fi adăugate emoji-uri la recente. &lt;br&gt; &lt;br&gt;
+ \n► Apasă pictograma Incognito pentru a accesa bara de instrumente. &lt;br&gt; &lt;br&gt;
+ \n► Introducere prin glisarea tastei: Glisează de pe tasta shift pe o altă tastă pentru a tasta o singură literă majusculă: &lt;br&gt;
+ \n\t• Acest lucru funcționează și pentru tasta \\\'?123\\\' pentru a tasta un singur simbol de pe tastatura de simboluri și pentru tastele aferente. &lt;br&gt; &lt;br&gt;
+ \n► Ține apăsată tasta shift sau de simboluri, apasă una sau mai multe taste, apoi eliberează tasta shift sau de simboluri pentru a reveni la tastatura anterioară. &lt;br&gt; &lt;br&gt;
+ \n► Apasă lung o sugestie din bara de sugestii pentru a afișa mai multe sugestii și un buton de ștergere pentru a elimina această sugestie. &lt;br&gt; &lt;br&gt;
+ \n► Glisează în sus de pe o sugestie pentru a deschide mai multe sugestii și eliberează pe sugestie pentru a o selecta. &lt;br&gt; &lt;br&gt;
+ \n► Apasă lung o intrare din istoricul clipboard-ului pentru a o fixa (o păstrează în clipboard până când o anulezi). &lt;br&gt; &lt;br&gt;
+ \n► Glisează la stânga în vizualizarea clipboard-ului pentru a elimina o intrare (cu excepția cazului în care este fixată) &lt;br&gt; &lt;br&gt;
+ \n► Selectează text și apasă shift pentru a comuta între majuscule, minuscule și capitalizarea cuvintelor. &lt;br&gt; &lt;br&gt;
+ \n► Poți adăuga dicționare deschizându-le într-un explorator de fișiere: &lt;br&gt;
+ \n\t• Acest lucru funcționează doar cu &lt;i&gt;content-uris&lt;/i&gt; și nu cu &lt;i&gt;file-uris&lt;/i&gt;, ceea ce înseamnă că este posibil să nu funcționeze cu unele exploratoare de fișiere. &lt;br&gt; &lt;br&gt;
+ \n► Pentru utilizatorii care fac copii de rezervă manuale cu acces root: &lt;br&gt;
+ \n\t• Începând cu Android 7, fișierul de preferințe partajate nu se află în locația implicită, deoarece aplicația folosește %s. Acest lucru este necesar pentru ca setările să poată fi citite înainte ca dispozitivul să fie deblocat, de ex. la pornire; &lt;br&gt;
+ \n\t• Fișierul este localizat în /data/user_de/0/package_id/shared_prefs/, deși acest lucru poate depinde de dispozitiv și de versiunea Android. &lt;br&gt; &lt;br&gt;
+ \n&lt;i&gt;&lt;b&gt;Modul depanare / APK de depanare&lt;/b&gt;&lt;/i&gt; &lt;br&gt; &lt;br&gt;
+ \n► Apasă lung o sugestie pentru a afișa dicționarul sursă. &lt;br&gt; &lt;br&gt;
+ \n► Când folosești un APK de depanare, poți găsi Setările de depanare în Preferințe avansate, deși utilitatea este limitată, cu excepția descărcării dicționarelor în jurnal. &lt;br&gt;
+ \n\t• Pentru un APK de lansare, trebuie să apeși de mai multe ori pe versiune în &lt;i&gt;Despre&lt;/i&gt;, apoi poți găsi setările de depanare în &lt;i&gt;Preferințe avansate&lt;/i&gt;. &lt;br&gt;
+ \n\t• Când activezi &lt;i&gt;Afișează informațiile sugestiilor&lt;/i&gt;, sugestiile vor avea câteva numere mici în partea de sus, afișând un scor intern și dicționarul sursă. &lt;br&gt; &lt;br&gt;
+ \n► În cazul unei blocări a aplicației, ți se va solicita dacă dorești jurnalele de blocare atunci când deschizi Setările. &lt;br&gt; &lt;br&gt;
+ \n► Când folosești tastarea multilingvă, bara de spațiu va afișa o valoare de încredere utilizată pentru determinarea limbii folosite în prezent. &lt;br&gt; &lt;br&gt;
+ \n► Sugestiile vor avea câteva numere mici în partea de sus, afișând un scor intern și dicționarul sursă (pot fi dezactivate).</string>
+    <string name="space_swipe_touchpad_mode_entry">Mod touchpad</string>
+    <string name="touchpad_sensitivity">Sensibilitate touchpad</string>
+    <string name="force_auto_caps_title">Forțează capitalizarea automată</string>
+    <string name="force_auto_caps_summary">Forțează capitalizarea propozițiilor în toate câmpurile text, cu excepția parolelor</string>
+    <string name="toolbar_only_with_hw_keyboard">Afișează doar bara de instrumente cu tastatura fizică</string>
+    <string name="toolbar_only_with_hw_keyboard_summary">Tot trebuie să activezi afișarea tastaturii virtuale în setările sistemului</string>
+    <string name="auto_show_toolbar_open">Afișează automat bara de instrumente la deschidere</string>
+    <string name="auto_show_toolbar_select">Afișează automat bara de instrumente la selectare</string>
+    <string name="auto_show_toolbar_select_summary">Afișează bara de instrumente la selectarea textului</string>
+    <string name="auto_show_toolbar_no_suggestions">Afișează automat bara de instrumente când nu există sugestii</string>
+    <string name="auto_show_toolbar_no_suggestions_summary">Afișează bara de instrumente când nu sunt disponibile sugestii de cuvinte</string>
+    <string name="auto_hide_pinned_keys">Ascunde automat tastele fixate</string>
+    <string name="auto_hide_pinned_keys_summary">Ascunde tastele fixate când bara de instrumente este extinsă</string>
+    <string name="remember_toolbar_state">Reține starea barei de instrumente</string>
+    <string name="remember_toolbar_state_summary">Păstrează bara de instrumente extinsă sau restrânsă între sesiuni și în timpul tastării</string>
+    <string name="close_translate_language_selector">Închide selectorul de limbă</string>
+    <string name="offline_model_title">Model Offline</string>
+    <string name="offline_model_summary">Gestionează LLM local</string>
+    <string name="offline_max_tokens_title">Tokeni Max AI Offline</string>
+    <string name="offline_max_tokens_custom_option">Personalizat…</string>
+    <string name="offline_max_tokens_custom_desc">Personalizat (%1$d tokeni)</string>
+    <string name="offline_temp_title">Temperatură</string>
+    <string name="offline_top_p_title">Top-P (Eșantionare Nucleus)</string>
+    <string name="offline_top_k_title">Top-K</string>
+    <string name="offline_min_p_title">Min-P</string>
+    <string name="offline_show_thinking_title">Afișează Gândirea</string>
+    <string name="offline_show_thinking_summary">Afișează procesul de raționament și tokenii de gândire internă dacă modelul îi generează</string>
+    <string name="cloud_ai_max_tokens_title">Tokeni Max AI Cloud</string>
+    <string name="cloud_ai_max_tokens_summary">Lungimea maximă a răspunsurilor generate de AI</string>
+    <string name="cloud_ai_max_tokens_custom_option">Personalizat…</string>
+    <string name="cloud_ai_max_tokens_custom_desc">Personalizat (%1$d tokeni)</string>
+    <string name="image_pasting_not_supported">Această aplicație nu acceptă lipirea imaginilor</string>
+    <string name="clear_emoji_history_title">Șterge istoricul emoji-urilor</string>
+    <string name="floating_keyboard_drag_handle">Trage pentru a muta tastatura</string>
+    <string name="floating_keyboard_resize_handle">Trage pentru a redimensiona tastatura</string>
+    <string name="floating_keyboard_dock_handle">Andochează tastatura</string>
+    <string name="remember_floating_keyboard_title">Reține modul plutitor</string>
+    <string name="remember_floating_keyboard_summary">Redeschide tastatura în modul plutitor când tastarea începe din nou, dacă ultima dată a fost plutitoare</string>
+    <string name="persist_text_edit_mode_title">Păstrează modul de editare text</string>
+    <string name="persist_text_edit_mode_summary">Nu ieși din modul de editare text când introducerea se termină</string>
+    <string name="disable_multi_word_suggestions_title">Dezactivează sugestiile cu mai multe cuvinte</string>
+    <string name="disable_multi_word_suggestions_summary">Previne sugestiile care constau din mai multe cuvinte combinate (recomandat pentru turcă)</string>
+    <string name="upgrade">Actualizează</string>
+    <string name="dictionary_update_available">Actualizare disponibilă</string>
+    <string name="dictionary_source_title">Repositoriu de dicționare</string>
+    <string name="dictionary_source_summary">Răsfoiește sau descarcă dicționare direct în browserul tău</string>
+    <string name="text_expander_title">Text Expander</string>
+    <string name="text_expander_enable_title">Activează Text Expander</string>
+    <string name="text_expander_enable_summary">Extinde automat comenzile rapide la spațiu sau punctuație în mod nativ și sigur.</string>
+    <string name="text_expander_immediate_title">Extinde imediat</string>
+    <string name="text_expander_immediate_summary">Extinde comenzile rapide imediat fără a apăsa spațiu.</string>
+    <string name="text_expander_backspace_undo_title">Backspace anulează extinderea</string>
+    <string name="text_expander_backspace_undo_summary">Revertește textul extins înapoi la comanda rapidă la apăsarea backspace.</string>
+    <string name="text_expander_custom_shortcuts_title">Comenzi rapide personalizate</string>
+    <string name="text_expander_add_shortcut">Adaugă comandă rapidă</string>
+    <string name="text_expander_edit_shortcut">Editează comandă rapidă</string>
+    <string name="text_expander_prefix_title">Prefix (opțional)</string>
+    <string name="text_expander_shortcut_title">Comandă rapidă (de ex. \'brb\')</string>
+    <string name="text_expander_regex_pattern_title">Model Regex</string>
+    <string name="text_expander_regex_title">Expresie regulată</string>
+    <string name="text_expander_regex_invalid">⚠️ Model de expresie regulată nevalid</string>
+    <string name="text_expander_template_title">Extindere șablon</string>
+    <string name="text_expander_template_hint" formatted="false">Mă întorc imediat! sau Emailul meu este %clipboard%</string>
+    <string name="text_expander_quick_placeholders_title">Substituenți rapizi (atinge pentru a insera la cursor):</string>
+    <string name="custom_ai_keys_what_are_keywords">Ce sunt Cuvintele Cheie?</string>
+    <string name="custom_ai_keys_keywords_description">Cuvintele cheie (precum #proofread sau #summarize) acționează ca instrucțiuni rapide pentru AI. Selectează-le la configurarea unei taste pentru a-i defini comportamentul. De asemenea, trebuie să adaugi propriul prompt personalizat pentru a crea tasta.</string>
+    <string name="custom_ai_keys_show_tags_title">Afișează etichete pe tastatură</string>
+    <string name="custom_ai_keys_show_tags_summary">Când este activat, etichetele personalizate se vor afișa sub formă de capsule tematice pe bara de instrumente a tastaturii, în loc de pictograma AI implicită.</string>
+    <string name="custom_ai_keys_not_configured">Neconfigurat</string>
+    <string name="custom_ai_keys_configure_title">Configurează Tasta %1$d</string>
+    <string name="custom_ai_keys_config_instruction">Selectează cuvinte cheie pentru a defini comportamentul și combină-le cu instrucțiunile tale personalizate.\n\nExemplu: Alege #editor și tastează \"Traduce în franceză\" pentru a crea o tastă de traducere specializată.\n\nNotă: Trebuie să furnizezi atât un prompt personalizat, cât și să selectezi cel puțin un cuvânt cheie pentru a salva.</string>
+    <string name="custom_ai_keys_prompt_label">Prompt personalizat pentru Tasta %1$d</string>
+    <string name="custom_ai_keys_tag_label">Etichetă / Label (de ex. \'Franceză\', \'Gramatică\', \'Rescrie\')</string>
+    <string name="custom_ai_keys_selected_functions">Funcții de cuvinte cheie selectate:</string>
+    <string name="settings_category_window_modes">Moduri fereastră și plutitoare</string>
+    <string name="settings_category_key_appearance">Aspectul tastelor și indicii</string>
+    <string name="app_quirks_title">Profiluri aplicație</string>
+    <string name="app_quirks_summary">Comportamentul tastaturii per aplicație, compatibilitate web și incognito automat</string>
+    <string name="app_quirks_force_web_editor">Compatibilitate Editor Web</string>
+    <string name="app_quirks_force_web_editor_summary">Forțează backspace sigur pentru web, sincronizare în lot și ocolirea cache-ului pentru câmpurile text</string>
+    <string name="app_quirks_force_incognito">Incognito Automat</string>
+    <string name="app_quirks_force_incognito_summary">Nu învăța niciodată cuvintele tastate și nu înregistra istoricul atunci când tastezi în această aplicație</string>
+    <string name="app_quirks_force_non_incognito">Forțează Non-Incognito</string>
+    <string name="app_quirks_force_non_incognito_summary">Suprascrie fanioanele incognito (cum ar fi IME_FLAG_NO_PERSONALIZED_LEARNING) pentru a activa sugestiile și învățarea normale</string>
+    <string name="app_quirks_strip_no_enter">Elimină fanionul No-Enter</string>
+    <string name="app_quirks_strip_no_enter_summary">Afișează tasta de acțiune chiar și atunci când aplicația setează IME_FLAG_NO_ENTER_ACTION (de ex. Pixel Launcher)</string>
+    <string name="app_quirks_enter_action">Suprascriere Tastă de Acțiune</string>
+    <string name="app_quirks_enter_action_default">Implicit Sistem</string>
+    <string name="app_quirks_enter_action_none">Forțează Linie Nouă (None)</string>
+    <string name="app_quirks_enter_action_send">Forțează Trimite</string>
+    <string name="app_quirks_enter_action_search">Forțează Caută</string>
+    <string name="app_quirks_enter_action_go">Forțează Mergi</string>
+    <string name="app_quirks_enter_action_next">Forțează Următorul</string>
+    <string name="app_quirks_enter_action_done">Forțează Gata</string>
+    <string name="app_quirks_badge_web">Web</string>
+    <string name="app_quirks_badge_incognito">Incognito</string>
+    <string name="app_quirks_badge_non_incognito">Non-incognito</string>
+    <string name="app_quirks_badge_action">Acțiune</string>
+    <string name="app_quirks_badge_no_enter">Eliminare No-Enter</string>
+    <string name="app_quirks_badge_default">Profil Implicit</string>
+    <string name="app_quirks_filter_configured">Doar configurate</string>
+    <string name="app_quirks_reset_default">Resetează la Implicit</string>
+    <string name="app_quirks_force_direct_commit">Forțează Confirmarea Directă a Textului</string>
+    <string name="app_quirks_force_direct_commit_summary">Ocolește span-urile de compunere și confirmă caracterele direct în conexiunea de intrare (remediază watcher-ele de text defecte)</string>
+    <string name="app_quirks_allow_symbol_composing">Permite Compunerea Simbolurilor</string>
+    <string name="app_quirks_allow_symbol_composing_summary">Păstrează simboluri precum liniuțele de subliniere în interiorul cuvintelor compuse în loc să le confirme imediat (remediază câmpurile de variabile Tasker)</string>
+    <string name="app_quirks_disable_auto_space">Dezactivează Spațierea Automată</string>
+    <string name="app_quirks_disable_auto_space_summary">Nu insera niciodată spații automate înainte sau după punctuație și simboluri</string>
+    <string name="app_quirks_badge_direct_commit">Introducere directă</string>
+    <string name="app_quirks_badge_symbol_composing">Compunere simboluri</string>
+    <string name="app_quirks_badge_no_auto_space">Fără spațiere automată</string>
+    <string name="app_quirks_allow_type_null">Permite pe Câmpuri Needitabile</string>
+    <string name="app_quirks_allow_type_null_summary">Păstrează tastatura disponibilă chiar și atunci când aplicația nu specifică niciun câmp text editabil (InputType.TYPE_NULL)</string>
+    <string name="app_quirks_badge_allow_type_null">TYPE_NULL</string>
+    <string name="app_quirks_autocorrect_title">Corectare Automată</string>
+    <string name="app_quirks_autocorrect_default">Urmează Setările Globale</string>
+    <string name="app_quirks_autocorrect_enable">Întotdeauna Activată</string>
+    <string name="app_quirks_autocorrect_disable">Întotdeauna Dezactivată</string>
+    <string name="app_quirks_badge_autocorrect_on">Corectare Automată PORNITĂ</string>
+    <string name="app_quirks_badge_autocorrect_off">Corectare Automată OPRITĂ</string>
+<string name="suggestions_count_in_strip">Număr de sugestii</string>
+    <string name="suggestions_count_in_strip_summary">Câte cuvinte sugerate să fie afișate simultan pe bara de sugestii</string>
+    <string name="prefs_physical_keyboard_layout">Aspect tastatură fizică</string>
+    <string name="prefs_physical_keyboard_layout_summary">Alegeți maparea aspectului pentru tastaturi hardware externe (ex. QWERTY, QWERTZ, Dvorak)</string>
+    <string name="physical_keyboard_layout_match_soft">Potrivire cu tastatura de pe ecran (Auto)</string>
+    <string name="physical_keyboard_layout_system_default">Valoare implicită de sistem</string>
+    <string name="delete_swipe_word_by_word">Ștergere cuvânt cu cuvânt</string>
+    <string name="delete_swipe_word_by_word_summary">Selectați și ștergeți cuvinte întregi glisând spre stânga de pe tasta de ștergere</string>
+    <string name="download_dictionary_for_language">Descărcați dicționarul %1$s</string>
+    <string name="download_dictionary_prompt_description">Atingeți pentru a descărca dicționarul pentru sugestii de cuvinte și tastare prin glisare</string>
+    <string name="download_dictionary_chip">Descărcare dicționar</string>
+    <string name="pref_animation_speed_scale">Scară animație</string>
+    <string name="pref_animation_speed_scale_summary">Controlează durata animațiilor pop-up și a tranzițiilor de ecran</string>
+    <string name="animation_speed_off">Oprit (Instantaneu)</string>
+    <string name="layout_editing">Editare text (standard)</string>
+    <string name="layout_editing_classic">Editare text (clasic)</string>
+    <string name="layout_editing_gboard">Editare text (Gboard)</string>
+    <string name="background_blur">Estompare fundal</string>
+    <string name="background_blur_summary">Aplicați un efect de estompare imaginii de fundal sau imaginii de fundal a sistemului</string>
+    <string name="use_system_wallpaper">Utilizare imagine de fundal a sistemului</string>
+    <string name="use_system_wallpaper_summary">Utilizați imaginea de fundal curentă a ecranului de pornire ca fundal</string>
+    <string name="system_wallpaper_restricted">Accesul la imaginea de fundal a sistemului este restricționat pe această versiune de Android. Selectați imaginea manual prin \"Setare imagine de fundal\".</string>
+    <string name="blur_off">Oprit</string>
+    <string name="blur_radius">Estompare: %d</string>
+    <string name="user_dict_sort_title">Sortare după</string>
+    <string name="user_dict_sort_alphabetical">Alfabetic</string>
+    <string name="user_dict_sort_last_added">Cele mai recente</string>
+    <string name="user_dict_sort_oldest">Cele mai vechi</string>
+    <string name="show_vertical_down_space_swipe">Gest de glisare în jos pe bara de spațiu</string>
+    <string name="toolbar_swipe_up_gesture">Gest de glisare în sus pe bara de instrumente</string>
+    <string name="toolbar_swipe_down_gesture">Gest de glisare în jos pe bara de instrumente</string>
+    <string name="toolbar_swipe_more_suggestions_entry">Mai multe sugestii</string>
+    <string name="vertical_swipe_threshold">Prag de glisare verticală</string>
+    <string name="vertical_swipe_threshold_summary">Distanța necesară pentru a declanșa gesturi verticale pe bara de spațiu și bara de instrumente</string>
+
+    <string name="caps_control_on">Activat</string>
+    <string name="caps_control_off">Dezactivat</string>
+    <string name="caps_control_paused_auto_cap">Salvat ca activat; necesită scriere automată cu majuscule</string>
+    <string name="caps_control_no_uppercase">Salvat ca activat; această limbă nu are litere mari</string>
+<string name="glide_typing_no_dict_warning_title">Dicționar necesar pentru tastarea prin glisare</string>
+    <string name="glide_typing_no_dict_warning_summary">Tastarea prin glisare nu poate recunoaște cuvinte fără un dicționar instalat. Vă rugăm să descărcați sau să importați un dicționar pentru limba dvs.</string>
+    <string name="glide_typing_no_dict_warning_toast">Tastarea prin glisare necesită un dicționar. Descărcați unul din setările Dicționar.</string>
+    <string name="download_dictionaries_button">Descărcare dicționar</string>
+    <string name="pref_voice_auto_retry_title">Reîncercare automată tastare vocală eșuată</string>
+    <string name="pref_voice_auto_retry_summary">Reîncearcă automat transcrierea când apare o întrerupere temporară a rețelei</string>
+    <string name="voice_no_internet_warning">Fără conexiune la internet</string>
+    <string name="voice_retry_button">Reîncearcă</string>
+    <string name="select_color_strip_background">Fundal bară de instrumente</string>
+    <string name="select_color_toolbar_key">Pictograme bară de instrumente</string>
+    <string name="welcome_tagline">Tastatura dvs. privată și personalizabilă</string>
+    <string name="setup_step_previous">Anterior</string>
+    <string name="setup_step3_title_languages">Selectare limbă și introducere</string>
+    <string name="setup_step3_instruction_languages">Configurați limbile de tastare.</string>
+    <string name="setup_typing_languages_title">Limbi de tastare</string>
+    <string name="setup_enabled_languages_title">Limbi activate:</string>
+    <string name="setup_choose_languages_button">Alegeți limbile</string>
+    <string name="setup_step4_title_libraries">Biblioteci</string>
+    <string name="setup_step4_instruction_libraries">Descărcați biblioteci de emoji și gesturi pentru a îmbunătăți tastarea și sugestiile.</string>
+    <string name="setup_enable_gesture_typing">Activați tastarea prin gesturi</string>
+    <string name="setup_gesture_typing_summary">Glisați peste taste pentru a tasta cuvinte</string>
+    <string name="setup_step5_title_offline_ai">Integrare AI offline</string>
+    <string name="setup_step5_instruction_offline_ai">Configurați modele GGUF AI pe dispozitiv pentru corectură și traducere locală fără internet.</string>
+    <string name="setup_step5_title_cloud_ai">Integrare AI</string>
+    <string name="setup_step5_instruction_cloud_ai">Configurați servicii AI în cloud (compatibile Groq, Gemini sau OpenAI) pentru corectură și rescriere inteligentă.</string>
+    <string name="setup_offline_ai_plugin_active">Modul activ (versiunea %s)</string>
+    <string name="setup_offline_ai_plugin_needed">Necesar pentru inferență GGUF pe dispozitiv - atingeți pentru descărcare sau încărcare</string>
+    <string name="setup_gguf_model_title">Model GGUF (.gguf)</string>
+    <string name="setup_gguf_model_summary">Opțional - selectați fișierul model GGUF local</string>
+    <string name="setup_remove_model">Elimină modelul</string>
+    <string name="setup_remove_model_summary">Descarcă modelul și șterge selecția</string>
+    <string name="setup_offline_lite_active">Ediția Offline Lite activă.
+Fără AI în fundal sau utilizare de rețea.</string>
+    <string name="setup_step6_title_screenshots">Sugestii capturi de ecran</string>
+    <string name="setup_step6_instruction_screenshots">Sugerează capturile de ecran recente în bara de sugestii. Notă: Această permisiune permite și salvarea capturilor de ecran în clipboard.</string>
+    <string name="setup_step7_title_height">Înălțime tastatură</string>
+    <string name="setup_step7_instruction_height" formatted="false">Ajustați înălțimea tastaturii. Recomandat: 77% pentru taste mai pătrate, 100% pentru taste mai înalte.</string>
+    <string name="setup_step0_headline">Bun venit la o experiență de tastare mai bună</string>
+    <string name="setup_step0_subtitle">LeanType este conceput de la zero pentru confidențialitate, viteză și personalizare profundă.</string>
+    <string name="setup_step0_feature1_title" formatted="false">100% Privat și securizat</string>
+    <string name="setup_step0_feature1_desc">Zero telemetrie, urmărire de rețea sau jurnalizare în cloud. Tastarea dvs. rămâne pe dispozitiv.</string>
+    <string name="setup_step0_feature2_title">Profund personalizabil</string>
+    <string name="setup_step0_feature2_desc">Personalizați aspectele, temele tastaturii, dimensiunile, gesturile și tastarea multilingvă după preferințe.</string>
+    <string name="setup_step0_feature3_title">Productivitate inteligentă</string>
+    <string name="setup_step0_feature3_desc">Sugestii rapide de cuvinte, manager de clipboard, introducere vocală și comenzi rapide de editare bogate.</string>
+    <string name="text_expander_no_shortcuts_title">Nu există comenzi rapide configurate încă.</string>
+    <string name="text_expander_no_shortcuts_desc">Atingeți butonul plutitor \'Adăugați comandă rapidă\' din colțul de jos pentru a crea primul șablon inteligent de expansiune a textului.</string>
+    <string name="updates_new_update_title">Actualizare nouă disponibilă</string>
+    <string name="updates_new_update_desc">Versiunea %s este gata de instalare</string>
+    <string name="updates_view_release">Vizualizați lansarea</string>
+    <string name="updates_installed_version">Instalat: v%1$s (%2$s)</string>
+    <string name="updates_badge_update">Actualizare</string>
+    <string name="updates_badge_latest">Ultima</string>
+    <string name="updates_badge_current">Curentă</string>
+    <string name="updates_whats_new_title">Noutăți în v%s</string>
+    <string name="updates_frequency_daily">Zilnic</string>
+    <string name="updates_frequency_weekly">Săptămânal</string>
+    <string name="updates_frequency_monthly">Lunar</string>
+    <string name="updates_network_error">Eroare de rețea la verificarea actualizărilor</string>
+    <string name="updates_update_available">Actualizare disponibilă: %s</string>
+    <string name="sponsor_github_button">Sponsorizează pe GitHub</string>
+    <string name="sponsor_opencollective_button">Donează pe Open Collective</string>
+    <string name="emoji_dict_download_desc">Descărcați sau încărcați un fișier dicționar emoji pentru limba curentă (%s) pentru a activa sugestiile de emoji.</string>
+    <string name="emoji_dict_loaded_success">Dicționar emoji încărcat cu succes</string>
+    <string name="emoji_dict_load_failed">Nu s-a putut încărca dicționarul emoji din fișier</string>
+    <string name="emoji_dict_download_failed">Descărcarea dicționarului emoji a eșuat</string>
+    <string name="word_learning_category">Învățare cuvinte</string>
+    <string name="dictionary_available_in_repo">Disponibil în depozitul de dicționare</string>
+    <string name="dictionary_no_active">Niciun dicționar activ</string>
+    <string name="downloading_in_browser_import">Se descarcă în browser… importați dicționarul după finalizare</string>
+    <string name="personal_dict_imported_count">%1$d cuvinte importate</string>
+    <string name="personal_dict_import_failed">Import eșuat: %1$s</string>
+    <string name="libraries_active_engines_title">Motoare și capabilități active</string>
+    <string name="libraries_storage_category_title">Stocare și întreținere</string>
+    <string name="libraries_documentation_title">Documentație</string>
+    <string name="libraries_features_guide_title">Ghid de funcții</string>
+    <string name="libraries_features_guide_desc">Vizualizați ghidul detaliat features.md pe GitHub</string>
+    <string name="libraries_storage_cache_title">Stocare și cache</string>
+    <string name="libraries_storage_cache_desc">Inspectați și ștergeți module, modele offline, dicționare și cache</string>
+    <string name="libraries_requires_android">Necesită Android %s</string>
+    <string name="voice_provider_online_ai">AI online</string>
+    <string name="voice_provider_system_third_party">Sistem / Terță parte</string>
+    <string name="storage_overview_title">Prezentare generală stocare</string>
+    <string name="storage_internal_data">Date interne</string>
+    <string name="storage_cache">Cache</string>
+    <string name="storage_total_used">Total utilizat</string>
+    <string name="storage_clear_cache_button">Golește cache</string>
+    <string name="storage_prune_files_button">Curăță fișiere învechite</string>
+    <string name="storage_installed_plugins">Module instalate (%d)</string>
+    <string name="storage_no_plugins">Niciun modul dinamic instalat</string>
+    <string name="storage_translation_models">Modele de traducere (%d)</string>
+    <string name="storage_no_translation_models">Niciun model de traducere descărcat</string>
+    <string name="storage_handwriting_models">Modele de scris de mână (%d)</string>
+    <string name="storage_no_handwriting_models">Niciun model de scris de mână descărcat</string>
+    <string name="storage_cached_dictionaries">Dicționare (%d)</string>
+    <string name="storage_no_dictionaries">Nu s-au găsit dicționare în cache</string>
+    <string name="storage_cache_temp_files">Cache și fișiere temporare (%d)</string>
+    <string name="storage_cache_clean">Cache-ul este curat</string>
+    <string name="storage_delete_confirm_title">Confirmare ștergere</string>
+    <string name="storage_delete_confirm_message">Sigur doriți să eliminați acest %1$s (%2$s)? Aceasta va elibera %3$s.</string>
+    <string name="storage_deleted_item">Șters %s</string>
+    <string name="storage_clear_cache_title">Goliți cache-ul aplicației</string>
+    <string name="storage_clear_cache_message">Sigur doriți să goliți cache-urile temporare de descărcare și fișierele pregătite? Aceasta nu va elimina modelele descărcate sau setările.</string>
+    <string name="storage_cache_cleared_freed">Cache golit (%s eliberați)</string>
+    <string name="storage_prune_confirm_title">Curăță fișiere redundante</string>
+    <string name="storage_prune_confirm_message">Aceasta va scana după foldere duplicate de modele, arhive zip învechite și cache-uri neutilizate de dicționare și le va elimina în siguranță.</string>
+    <string name="storage_prune_complete_freed">Curățare finalizată (%s eliberați)</string>
+    <string name="storage_button_clear">Golește</string>
+    <string name="storage_button_prune">Curăță</string>
+    <string name="translation_plugin_management">Gestionare module</string>
+    <string name="translation_offline_models">Modele offline</string>
+    <string name="translation_engine_mlkit">Modul de traducere (ML Kit)</string>
+    <string name="translation_engine_local_gguf">AI integrat (GGUF local)</string>
+    <string name="translation_engine_cloud_ai">AI integrat (Gemini/Groq/OpenAI)</string>
+    <string name="translation_custom_language_button">+ Limbă personalizată</string>
+    <string name="translation_add_custom_language_title">Adăugați limbă personalizată</string>
+    <string name="translation_custom_lang_name_hint">Nume limbă (de ex. Sanscrită)</string>
+    <string name="translation_custom_lang_code_hint">Cod limbă (de ex. sa)</string>
+    <string name="translation_plugin_update_available_dialog">O actualizare este disponibilă pentru modulul de traducere!
+Versiune locală: %1$s
+Ultima versiune: %2$s
+
+Doriți să descărcați și să actualizați?</string>
+    <string name="translation_plugin_active_warning">Modulul de traducere este activ (versiunea %s).
+
+Avertisment: încărcarea de cod extern poate reprezenta un risc de securitate. Folosiți doar module dintr-o sursă de încredere.</string>
+    <string name="translation_plugin_download_dialog_msg">Descărcați sau încărcați modulul oficial de traducere LeanType (APK) pentru a activa traducerea automată neuronală offline bazată pe ML Kit.
+
+Avertisment: încărcarea de cod extern poate reprezenta un risc de securitate. Folosiți doar module dintr-o sursă de încredere.</string>
+    <string name="translation_plugin_loaded_restarting">Modul de traducere încărcat. Se repornește...</string>
+    <string name="translation_plugin_removed_restarting">Modul de traducere eliminat. Se repornește...</string>
+    <string name="translation_plugin_open_browser_toast">Se deschid lansările GitHub în browser… descărcați APK-ul și folosiți \'Încărcare din fișier\'</string>
+    <string name="translation_import_model_title">Importă model de traducere</string>
+    <string name="translation_imported_model">Model de traducere importat pentru %s</string>
+    <string name="translation_import_failed">Importul modelului de traducere a eșuat</string>
+    <string name="translation_model_browser_note">Descărcați modelul în browser, apoi importați .zip</string>
+    <string name="translation_model_app_note">Descărcați în aplicație sau importați .zip</string>
+    <string name="translation_model_builtin">Integrat</string>
+    <string name="translation_model_downloaded_offline_ready">Descărcat (Gata offline)</string>
+    <string name="translation_model_removed">Modelul %s a fost eliminat</string>
+    <string name="translation_model_remove_failed">Eliminarea modelului a eșuat</string>
+    <string name="translation_model_downloading_in_browser">Se descarcă în browser… importați .zip după finalizare</string>
+    <string name="translation_model_url_not_available">URL de descărcare indisponibil</string>
+    <string name="handwriting_models_title">Modele de scris de mână</string>
+    <string name="handwriting_import_model_title">Importă model de scris de mână</string>
+    <string name="handwriting_browser_download_note">Descărcați modelele în browser, apoi importați</string>
+    <string name="handwriting_app_download_note">Descărcați în aplicație sau importați fișiere</string>
+    <string name="handwriting_status_ready_full">Gata (Complet: Model + FST)</string>
+    <string name="handwriting_status_ready">Gata</string>
+    <string name="handwriting_status_missing_fst">Dicționar lipsă (FST)</string>
+    <string name="handwriting_status_missing_model">Model neuronal lipsă</string>
+    <string name="handwriting_status_not_downloaded">Nedescărcat</string>
+    <string name="handwriting_downloaded_model">Descărcat %s</string>
+    <string name="handwriting_download_failed">Descărcare eșuată</string>
+    <string name="handwriting_imported_model">Model de scris de mână importat pentru %s</string>
+    <string name="handwriting_import_failed">Importul fișierelor de model a eșuat</string>
+    <string name="background_services_title">Servicii în fundal</string>
+    <string name="background_services_subtitle">Gestionați ascultătorii din fundal și blocările de memorie.</string>
+    <string name="bg_service_spellchecker_title">Serviciu corector ortografic</string>
+    <string name="bg_service_spellchecker_desc">Corector ortografic de sistem și cache dicționar.</string>
+    <string name="bg_service_spellchecker_stopped">Corector ortografic oprit și memorie eliberată</string>
+    <string name="bg_service_clipboard_title">Ascultător clipboard</string>
+    <string name="bg_service_clipboard_desc">Ascultă modificările clipboard-ului primar al sistemului.</string>
+    <string name="bg_service_clipboard_stopped">Ascultător clipboard oprit</string>
+    <string name="bg_service_appsync_title">Sincronizare lansator aplicații</string>
+    <string name="bg_service_appsync_desc">Monitorizează instalările de aplicații pentru sugestii de nume aplicații.</string>
+    <string name="bg_service_appsync_stopped">Ascultător sincronizare aplicații oprit</string>
+    <string name="bg_service_stop_free_memory">Oprește și eliberează memorie</string>
+    <string name="status_active">ACTIV</string>
+    <string name="status_listening">ASCULTĂ</string>
+    <string name="status_disabled">DEZACTIVAT</string>
+    <string name="custom_ai_1">AI personalizat 1</string>
+    <string name="custom_ai_2">AI personalizat 2</string>
+    <string name="custom_ai_3">AI personalizat 3</string>
+    <string name="custom_ai_4">AI personalizat 4</string>
+    <string name="custom_ai_5">AI personalizat 5</string>
+    <string name="custom_ai_6">AI personalizat 6</string>
+    <string name="custom_ai_7">AI personalizat 7</string>
+    <string name="custom_ai_8">AI personalizat 8</string>
+    <string name="custom_ai_9">AI personalizat 9</string>
+    <string name="custom_ai_10">AI personalizat 10</string>
+    <string name="custom_ai_key_format">Tastă %1$d</string>
+    <string name="custom_ai_key_not_set">Tasta AI personalizată nu este setată. Apăsați lung pentru configurare.</string>
+    <string name="proofread_output_truncated">Rezultatul corecturii a fost trunchiat de model; înlocuire abandonată.</string>
+    <string name="translation_output_truncated">Rezultatul traducerii a fost trunchiat de model; înlocuire abandonată.</string>
+    <string name="translation_unchanged">Traducerea este neschimbată sau identică cu textul sursă.</string>
+    <string name="error_getting_suggestions">Eroare la obținerea sugestiilor</string>
+    <string name="ai_error_format">Eroare AI: %s</string>
+    <string name="suggestion_word_removed">\"%1$s\" eliminat</string>
+    <string name="key_set">Tastă setată</string>
+    <string name="key_not_set">Nesetat</string>
+    <string name="default_proofreading">Implicit (Corectură)</string>
+    <string name="search_languages_placeholder">Căutare limbi…</string>
+    <string name="search_placeholder">Căutare…</string>
+    <string name="custom_ai_keyword_editor_label">Editează text</string>
+    <string name="custom_ai_keyword_proofread_label">Corectează gramatică</string>
+    <string name="custom_ai_keyword_paraphrase_label">Rescrie</string>
+    <string name="custom_ai_keyword_summarize_label">Rezumat</string>
+    <string name="custom_ai_keyword_expand_label">Extinde</string>
+    <string name="custom_ai_keyword_toneshift_label">Ajustează tonul</string>
+    <string name="custom_ai_keyword_generate_label">Generează</string>
+    <string name="custom_ai_keyword_outputonly_label">Doar rezultat</string>
+    <string name="custom_ai_keyword_append_label">Adaugă rezultat la sfârșit</string>
+    <string name="custom_ai_keyword_showthought_label">Arată raționamentul</string>
+    <string name="custom_ai_keyword_editor_desc">Editare și formatare liberă a textului conform promptului.</string>
+    <string name="custom_ai_keyword_proofread_desc">Corectează gramatica, ortografia și punctuația.</string>
+    <string name="custom_ai_keyword_paraphrase_desc">Rescrie textul menținând sensul original.</string>
+    <string name="custom_ai_keyword_summarize_desc">Condensează textul la punctele cele mai importante.</string>
+    <string name="custom_ai_keyword_expand_desc">Elaborează textul adăugând mai multe detalii.</string>
+    <string name="custom_ai_keyword_toneshift_desc">Schimbă tonul (de ex. profesional, colocvial).</string>
+    <string name="custom_ai_keyword_generate_desc">Generează text nou ignorând complet textul selectat.</string>
+    <string name="custom_ai_keyword_outputonly_desc">Returnează doar textul modificat, fără fraze conversaționale.</string>
+    <string name="custom_ai_keyword_append_desc">Adaugă rezultatul la sfârșitul textului original.</string>
+    <string name="custom_ai_keyword_showthought_desc">Include procesul de raționament al AI împreună cu rezultatul.</string>
+    <string name="label_select">Selectează</string>
+    <string name="label_all">Tot</string>
+    <string name="label_word">Cuvânt</string>
+    <string name="next_step">Următorul</string>
+<string name="handwriting_plugin_update_available_dialog">Este disponibilă o actualizare pentru pluginul de scriere de mână!
+Versiune locală: %1$s
+Ultima versiune: %2$s
+
+Doriți să descărcați și să actualizați?</string>
+    <string name="handwriting_plugin_active_warning">Pluginul de scriere de mână este activ (versiunea %s).
+
+Avertisment: încărcarea de cod extern poate reprezenta un risc de securitate. Folosiți doar pluginuri din surse de încredere.</string>
+    <string name="handwriting_plugin_download_dialog_version_msg">Descărcați cel mai recent plugin de scriere de mână (versiunea %s) de pe GitHub sau încărcați un APK din stocarea locală.
+
+Avertisment: încărcarea de cod extern poate reprezenta un risc de securitate. Folosiți doar pluginuri din surse de încredere.</string>
+    <string name="handwriting_plugin_download_dialog_msg">Descărcați pluginul de scriere de mână de pe GitHub sau încărcați un APK din stocarea locală.
+
+Avertisment: încărcarea de cod extern poate reprezenta un risc de securitate. Folosiți doar pluginuri din surse de încredere.</string>
+    <string name="handwriting_plugin_loaded_restarting">Plugin de scriere de mână încărcat. Se repornește...</string>
+    <string name="handwriting_plugin_removed_restarting">Plugin de scriere de mână eliminat. Se repornește...</string>
+    <string name="handwriting_plugin_open_browser_toast">Se deschid versiunile GitHub în browser… descărcați APK-ul și folosiți \'Încărcare din fișier\'</string>
+    <string name="ocr_plugin_update_available_dialog">Este disponibilă o actualizare pentru pluginul OCR!
+Versiune locală: %1$s
+Ultima versiune: %2$s
+
+Doriți să descărcați și să actualizați?</string>
+    <string name="ocr_plugin_active_warning">Pluginul OCR este activ (versiunea %s).
+
+Avertisment: încărcarea de cod extern poate reprezenta un risc de securitate. Folosiți doar pluginuri din surse de încredere.</string>
+    <string name="ocr_plugin_download_dialog_version_msg">Descărcați cel mai recent plugin OCR (versiunea %s) de pe GitHub sau încărcați un APK din stocarea locală.
+
+Avertisment: încărcarea de cod extern poate reprezenta un risc de securitate. Folosiți doar pluginuri din surse de încredere.</string>
+    <string name="ocr_plugin_download_dialog_msg">Descărcați pluginul OCR de pe GitHub sau încărcați un APK din stocarea locală.
+
+Avertisment: încărcarea de cod extern poate reprezenta un risc de securitate. Folosiți doar pluginuri din surse de încredere.</string>
+    <string name="ocr_plugin_button_update_version">Actualizare la %s</string>
+    <string name="ocr_plugin_button_download_version">Descărcare plugin (%s)</string>
+    <string name="ocr_plugin_removed_restarting">Plugin OCR eliminat. Se repornește...</string>
+    <string name="ocr_plugin_open_browser_toast">Se deschid versiunile GitHub în browser… descărcați APK-ul și folosiți \'Încărcare APK din stocare\'</string>
+    <string name="ocr_plugin_downloading">Se descarcă pluginul...</string>
+    <string name="ocr_plugin_active_status">Activ</string>
+    <string name="ocr_plugin_active_version_status">Activ v%s</string>
+    <string name="offline_ai_plugin_update_available_dialog">Este disponibilă o actualizare pentru pluginul AI offline!
+Versiune locală: %1$s
+Ultima versiune: %2$s
+
+Doriți să actualizați?</string>
+    <string name="offline_ai_plugin_active_desc">Pluginul AI offline este activ (versiunea %s).
+
+Activează inferența GGUF / llama.cpp pe dispozitiv pentru corectură și reformulare.</string>
+    <string name="offline_ai_plugin_download_dialog_version_msg">Descărcați cel mai recent plugin AI offline (versiunea %s) de pe GitHub sau încărcați un APK din stocarea locală.</string>
+    <string name="offline_ai_plugin_download_dialog_msg">Descărcați pluginul AI offline de pe GitHub sau încărcați un APK din stocarea locală pentru a activa corectura locală GGUF.</string>
+    <string name="offline_ai_plugin_loaded_restarting">Plugin AI offline încărcat. Se repornește...</string>
+    <string name="offline_ai_plugin_removed_restarting">Plugin AI offline eliminat. Se repornește...</string>
+    <string name="offline_ai_plugin_open_browser_toast">Se deschid versiunile GitHub în browser… descărcați APK-ul și folosiți \'Încărcare din fișier\'</string>
+    <string name="gesture_lib_loaded_restarting">Bibliotecă de gesturi încărcată. Se repornește...</string>
+    <string name="gesture_lib_removed_restarting">Bibliotecă de gesturi eliminată. Se repornește...</string>
+    <string name="gesture_lib_open_browser_toast">Se deschide browserul pentru descărcarea bibliotecii… folosiți \'Încărcare din fișier\' după descărcare</string>
+    <string name="button_download_in_browser">Descărcare în browser</string>
+    <string name="plugin_download_failed_format">Descărcare eșuată: %s</string>
+    <string name="open_browser_failed_format">Deschiderea browserului a eșuat: %s</string>
+    <string name="storage_item_temporary_cache_name">Cache temporar</string>
+    <string name="storage_item_temporary_cache_desc">Zona de pregătire descărcare modele, extrageri temporare și jurnale de eroare</string>
+    <string name="storage_item_code_cache_name">Cache de cod</string>
+    <string name="storage_item_code_cache_desc">Cod dex optimizat și cache-uri de compilare</string>
+    <string name="storage_item_plugin_translation_name">Plugin de traducere</string>
+    <string name="storage_item_plugin_translation_desc">Mediu dinamic pentru traducere offline cu ML Kit</string>
+    <string name="storage_item_plugin_handwriting_name">Plugin de scriere de mână</string>
+    <string name="storage_item_plugin_handwriting_desc">Motor de recunoaștere Digital Ink</string>
+    <string name="storage_item_plugin_ocr_name">Plugin de recunoaștere text (OCR)</string>
+    <string name="storage_item_plugin_ocr_desc">Motor de recunoaștere OCR pentru cameră și imagini</string>
+    <string name="storage_item_plugin_offline_ai_name">Plugin AI offline</string>
+    <string name="storage_item_plugin_offline_ai_desc">Motor de corectură LLM pe dispozitiv</string>
+    <string name="storage_item_trans_model_desc">Fișiere de model de traducere offline</string>
+    <string name="storage_item_hw_model_desc">Model de recunoaștere Digital Ink</string>
+    <string name="storage_item_dict_desc">Dicționar cu lista de cuvinte memorat în cache</string>
+    <string name="storage_type_plugin">plugin</string>
+    <string name="storage_type_translation_model">model de traducere</string>
+    <string name="storage_type_handwriting_model">model de scriere de mână</string>
+    <string name="storage_type_dictionary">dicționar</string>
+    <string name="storage_type_cache">element de cache</string>
+    <string name="voice_plugin_not_installed">Pluginul vocal nu este instalat. Vă rugăm să instalați mai întâi pluginul vocal.</string>
+    <string name="voice_model_installed_success">Modelul %s a fost instalat cu succes!</string>
+    <string name="voice_plugin_import_failed">Importul modelului în pluginul vocal a eșuat. Asigurați-vă că pluginul vocal este actualizat.</string>
+    <string name="voice_opening_browser_for">Se deschide browserul pentru %s</string>
+    <string name="voice_whisper_models_title">Modele Whisper</string>
+    <string name="voice_custom_model_title">Model GGML personalizat</string>
+    <string name="voice_loaded_external_model">Model extern încărcat</string>
+    <string name="voice_imported_and_ready">Importat și gata</string>
+    <string name="voice_load_external_bin">Încărcare fișier .bin extern</string>
+    <string name="voice_custom_model_removed">Model personalizat eliminat</string>
+    <string name="voice_model_replace">Înlocuire</string>
+    <string name="voice_model_removed">Modelul %s a fost eliminat</string>
+    <string name="voice_model_name_format">Model %s</string>
+    <string name="voice_model_downloaded_format">Descărcat (%s)</string>
+    <string name="button_import">Importare</string>
+    <string name="sound_pack_browser_note">Descărcați în browser, apoi importați fișierul .zip</string>
+    <string name="sound_pack_app_note">Descărcați în aplicație sau importați fișierul .zip</string>
+    <string name="search_sound_pack_placeholder">Căutare pachet de sunete…</string>
+    <string name="sound_pack_default_system_desc">Sunet implicit de clic la apăsarea tastelor din sistem</string>
+    <string name="sound_pack_installed_title">Pachete de sunete instalate</string>
+    <string name="sound_pack_available_title">Pachete de sunete disponibile</string>
+    <string name="sound_pack_imported_success">Pachet de sunete importat cu succes</string>
+    <string name="sound_pack_import_failed">Importul pachetului de sunete a eșuat (trebuie să conțină fișiere audio valide sau pack.json)</string>
+    <string name="sound_pack_downloaded_activated">%s descărcat și activat</string>
+    <string name="sound_pack_download_failed">Descărcarea a eșuat pentru %s</string>
+    <string name="sound_pack_deleted_format">%s a fost șters</string>
+    <string name="sound_pack_downloading_in_browser_toast">Se descarcă în browser… importați fișierul .zip după finalizare</string>
+    <string name="sound_pack_preview">Previzualizare</string>
+<string name="app_slogan">Tastatură open-source cu funcții avansate.</string>
+    <string name="debug_settings_title">Setări de depanare</string>
+    <string name="prefs_show_debug_settings">Activează setările de depanare</string>
+    <string name="prefs_debug_settings_enabled">Setările de depanare au fost activate. Le găsiți în setările avansate.</string>
+    <string name="prefs_debug_mode">Mod depanare</string>
+    <string name="prefs_show_suggestion_infos">Afișează informații despre sugestii</string>
+    <string name="prefs_force_non_distinct_multitouch">Forțează atingeri multiple nedistincte</string>
+    <string name="sliding_key_input_preview">Afișează indicatorul de glisare</string>
+    <string name="sliding_key_input_preview_summary">Afișează un indiciu vizual la glisarea de pe tastele Shift sau Simbol</string>
+    <string name="prefs_dump_dynamic_dicts">Descarcă dicționarul</string>
+    <string name="debug_dump_dict_format">Descarcă dicționarul %s</string>
+    <string name="debug_dumping_dict_toast_format">Se descarcă dicționarul %s în logcat…</string>
+    <string name="background_services_summary">Gestionați serviciile de fundal active, blocările de memorie și observatorii</string>
+    <string name="sound_pack_category_title">Pachet de sunete</string>
+    <string name="sound_pack_active_info_title">Informații pachet activ</string>
+    <string name="plugin_management_category">Gestionare pluginuri</string>
+    <string name="handwriting_plugin_title">Plugin de scriere de mână</string>
+    <string name="configuration_category">Configurare</string>
+    <string name="offline_models_category">Modele offline</string>
+    <string name="handwriting_models_management_desc">Descărcați și gestionați modelele de recunoaștere offline</string>
+    <string name="ocr_plugin_title">APK plugin OCR</string>
+    <string name="plugin_active_version_format">Plugin activ (versiunea %s)</string>
+    <string-array name="cloud_ai_max_tokens_entries">
+        <item>Compact (1024 tokenuri)</item>
+        <item>Standard (2048 tokenuri)</item>
+        <item>Mare (4096 tokenuri)</item>
+        <item>Foarte mare (8192 tokenuri)</item>
+    </string-array>
+    <string-array name="offline_max_tokens_entries">
+        <item>Ultrarapid (12 tokenuri)</item>
+        <item>Rapid (20 tokenuri)</item>
+        <item>Echilibrat (32 tokenuri)</item>
+        <item>Precis (64 tokenuri)</item>
+        <item>Aprofundat (128 tokenuri)</item>
+    </string-array>
+    <string name="prefs_haptic_engine">Motor de feedback haptic</string>
+    <string name="haptic_engine_system">Implicit de sistem (vizualizare nativă)</string>
+    <string name="haptic_engine_primitives">Primitive moderne (Efecte de vibrație)</string>
+    <string name="haptic_engine_oneshot">Moștenire one-shot (vibrație cu puls)</string>
+    <string name="center_typed_word">Afișați întotdeauna cuvântul tastat în mijloc</string>
+    <string name="center_typed_word_summary">Cuvântul pe care îl tastați rămâne în mijloc, corectarea automată este afișată lângă el</string>
+    <string name="clipboard_select_items">Selectați clipuri</string>
+    <string name="clipboard_selected_count">%1$d selectat</string>
+    <string name="clipboard_action_select_all">Selectați toate</string>
+    <string name="clipboard_action_deselect_all">Deselectați toate</string>
+    <string name="clipboard_action_pin">Pin</string>
+    <string name="clipboard_action_unpin">Anulați fixarea</string>
+    <string name="clipboard_action_select">Selecta</string>
+    <string name="clipboard_items_deleted">%1$d articole au fost șterse</string>
+    <string name="shift_recapitalizes_word">Shift modifică scrierea cu majuscule a cuvântului tastat</string>
+    <string name="shift_recapitalizes_word_summary">Apăsând pe Shift la sfârșitul unui cuvânt, se trece prin litere mici, cu majuscule și majuscule (cu majuscule)</string>
+    <string name="action_back">Spate</string>
+    <string name="touchpad_close">Închideți modul touchpad</string>
+    <string name="text_expander_greeting_morning">Bună dimineaţa</string>
+    <string name="text_expander_greeting_afternoon">Bună ziua</string>
+    <string name="text_expander_greeting_evening">Bună seara</string>
+    <string name="text_expander_greeting_night">Noapte bună</string>
+    <string name="dictionaries_screen_summary">Gestionați dicționarele principale, personale și descărcabile</string>
+    <string name="crash_reports_dialog_title">S-au găsit rapoarte de blocare</string>
+    <string name="crash_reports_dialog_message">Fișierele raportului de blocare au fost găsite dintr-o sesiune anterioară.</string>
+    <string name="crash_report_save">Salvați în fișier</string>
+    <string name="crash_report_share">Partajează</string>
+    <string name="button_ignore">Ignora</string>
+    <string name="voice_plugin_title">Plugin de voce</string>
+    <string name="voice_plugin_view_update_github">Vizualizați Actualizarea pe GitHub</string>
+    <string name="voice_plugin_download_github">Descărcați pluginul de pe GitHub</string>
+    <string name="voice_plugin_connect">Conectați-vă</string>
+    <string name="voice_plugin_uninstall">Dezinstalează</string>
+    <string name="voice_plugin_update_available_msg">Este disponibilă o actualizare pentru pluginul vocal!\nVersiunea instalată:%1$s\nUltima versiune:%2$s\n\nVizitați pagina de lansare GitHub pentru a descărca și actualiza.</string>
+    <string name="voice_plugin_active_msg">Pluginul de voce este activ (versiunea%1$s).\n\nLeanType Voice Plugin gestionează inferența Whisper din vorbire în text de înaltă performanță pe dispozitiv.</string>
+    <string name="voice_plugin_disconnected_msg">Pluginul de voce este instalat pe acest dispozitiv, dar este deconectat în prezent.\n\nAtinge Conectare pentru a stabili conexiunea.</string>
+    <string name="voice_plugin_download_latest_msg">Descărcați cel mai recent plugin de voce (versiunea%1$s) de pe GitHub pentru a activa tastarea vocală offline privată și rapidă.</string>
+    <string name="voice_plugin_download_required_msg">Intrarea vocală offline necesită pluginul LeanType Voice (com.leanbitlab.leantype.voice.offline).\n\nDescărcați pluginul vocal din GitHub pentru a activa tastarea vocală offline privată și rapidă.</string>
+    <string name="voice_plugin_status_update_available">Actualizare disponibilă (%1$s→%2$s)</string>
+    <string name="voice_plugin_status_active">Activ (%1$s)</string>
+    <string name="voice_plugin_status_disconnected">Instalat (Deconectat)</string>
+    <string name="voice_plugin_status_not_installed">Nu este instalat</string>
+    <string name="voice_open_settings_error">Nu s-au putut deschide setările:%s</string>
+    <string name="permissions_category">Permisiuni</string>
+    <string name="mic_permission_title">Permisiune pentru microfon</string>
+    <string name="mic_permission_granted">Permisiune acordată</string>
+    <string name="mic_permission_prompt">Atingeți pentru a acorda permisiunea microfonului pentru dictarea vocală</string>
+    <string name="voice_engine_models_category">Motor și modele</string>
+    <string name="voice_speech_language_category">Limbajul vorbirii</string>
+    <string name="voice_badge_ready">Gata</string>
+    <string name="voice_badge_loading">Încărcare…</string>
+    <string name="voice_badge_error">Eroare</string>
+    <string name="voice_badge_no_model">Nici un model</string>
+    <string name="voice_badge_connecting">Se conectează…</string>
+    <string name="voice_badge_disconnected">Deconectat</string>
+    <string name="voice_manage_download_models">Gestionați și descărcați modele</string>
+    <string name="voice_dictation_behavior_category">Dictare și Comportament</string>
+    <string name="voice_smart_punctuation_setting_title">Punctuație inteligentă</string>
+    <string name="voice_smart_punctuation_setting_desc">Adăugați automat semne de punctuație și scriere cu majuscule ale propoziției</string>
+    <string name="voice_silence_timeout_title">Timp de liniște</string>
+    <string name="voice_silence_timeout_2s">2 secunde (cel mai rapid)</string>
+    <string name="voice_silence_timeout_3s">3 secunde</string>
+    <string name="voice_silence_timeout_5s">5 secunde (recomandat)</string>
+    <string name="voice_silence_timeout_7s">7 secunde</string>
+    <string name="voice_silence_timeout_10s">10 secunde</string>
+    <string name="voice_silence_timeout_15s">15 secunde</string>
+    <string name="voice_silence_timeout_never">Niciodată (Ascultă până când se atinge microfonul)</string>
+    <string name="voice_mic_sensitivity_title">Sensibilitatea microfonului</string>
+    <string name="voice_mic_sensitivity_high">Ridicat (Camere liniștite/Șoaptă)</string>
+    <string name="voice_mic_sensitivity_normal">Standard (recomandat)</string>
+    <string name="voice_mic_sensitivity_low">Scăzut (Medii zgomotoase/În mașină)</string>
+    <string name="voice_max_duration_title">Durata maximă de înregistrare</string>
+    <string name="voice_max_duration_15s">15 secunde</string>
+    <string name="voice_max_duration_30s">30 de secunde (implicit)</string>
+    <string name="voice_max_duration_60s">60 de secunde</string>
+    <string name="voice_max_duration_unlimited">Nelimitat</string>
+    <string name="voice_performance_advanced_category">Performanță și avansat</string>
+    <string name="voice_cpu_threads_title">Fire de inferență CPU</string>
+    <string name="voice_cpu_threads_2">2 fire (economizor de baterie)</string>
+    <string name="voice_cpu_threads_4">4 fire (recomandat)</string>
+    <string name="voice_cpu_threads_6">6 fire (performanță ridicată)</string>
+    <string name="voice_cpu_threads_8">8 fire (viteza maxima)</string>
+    <string name="voice_custom_prompt_title">Vocabular și context prompt</string>
+    <string name="voice_custom_prompt_desc">Ghid Whisper cu termeni tehnici, nume, argou sau jargon</string>
+    <string name="voice_whisper_keep_loaded_title">Păstrați șoapta încărcată</string>
+    <string name="voice_keep_loaded_always">Păstrați întotdeauna în memorie</string>
+    <string name="voice_keep_loaded_15m">Păstrați în memorie timp de 15 minute</string>
+    <string name="voice_keep_loaded_5m">Păstrați în memorie timp de 5 minute</string>
+    <string name="voice_keep_loaded_1m">Păstrați în memorie timp de 1 minut</string>
+    <string name="voice_keep_loaded_never">Descărcați imediat după sesiune</string>
+    <string name="voice_ai_provider_model_title">Furnizor AI și model de voce</string>
+    <string name="voice_whisper_import_dispatched">Importul modelului Whisper a fost expediat</string>
+    <string name="voice_model_import_failed_format">Importarea modelului a eșuat:%s</string>
+    <string name="voice_model_multilingual">Multilingv</string>
+    <string name="app_quirks_hide_suggestion_strip">Ascundeți banda de sugestii</string>
+    <string name="app_quirks_hide_suggestion_strip_summary">Ascundeți sugestiile de cuvinte și banda de candidați atunci când scrieți în această aplicație</string>
+    <string name="app_quirks_hide_toolbar">Ascundeți bara de instrumente</string>
+    <string name="app_quirks_hide_toolbar_summary">Ascunde tastele barei de instrumente, acțiunile și butonul de extindere atunci când tastați în această aplicație</string>
+    <string name="app_quirks_badge_no_suggestions">Fără sugestii</string>
+    <string name="app_quirks_badge_no_toolbar">Fără bară</string>
+    <string name="app_quirks_always_show_suggestions">Afișați întotdeauna sugestii</string>
+    <string name="app_quirks_always_show_suggestions_summary">Ignorați solicitările acestei aplicații pentru a dezactiva sugestiile</string>
+    <string name="app_quirks_badge_always_suggestions">Întotdeauna sugestii</string>
+    <string name="app_quirks_use_selection_replacement">Înlocuirea cuvintelor pe bază de selecție</string>
+    <string name="app_quirks_use_selection_replacement_summary">Înlocuiți cuvintele selectând și comitând în loc să compuneți intervale (remediază caseta polivalentă Chrome)</string>
+    <string name="app_quirks_badge_selection_replacement">Selecție Înlocuiește</string>
+    <string name="gif">GIF</string>
+    <string name="gif_search_hint">Căutați GIF-uri</string>
+    <string name="gif_no_results">Niciun rezultat</string>
+    <string name="gif_error_plugin_not_installed">Pluginul GIF nu este instalat</string>
+    <string name="gif_error_untrusted">Semnătura pluginului GIF nu este de încredere</string>
+    <string name="gif_error_host_too_old">Actualizați tastatura</string>
+    <string name="gif_error_plugin_too_old">Actualizați pluginul GIF</string>
+    <string name="gif_error_unavailable">Pluginul GIF nu răspunde</string>
+    <string name="gif_error_not_configured">Adăugați cheia dvs. API în setări</string>
+    <string name="gif_error_rate_limited">Tarif limitat, încercați din nou în scurt timp</string>
+    <string name="gif_error_timeout">Timpul expirat</string>
+    <string name="gif_error_busy">Plugin GIF ocupat, încercați din nou</string>
+    <string name="gif_error_generic">GIF-urile nu au putut fi încărcate</string>
+    <string name="gif_settings_title">Căutare GIF</string>
+    <string name="gif_plugin_status_title">Stare plugin</string>
+    <string name="gif_plugin_not_installed_desc">Pluginul GIF oferă căutare și inserare pentru GIPHY, Klipy și alți furnizori fără a acorda acces la rețea la tastatură.</string>
+    <string name="gif_plugin_untrusted_desc">Semnătura pluginului GIF instalată nu se potrivește cu certificatul de încredere.</string>
+    <string name="gif_plugin_unavailable_desc">Serviciul de plugin GIF nu răspunde. Lansați pluginul o dată sau verificați permisiunile acestuia.</string>
+    <string name="gif_providers_title">Furnizori disponibili</string>
+    <string name="gif_dialog_title">Configurați cheia API</string>
+    <string name="gif_provider_configured">Configurat</string>
+    <string name="gif_provider_not_configured">Este necesară cheia API</string>
+    <string name="gif_enter_api_key">Introduceți cheia API</string>
+    <string name="gif_connecting">Se conectează...</string>
+    <string name="gif_api_key_saved">Cheia API salvată</string>
+    <string name="gif_api_key_cleared">Cheia API a fost ștearsă</string>
+    <string name="gif_provider_active">Activ</string>
+    <string name="gif_search_clear">Ștergeți căutarea</string>
+    <string name="gif_retry">Reîncercați</string>
+    <string name="gif_open_settings">Deschide Setări</string>
+    <string name="gif_no_results_query">Nu s-au găsit GIF-uri pentru \"%s\"</string>
+    <string name="gif_category_gifs">GIF-uri</string>
+    <string name="gif_category_stickers">Autocolante</string>
+    <string name="gif_category_memes">Meme</string>
+    <string name="gif_category_emojis">Emoji-uri</string>
+    <string name="gif_enable">Activează</string>
+    <string name="gif_disable">Dezactivează</string>
+    <string name="gif_switched_to">Comutat la %s</string>
+    <string name="gif_disabled_message">Căutarea GIF este dezactivată</string>
+    <string name="app_quirks_filter_all">Afișează toate aplicațiile</string>
+    <string name="app_quirks_badge_custom">Personalizat</string>
+    <string name="label_forward_delete_key">Ștergere înainte</string>
+    <string name="forward_delete">Ștergere înainte</string>
+    <string name="openai_use_max_completion_tokens_title">Utilizează max_completion_tokens</string>
+    <string name="openai_use_max_completion_tokens_summary">Trimite max_completion_tokens în loc de max_tokens pentru modele mai noi (de ex. o1, o3, GPT-5/6)</string>
+    <string name="voice_keep_screen_on_title">Păstrați ecranul aprins</string>
+    <string name="voice_keep_screen_on_summary">Preveniți expirarea timpului de ecran în timp ce tastarea vocală este activă</string>
+    <string name="gif_category_recent">Recente</string>
+    <string name="gif_no_recent_items">Niciun element recent</string>
+    <string name="gif_manage_local_media">Gestionați fișierele media locale</string>
+
+    <string name="full_keyboard_swipe_gesture">Gest de glisare pe întreaga tastatură</string>
+    <string name="full_keyboard_swipe_gesture_summary">Glisați orizontal pe tastatură pentru a efectua o acțiune (dezactivează automat scrierea prin glisare)</string>
+    <string name="backup_category_dictionaries">Dicționare</string>
+    <string name="backup_category_typing_history">Istoricul tastării</string>
+    <string name="backup_category_api_keys">Chei API</string>
+    <string name="backup_api_keys_warning_title">Avertisment de securitate</string>
+    <string name="backup_api_keys_warning_message">Cheile API sunt acreditări sensibile. Includerea acestora le va stoca ca text simplu necriptat în fișierul de rezervă. Oricine are acces la acest fișier va avea acces la cheile dvs. API.</string>
+    <string name="backup_api_keys_warning_confirm">Includeți cheile API</string>
+    <string name="gif_get_api_key">Obțineți cheia API</string>
+    <string name="gif_provider_disabled">Dezactivat</string>
+    <string name="translation_custom_language_label">Numele sau codul limbii (de exemplu, Esperanto, Malayalam, de)</string>
+    <string name="translation_custom_target_language_title">Limba țintă personalizată</string>
+    <string name="offline_system_instruction_title">Instrucțiuni de sistem</string>
+    <string name="offline_translate_system_instruction_title">Traduceți instrucțiunile de sistem</string>
+    <string name="cjk_candidate_prev_page">Candidații anteriori</string>
+    <string name="cjk_candidate_next_page">Următorii candidați</string>
+    <string name="cjk_settings_title">Intrare CJK</string>
+    <string name="cjk_plugin_management">Managementul pluginurilor</string>
+    <string name="load_cjk_plugin">Încărcați pluginul însoțitor CJK</string>
+    <string name="load_cjk_plugin_success">Pluginul CJK a fost importat cu succes</string>
+    <string name="load_cjk_plugin_failed">Nu s-a încărcat APK-ul pluginului CJK</string>
+    <string name="cjk_plugin_active_status">Plugin activ</string>
+    <string name="cjk_plugin_active_version_status">Plugin activ (v%s)</string>
+    <string name="cjk_plugin_downloading">Se descarcă pluginul CJK...</string>
+    <string name="cjk_plugin_update_available_dialog">Este disponibilă o actualizare pentru pluginul CJK!\nVersiune locală:%1$s\nUltima versiune:%2$s\n\nDoriți să descărcați și să actualizați?</string>
+    <string name="cjk_plugin_active_warning">Pluginul însoțitor CJK este activ (versiunea%s).\n\nAtenție: încărcarea codului extern poate reprezenta un risc de securitate. Folosiți doar un plugin dintr-o sursă în care aveți încredere.</string>
+    <string name="cjk_plugin_download_dialog_msg">Descărcați sau încărcați pluginul însoțitor LeanType CJK (APK) oficial pentru a activa pinyinul chinezesc și japonezul Romaji-Kana-Kanji.\n\nAvertisment: încărcarea codului extern poate reprezenta un risc de securitate. Folosiți doar un plugin dintr-o sursă în care aveți încredere.</string>
+    <string name="cjk_plugin_download_dialog_version_msg">Descărcați sau încărcați pluginul LeanType CJK (%s) pentru a activa pinyinul chinezesc și japonezul Romaji-Kana-Kanji.\n\nAvertisment: încărcarea codului extern poate reprezenta un risc de securitate. Folosiți doar un plugin dintr-o sursă în care aveți încredere.</string>
+    <string name="cjk_plugin_button_download_version">Descărcați și instalați (%s)</string>
+    <string name="cjk_plugin_button_update_version">Actualizați la%s</string>
+    <string name="cjk_plugin_loaded_restarting">S-a încărcat pluginul CJK. Se repornește...</string>
+    <string name="cjk_plugin_removed_restarting">Pluginul CJK a fost eliminat. Se repornește...</string>
+    <string name="cjk_plugin_open_browser_toast">Deschiderea versiunilor GitHub în browser... descărcați APK-ul și utilizați „Încărcare din stocare”</string>
+    <string name="cjk_supported_languages_title">Limbi acceptate</string>
+    <string name="cjk_lang_chinese_title">Chineză (Pinyin)</string>
+    <string name="cjk_lang_chinese_summary">Decodare Pinyin cu propoziție completă cu rezoluție candidată cu mai multe caractere</string>
+    <string name="cjk_lang_japanese_title">japoneză (de la Romaji la Kana/Kanji)</string>
+    <string name="cjk_lang_japanese_summary">Transliterație Hepburn/Kunrei Romaji cu dicționar SKK de 297.000 de cuvinte</string>
+    <string name="cjk_lang_korean_title">coreeană (hangul)</string>
+    <string name="cjk_lang_korean_summary">Combinator nativ Hangul pentru machete 2-Bulshik și Sebeolsik</string>
+    <string name="cjk_engine_options_title">Utilitare pentru motor</string>
+    <string name="cjk_mock_engine_title">Activați Mock Engine (Depanare)</string>
+    <string name="cjk_mock_engine_summary">Utilizați motorul simulat încorporat atunci când pluginul însoțitor nu este instalat</string>
+    <string name="cjk_clear_user_dict_title">Ștergeți istoricul utilizatorilor CJK</string>
+    <string name="cjk_clear_user_dict_summary">Resetați clasamentul candidaților învățați și memoria cache a dicționarului utilizatorului</string>
+    <string name="cjk_clear_user_dict_success">Istoricul utilizatorilor CJK a fost șters</string>
+    <string name="backspace_repeat_deletes_words">Ținerea apăsată pe ștergere elimină cuvinte întregi</string>
+    <string name="backspace_repeat_deletes_words_summary">După ce apăsați tasta de ștergere pentru un moment, ștergeți cuvânt cu cuvânt cu o viteză crescândă</string>
+    <string name="clipboard_skip_sensitive">Nu păstrați parolele și codurile</string>
+    <string name="clipboard_skip_sensitive_summary">Intrările marcate ca confidențiale (de exemplu, de la managerii de parole) și codurile unice cu 4 până la 8 cifre nu sunt adăugate la istoric. Lipirea încă funcționează</string>
+    <string name="prefs_secondary_font_scale">Scara fontului caracterelor secundare</string>
+    <string name="clipboard_font_scale">Scala fontului istoric al clipboardului</string>
+    <string name="openai_omit_temperature_title">Omiteți temperatura</string>
+    <string name="openai_omit_temperature_summary">Nu trimiteți parametrul de temperatură (necesar pentru modelele Claude și raționament mai noi)</string>
+    <string name="floating_keyboard_landscape_title">Modul plutitor în peisaj</string>
+    <string name="floating_keyboard_landscape_summary">Comutați automat la tastatura plutitoare când sunteți în orientare peisaj</string>
+    <string name="keycodes_reference_title">Referință pentru coduri cheie și acțiuni</string>
+    <string name="keycodes_reference_summary">Vizualizați valorile complete ale codurilor de cheie pentru aspecte personalizate și comenzi rapide din bara de instrumente</string>
+    <string name="keycodes_reference_button">Coduri cheie</string>
+    <string name="keycodes_link_text">Ghidul codurilor cheie</string>
+    <string name="message_keycodes_reference">Referință coduri cheie și acțiuni:%s</string>
+    <string name="updates_plugins_title">Pluginuri însoțitoare</string>
+    <string name="updates_plugin_update_available">Noua versiune%sdisponibilă</string>
+    <string name="fine_tune_foldable_title">Display pliabil și mare</string>
+    <string name="unfolded_keyboard_height_scale">Înălțimea tastaturii deschise</string>
+    <string name="unfolded_bottom_padding_scale">Captuseala inferioara desfasurata</string>
+    <string name="unfolded_split_keyboard">Împărțiți tastatura când este desfășurată</string>
+    <string name="unfolded_split_spacer_scale">Scală distanțier desfăcută</string>
+    <string name="fine_tune_key_previews_title">Ferestre pop-up și previzualizări cheie</string>
+    <string name="fine_tune_toolbar_title">Comportamentul barei de instrumente</string>
+    <string name="fine_tune_gesture_title">Tastarea gesturilor</string>
+    <string name="fine_tune_swipes_title">Gesturi de glisare și touchpad</string>
+    <string name="fine_tune_advanced_title">Tastaturi fizice și experimentale</string>
+    <string name="layout_symbols_cjk">Simboluri (chineză/CJK)</string>
+    <string name="import_blocked_words">Importă cuvinte blocate</string>
+    <string name="export_blocked_words">Exportați cuvintele blocate</string>
+    <string name="blocked_words_imported_count">S-au importat%1$dcuvinte blocate (%2$dduble au fost ignorate)</string>
+    <string name="blocked_words_exported_count">S-au exportat%1$dcuvinte blocate</string>
+    <string name="blocked_words_no_words_to_export">Nu există cuvinte blocate de exportat</string>
+    <string name="blocked_words_import_failed">Nu s-au putut importa cuvintele blocate:%1$s</string>
+    <string name="blocked_words_export_failed">Nu s-au putut exporta cuvintele blocate:%1$s</string>
+    <string name="select_import_language">Selectați limba implicită pentru cuvintele importate fără etichete de limbă:</string>
+    <string name="clear_learned_words_title">Cuvinte clare învățate</string>
+    <string name="clear_learned_words_success">Cuvintele învățate șterse</string>
+    <string name="space_swipe_delete_word_entry">Șterge cuvântul</string>
+    <string name="personal_dict_export">Export dicționar</string>
+    <string name="personal_dict_exported_count">S-au exportat%1$dcuvinte</string>
+    <string name="personal_dict_export_failed">Export eșuat:%1$s</string>
+    <string name="auto_pair_symbols_title">Simboluri de pereche automată</string>
+    <string name="auto_pair_symbols_summary">Introduceți automat parantezele de închidere, ghilimele și semnele de titlu</string>
+    <string name="font_style">Stilul fontului</string>
+    <string name="style_active_indicator">Stil activ:%s</string>
+    <string name="style_active_none">Niciunul (text simplu)</string>
+    <string name="style_plain">Normal</string>
+    <string name="setup_skip_action">Treci la setări</string>
+    <string name="setup_wizard_title">Expert de configurare</string>
+    <string name="setup_not_active_title">Activați %s</string>
+    <string name="setup_not_active_summary">Atingeți pentru a finaliza configurarea tastaturii</string>
+    <string name="setup_welcome_summary">Rulați vrăjitorul de configurare și configurare inițială</string>
+    <string name="localized_numbers_in_popups"></string>
+    <string name="localized_numbers_in_popups_summary"></string>
+    <string name="text_expander_suggestions_title">Afișați în sugestii</string>
+    <string name="text_expander_suggestions_summary">Afișați fragmente de text extensibile în banda de sugestii în timp ce introduceți text.</string>
+    <string name="text_expander_suggestions_only_title">Numai sugestie (fără extindere automată)</string>
+    <string name="text_expander_suggestions_only_summary">Extindeți textul numai atunci când este selectat din sugestii, împiedicând inserarea automată.</string>
+    <string name="portrait">Portret</string>
+    <string name="proofread_error">Corectarea nu a reușit:%s</string>
+    <string name="proofread_no_text">Niciun text de corectat</string>
+    <string name="proofread_no_api_key">Cheia API Gemini nu este setată. Accesați Setări → Integrare AI.</string>
+    <string name="restart_ime_title">Reporniți tastatura</string>
+    <string name="restart_ime_summary">Reîncărcați toate modelele, pluginurile și serviciile de fundal</string>
+    <string name="restart_ime_dialog_title">Reîncărcarea procesului</string>
+    <string name="restart_ime_dialog_message">Acest lucru va încheia procesul de la tastatură și va relansa Setări. Toate modelele, pluginurile și serviciile de fundal vor fi reîncărcate curat.</string>
+    <string name="restart_ime_confirm">Reporniți acum</string>
+    <string name="text_expander_all_as_text">Editor în masă</string>
+    <string name="text_expander_all_title">Editor în masă</string>
+    <string name="text_expander_shortcuts_count">%d comenzi rapide</string>
+    <string name="text_expander_all_hint">Format: === comandă rapidă === urmată de textul extinderii</string>
+    <string name="text_expander_save_file">Salvați ca fișier</string>
+    <string name="text_expander_file_name">text_shortcuts.txt</string>
+    <string name="text_expander_file_error">Nu s-a putut citi sau scrie fișierul</string>
+    <string name="text_expander_restore_previous">Restaurați anterior</string>
+    <string name="text_expander_restore_previous_confirm">Restabiliți comenzile rapide așa cum erau înainte de ultima salvare? Starea actuală este păstrată, astfel încât să puteți comuta înapoi.</string>
+    <string name="text_expander_no_changes">Fără modificări</string>
+    <string name="text_expander_saved">Salvat</string>
+    <string name="text_expander_save_question">Salvați modificările?</string>
+    <string name="text_expander_changes">%1$dnou,%2$dschimbat,%3$dșters</string>
+    <string name="text_expander_changes_deleted">Șters:%s</string>
+    <string name="text_expander_errors_title">Va rog corectati</string>
+    <string name="text_expander_error_text_before">Linia%d: text înainte de prima === scurtătură === rând</string>
+    <string name="text_expander_error_empty_shortcut">Linia%d: scurtătură lipsește</string>
+    <string name="text_expander_error_space">Linia%1$d: nu sunt permise spații în \"%2$s\"</string>
+    <string name="text_expander_error_empty_text">Linia%1$d: nu există text pentru \"%2$s\"</string>
+    <string name="text_expander_error_duplicate">Linia%1$d: \"%2$s\" apare de două ori</string>
+    <string name="text_expander_error_regex">Linia%1$d: expresie regex nevalidă \"%2$s\"</string>
+    <string name="text_expander_discard_title">Renunțați la modificări?</string>
+    <string name="text_expander_discard">Aruncă</string>
+    <string name="text_expander_options_category">Configurare</string>
+    <string name="text_expander_tools_category">Management și instrumente</string>
+    <string name="text_expander_guide_title">Ghid online și referință de sintaxă</string>
+    <string name="text_expander_guide_summary">Ghid complet pentru substituenți dinamici, modele regex și modificatori</string>
+    <string name="text_expander_all_as_text_summary">Editați, exportați și importați comenzi rapide în text simplu</string>
+    <string name="text_expander_attach_image">Atașați o fotografie sau o imagine</string>
+    <string name="text_expander_attach_image_desc">Selectați o fotografie, diagramă sau imagine din stocare</string>
+    <string name="text_expander_change_image">Schimbați fotografia</string>
+    <string name="text_expander_remove_image">Eliminați fotografia</string>
+    <string name="text_expander_image_shortcut_badge">Fotografie</string>
+    <string name="text_expander_image_optional_label">Legendă sau etichetă opțională</string>
+    <string name="text_expander_delete_confirm_title">Ștergeți comanda rapidă</string>
+    <string name="text_expander_delete_confirm_message">Sigur doriți să ștergeți \"%s\"?</string>
+    <string name="text_expander_create_first_button">Creați o comandă rapidă</string>
+    <string name="text_expander_file_too_large">Imaginea selectată depășește limita maximă de dimensiune (20 MB)</string>
+    <string name="text_expander_image_attached">Fotografie atașată</string>
+    <string name="active_keyboards_title">Tastaturi active</string>
+    <string name="add_language_title">Adăugați limba</string>
+    <string name="add_language_summary">Gestionați și activați limbile de tastare</string>
+    <string name="auto_correct_indicator_underline_title">Sublinierea indicatorului de corectare automată</string>
+    <string name="auto_correct_indicator_underline_summary">Afișați o subliniere sub cuvintele care vor fi corectate automat în timpul tastării</string>
+    <string name="after_keyboard_reopen">Redeschiderea tastaturii</string>
+    <string name="text_expander_image_missing">Fișierul imagine nu a fost găsit. Editați comanda rapidă pentru a o atașa din nou.</string>
+    <string name="text_expander_image_missing_short">Imaginea lipsește - atingeți pentru a atașa din nou</string>
+    <string name="text_expander_image_load_failed">Nu s-a putut încărca sau procesa imaginea selectată</string>
+    <string name="text_expander_image_processing">Se pregătește imaginea...</string>
+    <string name="voice_max_duration_10m">10 minute</string>
+    <string name="text_expander_prefix_autocomplete_title">Comenzi rapide de completare automată</string>
+    <string name="text_expander_prefix_autocomplete_summary">Sugerați potriviri parțiale pentru text fără prefix și comenzi rapide pentru imagini după ce ați tastat peste 2 caractere (comenzile rapide cu prefix, de asemenea, completează automat).</string>
+    <string name="unfolded_side_padding_scale">Captuseala laterala desfasurata</string>
+    <string name="voice_futo_models_title">Modele de voce FUTO (ACFT)</string>
+    <string name="button_browse">Răsfoiește</string>
+    <string name="voice_transcribe_while_speaking_title">Transcrieți în timp ce vorbiți</string>
+    <string name="voice_piecewise_field_changed">Dictarea s-a oprit: câmpul de text s-a schimbat, restul nu a fost introdus</string>
+    <string name="settings_search_show_in_screen">Arată pe ecranul său</string>
+    <string name="custom_text_styles_title">Stiluri de text personalizate</string>
+    <string name="custom_text_styles_summary">Un stil pe linie. Format: Nume: stil A-Z a-z 0-9 (52 sau 62 de caractere).</string>
+    <string name="voice_transcribe_while_speaking_summary">Așteptați mai scurt pentru dictate lungi</string>
+    <string name="backup_category_personal_dictionary">Dicţionar personal</string>
+    <string name="backup_category_text_expander">Text Expander</string>
+    <string name="gif_pack_close">Închide pachetul</string>
+    <string name="settings_screen_gestures_swipes">Gesturi și glisări</string>
+    <string name="settings_category_input_sound_vibration">Introducere, sunet și vibrații</string>
+    <string name="settings_category_size_layout_fonts">Dimensiune, aspect și fonturi</string>
+    <string name="settings_group_keyboard">Tastatura</string>
+    <string name="settings_group_typing">Tastarea</string>
+    <string name="settings_group_extras">Extra</string>
+    <string name="settings_group_system">Sistem</string>
+    <string-array name="translate_language_names">
+        <item>Engleză</item>
+        <item>Spaniolă</item>
+        <item>Franceză</item>
+        <item>Germană</item>
+        <item>Italiană</item>
+        <item>Portugheză</item>
+        <item>Chineză (simplificată)</item>
+        <item>Chineză (tradițională)</item>
+        <item>Japoneză</item>
+        <item>Coreeană</item>
+        <item>Arabă</item>
+        <item>Rusă</item>
+        <item>Hindi</item>
+        <item>Bengaleză</item>
+        <item>Indoneziană</item>
+        <item>Neerlandeză</item>
+        <item>Turcă</item>
+        <item>Poloneză</item>
+        <item>Ucraineană</item>
+        <item>Suedeză</item>
+        <item>Daneză</item>
+        <item>Norvegiană</item>
+        <item>Finlandeză</item>
+        <item>Greacă</item>
+        <item>Ebraică</item>
+        <item>Thailandeză</item>
+        <item>Vietnameză</item>
+        <item>Tamilă</item>
+        <item>Telugu</item>
+        <item>Marathi</item>
+        <item>Gujarati</item>
+        <item>Kannada</item>
+        <item>Malayalam</item>
+        <item>Urdu</item>
+        <item>Persană</item>
+        <item>Swahili</item>
+        <item>Română</item>
+        <item>Cehă</item>
+        <item>Maghiară</item>
+        <item>Filipineză (tagalog)</item>
+        <item>Malaeză</item>
+        <item>Sârbă</item>
+        <item>Croată</item>
+        <item>Bulgară</item>
+        <item>Slovacă</item>
+        <item>Slovenă</item>
+        <item>Lituaniană</item>
+        <item>Letonă</item>
+        <item>Estonă</item>
+        <item>Catalană</item>
+        <item>Bască</item>
+    </string-array>
+    <string name="language_pack_title">Traducerea aplicației</string>
+    <string name="language_pack_installed">%s: instalată</string>
+    <string name="language_pack_missing">%s: neinstalată, aplicația afișează engleza</string>
+    <string name="language_pack_dialog_title">Traducere pentru %s</string>
+    <string name="language_pack_dialog_message">Pentru a menține aplicația mică, traducerile sale se descarcă separat. Descarcă traducerea pentru %s sau importeaz-o dintr-un fișier.</string>
+    <string name="language_pack_download_failed">Descărcarea a eșuat. Nu există încă o traducere pentru această versiune a aplicației.</string>
+    <string name="language_pack_wrong_build">Acest fișier de traducere a fost creat pentru o altă versiune a aplicației.</string>
+    <string name="language_pack_invalid">Acest fișier nu este un fișier de traducere.</string>
+    <string name="storage_language_packs">Traduceri ale aplicației (%d)</string>
+    <string name="storage_item_language_pack_desc">Traducere descărcată a aplicației (șiruri UI)</string>
+    <string name="storage_type_language_pack">traducere a aplicației</string>
+    <string name="ocr_camera_failed">Camera nu a putut porni. Atinge pentru a reîncerca.</string>
+    <string name="handwriting_not_recognized">Scrisul de mână nu a putut fi recunoscut. Încearcă din nou.</string>
+    <string name="cursor_swipe_step">Distanța de glisare a cursorului</string>
+    <string name="cursor_swipe_step_summary">Distanța parcursă de deget pentru fiecare caracter la glisare pe bara de spațiu sau pe tasta de ștergere. Valoarea mai mare înseamnă mai lent</string>
+    <string name="ai_cancelled">Cererea AI a fost anulată</string>
+    <string name="learned_words">Cuvinte învățate</string>
+    <string name="learned_words_summary">Vezi și șterge cuvintele individuale învățate din scriere</string>
+    <string name="learned_words_empty">Încă nu există cuvinte învățate pentru limbile curente ale tastaturii</string>
+    <string name="clear_learned_words_details">Aceasta șterge toate cuvintele și sugestiile pentru cuvântul următor învățate din tastarea ta, în toate limbile. Dicționarul tău personal și cuvintele blocate sunt păstrate. Această acțiune nu poate fi anulată.</string>
+    <string name="auto_add_learned_words">Adaugă automat cuvintele învățate</string>
+    <string name="auto_add_learned_words_summary">Salvează în dicționarul personal al dispozitivului cuvintele pe care tastatura le învață din modul în care scrii</string>
+    <string name="prefs_physical_key_long_press_popup">Ține apăsate tastele fizice pentru caractere pop-up</string>
+    <string name="prefs_physical_key_long_press_popup_summary">Ținerea apăsată a unei taste fizice afișează caracterele ferestrei sale pop-up în bara de sugestii; alege unul pentru a înlocui litera tastată</string>
+    <string name="clipboard_history_retention">Păstrarea istoricului</string>
+    <string name="abbreviation_unit_hours">%s h</string>
+    <string name="abbreviation_unit_days">%s z</string>
+    <string name="abbreviation_unit_months">%s l</string>
+    <string name="abbreviation_unit_years">%s a</string>
+    <string name="theme_name_dynamic_vivid">Culori dinamice (vii)</string>
+    <string name="theme_name_warm_night">Noapte caldă</string>
+    <string name="theme_name_high_contrast_light">Contrast ridicat deschis</string>
+    <string name="theme_name_high_contrast_dark">Contrast ridicat întunecat</string>
+    <string name="theme_name_arctic">Arctic</string>
+    <string name="theme_name_solar_light">Solar deschis</string>
+    <string name="theme_name_solar_dark">Solar întunecat</string>
+    <string name="theme_name_ocean">Ocean</string>
+    <string name="theme_name_dynamic_subtle">Culori dinamice (discret)</string>
+    <string name="theme_name_clean_light">Curat deschis</string>
+    <string name="theme_name_clean_dark">Curat întunecat</string>
+    <string name="theme_name_graphite">Grafit</string>
+    <string name="theme_name_pure_black">Negru pur (estompat)</string>
+    <string name="theme_name_deep_sea">Mare adâncă</string>
+    <string name="theme_name_pastel">Pastel</string>
+    <string name="auto">Auto</string>
+    <string name="layout_handwriting_bottom_row">Rândul de jos al scrisului de mână</string>
+    <string name="layout_handwriting_bottom_row_with_action">Rândul de jos al scrisului de mână cu tasta de acțiune</string>
+    <string name="fade_unavailable_toolbar_keys">Estompează tastele indisponibile</string>
+</resources>
