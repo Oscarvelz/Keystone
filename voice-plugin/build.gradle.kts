@@ -2,9 +2,12 @@
 // dictation. Engine: Parakeet (NeMo transducer) via sherpa-onnx, on device.
 // SPDX-License-Identifier: GPL-3.0-only
 plugins {
+    // No versions here: AGP and the Kotlin plugins already ride on the root
+    // buildscript classpath (same pattern as the :app module). Asking for a
+    // version again fails the build ("already on the classpath").
     id("com.android.application")
-    kotlin("android") version "2.2.21"
-    kotlin("plugin.parcelize") version "2.2.21"
+    kotlin("android")
+    kotlin("plugin.parcelize")
 }
 
 android {
