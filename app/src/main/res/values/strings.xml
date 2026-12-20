@@ -6,11 +6,11 @@
 -->
 <resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Name of Android spell checker service. The app name should not be translated. -->
-    <string name="spell_checker_service_name">LeanType Spell Checker</string>
+    <string name="spell_checker_service_name">Keystone Spell Checker</string>
     <!-- Title for IME settings screen. The app name should not be translated. -->
-    <string name="ime_settings">LeanType</string>
+    <string name="ime_settings">Keystone</string>
     <!-- Title for the spell checking service settings screen. The app name should not be translated. -->
-    <string name="android_spell_checker_settings">LeanType Spell Checker Settings</string>
+    <string name="android_spell_checker_settings">Keystone Spell Checker Settings</string>
     <!-- Option to provide vibrate/haptic feedback on keypress -->
     <string name="vibrate_on_keypress">Vibrate on keypress</string>
     <!-- Option to provide vibrate/haptic feedback on keypress even in do not disturb mode -->
@@ -634,7 +634,7 @@
     <string name="voice_open_system_settings">Manage On-Screen Keyboards</string>
     <string name="voice_open_system_settings_summary">Enable or configure installed voice typing apps in Android Settings</string>
     <string name="voice_app_not_enabled">Voice typing app is installed but not enabled. Enable it in Android Settings → On-screen keyboard.</string>
-    <string name="voice_no_app_found">No voice typing app found. Install an app like FUTO Voice Input or enable Offline Voice in LeanType Settings.</string>
+    <string name="voice_no_app_found">No voice typing app found. Install Keystone Voice or enable Offline Voice in Keystone Settings.</string>
 
     <string name="numpad" tools:keep="@string/numpad" translatable="false">@string/layout_numpad</string>
     <string name="settings" tools:keep="@string/settings">Settings</string>
@@ -1406,7 +1406,7 @@ New dictionary:
     <string name="updates_auto_check_summary">Periodically check for new releases in the background</string>
     <string name="updates_frequency_title">Check frequency</string>
     <string name="updates_support_title">Support development</string>
-    <string name="updates_support_summary" formatted="false">LeanType is 100% free, open-source, and independent. Your support directly helps us continue active development!</string>
+    <string name="updates_support_summary" formatted="false">Keystone is built on the open-source LeanType/HeliBoard base (GPL-3.0). Keystone itself adds its own voice engine and identity on top of that base.</string>
     <string name="updates_github_sponsor_title">GitHub Sponsors</string>
     <string name="updates_github_sponsor_desc">Sponsor monthly or one-time via GitHub Sponsors</string>
     <string name="updates_opencollective_title">Donate on Open Collective</string>
@@ -1907,7 +1907,7 @@ New dictionary:
     <string name="setup_step7_title_height">Keyboard Height</string>
     <string name="setup_step7_instruction_height" formatted="false">Adjust the height of the keyboard. Recommended: 77% for more square keys, 100% for taller keys.</string>
     <string name="setup_step0_headline">Welcome to a better typing experience</string>
-    <string name="setup_step0_subtitle">LeanType is designed from the ground up for privacy, speed, and deep customization.</string>
+    <string name="setup_step0_subtitle">Keystone is designed from the ground up for privacy, speed, and deep customization.</string>
     <string name="setup_step0_feature1_title" formatted="false">100% Private &amp; Secure</string>
     <string name="setup_step0_feature1_desc">Zero telemetry, network tracking, or cloud logging. Your typing stays on your device.</string>
     <string name="setup_step0_feature2_title">Deeply Customizable</string>
@@ -2297,10 +2297,10 @@ New dictionary:
     <string name="voice_plugin_connect">Connect</string>
     <string name="voice_plugin_uninstall">Uninstall</string>
     <string name="voice_plugin_update_available_msg">An update is available for the voice plugin!\nInstalled version: %1$s\nLatest version: %2$s\n\nVisit the GitHub release page to download and update.</string>
-    <string name="voice_plugin_active_msg">Voice plugin is active (version %1$s).\n\nLeanType Voice Plugin handles high-performance on-device Whisper speech-to-text inference.</string>
+    <string name="voice_plugin_active_msg">Voice plugin is active (version %1$s).\n\nKeystone Voice handles on-device Parakeet speech-to-text through sherpa-onnx.</string>
     <string name="voice_plugin_disconnected_msg">Voice plugin is installed on this device, but currently disconnected.\n\nTap Connect to establish connection.</string>
     <string name="voice_plugin_download_latest_msg">Download the latest voice plugin (version %1$s) from GitHub to enable private, fast offline voice typing.</string>
-    <string name="voice_plugin_download_required_msg">Offline voice input requires the LeanType Voice Plugin (com.leanbitlab.leantype.voice.offline).\n\nDownload the voice plugin from GitHub to enable private, fast offline voice typing.</string>
+    <string name="voice_plugin_download_required_msg">Offline voice input requires the Keystone Voice plugin (com.oscarvelz.keystone.voice).\n\nInstall Keystone Voice to enable private, fast offline voice typing.</string>
     <string name="voice_plugin_status_update_available">Update available (%1$s → %2$s)</string>
     <string name="voice_plugin_status_active">Active (%1$s)</string>
     <string name="voice_plugin_status_disconnected">Installed (Disconnected)</string>
