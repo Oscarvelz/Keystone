@@ -1,0 +1,8 @@
+- Fixed: Better typo and multilingual auto-correction
+- Fixed: No unwanted all caps when typing or swiping
+- Fixed: Custom AI keys keep results and save any prompt
+- Fixed: Retired Groq models replaced
+- Fixed: Text expander undo and suggestion matches
+- Fixed: Auto-hidden toolbar no longer returns over suggestions
+- Fixed: Wallpaper in floating mode and behind the navigation bar, picker crash
+- Changed: Matching suggestion chips, AI model list progress, dialog titles

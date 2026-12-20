@@ -1,0 +1,8 @@
+- Added: Japanese 12-key kana layout (kanji needs CJK plugin 1.0.3+)
+- Added: Hold physical keys for popup characters
+- Added: Learned words screen and clipboard entry limit
+- Added: Space long press can switch language
+- Added: Cursor swipe distance, expander sorting, better settings search
+- Changed: Consistent shapes and dialogs, easier delete swipe
+- Fixed: Browser suggestions, capital I, held delete, learned apostrophes
+- Fixed: Tablet split settings, camera and mic left on
