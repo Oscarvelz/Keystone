@@ -75,7 +75,7 @@
     <string name="layout_tamil" translatable="false">Tamil</string>
     <string name="layout_japanese_12key" translatable="false">12-key (かな)</string>
 
-    <string name="english_ime_name" translatable="false">LeanType</string>
+    <string name="english_ime_name" translatable="false">Keystone</string>
     <string name="open_collective" translatable="false">Open Collective</string>
     <string name="social_discord" translatable="false">Discord</string>
 
