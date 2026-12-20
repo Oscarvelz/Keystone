@@ -1,0 +1,1766 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2008 The Android Open Source Project
+    modified
+    SPDX-License-Identifier: Apache-2.0 AND GPL-3.0-only
+--><resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
+    <string name="vibrate_on_keypress">"Да вибрира при натискане на клавиш"</string>
+    <string name="sound_on_keypress">"Звук при натиск. на клавиш"</string>
+    <string name="popup_on_keypress">"Изск. прозорец при натискане на клавиш"</string>
+    <string name="settings_screen_preferences">"Предпочитания"</string>
+    <string name="settings_screen_correction">"Коригиране на текст"</string>
+    <string name="settings_screen_advanced">"Разширени"</string>
+    <string name="settings_screen_theme">"Тема"</string>
+    <string name="enable_split_keyboard">"Активиране на разделената клавиатура"</string>
+    <string name="language_switch_key_switch_input_method">Превключване към други методи на въвеждане</string>
+    <string name="show_language_switch_key">"Клавиш за превкл. на езика"</string>
+    <string name="abbreviation_unit_milliseconds">"%s милисек"</string>
+    <string name="settings_system_default">"Станд. за системата"</string>
+    <string name="use_personalized_dicts">"Персонализ. предложения"</string>
+    <string name="use_double_space_period">"Точка чрез двоен интервал"</string>
+    <string name="use_double_space_period_summary">"Двукр. докосване на клав. за интервал вмъква точка, следвана от интервал"</string>
+    <string name="auto_cap">"Авт. поставяне на главни букви"</string>
+    <string name="auto_cap_summary">"Главна буква за първата дума от всяко изречение"</string>
+    <string name="edit_personal_dictionary">"Личен речник"</string>
+    <string name="main_dictionary">"Основен речник"</string>
+    <string name="prefs_show_suggestions">"Показване на предложения"</string>
+    <string name="prefs_show_suggestions_summary">"Показване на предложения, докато пишете"</string>
+    <string name="prefs_block_potentially_offensive_title">"Блокиране на обидни думи"</string>
+    <string name="prefs_block_potentially_offensive_summary">"Без потенциално обидни думи"</string>
+    <string name="autocorrect">"Автоматична поправка"</string>
+    <string name="auto_correction_summary">"Клавишът за интервал и пунктуация авт. поправя сгрешени думи"</string>
+    <string name="auto_correction_threshold_mode_modest">"Умерено"</string>
+    <string name="auto_correction_threshold_mode_aggressive">"Агресивно"</string>
+    <string name="auto_correction_threshold_mode_very_aggressive">"Много агресивно"</string>
+    <string name="bigram_prediction">"Предл. за следваща дума"</string>
+    <string name="bigram_prediction_summary">"Използване на предишната дума при даване на предложения"</string>
+    <string name="gesture_input">"Актив. на въвеждане чрез жест"</string>
+    <string name="gesture_input_summary">"Въвеждане на дума чрез плъзгане на пръст през буквите"</string>
+    <string name="gesture_preview_trail">"Следа от жестовете"</string>
+    <string name="gesture_floating_preview_text">Динамична плаваща визуализация</string>
+    <string name="gesture_space_aware">"Жест за фрази"</string>
+    <string name="gesture_space_aware_summary">"При жестове въвеждaйте интервали чрез плъзгане през съотв. клавиш"</string>
+    <string name="subtype_en_GB">"английски (Великобритания)"</string>
+    <string name="subtype_en_US">"английски (САЩ)"</string>
+    <string name="subtype_es_US">"испански (САЩ)"</string>
+    <string name="subtype_hi_Latn">"Хинглиш"</string>
+    <string name="subtype_sr_Latn">"Сръбска (латиница)"</string>
+    <string name="subtype_generic_traditional">"%s (традиционна клавиатура)"</string>
+    <string name="subtype_generic_compact">"%s (компактна)"</string>
+    <string name="subtype_no_language">"Без език"</string>
+    <string name="subtype_emoji">"Емотикони"</string>
+    <string name="add">"Добавяне"</string>
+    <string name="save">"Запазване"</string>
+    <string name="subtype_locale">"Език"</string>
+    <string name="keyboard_layout_set">"Подредба"</string>
+    <string name="prefs_keypress_vibration_duration_settings">"Продълж. на вибриране при натискане"</string>
+    <string name="prefs_keypress_sound_volume_settings">"Сила на звука при натиск. на клавиш"</string>
+    <string name="prefs_key_longpress_timeout_settings">"Забавяне при продълж. натискане"</string>
+    <string name="prefs_enable_emoji_alt_physical_key">"Емотикони за физическа клавиатура"</string>
+    <string name="prefs_enable_emoji_alt_physical_key_summary">"При натискане на клавиша „Alt“ се показва панелът за емотикони"</string>
+    <string name="button_default">"Стандартно"</string>
+    <string name="setup_welcome_title">"Добре дошли в/ъв %s"</string>
+    <string name="setup_start_action">"Първи стъпки"</string>
+    <string name="setup_steps_title">"Настройване на %s"</string>
+    <string name="setup_step1_title">"Активирайте %s"</string>
+    <string name="setup_step1_instruction">Моля, проверете \"%s\" на вашите Езици &amp; входни настройки. Това ще го разреши да работи на вашето устройство.</string>
+    <string name="setup_step1_action">"Активиране в настройките"</string>
+    <string name="setup_step2_title">"Превключете към %s"</string>
+    <string name="setup_step2_instruction">След това изберете \"%s\" като активен метод за въвеждане на текст.</string>
+    <string name="setup_step2_action">"Превключване на методите на въвеждане"</string>
+    <string name="setup_step3_title">"Поздравления! Вече сте готови!"</string>
+    <string name="setup_step3_instruction">Вече можете да пишете във всичките си любими приложения с %s.</string>
+    <string name="setup_finish_action">Завършено</string>
+    <string name="dictionary_category_title">"Добавени речници"</string>
+    <string name="dictionary_available">"Речникът е налице"</string>
+    <string name="settings">"Настройки"</string>
+    <string name="delete">"Изтриване"</string>
+    <string name="version_text">Версия %s</string>
+    <string name="user_dict_settings_add_shortcut_option_name">"Пряк път:"</string>
+    <string name="user_dict_settings_add_locale_option_name">"Език:"</string>
+    <string name="user_dict_settings_add_word_hint">"Напишете дума"</string>
+    <string name="user_dict_settings_add_shortcut_hint">"Незадължителен пряк път"</string>
+    <string name="user_dict_settings_edit_dialog_title">"Редактиране на дума"</string>
+    <string name="user_dict_settings_all_languages">"За всички езици"</string>
+    <string name="select_input_method">"Избор на метод на въвеждане"</string>
+    <string name="undo">"Отмяна"</string>
+    <string name="redo">Повтори</string>
+    <string name="use_personalized_dicts_summary">Ползване на съобщенията ви и въведени от вас данни за подобряване на предложенията</string>
+    <string name="label_go_key">"Старт"</string>
+    <string name="label_next_key">"Напред"</string>
+    <string name="label_previous_key">"Назад"</string>
+    <string name="label_done_key">"Готово"</string>
+    <string name="label_send_key">"Изпр."</string>
+    <string name="label_search_key">"Търсене"</string>
+    <string name="label_pause_key">"Пауза"</string>
+    <string name="label_wait_key">"Изчакв."</string>
+    <string name="settings_category_clipboard_history">История на клипборда</string>
+    <string name="settings_category_correction">Корекции</string>
+    <string name="settings_category_suggestions">Предложения</string>
+    <string name="settings_category_experimental">Експериментални</string>
+    <string name="spell_checker_service_name">Проверка на правописа</string>
+    <string name="ime_settings">LeanType</string>
+    <string name="android_spell_checker_settings">Настройки за проверка на правописа</string>
+    <string name="switch_language">Превключване на езика</string>
+    <string name="settings_category_additional_keys">Допълнителни бутони</string>
+    <string name="show_emoji_key">Бутон за емотикони</string>
+    <string name="settings_no_limit">Без ограничение</string>
+    <string name="prefs_always_show_suggestions">Винаги показвайте предложения</string>
+    <string name="popup_keys_number" tools:keep="@string/popup_keys_number">Ред с числа</string>
+    <string name="gesture_floating_preview_static">Плаващ преглед</string>
+    <string name="gesture_floating_preview_static_summary">Вижте предложената дума, докато жестикулирате</string>
+    <string name="gesture_floating_preview_dynamic_summary">Преместете визуализацията по време на жест</string>
+    <string name="gesture_trail_fadeout_duration">Продължителност на живота на следата на жеста</string>
+    <string name="delete_swipe">Изтриване с плъзгане</string>
+    <string name="backup_restore_title">Архивиране и възстановяване</string>
+    <string name="split_spacer_scale">Разделено разстояние</string>
+    <string name="language_switch_key_switch_both">Превключване и на двете</string>
+    <string name="prefs_always_show_suggestions_summary">Игнорирайте искането на други приложения за деактивиране на предложенията (може да причини проблеми)</string>
+    <string name="more_autocorrect">Повече автоматична корекция</string>
+    <string name="language_switch_key_behavior">Поведение на клавиша за превключване на език</string>
+    <string name="more_autocorrect_summary">Автоматично коригиране, дори когато не е изрично поискано от полето за въвеждане</string>
+    <string name="auto_correction_confidence">Доверие за автоматично коригиране</string>
+    <string name="backup_error">Грешка при архивиране: %s</string>
+    <string name="center_suggestion_text_to_enter_summary">При натискане на интервал или пунктуация ще бъде въведено средното предложение</string>
+    <string name="center_suggestion_text_to_enter">Винаги използвайте средно предложение</string>
+    <string name="button_backup">Архивиране</string>
+    <string name="restore_error">Грешка при възстановяване на архива: %s</string>
+    <string name="button_restore">Възстановяване</string>
+    <string name="secondary_locale">Многоезично въвеждане</string>
+    <string name="show_popup_keys_all">Добавете всички налични варианти</string>
+    <string name="url_detection_title">URL откриване</string>
+    <string name="url_detection_summary">Опитайте се да откриете URL адреси и подобни като една дума</string>
+    <string name="more_keys_strip_description">Повече клавиши</string>
+    <string name="prefs_force_incognito_mode_summary">Деактивирайте изучаването на нови думи</string>
+    <string name="incognito">Принудителен режим инкогнито</string>
+    <string name="enable_clipboard_history">Активиране историята на клипборда</string>
+    <string name="enable_clipboard_history_summary">Ако е деактивиран, клавишът за клипборда ще постави съдържанието на клипборда, ако има такова</string>
+    <string name="suggest_clipboard_content">Предложете съдържание на клипборда</string>
+    <string name="suggest_clipboard_content_summary">Показване на наскоро копирано съдържание на клипборда като предложение</string>
+    <string name="gesture_fast_typing_cooldown_instant">Винаги започвайте веднага</string>
+    <string name="autospace_after_punctuation_summary">Автоматично вмъкване на интервал след препинателни знаци, когато пишете нова дума</string>
+    <string name="checksum_mismatch_message">Неизвестен библиотечен файл. Сигурни ли сте, че сте го получили от доверен източник и е за \'%s\'?</string>
+    <string name="show_popup_keys_title">Покажи повече букви с диакритични знаци в изскачащ прозорец</string>
+    <string name="show_popup_keys_normal">Покажи вариантите, дефинирани в езиците на клавиатурата</string>
+    <string name="show_popup_keys_more">Добавяне на общи варианти</string>
+    <string name="language_and_layouts_title">Езици и оформления</string>
+    <string name="number_row">Ред с числа</string>
+    <string name="popup_keys_language_priority" tools:keep="@string/popup_keys_language_priority">Език (приоритет)</string>
+    <string name="autospace_after_punctuation">Автоматичен интервал след препинателни знаци</string>
+    <string name="show_popup_keys_main">Добавете много често срещани варианти (по подразбиране)</string>
+    <string name="localized_number_row_summary">Предпочитайте локализирани пред латински цифри</string>
+    <string name="show_hints">Показване на клавишни съвети</string>
+    <string name="show_hints_summary">Показване на съвети при продължително натискане</string>
+    <string name="localized_number_row">Локализиране на ред с числа</string>
+    <string name="number_row_summary">Винаги показвайте ред с числа</string>
+    <string name="hint_source">Изберете източник на съвети</string>
+    <string name="popup_order">Изберете ред на изскачащи клавиши</string>
+    <string name="popup_keys_layout" tools:keep="@string/popup_keys_layout">Оформление</string>
+    <string name="popup_keys_symbols" tools:keep="@string/popup_keys_symbols">Символи</string>
+    <string name="delete_swipe_summary">Извършете плъзгане от клавиша за изтриване, за да изберете и премахнете по-големи части от текст наведнъж</string>
+    <string name="backup_restore_message">Запазете или заредете от файл. Предупреждение: възстановяването ще презапише съществуващите данни</string>
+    <string name="gesture_fast_typing_cooldown">Бързо изчакване при писане</string>
+    <string name="load_gesture_library">Заредете библиотеката за писане с жестове</string>
+    <string name="load_gesture_library_message">Ще ви трябва библиотеката за „%s“. Несъвместимите библиотеки може да се сринат при използване на писане с жестове.
+\n
+\nПредупреждение: зареждането на външен код може да представлява риск за сигурността. Използвайте само библиотека от източник, на който имате доверие.</string>
+    <string name="layout_number_row" tools:keep="@string/layout_number_row">Ред с цифри</string>
+    <string name="full_left" tools:keep="@string/full_left">Напълно вляво</string>
+    <string name="full_right" tools:keep="@string/full_right">Напълно вдясно</string>
+    <string name="close_history" tools:keep="@string/close_history">Затваряне на хронологията на клипборда</string>
+    <string name="clipboard_toolbar_keys">Избиране на клавиши от лентата с инструменти за клипборд</string>
+    <string name="quick_pin_toolbar_keys">Закачи клавиш от лентата с инструменти при дълго натискане</string>
+    <string name="layout_numpad" tools:keep="@string/layout_numpad">Цифрова клавиатура</string>
+    <string name="prefs_space_bar_text">Персонализиран текст в лентата за интервал</string>
+    <string name="customize_currencies">Персонализиране на валути</string>
+    <string name="day_or_night_day">Ден</string>
+    <string name="layout_error">Грешка в оформлението: %s</string>
+    <string name="layout_symbols" tools:keep="@string/layout_symbols">Символи</string>
+    <string name="layout_phone" tools:keep="@string/layout_phone">Телефон</string>
+    <string name="day_or_night_night">Нощ</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">Променете метода на въвеждане с клавиш за интервал</string>
+    <string name="layout_numpad_landscape" tools:keep="@string/layout_numpad_landscape">Цифрова клавиатура (пейзаж)</string>
+    <string name="voice" tools:keep="@string/voice">Гласово въвеждане</string>
+    <string name="clear_clipboard" tools:keep="@string/clear_clipboard">Изчистване на клипборда</string>
+    <string name="prefs_long_press_symbol_for_numpad">Продължителното натискане на клавиш със символи за цифровата клавиатура</string>
+    <string name="layout_clip_bottom_row" tools:keep="@string/layout_clip_bottom_row">Клипборда долен ред</string>
+    <string name="layout_emoji_bottom_row" tools:keep="@string/layout_emoji_bottom_row">Емотикони долен ред</string>
+    <string name="customize_background_image">Задаване на фоново изображение</string>
+    <string name="button_select_language">Изберете език</string>
+    <string name="file_read_error">Файлът не може да се прочете</string>
+    <string name="load">Заредете</string>
+    <string name="button_save_file">Запазване във файл</string>
+    <string name="copy_to_clipboard">Копиране в клипборда</string>
+    <string name="emoji" tools:keep="@string/emoji">Емотикони</string>
+    <string name="edit_layout">Докоснете, за да редактирате необработено оформление</string>
+    <string name="day_or_night_image">Задаване на изображение за дневен или нощен режим?</string>
+    <string name="left" tools:keep="@string/left">Вляво</string>
+    <string name="right" tools:keep="@string/right">Вдясно</string>
+    <string name="up" tools:keep="@string/up">Нагоре</string>
+    <string name="down" tools:keep="@string/down">Надолу</string>
+    <string name="word_left" tools:keep="@string/word_left">Дума вляво</string>
+    <string name="word_right" tools:keep="@string/word_right">Дума вдясно</string>
+    <string name="page_up" tools:keep="@string/page_up">Страница нагоре</string>
+    <string name="page_down" tools:keep="@string/page_down">Страница надолу</string>
+    <string name="page_start" tools:keep="@string/page_start">Начало на страницата</string>
+    <string name="page_end" tools:keep="@string/page_end">Край на страницата</string>
+    <string name="prefs_narrow_key_gaps">Намаляване на ключовите пропуски</string>
+    <string name="prefs_keyboard_height_scale">Скала за височина на клавиатурата</string>
+    <string name="prefs_bottom_padding_scale">Скала за долна подложка</string>
+    <string name="show_popup_hints_summary">Показване на съвети, ако продължително натискане на клавиш задейства допълнителна функционалност</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">Продължителното натискане на клавиша за интервал ще изведе менюто за избор на метод на въвеждане</string>
+    <string name="dictionary_settings_category">Речници</string>
+    <string name="add_new_dictionary_title">Добавяне на речник от файл</string>
+    <string name="one_handed" tools:keep="@string/one_handed">Режим с една ръка</string>
+    <string name="select_word" tools:keep="@string/select_word">Изберете дума</string>
+    <string name="show_popup_hints">Показване на функционални съвети</string>
+    <string name="replace_dictionary_message">Наистина ли да замените добавения от потребителя речник \"%1$s\"?\n\nТекущ речник:\n%2$s\n\nНов речник:\n%3$s</string>
+    <string name="replace_dictionary">Замяна на речника</string>
+    <string name="after_symbol_and_space">Натискане на еnter или сpace след други клавиши в изглед на символи</string>
+    <string name="after_emoji">Избиране на емотикони в изглед на емотикони</string>
+    <string name="after_clip">Избиране на запис в историята на клипборда</string>
+    <string name="switch_keyboard_after">Превключете към основната клавиатура след…</string>
+    <string name="toolbar_keys">Избор на клавиши от лентата с инструменти</string>
+    <string name="clipboard" tools:keep="@string/clipboard">Клипборд</string>
+    <string name="remove_redundant_popups">Премахнете излишните изскачащи прозорци</string>
+    <string name="customize_currencies_detail">Задаване на основен и до 6 допълнителни символа на валута, разделени с интервал</string>
+    <string name="add_dictionary">Изберете речник за добавяне. Речниците във формат .dict могат да бъдат изтеглени %s.</string>
+    <string name="layout_number" tools:keep="@string/layout_number">Числа</string>
+    <string name="delete_layout">Наистина ли изтривате персонализирано оформление %s?</string>
+    <string name="button_title_add_custom_layout">Добавете персонализирано оформление</string>
+    <string name="message_add_custom_layout">Изберете файл в съвместим формат. Информация за форматите е налична %s.</string>
+    <string name="layout_phone_symbols" tools:keep="@string/layout_phone_symbols">Телефонни символи</string>
+    <string name="layout_symbols_arabic" tools:keep="@string/layout_symbols_arabic">Символи (Arabic)</string>
+    <string name="layout_symbols_shifted" tools:keep="@string/layout_symbols_shifted">Още символи</string>
+    <string name="layout_functional_keys" tools:keep="@string/layout_functional_keys">Функционални клавиши</string>
+    <string name="layout_functional_keys_symbols" tools:keep="@string/layout_functional_keys_symbols">Функционални клавиши (Символи)</string>
+    <string name="layout_functional_keys_symbols_shifted" tools:keep="@string/layout_functional_keys_symbols_shifted">Функционални клавиши (Още символи)</string>
+    <string name="remove_redundant_popups_summary">Потискане на изскачащи клавиши, които вече присъстват в основното оформление</string>
+    <string name="no_dictionary_message">"Без речник ще получавате само предложения за текст, който сте въвели преди.&lt;br&gt;\n        Можете да изтеглите речници %1$s, или да проверите дали речник за \"%2$s\" може да бъде изтеглен директно %3$s."</string>
+    <string name="pinned_toolbar_keys">Избиране на прикрепени клавиши от лентата с инструменти</string>
+    <string name="quick_pin_toolbar_keys_summary">Това ще деактивира други действия с дълго натискане за клавишите от лентата с инструменти, които не са закачени</string>
+    <string name="internal_dictionary_summary">Вътрешен основен речник</string>
+    <string name="space_swipe_toggle_numpad_entry">Превключване на цифровата клавиатура</string>
+    <string name="select_color_gesture">Въвеждане с жестове</string>
+    <string name="text_tap_languages">Докоснете езика, за да отворите настройките</string>
+    <string name="select_color_spacebar_text">Текст с интервал</string>
+    <string name="dictionary_file_error">Грешка: Избраният файл не е валиден речников файл</string>
+    <string name="theme_name_user" tools:keep="@string/theme_name_user">Дефиниран от потребителя</string>
+    <string name="theme_name_dark" tools:keep="@string/theme_name_dark">Тъмна</string>
+    <string name="show_horizontal_space_swipe">Хоризонтален жест за плъзгане с интервал</string>
+    <string name="dictionary_file_wrong_script">Грешка: скриптът не е съвместим с тази клавиатура</string>
+    <string name="theme_name_forest" tools:keep="@string/theme_name_forest">Гора</string>
+    <string name="settings_screen_toolbar">Лента с инструменти</string>
+    <string name="theme_name_cloudy" tools:keep="@string/theme_name_cloudy">Облачно</string>
+    <string name="theme_name_violette" tools:keep="@string/theme_name_violette">Виолетово</string>
+    <string name="dialog_close">Затвори</string>
+    <string name="theme_navbar">Цветна лента за навигация</string>
+    <string name="auto_user_color">Изберете цвят автоматично</string>
+    <string name="action_none">Няма</string>
+    <string name="space_swipe_move_cursor_entry">Преместване на курсора</string>
+    <string name="var_toolbar_direction">Променлива посока на лентата с инструменти</string>
+    <string name="auto_show_toolbar_summary">Показване на лентата с инструменти, ако започне въвеждане или е избран текст</string>
+    <string name="var_toolbar_direction_summary">Обратна посока, когато е избран подтип клавиатура отдясно наляво</string>
+    <string name="dictionary_load_error">Грешка при зареждането на речниковия файл</string>
+    <string name="theme_name_blue_gray" tools:keep="@string/theme_name_blue_gray">Синьо сиво</string>
+    <string name="theme_name_brown" tools:keep="@string/theme_name_brown">Кафяво</string>
+    <string name="save_log">Запазване на дневника</string>
+    <string name="select_color_suggestion">Текст на лентата с предложения</string>
+    <string name="select_color_key_background">Клавиши фон</string>
+    <string name="settings_screen_about">За</string>
+    <string name="select_color_accent">Акцент</string>
+    <string name="version">Версия</string>
+    <string name="about_github_link">Вижте в GitHub</string>
+    <string name="gnu_gpl">Общ публичен лиценз на GNU v3.0</string>
+    <string name="auto_hide_toolbar">Автоматично скриване на лентата с инструменти</string>
+    <string name="dictionary_link_text">тук</string>
+    <string name="theme_name_black" tools:keep="@string/theme_name_black">Черена</string>
+    <string name="theme_name_dynamic" tools:keep="@string/theme_name_dynamic">Динамични цветове</string>
+    <string name="theme_colors">Цветове</string>
+    <string name="theme_colors_night">Цветове (нощ)</string>
+    <string name="theme_name_light" tools:keep="@string/theme_name_light">Светла</string>
+    <string name="theme_name_holo_white" tools:keep="@string/theme_name_holo_white">Холо бяло</string>
+    <string name="theme_name_darker" tools:keep="@string/theme_name_darker">По-тъмна</string>
+    <string name="theme_style">Стил</string>
+    <string name="style_name_Rounded" tools:keep="@string/style_name_Rounded">Закръглена</string>
+    <string name="theme_name_chocolate" tools:keep="@string/theme_name_chocolate">Шоколадово</string>
+    <string name="select_color_background">Фон на клавиатурата</string>
+    <string name="select_color_functional_key_background">Функционален клавишен фон</string>
+    <string name="select_color_spacebar_background">Фон на интервала</string>
+    <string name="select_color_key">Клавиши текст</string>
+    <string name="select_color_key_hint">Текст на клавиш за съвети</string>
+    <string name="license">Лиценз с отворен код</string>
+    <string name="key_borders">Ключови граници</string>
+    <string name="day_night_mode">Автоматичен дневен/нощен режим</string>
+    <string name="settings_screen_appearance">Външен вид</string>
+    <string name="hidden_features_text">защитено устройство за съхранение</string>
+    <string name="show_vertical_space_swipe">Жест за плъзгане с вертикален интервал</string>
+    <string name="hidden_features_title">Описание на скритите функции</string>
+    <string name="hidden_features_summary">Покажете функции, които може да останат незабелязани</string>
+    <string name="available_dictionary_experimental">%s (експериментално)</string>
+    <string name="day_night_mode_summary">Външният вид ще следва системните настройки</string>
+    <string name="theme_name_pink" tools:keep="@string/theme_name_pink">Розово</string>
+    <string name="theme_name_indigo" tools:keep="@string/theme_name_indigo">Индиго</string>
+    <string name="label_tab_key" tools:keep="@string/label_tab_key">Раздел</string>
+    <string name="label_enter_key" tools:keep="@string/label_enter_key">Въвеждане</string>
+    <string name="label_shift_key" tools:keep="@string/label_shift_key">Промяна</string>
+    <string name="label_shift_key_shifted" tools:keep="@string/label_shift_key_shifted">Промяна(изместен)</string>
+    <string name="label_shift_key_locked" tools:keep="@string/label_shift_key_locked">Заключване на Caps</string>
+    <string name="label_stop_onehanded_mode_key" tools:keep="@string/label_stop_onehanded_mode_key">Край на режима с една ръка</string>
+    <string name="label_resize_onehanded_key" tools:keep="@string/label_resize_onehanded_key">Преоразмеряване на режим с една ръка</string>
+    <string name="label_switch_onehanded_key" tools:keep="@string/label_switch_onehanded_key">Превключете на режима с една ръка</string>
+    <string name="label_toolbar_key" tools:keep="@string/label_toolbar_key">Показване / скриване на лентата с инструменти</string>
+    <string name="label_zwj_key" tools:keep="@string/label_zwj_key">Съединител с нулева ширина</string>
+    <string name="customize_toolbar_key_codes">Персонализирайте кодовете на клавишите на лентата с инструменти</string>
+    <string name="key_code">Кодовете на клавишите</string>
+    <string name="long_press_code">Продължително натискане на код</string>
+    <string name="toast_msg_clipboard_copy">Съдържанието е копирано</string>
+    <string name="customize_icons">Персонализиране на икони</string>
+    <string name="icon_style">Стил на иконата</string>
+    <string name="label_shortcut_key_disabled" tools:keep="@string/label_shortcut_key_disabled">Гласовото въвеждане е деактивирано</string>
+    <string name="label_zwnj_key" tools:keep="@string/label_zwnj_key">Несъединител с нулева ширина</string>
+    <string name="user_dict_settings_add_weight_value">Тегло:</string>
+    <string name="user_dict_word_already_present">Тази дума вече присъства в %s потребителския речник на. Моля, въведете друга.</string>
+    <string name="auto_hide_toolbar_summary">Скрийте лентата с инструменти, когато предложенията станат налични</string>
+    <string name="label_space_key_for_number_layout" tools:keep="@string/label_space_key_for_number_layout">Пространство (оформление с числа)</string>
+    <string name="theme_name_sand" tools:keep="@string/theme_name_sand">Пясък</string>
+    <string name="label_delete_key" tools:keep="@string/label_delete_key">Изтриване</string>
+    <string name="subtype_probhat_bn_BD">%s (Пробхат)</string>
+    <string name="abbreviation_unit_minutes">%s мин</string>
+    <string name="subtype_generic_sebeolsik_390">%s (Себолсик 390)</string>
+    <string name="subtype_xdq">Кайтагски</string>
+    <string name="subtype_generic_extended">%s (Разширено)</string>
+    <string name="subtype_generic_student">%s (Студент)</string>
+    <string name="subtype_generic_sebeolsik_final">%s (Себолсик Финална)</string>
+    <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
+    <string name="hidden_features_message">► Продължителното натискане на фиксирани клавиши на лентата с инструменти води до допълнителна функционалност: &lt;br&gt;
+\n\t• клипборд &amp;#65515; паста &lt;br&gt;
+\n\t• движение наляво/надясно &amp;#65515; дума ляво/дясно &lt;br&gt;
+\n\t• движение нагоре/надолу &amp;#65515; страница нагоре/надолу &lt;br&gt;
+\n\t• дума ляво/дясно &amp;#65515; начало/край на ред &lt;br&gt;
+\n\t• страница нагоре/надолу &amp;#65515; начало/край на страница &lt;br&gt;
+\n\t• копие &amp;#65515; изрежете &lt;br&gt;
+\n\t• изберете дума &amp;#8596; изберете всички &lt;br&gt;
+\n\t• отмяна &amp;#8596; повтори &lt;br&gt; &lt;br&gt;
+\n► Продължителното натискане на клавишите в лентата с инструменти на лентата с предложения ги закрепва към лентата с предложения. &lt;br&gt; &lt;br&gt;
+\n► Натиснете продължително клавиша със запетая за достъп до изглед на клипборда, изглед на емотикони, режим с една ръка, настройки или превключване на език: &lt;br&gt;
+\n\t• Emoji View и Language Switch ще изчезнат, ако имате активиран съответния клавиш; &lt;br&gt;
+\n\t• За някои оформления това не е клавишът Comma, а клавишът на същата позиция (напр. това е \\\'q\\\' за оформлението на Dvorak). &lt;br&gt; &lt;br&gt;
+\n► Когато режимът инкогнито е активиран, няма да се научават думи и няма да се добавят емотикони към последните. &lt;br&gt; &lt;br&gt;
+\n► Натиснете иконата Инкогнито за достъп до лентата с инструменти. &lt;br&gt; &lt;br&gt;
+\n► Въвеждане с плъзгащ се клавиш: Плъзнете от shift към друг клавиш, за да въведете единичен клавиш с главни букви: &lt;br&gt;
+\n\t• Това също работи за клавиша \\\'?123\\\' за въвеждане на единичен символ от клавиатурата със символи и за свързани клавиши. &lt;br&gt; &lt;br&gt;
+\n► Задръжте клавиша shift или символ, натиснете един или повече клавиши и след това отпуснете клавиша shift или символ, за да се върнете към предишната клавиатура. &lt;br&gt; &lt;br&gt;
+\n► Натиснете продължително предложение в лентата с предложения, за да покажете още предложения, и бутон за изтриване, за да премахнете това предложение. &lt;br&gt; &lt;br&gt;
+\n► Плъзнете нагоре от предложение, за да отворите още предложения, и отпуснете върху предложението, за да го изберете. &lt;br&gt; &lt;br&gt;
+\n► Натиснете продължително запис в хронологията на клипборда, за да го закачите (запазете го в клипборда, докато не го откачите). &lt;br&gt; &lt;br&gt;
+\n► Плъзнете наляво в изгледа на клипборда, за да премахнете запис (освен когато е фиксиран) &lt;br&gt; &lt;br&gt;
+\n► Изберете текст и натиснете shift, за да превключвате между главни, малки и главни букви. &lt;br&gt; &lt;br&gt;
+\n► Можете да добавите речници, като ги отворите във файловия мениджър: &lt;br&gt;
+\n\t• Това работи само с &lt;i&gt;content-uris&lt;/i&gt;, а не с &lt;i&gt;file-uris&lt;/i&gt;, което означава, че може да не работи с някои файлови изследователи. &lt;br&gt; &lt;br&gt;
+\n► За потребители, които правят ръчно архивиране с root достъп: &lt;br&gt;
+\n\t• Започвайки от Android 7, споделеният файл с предпочитания не е в местоположението по подразбиране, защото приложението използва %s. Това е необходимо, за да могат настройките да бъдат прочетени преди устройството да бъде отключено, например при зареждане; &lt;br&gt;
+\n\t• Файлът се намира в /data/user_de/0/package_id/shared_prefs/, въпреки че това може да зависи от устройството и версията на Android. &lt;br&gt; &lt;br&gt;
+\n&lt;i&gt;&lt;b&gt;Режим за отстраняване на грешки / APK за отстраняване на грешки&lt;/b&gt;&lt;/i&gt; &lt;br&gt; &lt;br&gt;
+\n► Натиснете продължително предложение, за да се покаже изходният речник. &lt;br&gt; &lt;br&gt;
+\n► Когато използвате APK за отстраняване на грешки, можете да намерите Настройки за отстраняване на грешки в Разширени предпочитания, въпреки че полезността е ограничена, освен за изхвърляне на речници в дневника. &lt;br&gt;
+\n\t• За издание на APK трябва да докоснете версията в &lt;i&gt;Информация&lt;/i&gt; няколко пъти, след което можете да намерите настройките за отстраняване на грешки в &lt;i&gt;Разширени предпочитания&lt;/i&gt;. &lt;br&gt;
+\n\t• Когато активирате &lt;i&gt;Показване на информация за предложенията&lt;/i&gt;, предложенията ще имат някои малки числа отгоре, показващи някакъв вътрешен резултат и речник на източника. &lt;br&gt; &lt;br&gt;
+\n► В случай на срив на приложение, ще бъдете подканени дали искате регистрационните файлове за срив, когато отворите Настройки. &lt;br&gt; &lt;br&gt;
+\n► Когато използвате многоезично въвеждане, интервалът ще покаже стойност на достоверност, използвана за определяне на използвания в момента език. &lt;br&gt; &lt;br&gt;
+\n► Предложенията ще имат малки числа отгоре, показващи някакъв вътрешен резултат и изходен речник (може да бъде деактивиран).</string>
+    <string name="subtype_mns">Мансийски</string>
+    <string name="label_bin" tools:keep="@string/label_bin">Кошче</string>
+    <string name="customize_icons_reset_message">Наистина ли нулирате всички персонализирани икони?</string>
+    <string name="vibrate_in_dnd_mode">Вибриране в режим „Не ме безпокойте“</string>
+    <string name="subtype_generic_phonetic">%s (Фонетичен)</string>
+    <string name="prefs_key_emoji_max_sdk">Замяна на версията на емотиконите</string>
+    <string name="subtype_dru">Даргва (Уракски)</string>
+    <string name="auto_correct_shortcuts">Преки пътища за автоматично коригиране</string>
+    <string name="auto_correct_shortcuts_summary">Когато са активирани, преките пътища може да бъдат разширени чрез автоматично коригиране</string>
+    <string name="customize_background_image_landscape">Задаване на фоново изображение (пейзаж)</string>
+    <string name="custom_font">Задайте персонализиран шрифт от файл</string>
+    <string name="summary_customize_background_image_landscape">Ако не е зададено, ще се използва портретно изображение</string>
+    <string name="customize_toolbar_key_code_reset_message">Наистина ли изчиствате всички персонализирани ключови кодове?</string>
+    <string name="prefs_font_scale">Мащаб на шрифта на клавиатурата</string>
+    <string name="prefs_emoji_font_scale">Мащаб на шрифта за изглед на емотикони</string>
+    <string name="prefs_side_padding_scale">Мащаб на страничната подложка</string>
+    <string name="number_row_hints">Показване на съвети в реда с числа</string>
+    <string name="prefs_language_swipe_distance">Праг за хоризонтално плъзгане</string>
+    <string name="split" tools:keep="@string/split">Разделена клавиатура</string>
+    <string name="enable_split_keyboard_landscape">Активиране на разделена клавиатура (пейзаж)</string>
+    <string name="delete_confirmation">Наистина ли изтривате %s?</string>
+    <string name="layout_functional_keys_tablet" tools:keep="@string/layout_functional_keys_tablet">Функционални клавиши (голям екран)</string>
+    <string name="name_invalid">Неправилно име</string>
+    <string name="settings_screen_secondary_layouts">Допълнителни оформления</string>
+    <string name="locales_with_dict">Езици с речници</string>
+    <string name="layout_in_use">Предупреждение: оформлението се използва в момента</string>
+    <string name="get_layouts_message">Можете да намерите и споделите оформления в %s.</string>
+    <string name="discussion_section_link">раздел за обсъждане</string>
+    <string name="get_colors_message">Можете да намирате и споделяте цветове в %s.</string>
+    <string name="subtype_baishakhi_bn_IN">%s (Байсахи)</string>
+    <string name="show_tld_popup_keys">Показване на TLD изскачащи клавиши</string>
+    <string name="show_tld_popup_keys_summary">Заместване на изскачащите прозорци с клавиши за период с домейни от първо ниво при въвеждане на URL и имейл адреси</string>
+    <string name="after_numpad_and_space">Натискане на въвеждане или интервал след други клавиши в цифровата клавиатура</string>
+    <string name="prefs_always_show_suggestions_except_web_text">Не винаги показвай предложения за полета за уеб редактиране</string>
+    <string name="prefs_always_show_suggestions_except_web_text_summary">Полетата за уеб редактиране (най-вече в браузърите) са много честа причина за проблеми с настройката за винаги показване на предложения</string>
+    <string name="layout_number_row_basic" tools:keep="@string/layout_number_row_basic">Числов ред (основен)</string>
+    <string name="settings_category_space">Интервал</string>
+    <string name="autospace_before_gesture_typing">Автоматичен интервал преди въвеждане на дума с жест</string>
+    <string name="autospace_after_suggestion">Автоматичен интервал след избиране на предложение</string>
+    <string name="autospace_after_gesture_typing">Автоматичен интервал след въвеждане на дума с жест</string>
+    <string name="shift_removes_autospace">Без автоматичен интервал при натискане на Shift</string>
+    <string name="backspace_reverts_autocorrect">Обратен интервал връща автоматичното коригиране</string>
+    <string name="shift_removes_autospace_summary">Shift премахва чакащия автоматичен интервал</string>
+    <string name="timestamp_format_title">Формат на клавиша за времево клеймо</string>
+    <string name="subtype_st">Сото</string>
+    <string name="subtype_dag">Дагбани</string>
+    <string name="prefs_emoji_key_fit">Мащабиране на размера на клавишите за емотикони с размера на шрифта</string>
+    <string name="backup_restored">Резервното копие е възстановено</string>
+    <string name="use_apps_dict">Търсене на имена на приложения</string>
+    <string name="use_apps_dict_summary">Използване на имената на инсталираните приложения за предложения и корекции</string>
+    <string name="prefs_emoji_skin_tone">Тон на кожата на емотиконите по подразбиране</string>
+    <string name="prefs_emoji_skin_tone_neutral">Неутрален</string>
+    <string name="subtype_with_layout_generic">%1$s (%2$s)</string>
+    <string name="toolbar_mode">Режим на лентата с инструменти</string>
+    <string name="toolbar_mode_toolbar_keys">Само клавиши в лентата с инструменти</string>
+    <string name="toolbar_mode_suggestion_strip">Само предложения</string>
+    <string name="toolbar_mode_hidden">Скрито</string>
+    <string name="toolbar_mode_expandable">Клавиши и предложения в лентата с инструменти</string>
+    <string name="toolbar_hiding_global">Скриване и на лентите с инструменти за клипборда и емотиконите</string>
+    <string name="landscape">Пейзаж</string>
+    <string name="popup_order_and_hint_source">Ред на изскачащите клавиши и източник на съвети</string>
+    <string name="show_emoji_descriptions">Показване на описание на емотикони при продължително натискане</string>
+    <string name="suggest_emojis">Предлагане на емотикони</string>
+    <string name="suggest_emojis_summary">Използване на речник за емотикони в нормални предложения</string>
+    <string name="suggest_punctuation">Предложения за пунктуация</string>
+    <string name="suggest_punctuation_summary">Показване на пунктуационни знаци, когато няма други предложения</string>
+    <string name="space_swipe_hide_keyboard_entry">Скриване на клавиатурата</string>
+    <string name="save_subtype_per_app">Запомняне на езика за всяко приложение</string>
+    <string name="subtype_khipro_bn">%s (Khipro)</string>
+    <string name="clipboard_history_pinned_first">Показване на закачените елементи отгоре</string>
+    <string name="inline_emoji_search">Вградено търсене на емотикони</string>
+    <string name="inline_emoji_search_summary">Предлагай емотикони само когато думата е предшествана от двоеточие</string>
+    <string name="emoji_dictionary_required">За да работи тази функция, е необходим речник с емотикони. Речници във формат .dict могат да бъдат изтеглени %s.</string>
+    <string name="subtype_mhr">Мари (Източен)</string>
+    <string name="layout_emoji_bottom_row_with_action" tools:keep="@string/layout_emoji_bottom_row_with_action">Долен ред емотикони с клавиш за действие</string>
+    <string name="layout_clip_bottom_row_with_action" tools:keep="@string/layout_clip_bottom_row_with_action">Долен ред на клипборда с клавиш за действие</string>
+    <string name="number_row_in_symbols">Показване на числовия ред в изглед със символи</string>
+    <string name="custom_emoji_font">Задаване на персонализиран шрифт за емтикони от файл</string>
+    <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">Функционални клавиши (Khipro)</string>
+    <string name="settings_screen_suggestions">Предложения</string>
+    <string name="settings_category_prediction">Предвиждане &amp; обучение</string>
+    <string name="settings_category_smart_suggestions">Интелигентни предложения &amp; инструменти</string>
+    <string name="settings_category_configuration">Конфигурация</string>
+    <string name="settings_category_visuals">Визуализация &amp; преглед</string>
+    <string name="settings_category_gestures_advanced">Разширени жестове</string>
+    <string name="add_to_personal_dict_threshold">Праг на обучение</string>
+    <string name="add_to_personal_dict_threshold_times_1">Добавяне след 1 въвеждане</string>
+    <string name="add_to_personal_dict_threshold_times_many">Добавяне след %d въвеждания</string>
+    <string name="edit_blocked_words">Блокирани думи</string>
+    <string name="add_blocked_word">Блокиране на дума</string>
+    <string name="blocked_word_already_present">Думата вече е блокирана</string>
+    <string name="clear_all_blocked_words_confirmation">Сигурни ли сте, че искате да отблокирате всички думи?</string>
+    <string name="auto_correction_trigger">Автоматичната корекция е включена</string>
+    <string name="auto_correction_trigger_both">Интервал и пунктуация</string>
+    <string name="auto_correction_trigger_space">Само интервал</string>
+    <string name="auto_correction_trigger_punctuation">Само пунктуация</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts">Преки пътища за предложения на физическа клавиатура</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts_summary">Избиране на кандидати за предложения с помощта на клавишни комбинации и показване на числови значки</string>
+    <string name="physical_keyboard_shortcut_disabled">Изключено</string>
+    <string name="physical_keyboard_shortcut_alt">Alt + цифра (Alt+1, Alt+2, Alt+3)</string>
+    <string name="physical_keyboard_shortcut_ctrl">Ctrl + цифра (Ctrl+1, Ctrl+2, Ctrl+3)</string>
+    <string name="physical_keyboard_shortcut_number">Цифров клавиш (1, 2, 3 по време на писане)</string>
+    <string name="auto_correct_aggressiveness_title">Агресивност на автоматичната корекция</string>
+    <string name="auto_correct_aggressiveness_desc_1">Умерена\nКоригира автоматично само думи с много близък правопис в стандартните полета за въвеждане.</string>
+    <string name="auto_correct_aggressiveness_desc_2">Балансирана (по подразбиране)\nСтандартна увереност на корекцията в поддържаните полета за въвеждане.</string>
+    <string name="auto_correct_aggressiveness_desc_3">Агресивна\nРазширява автоматичната корекция в повече приложения и неподпомогнати текстови полета.</string>
+    <string name="auto_correct_aggressiveness_desc_4">Много агресивна\nБезусловна корекция за всяко близко съвпадение във всички полета.</string>
+    <string name="prioritize_personal_suggestions">Приоритизиране на лични &amp; научени думи</string>
+    <string name="prioritize_personal_suggestions_summary">Даване на по-висок приоритет на оценката на личния речник и научените думи по време на предвиждане на следващата дума</string>
+    <string name="suggestion_balance_title">Баланс на предложенията</string>
+    <string name="suggestion_balance_summary">Коригиране на баланса между точността на речника и личната история на писане</string>
+    <string name="suggestion_balance_desc_1">Фокусирано върху речника\nПриоритизира стандартните езикови речници; минимизира непроверените научени думи.</string>
+    <string name="suggestion_balance_desc_2">Консервативно\nЛеко предпочитание към стандартните речници с ниско усилване на личните думи.</string>
+    <string name="suggestion_balance_desc_3">Балансирано (по подразбиране)\nСтандартен баланс между речниковия запас и личните навици на писане.</string>
+    <string name="suggestion_balance_desc_4">Персонализирано\nПриоритизира думи и фрази, които въвеждате често.</string>
+    <string name="suggestion_balance_desc_5">Силно персонализирано\nСилно фаворизира научената история и личните думи пред стандартния речников запас.</string>
+    <string name="next_word_strict_ngram">Изискване на контекстно съвпадение за научени думи</string>
+    <string name="next_word_strict_ngram_summary">Предлагане на научени думи само когато контекстът на предходната дума съвпада</string>
+    <string name="immediate_auto_space">Незабавен автоматичен интервал</string>
+    <string name="immediate_auto_space_summary">Незабавно потвърждаване на интервал при избор на предложение, за да се предотврати забавяне при следващата въведена буква</string>
+    <string name="suggest_screenshots">Предлагане на скорошни екранни снимки</string>
+    <string name="suggest_screenshots_summary">Показване на наскоро направени екранни снимки като предложение</string>
+    <string name="compress_screenshots">Компресиране на предложенията за екранни снимки</string>
+    <string name="compress_screenshots_summary">Намаляване на качеството и размера на предложенията за екранни снимки за спестяване на място</string>
+    <string name="clipboard_fold_pinned">Сгъване на фиксираните елементи по подразбиране</string>
+    <string name="clear_clipboard_icon">Икона за изчистване на клипборда</string>
+    <string name="clear_clipboard_icon_bin">Кошче за боклук</string>
+    <string name="clear_clipboard_icon_sweep">Помитане / Изчистване на всичко</string>
+    <string name="clear_clipboard_icon_sweep_slanted">Наклонени линии</string>
+    <string name="clear_clipboard_icon_clipboard_slash">Контур на клипборд с наклонена черта</string>
+    <string name="clear_clipboard_icon_legacy">Класически клипборд</string>
+    <string name="clipboard_pinned">Фиксирано</string>
+    <string name="clipboard_search_hint">Търсене на клипове...</string>
+    <string name="clipboard_empty_text">Няма намерени елементи</string>
+    <string name="clipboard_item_deleted">Елементът е изтрит</string>
+    <string name="clipboard_no_search_results">Няма намерени резултати</string>
+    <string name="clear_all">Изчистване на всичко</string>
+    <string name="load_gesture_library_downloading">Изтегляне на библиотеката за жестове…</string>
+    <string name="load_gesture_library_download_success">Изтеглянето завърши! Рестартиране…</string>
+    <string name="load_gesture_library_download_failed">Изтеглянето е неуспешно: %s</string>
+    <string name="load_handwriting_plugin">Зареждане на плъгин за ръкописен текст</string>
+    <string name="load_handwriting_plugin_failed">Неуспешно зареждане на APK плъгин за ръкописен текст</string>
+    <string name="load_translation_plugin">Зареждане на плъгин за превод</string>
+    <string name="load_translation_plugin_failed">Неуспешно зареждане на APK плъгин за превод</string>
+    <string name="load_offline_ai_plugin">Офлайн AI плъгин</string>
+    <string name="load_offline_ai_plugin_summary">Предоставяне на APK плъгин за активиране на GGUF модели на устройството</string>
+    <string name="load_offline_ai_plugin_failed">Неуспешно зареждане на APK на офлайн AI плъгин</string>
+    <string name="ocr">Разпознаване на текст (OCR)</string>
+    <string name="ocr_title">Разпознаване на текст (OCR)</string>
+    <string name="ocr_settings_title">Настройки за разпознаване на текст</string>
+    <string name="load_ocr_plugin">Зареждане на OCR плъгин</string>
+    <string name="load_ocr_plugin_success">OCR плъгинът е импортиран успешно</string>
+    <string name="load_ocr_plugin_failed">Неуспешно зареждане на APK на OCR плъгин</string>
+    <string name="ocr_plugin_required_title">Изисква се OCR плъгин</string>
+    <string name="ocr_plugin_required_summary">Инсталирайте APK плъгин за разпознаване на текст, за да активирате OCR за камера и екранни снимки.</string>
+    <string name="ocr_plugin_open_settings">Отваряне на настройките за OCR</string>
+    <string name="ocr_flash_button_desc">Превключване на светкавицата на камерата</string>
+    <string name="ocr_shutter_button_desc">Заснемане на текст от камерата</string>
+    <string name="ocr_camera_permission_required">Изисква се разрешение за камерата за OCR визьор</string>
+    <string name="ocr_screenshot_load_failed">Неуспешно зареждане на изображението от екранната снимка</string>
+    <string name="ocr_no_text_detected">Не е открит текст</string>
+    <string name="ocr_keep_line_breaks">Запазване на новите редове</string>
+    <string name="ocr_keep_line_breaks_summary">Запазване на новите редове в разпознатите текстови блокове</string>
+    <string name="ocr_suggest_screenshot_text">Предлагане на извличане на текст от екранни снимки</string>
+    <string name="ocr_suggest_screenshot_text_summary">Показване на опцията за извличане на OCR текст заедно с предложенията за екранни снимки (изисква \"Предлагане на скорошни екранни снимки\" да е активирано)</string>
+    <string name="ocr_trim_whitespace">Подрязване на излишните интервали</string>
+    <string name="ocr_trim_whitespace_summary">Премахване на водещите и крайните интервали от разпознатите текстови редове</string>
+    <string name="ocr_casing_title">Главни/малки букви на текста</string>
+    <string name="ocr_casing_as_is">Както е разпознато (Оригинал)</string>
+    <string name="ocr_casing_sentence">Главна буква в началото на изречението</string>
+    <string name="ocr_casing_lower">малки букви</string>
+    <string name="ocr_casing_upper">ГЛАВНИ БУКВИ</string>
+    <string name="ocr_casing_title_case">Заглавие (Главни букви на думите)</string>
+    <string name="ocr_line_join_title">Формат на свързване на редовете</string>
+    <string name="ocr_line_join_newline">Нови редове (по подразбиране)</string>
+    <string name="ocr_line_join_space">Единичен интервал</string>
+    <string name="ocr_line_join_comma">Запетая &amp; интервал (, )</string>
+    <string name="ocr_line_join_bullet">Водещи символи (• )</string>
+    <string name="ocr_line_join_numbered">Номериран списък (1. 2. 3.)</string>
+    <string name="ocr_dehyphenate">Премахване на сричкопренасянето на прекъснати думи</string>
+    <string name="ocr_dehyphenate_summary">Повторно свързване на думи, разделени на нови редове чрез тирета</string>
+    <string name="ocr_normalize_punctuation">Нормализиране на пунктуацията &amp; кавичките</string>
+    <string name="ocr_normalize_punctuation_summary">Преобразуване на умните кавички в стандартни и коригиране на интервалите около пунктуацията</string>
+    <string name="ocr_strip_bullets">Премахване на водещите символи &amp; маркери на списъци</string>
+    <string name="ocr_strip_bullets_summary">Премахване на водещи символи, квадратчета за отметка, тирета и числа от извлечените редове</string>
+    <string name="ocr_remove_noise">Филтриране на случайни шумови символи</string>
+    <string name="ocr_remove_noise_summary">Отхвърляне на изолирани пунктуационни знаци или единични небуквени артефакти</string>
+    <string name="ocr_auto_copy">Автоматично копиране в клипборда</string>
+    <string name="ocr_auto_copy_summary">Автоматично копиране на разпознатия текст в системния клипборд при извличане</string>
+    <string name="ocr_auto_insert">Автоматично вмъкване в полето за въвеждане</string>
+    <string name="ocr_auto_insert_summary">Автоматично вмъкване на извлечения текст директно в активното текстово поле</string>
+    <string name="ocr_persist_flash">Запомняне на състоянието на светкавицата</string>
+    <string name="ocr_persist_flash_summary">Запазване на фенерчето включено или изключено през сесиите на визьора</string>
+    <string name="ocr_script_title">Скрипт за разпознаване</string>
+    <string name="ocr_script_all">Универсален (Всички скриптове: Деванагари, азиатски &amp; латиница)</string>
+    <string name="ocr_script_devanagari">Деванагари (хинди, маратхи, санскрит, непалски)</string>
+    <string name="ocr_script_latin">Латиница (английски, испански, френски и др.)</string>
+    <string name="ocr_script_chinese">Китайски</string>
+    <string name="ocr_script_japanese">Японски</string>
+    <string name="ocr_script_korean">Корейски</string>
+    <string name="ocr_plugin_category">Управление на плъгини</string>
+    <string name="ocr_permissions_category">Разрешения</string>
+    <string name="ocr_camera_permission">Разрешение за камера</string>
+    <string name="ocr_camera_permission_granted">Разрешението е дадено</string>
+    <string name="ocr_camera_permission_desc">Докоснете, за да дадете разрешение за камера за вградения визьор в клавиатурата</string>
+    <string name="ocr_text_options_category">Извличане на текст &amp; форматиране</string>
+    <string name="ocr_workflow_category">Работен процес &amp; автоматизация</string>
+    <string name="ocr_camera_category">Камера &amp; визьор</string>
+    <string name="screenshot">Екранна снимка</string>
+    <string name="ocr_extract_text_button">Извличане на текст</string>
+    <string name="handwriting">Ръкописен текст</string>
+    <string name="delete_handwriting_model">Изтриване на изтегления модел</string>
+    <string name="handwriting_model_deleted">Моделът за ръкописен текст е изтрит</string>
+    <string name="handwriting_plugin_required">Изисква се плъгин за ръкописен текст</string>
+    <string name="handwriting_plugin_summary_text">Моля, заредете библиотеката на плъгина за ръкописен текст, за да активирате разпознаването на рисунки.</string>
+    <string name="handwriting_plugin_load_button">Зареждане на плъгин</string>
+    <string name="handwriting_hint_write_here">Пишете тук</string>
+    <string name="autospace_after_emoji">Автоматичен интервал след емоджи</string>
+    <string name="autospace_after_emoji_summary">Автоматично вмъкване на интервал след емоджи при въвеждане на нова дума</string>
+    <string name="preserve_space_before_punctuation">Запазване на интервала преди пунктуация</string>
+    <string name="preserve_space_before_punctuation_summary">Да не се изтрива автоматично интервалът преди пунктуационни знаци: ]}):;!?,.</string>
+    <string name="touchpad">Сензорен панел</string>
+    <string name="text_edit">Редактиране на текст</string>
+    <string name="select_mode">Режим на избор</string>
+    <string name="pref_inline_calculator_suggestions">Вградено математическо изчисление</string>
+    <string name="pref_inline_calculator_suggestions_summary">Предлагане на изчислени резултати, докато пишете (напр. 25*4=)</string>
+    <string name="touchpad_fullscreen">Сензорен панел на цял екран</string>
+    <string name="touchpad_fullscreen_summary">Скриване на лентата с предложения и лентата с инструменти, когато режимът на сензорния панел е активен</string>
+    <string name="languages_title">Езици</string>
+    <string name="compact_number_row_in_symbols">Компактен ред с цифри в изгледа за символи</string>
+    <string name="compact_number_row_in_symbols_summary">Замяна на първия ред със символи вместо добавяне на отделен ред</string>
+    <string name="clipboard_search">Търсене в клипборда</string>
+    <string name="download">Изтегляне</string>
+    <string name="downloading">Изтегляне…</string>
+    <string name="download_failed">Изтеглянето е неуспешно</string>
+    <string name="installed">Инсталирано</string>
+    <string name="voice_input_title">Гласово въвеждане</string>
+    <string name="pref_voice_language_title">Език за разпознаване на глас</string>
+    <string name="voice_lang_follow_keyboard">Следване на езика на клавиатурата</string>
+    <string name="voice_lang_auto_detect">Автоматично откриване на говоримия език</string>
+    <string name="voice_command_executed">Гласовата команда е изпълнена</string>
+    <string name="voice_status_connecting">Свързване с речевия двигател…</string>
+    <string name="voice_status_listening">Слушам… говорете сега</string>
+    <string name="voice_status_processing">Обработка…</string>
+    <string name="voice_action_done">Готово</string>
+    <string name="voice_provider_title">Доставчик на гласово въвеждане</string>
+    <string name="voice_provider_summary">Избор на начина на обработка на гласовото диктуване</string>
+    <string name="voice_provider_offline">Офлайн гласово въвеждане (Плъгин)</string>
+    <string name="voice_provider_online">Онлайн AI гласово въвеждане</string>
+    <string name="voice_provider_third_party">Системно / Гласово въвеждане от трета страна</string>
+    <string name="voice_provider_none">Изключено</string>
+    <string name="voice_provider_none_summary">Изключване на гласовото въвеждане и скриване на клавиша за микрофон</string>
+    <string name="voice_third_party_app_title">Приложение за гласово въвеждане</string>
+    <string name="voice_third_party_system_default">Системно по подразбиране (Автоматично откриване)</string>
+    <string name="voice_open_system_settings">Управление на екранните клавиатури</string>
+    <string name="voice_open_system_settings_summary">Активиране или конфигуриране на инсталирани приложения за гласово въвеждане в настройките на Android</string>
+    <string name="voice_app_not_enabled">Приложението за гласово въвеждане е инсталирано, но не е активирано. Активирайте го в Настройки на Android → Екранна клавиатура.</string>
+    <string name="voice_no_app_found">Няма намерено приложение за гласово въвеждане. Инсталирайте приложение като FUTO Voice Input или активирайте Офлайн глас в настройките на LeanType.</string>
+    <string name="floating">Плаващ</string>
+    <string name="proofread">Коректура</string>
+    <string name="api_error_rate_limit">Достигнат е лимитът на заявките. Моля, изчакайте малко и опитайте отново.</string>
+    <string name="api_error_service_unavailable">Услугата е временно недостъпна. Моля, опитайте отново по-късно.</string>
+    <string name="gemini_api_key_title">Gemini API ключ</string>
+    <string name="gemini_api_key_summary">Въведете вашия Google Gemini API ключ за коректура</string>
+    <string name="gemini_api_key_hint">Въведете API ключ</string>
+    <string name="get_api_key">Вземете API ключ</string>
+    <string name="gemini_model_title">Gemini модел</string>
+    <string name="gemini_model_summary">Изберете AI модела за коректура</string>
+    <string name="gemini_api_key_valid">API ключът е валиден!</string>
+    <string name="ai_provider_title">AI доставчик</string>
+    <string name="ai_provider_summary">Избор на AI услуга за коректура</string>
+    <string name="ai_provider_gemini">Google Gemini</string>
+    <string name="split_toolbar">Разделена лента с инструменти</string>
+    <string name="split_toolbar_summary">Разделяне на предложенията от лентата с инструменти</string>
+    <string name="auto_span_toolbar_keys">Автоматично разтягане на клавишите на лентата с инструменти</string>
+    <string name="auto_span_toolbar_keys_summary">Разширяване на клавишите на лентата с инструменти, за да запълнят наличното свободно пространство</string>
+    <string name="show_download_button_in_toolbar">Показване на бутон за изтегляне в лентата с инструменти</string>
+    <string name="show_download_button_in_toolbar_summary">Показване на икона за изтегляне на речник в лентата с предложения, когато липсва основният речник</string>
+    <string name="ai_provider_huggingface">Groq</string>
+    <string name="ai_provider_openai">Съвместим с HF/OpenAI</string>
+    <string name="huggingface_token_title">API токен</string>
+    <string name="huggingface_token_summary">Въведете вашия HuggingFace или съвместим с OpenAI API ключ</string>
+    <string name="groq_token_title">API токен</string>
+    <string name="groq_token_summary">Въведете вашия Groq API ключ</string>
+    <string name="groq_token_hint">Въведете API ключ</string>
+    <string name="huggingface_token_hint">Въведете API ключ</string>
+    <string name="get_groq_key">Вземете Groq ключ</string>
+    <string name="get_huggingface_key">Вземете API токен</string>
+    <string name="huggingface_no_token">API токенът не е зададен. Отидете в Настройки → AI интеграция.</string>
+    <string name="huggingface_model_title">Модел</string>
+    <string name="huggingface_model_summary">Изберете Groq модел</string>
+    <string name="huggingface_model_hint">име-на-модел</string>
+    <string name="huggingface_no_model">Няма конфигуриран модел. Отидете в Настройки → AI интеграция.</string>
+    <string name="huggingface_endpoint_title">API крайна точка</string>
+    <string name="huggingface_endpoint_summary">URL адрес на API крайната точка</string>
+    <string name="huggingface_endpoint_hint">https://api.groq.com/openai/v1/chat/completions</string>
+    <string name="insecure_connection_blocked">Несигурна HTTP връзка е блокирана. Активирайте \'Разрешаване на несигурни връзки\' в AI настройките.</string>
+    <string name="ai_allow_insecure_connections_title">Разрешаване на несигурни връзки</string>
+    <string name="ai_allow_insecure_connections_summary">Разрешаване на HTTP връзки и игнориране на грешки в SSL сертификатите. Предупреждение: излага въвежданите данни на подслушване в локалната мрежа.</string>
+    <string name="backup_category_layouts">Оформления</string>
+    <string name="backup_category_theme">Тема &amp; персонализирани фонове</string>
+    <string name="backup_category_clipboard">История на клипборда</string>
+    <string name="backup_category_general">Общи настройки</string>
+    <string name="backup_select_items">Изберете елементи за включване:</string>
+    <string name="offline_keep_model_loaded_title">Запазване на модела зареден</string>
+    <string name="offline_keep_model_loaded_summary">Запазване на офлайн AI модела в паметта, за да се избегне забавяне при презареждане (използва повече RAM)</string>
+    <string name="translate">Превод</string>
+    <string name="translate_error">Преводът е неуспешен: %s</string>
+    <string name="translate_no_text">Няма текст за превод</string>
+    <string name="translate_target_language_title">Целеви език за превод</string>
+    <string name="translate_target_language_summary">Изберете езика, на който да се преведе</string>
+    <string name="translate_model_title">Модел за превод</string>
+    <string name="translate_model_summary">Изберете AI модела за превод. Оставете празно, за да използвате модела за коректура.</string>
+    <string name="voice_model_title">Гласов модел</string>
+    <string name="voice_model_summary">Изберете AI модела за гласова транскрипция</string>
+    <string name="plugins_title">Плъгини</string>
+    <string name="translation_settings_title">Превод</string>
+    <string name="translation_engine_title">Двигател за превод</string>
+    <string name="translation_engine_summary">Изберете бекенд за превод (Плъгин или AI)</string>
+    <string name="pref_translation_mode_title">Режим на превод</string>
+    <string name="pref_translation_mode_auto">Автоматичен (Първо офлайн, онлайн като резерва)</string>
+    <string name="pref_translation_mode_offline_only">Само офлайн (ML Kit модели на устройството)</string>
+    <string name="pref_translation_mode_online_only">Само онлайн (Google Web)</string>
+    <string name="offline_translation_models_title">Офлайн модели за превод</string>
+    <string name="offline_translation_models_summary">Изтегляне и управление на езикови модели на устройството (~30 MB всеки)</string>
+    <string name="translation_model_not_downloaded">Офлайн моделът не е изтеглен. Изтеглете го в Настройки → Превод.</string>
+    <string name="translation_specific_model_not_downloaded">Моделът %s не е изтеглен. Изтеглете го в Настройки → Превод.</string>
+    <string name="translation_switching_to_ai">Моделът %s не е намерен в плъгина. Превключване към AI…</string>
+    <string name="translation_plugin_fallback_to_ai">Плъгинът е недостъпен. Превключване към AI…</string>
+    <string name="translate_source_language_title">Изходен език за превод</string>
+    <string name="translate_source_language_summary">Изберете изходния език или автоматично откриване</string>
+    <string name="translate_language_auto">Автоматично откриване</string>
+    <string name="translate_language_keyboard">По подразбиране</string>
+    <string name="translate_language_keyboard_short">По подразбиране</string>
+    <string name="toolbar_keys_alignment">Подравняване на клавишите на лентата с инструменти</string>
+    <string name="toolbar_keys_alignment_summary">Подравняване на клавишите в лентата с инструменти и лентата на клипборда</string>
+    <string name="toolbar_keys_alignment_left">Ляво</string>
+    <string name="toolbar_keys_alignment_center">Център</string>
+    <string name="toolbar_keys_alignment_right">Дясно</string>
+    <string name="toolbar_long_press_hint">Показване на подсказки при дълго натискане</string>
+    <string name="toolbar_long_press_hint_summary">Показване на подсказки върху клавишите на лентата с инструменти, които имат действие при дълго натискане</string>
+    <string name="prefs_popup_keys_vertical_offset">Позиция на изскачащия прозорец при дълго натискане</string>
+    <string name="prefs_narrow_key_gaps_level">Ниво на стеснение</string>
+    <string name="prefs_use_system_emoji">Използване на системния шрифт за емоджи</string>
+    <string name="prefs_use_system_emoji_summary">Използване на системния шрифт за емоджи в настройките и търсенето (рестартира приложението)</string>
+    <string name="edit">Редактиране</string>
+    <string name="add_custom_layout">Добавяне на персонализирано оформление</string>
+    <string name="layout_custom1">Персонализирано оформление 1</string>
+    <string name="layout_custom2">Персонализирано оформление 2</string>
+    <string name="layout_custom3">Персонализирано оформление 3</string>
+    <string name="layout_custom4">Персонализирано оформление 4</string>
+    <string name="layout_custom5">Персонализирано оформление 5</string>
+    <string name="prefs_keypress_vibration_amplitude_settings">Сила на вибрацията при натискане на клавиш</string>
+    <string name="prefs_keypress_sound_style_settings">Стил на звука при натискане на клавиш</string>
+    <string name="prefs_keypress_sound_style_system">Система по подразбиране</string>
+    <string name="prefs_keypress_sound_style_dialog_title">Стил на звука при натискане на клавиш</string>
+    <string name="sound_packs_title">Аудио при натискане на клавиш</string>
+    <string name="prefs_sound_acoustics_category">Акустика &amp; възпроизвеждане</string>
+    <string name="prefs_sound_pitch_scale">Изместване на височината на тона</string>
+    <string name="prefs_sound_random_pitch">Случайна вариация на височината на тона</string>
+    <string name="prefs_sound_random_pitch_summary">Фини микровариации на височината на тона при всяко натискане за предотвратяване на умората от повтарящо се аудио</string>
+    <string name="prefs_sound_stereo_pan">Пространствено стерео панорамиране</string>
+    <string name="prefs_sound_stereo_pan_summary">Панорамира аудиото наляво или надясно въз основа на позицията на клавиша в клавиатурата</string>
+    <string name="prefs_sound_dynamic_velocity">Динамична скорост на писане</string>
+    <string name="prefs_sound_dynamic_velocity_summary">Фино акцентира върху силата на звука по време на бързи серии от писане</string>
+    <string name="prefs_sound_system_category">Система &amp; профили</string>
+    <string name="prefs_sound_mute_in_silent">Заглушаване в тих/вибриращ режим</string>
+    <string name="prefs_sound_mute_in_silent_summary">Потискане на звука при натискане на клавиш, когато звъненето на устройството е настроено на тихо или вибрация</string>
+    <string name="prefs_sound_mute_in_dnd">Заглушаване в режим \"Не безпокойте\"</string>
+    <string name="prefs_sound_mute_in_dnd_summary">Потискане на звука при натискане на клавиш, когато е активен режим \"Не безпокойте\"</string>
+    <string name="prefs_sound_play_over_bluetooth">Възпроизвеждане на персонализирани звуци чрез Bluetooth</string>
+    <string name="prefs_sound_play_over_bluetooth_summary">Възпроизвеждане на аудио от персонализирани звукови пакети чрез Bluetooth устройства. Когато е изключено, се връща към системните щраквания, за да се избегне прекъсване на автомобилните радиа или възпроизвеждането на мултимедия.</string>
+    <string name="prefs_sound_balance_category">Баланс на звука на клавишите</string>
+    <string name="prefs_sound_vol_space">Сила на звука на интервала</string>
+    <string name="prefs_sound_vol_delete">Сила на звука на backspace</string>
+    <string name="prefs_sound_vol_enter">Сила на звука на клавиша Enter</string>
+    <string name="prefs_sound_vol_modifiers">Сила на звука на модификаторите (Shift &amp; символи)</string>
+    <string name="user_dict_clear_all_confirmation">Сигурни ли сте, че искате да изчистите всички думи от този речник?</string>
+    <string name="key_border_radius">Радиус на ъглите на клавишите</string>
+    <string name="key_border_radius_functional">Радиус на ъглите на функционалните клавиши</string>
+    <string name="key_border_radius_action">Радиус на ъглите на клавиша за действие</string>
+    <string name="key_preview_width_scale">Ширина на изскачащия прозорец на клавиша</string>
+    <string name="key_preview_height_scale">Височина на изскачащия прозорец на клавиша</string>
+    <string name="key_preview_radius">Радиус на ъглите на изскачащия прозорец на клавиша</string>
+    <string name="theme_name_mint_and_pink">Мента и розово</string>
+    <string name="theme_name_leanbitlab_light">LeanBitLab Light</string>
+    <string name="theme_name_leanbitlab_dark">LeanBitLab Dark</string>
+    <string name="sponsor_dialog_title">Спонсорирайте този проект</string>
+    <string name="sponsor_dialog_message">Този проект е изцяло задвижван от общността и разчита на дарения, за да поддържа разработката активна. Ако намирате тази клавиатура за полезна, моля, обмислете спонсориране!</string>
+    <string name="sponsor_dialog_never_show_again">Никога повече да не се показва</string>
+    <string name="sponsor_dialog_not_now">Не сега</string>
+    <string name="about_features_link">Към FEATURES.md</string>
+    <string name="about_features_link_description">Списък с основните функции и ръководство за клавиатурата</string>
+    <string name="settings_screen_updates">Актуализации</string>
+    <string name="updates_check_title">Проверка за актуализации</string>
+    <string name="updates_checking">Проверка за актуализации…</string>
+    <string name="updates_up_to_date">Използвате най-новата версия</string>
+    <string name="updates_auto_check_title">Автоматична проверка за актуализации</string>
+    <string name="updates_auto_check_summary">Периодична проверка за нови издания във фонов режим</string>
+    <string name="updates_frequency_title">Честота на проверка</string>
+    <string name="updates_support_title">Подкрепа за разработката</string>
+    <string name="updates_support_summary" formatted="false">LeanType е 100% безплатен, с отворен код и независим. Вашата подкрепа директно ни помага да продължим активната разработка!</string>
+    <string name="updates_github_sponsor_title">GitHub Sponsors</string>
+    <string name="updates_github_sponsor_desc">Спонсорирайте месечно или еднократно чрез GitHub Sponsors</string>
+    <string name="updates_opencollective_title">Дарете в Open Collective</string>
+    <string name="updates_opencollective_desc">Подкрепете нашата разработка с отворен код чрез Open Collective</string>
+    <string name="updates_community_title">Общност &amp; социални мрежи</string>
+    <string name="updates_community_summary">Присъединете се към нашите официални канали за актуализации, обратна връзка и дискусии</string>
+    <string name="social_website">Уебсайт</string>
+    <string name="social_telegram">Telegram</string>
+    <string name="social_reddit">Reddit</string>
+    <string name="social_x">X</string>
+    <string name="social_youtube">YouTube</string>
+    <string name="libraries_hub_title">Библиотеки</string>
+    <string name="libraries_hub_emoji_title">Библиотеки с емоджи</string>
+    <string name="libraries_hub_handwriting_title">Плъгин за ръкописно въвеждане</string>
+    <string name="pref_handwriting_language_title">Език за ръкописно въвеждане</string>
+    <string name="handwriting_lang_follow_keyboard">Следване на езика на клавиатурата</string>
+    <string name="libraries_status_active">Активен</string>
+    <string name="libraries_status_not_installed">Не е инсталиран</string>
+    <string name="log_options_title">Опции за дневника</string>
+    <string name="save_log_to_file">Запазване във файл</string>
+    <string name="clear_log">Изчистване на дневника</string>
+    <string name="share_log">Споделяне на дневника</string>
+    <string name="log_cleared">Дневникът е изчистен</string>
+    <string name="direct_ime_switch_title">Директно превключване към целеви IME</string>
+    <string name="direct_ime_switch_summary">Метод на въвеждане, към който да се превключи директно при използване на опцията за персонализиран код на клавиш</string>
+    <string name="direct_ime_switch_none">Няма</string>
+    <string name="app_language_title">Език на приложението</string>
+    <string name="app_language_summary">Промяна на езика на екрана с настройки и интерфейса на клавиатурата</string>
+    <string name="app_language_system">Система по подразбиране</string>
+    <string name="settings_screen_ai_integration">AI интеграция</string>
+    <string name="custom_ai_keys_title">Персонализирани AI клавиши</string>
+    <string name="custom_ai_keys_summary">Персонализирайте номерираните клавиши на лентата с инструменти със собствени подкани (prompts)</string>
+    <string name="space_swipe_touchpad_mode_entry">Режим на сензорен панел</string>
+    <string name="touchpad_sensitivity">Чувствителност на сензорния панел</string>
+    <string name="force_auto_caps_title">Принудителна автоматична капитализация</string>
+    <string name="force_auto_caps_summary">Принудително изписване с главна буква в началото на изреченията във всички текстови полета, с изключение на паролите</string>
+    <string name="toolbar_only_with_hw_keyboard">Показване само на лентата с инструменти при физическа клавиатура</string>
+    <string name="toolbar_only_with_hw_keyboard_summary">Все още трябва да активирате показването на виртуална клавиатура в системните настройки</string>
+    <string name="auto_show_toolbar_open">Автоматично показване на лентата с инструменти при отваряне</string>
+    <string name="auto_show_toolbar_select">Автоматично показване на лентата с инструменти при избор</string>
+    <string name="auto_show_toolbar_select_summary">Показване на лентата с инструменти при избор на текст</string>
+    <string name="auto_show_toolbar_no_suggestions">Автоматично показване на лентата с инструменти, когато няма предложения</string>
+    <string name="auto_show_toolbar_no_suggestions_summary">Показване на лентата с инструменти, когато няма налични предложения за думи</string>
+    <string name="auto_hide_pinned_keys">Автоматично скриване на фиксираните клавиши</string>
+    <string name="auto_hide_pinned_keys_summary">Скриване на фиксираните клавиши, когато лентата с инструменти е разгъната</string>
+    <string name="remember_toolbar_state">Запомняне на състоянието на лентата с инструменти</string>
+    <string name="remember_toolbar_state_summary">Запазване на лентата с инструменти разгъната или свита между сесиите и по време на писане</string>
+    <string name="close_translate_language_selector">Затваряне на селектора на език</string>
+    <string name="offline_model_title">Офлайн модел</string>
+    <string name="offline_model_summary">Управление на локален LLM</string>
+    <string name="offline_max_tokens_title">Макс. токени за офлайн AI</string>
+    <string name="offline_max_tokens_custom_option">Персонализирано…</string>
+    <string name="offline_max_tokens_custom_desc">Персонализирано (%1$d токена)</string>
+    <string name="offline_temp_title">Температура</string>
+    <string name="offline_top_p_title">Top-P (Nucleus Sampling)</string>
+    <string name="offline_top_k_title">Top-K</string>
+    <string name="offline_min_p_title">Min-P</string>
+    <string name="offline_show_thinking_title">Показване на мисленето</string>
+    <string name="offline_show_thinking_summary">Показване на процеса на разсъждение и вътрешните токени на мислене, ако моделът ги генерира</string>
+    <string name="cloud_ai_max_tokens_title">Макс. токени за облачен AI</string>
+    <string name="cloud_ai_max_tokens_summary">Максимална дължина на генерираните от AI отговори</string>
+    <string name="cloud_ai_max_tokens_custom_option">Персонализирано…</string>
+    <string name="cloud_ai_max_tokens_custom_desc">Персонализирано (%1$d токена)</string>
+    <string name="image_pasting_not_supported">Това приложение не поддържа поставяне на изображения</string>
+    <string name="clear_emoji_history_title">Изчистване на историята на емоджитата</string>
+    <string name="floating_keyboard_drag_handle">Плъзнете за преместване на клавиатурата</string>
+    <string name="floating_keyboard_resize_handle">Плъзнете за преоразмеряване на клавиатурата</string>
+    <string name="floating_keyboard_dock_handle">Закотвяне на клавиатурата</string>
+    <string name="remember_floating_keyboard_title">Запомняне на плаващия режим</string>
+    <string name="remember_floating_keyboard_summary">Повторно отваряне на клавиатурата в плаващ режим, когато писането започне отново, ако последния път е била плаваща</string>
+    <string name="persist_text_edit_mode_title">Запазване на режима за редактиране на текст</string>
+    <string name="persist_text_edit_mode_summary">Да не се излиза от режима за редактиране на текст, когато въвеждането приключи</string>
+    <string name="disable_multi_word_suggestions_title">Деактивиране на предложенията с множество думи</string>
+    <string name="disable_multi_word_suggestions_summary">Предотвратяване на предложения, които се състоят от множество комбинирани думи (препоръчително за турски)</string>
+    <string name="upgrade">Надграждане</string>
+    <string name="dictionary_update_available">Налична е актуализация</string>
+    <string name="dictionary_source_title">Хранилище за речници</string>
+    <string name="dictionary_source_summary">Разглеждайте или изтегляйте речници директно във вашия браузър</string>
+    <string name="text_expander_title">Разширител на текст</string>
+    <string name="text_expander_enable_title">Активиране на разширителя на текст</string>
+    <string name="text_expander_enable_summary">Автоматично разгъване на преки пътища при интервал или пунктуация нативно и сигурно.</string>
+    <string name="text_expander_immediate_title">Незабавно разгъване</string>
+    <string name="text_expander_immediate_summary">Незабавно разгъване на преки пътища без натискане на интервал.</string>
+    <string name="text_expander_backspace_undo_title">Backspace отменя разгъването</string>
+    <string name="text_expander_backspace_undo_summary">Връщане на разгънатия текст обратно към прекия път при натискане на backspace.</string>
+    <string name="text_expander_custom_shortcuts_title">Персонализирани преки пътища</string>
+    <string name="text_expander_add_shortcut">Добавяне на пряк път</string>
+    <string name="text_expander_edit_shortcut">Редактиране на пряк път</string>
+    <string name="text_expander_prefix_title">Префикс (по избор)</string>
+    <string name="text_expander_shortcut_title">Пряк път (напр. \'brb\')</string>
+    <string name="text_expander_regex_pattern_title">Regex шаблон</string>
+    <string name="text_expander_regex_title">Регулярен израз</string>
+    <string name="text_expander_regex_invalid">⚠️ Невалиден шаблон на регулярен израз</string>
+    <string name="text_expander_template_title">Разгъване на шаблон</string>
+    <string name="text_expander_template_hint" formatted="false">Веднага се връщам! или Моят имейл е %clipboard%</string>
+    <string name="text_expander_quick_placeholders_title">Бързи заместители (докоснете за вмъкване при курсора):</string>
+    <string name="custom_ai_keys_what_are_keywords">Какво са ключовите думи?</string>
+    <string name="custom_ai_keys_keywords_description">Ключовите думи (като #proofread или #summarize) действат като бързи инструкции за AI. Изберете ги при конфигуриране на клавиш, за да дефинирате поведението му. Също така трябва да добавите собствена персонализирана подкана (prompt), за да създадете клавиша.</string>
+    <string name="custom_ai_keys_show_tags_title">Показване на тагове на клавиатурата</string>
+    <string name="custom_ai_keys_show_tags_summary">Когато е активирано, персонализираните тагове ще се показват като тематични капсули в лентата с инструменти на клавиатурата вместо иконата по подразбиране за AI.</string>
+    <string name="custom_ai_keys_not_configured">Не е конфигурирано</string>
+    <string name="custom_ai_keys_configure_title">Конфигуриране на клавиш %1$d</string>
+    <string name="custom_ai_keys_config_instruction">Изберете ключови думи, за да дефинирате поведението, и ги комбинирайте с вашите персонализирани инструкции.\n\nПример: Изберете #editor и въведете \"Преведи на френски\", за да създадете специализиран клавиш за превод.\n\nЗабележка: Трябва да предоставите както персонализирана подкана, така и да изберете поне една ключова дума, за да запазите.</string>
+    <string name="custom_ai_keys_prompt_label">Персонализирана подкана за клавиш %1$d</string>
+    <string name="custom_ai_keys_tag_label">Таг / Етикет (напр. \'Френски\', \'Граматика\', \'Пренаписване\')</string>
+    <string name="custom_ai_keys_selected_functions">Избрани функции за ключови думи:</string>
+    <string name="settings_category_window_modes">Режими на прозорец &amp; плаващ</string>
+    <string name="settings_category_key_appearance">Външен вид на клавишите &amp; подсказки</string>
+    <string name="app_quirks_title">Профили на приложения</string>
+    <string name="app_quirks_summary">Поведение на клавиатурата за всяко приложение, уеб съвместимост и автоматично инкогнито</string>
+    <string name="app_quirks_force_web_editor">Съвместимост с уеб редактор</string>
+    <string name="app_quirks_force_web_editor_summary">Принудително използване на уеб-безопасен backspace, пакетна синхронизация и заобикаляне на кеша за текстови полета</string>
+    <string name="app_quirks_force_incognito">Автоматично инкогнито</string>
+    <string name="app_quirks_force_incognito_summary">Никога да не се научават въведените думи или записва история при писане в това приложение</string>
+    <string name="app_quirks_force_non_incognito">Принудително не-инкогнито</string>
+    <string name="app_quirks_force_non_incognito_summary">Замяна на флаговете за инкогнито (като IME_FLAG_NO_PERSONALIZED_LEARNING) за активиране на нормални предложения и обучение</string>
+    <string name="app_quirks_strip_no_enter">Премахване на флага No-Enter</string>
+    <string name="app_quirks_strip_no_enter_summary">Показване на клавиша за действие, дори когато приложението задава IME_FLAG_NO_ENTER_ACTION (напр. Pixel Launcher)</string>
+    <string name="app_quirks_enter_action">Замяна на клавиша за действие</string>
+    <string name="app_quirks_enter_action_default">Система по подразбиране</string>
+    <string name="app_quirks_enter_action_none">Принудителен нов ред (None)</string>
+    <string name="app_quirks_enter_action_send">Принудително изпращане</string>
+    <string name="app_quirks_enter_action_search">Принудително търсене</string>
+    <string name="app_quirks_enter_action_go">Принудително преминаване</string>
+    <string name="app_quirks_enter_action_next">Принудително следващ</string>
+    <string name="app_quirks_enter_action_done">Принудително готово</string>
+    <string name="app_quirks_badge_web">Уеб</string>
+    <string name="app_quirks_badge_incognito">Инкогнито</string>
+    <string name="app_quirks_badge_non_incognito">Не-инкогнито</string>
+    <string name="app_quirks_badge_action">Действие</string>
+    <string name="app_quirks_badge_no_enter">Премахване на No-Enter</string>
+    <string name="app_quirks_badge_default">Профил по подразбиране</string>
+    <string name="app_quirks_filter_configured">Само конфигурирани</string>
+    <string name="app_quirks_reset_default">Нулиране до подразбиране</string>
+    <string name="app_quirks_force_direct_commit">Принудително директно потвърждаване на текст</string>
+    <string name="app_quirks_force_direct_commit_summary">Заобикаляне на съставящите spans и директно потвърждаване на символите към входната връзка (поправя счупените text watchers)</string>
+    <string name="app_quirks_allow_symbol_composing">Разрешаване на съставяне на символи</string>
+    <string name="app_quirks_allow_symbol_composing_summary">Запазване на символи като долни черти вътре в съставяите думи вместо незабавно потвърждаване (поправя полетата за променливи на Tasker)</string>
+    <string name="app_quirks_disable_auto_space">Деактивиране на автоматичните интервали</string>
+    <string name="app_quirks_disable_auto_space_summary">Никога да не се вмъкват автоматични интервали преди или след пунктуация и символи</string>
+    <string name="app_quirks_badge_direct_commit">Директно въвеждане</string>
+    <string name="app_quirks_badge_symbol_composing">Символи в думата</string>
+    <string name="app_quirks_badge_no_auto_space">Без автоинтервал</string>
+    <string name="app_quirks_allow_type_null">Разрешаване в нередактируеми полета</string>
+    <string name="app_quirks_allow_type_null_summary">Запазване на клавиатурата налична, дори когато приложението не указва редактируемо текстово поле (InputType.TYPE_NULL)</string>
+    <string name="app_quirks_badge_allow_type_null">TYPE_NULL</string>
+    <string name="app_quirks_autocorrect_title">Автоматична корекция</string>
+    <string name="app_quirks_autocorrect_default">Следване на глобалните настройки</string>
+    <string name="app_quirks_autocorrect_enable">Винаги активирано</string>
+    <string name="app_quirks_autocorrect_disable">Винаги деактивирано</string>
+    <string name="app_quirks_badge_autocorrect_on">Авто-корекция ВКЛ</string>
+    <string name="app_quirks_badge_autocorrect_off">Авто-корекция ИЗКЛ</string>
+<string name="suggestions_count_in_strip">Брой предложения</string>
+    <string name="suggestions_count_in_strip_summary">Колко предложени думи да се показват едновременно в лентата с предложения</string>
+    <string name="prefs_physical_keyboard_layout">Оформление на физическата клавиатура</string>
+    <string name="prefs_physical_keyboard_layout_summary">Изберете оформление за външни хардуерни клавиатури (напр. БДС, QWERTY, Dvorak)</string>
+    <string name="physical_keyboard_layout_match_soft">Съответствие с екранната клавиатура (Авто)</string>
+    <string name="physical_keyboard_layout_system_default">По подразбиране от системата</string>
+    <string name="delete_swipe_word_by_word">Изтриване дума по дума</string>
+    <string name="delete_swipe_word_by_word_summary">Избиране и изтриване на цели думи при плъзгане наляво от клавиша за изтриване</string>
+    <string name="download_dictionary_for_language">Изтегляне на речник за %1$s</string>
+    <string name="download_dictionary_prompt_description">Докоснете, за да изтеглите речник за подсказки и въвеждане с жестове</string>
+    <string name="download_dictionary_chip">Изтегляне на речник</string>
+    <string name="pref_animation_speed_scale">Мащаб на анимацията</string>
+    <string name="pref_animation_speed_scale_summary">Контролира продължителността на изскачащите анимации и преходите на екрана</string>
+    <string name="animation_speed_off">Изкл. (Незабавно)</string>
+    <string name="layout_editing">Редактиране на текст (стандартно)</string>
+    <string name="layout_editing_classic">Редактиране на текст (класическо)</string>
+    <string name="layout_editing_gboard">Редактиране на текст (Gboard)</string>
+    <string name="background_blur">Размазване на фона</string>
+    <string name="background_blur_summary">Прилагане на ефект на размазване към фоновото изображение или тапета</string>
+    <string name="use_system_wallpaper">Използване на системния тапет</string>
+    <string name="use_system_wallpaper_summary">Използване на текущия тапет на началния екран като фон</string>
+    <string name="system_wallpaper_restricted">Достъпът до системния тапет е ограничен в тази версия на Android. Моля, изберете изображение ръчно чрез \"Задаване на фоново изображение\".</string>
+    <string name="blur_off">Изкл.</string>
+    <string name="blur_radius">Размазване: %d</string>
+    <string name="user_dict_sort_title">Сортиране по</string>
+    <string name="user_dict_sort_alphabetical">По азбучен ред</string>
+    <string name="user_dict_sort_last_added">Последно добавени</string>
+    <string name="user_dict_sort_oldest">Най-стари</string>
+    <string name="show_vertical_down_space_swipe">Жест за плъзгане надолу по интервала</string>
+    <string name="toolbar_swipe_up_gesture">Жест за плъзгане нагоре по лентата с инструменти</string>
+    <string name="toolbar_swipe_down_gesture">Жест за плъзгане надолу по лентата с инструменти</string>
+    <string name="toolbar_swipe_more_suggestions_entry">Още предложения</string>
+    <string name="vertical_swipe_threshold">Праг за вертикално плъзгане</string>
+    <string name="vertical_swipe_threshold_summary">Разстояние, необходимо за задействане на вертикални жестове върху интервала и лентата с инструменти</string>
+
+    <string name="caps_control_on">Вкл.</string>
+    <string name="caps_control_off">Изкл.</string>
+    <string name="caps_control_paused_auto_cap">Запазено като включено; изисква авт. главни букви</string>
+    <string name="caps_control_no_uppercase">Запазено като включено; този език няма главни букви</string>
+<string name="glide_typing_no_dict_warning_title">Необходим е речник за въвеждане чрез плъзгане</string>
+    <string name="glide_typing_no_dict_warning_summary">Въвеждането чрез плъзгане не може да разпознава думи без инсталиран речник. Моля, изтеглете или импортирайте речник за вашия език.</string>
+    <string name="glide_typing_no_dict_warning_toast">Въвеждането чрез плъзгане изисква речник. Изтеглете го в настройките на речника.</string>
+    <string name="download_dictionaries_button">Изтегляне на речник</string>
+    <string name="pref_voice_auto_retry_title">Автоматично повторение при неуспешно гласово въвеждане</string>
+    <string name="pref_voice_auto_retry_summary">Автоматично повторение на транскрипцията при временен срив на мрежата</string>
+    <string name="voice_no_internet_warning">Няма връзка с интернет</string>
+    <string name="voice_retry_button">Повтори</string>
+    <string name="select_color_strip_background">Фон на лентата с инструменти</string>
+    <string name="select_color_toolbar_key">Икони на лентата с инструменти</string>
+    <string name="welcome_tagline">Вашата поверителна, персонализирана клавиатура</string>
+    <string name="setup_step_previous">Назад</string>
+    <string name="setup_step3_title_languages">Избор на език и въвеждане</string>
+    <string name="setup_step3_instruction_languages">Конфигурирайте вашите езици за писане.</string>
+    <string name="setup_typing_languages_title">Езици за писане</string>
+    <string name="setup_enabled_languages_title">Активирани езици:</string>
+    <string name="setup_choose_languages_button">Избор на езици</string>
+    <string name="setup_step4_title_libraries">Библиотеки</string>
+    <string name="setup_step4_instruction_libraries">Изтеглете библиотеки за емоджи и жестове за по-добро писане и предложения.</string>
+    <string name="setup_enable_gesture_typing">Активиране на въвеждане с жестове</string>
+    <string name="setup_gesture_typing_summary">Плъзгайте през клавишите за въвеждане на думи</string>
+    <string name="setup_step5_title_offline_ai">Интеграция на офлайн AI</string>
+    <string name="setup_step5_instruction_offline_ai">Конфигурирайте локални GGUF AI модели за редакция и превод без интернет.</string>
+    <string name="setup_step5_title_cloud_ai">Интеграция на AI</string>
+    <string name="setup_step5_instruction_cloud_ai">Конфигурирайте облачни AI услуги (съвместими с Groq, Gemini или OpenAI) за интелигентна редакция и пренаписване.</string>
+    <string name="setup_offline_ai_plugin_active">Добавката е активна (версия %s)</string>
+    <string name="setup_offline_ai_plugin_needed">Изисква се за GGUF изпълнение на устройството - докоснете за изтегляне или зареждане</string>
+    <string name="setup_gguf_model_title">GGUF модел (.gguf)</string>
+    <string name="setup_gguf_model_summary">По избор - изберете локален GGUF модел файл</string>
+    <string name="setup_remove_model">Премахване на модела</string>
+    <string name="setup_remove_model_summary">Освобождаване на модела и изчистване на избора</string>
+    <string name="setup_offline_lite_active">Активно издание Offline Lite.
+Без фонов AI или мрежов трафик.</string>
+    <string name="setup_step6_title_screenshots">Предложения за екранни снимки</string>
+    <string name="setup_step6_instruction_screenshots">Предлагане на скорошни екранни снимки в лентата за предложения. Забележка: Това разрешение също така позволява запазване на екранни снимки в клипборда.</string>
+    <string name="setup_step7_title_height">Височина на клавиатурата</string>
+    <string name="setup_step7_instruction_height" formatted="false">Регулирайте височината на клавиатурата. Препоръчително: 77% за по-квадратни клавиши, 100% за по-високи клавиши.</string>
+    <string name="setup_step0_headline">Добре дошли в по-добро изживяване при писане</string>
+    <string name="setup_step0_subtitle">LeanType е създаден от основата с фокус върху поверителността, скоростта и дълбоката персонализация.</string>
+    <string name="setup_step0_feature1_title" formatted="false">100% Поверителна и сигурна</string>
+    <string name="setup_step0_feature1_desc">Без телеметрия, мрежово проследяване или облачни логове. Вашето писане остава само на устройството ви.</string>
+    <string name="setup_step0_feature2_title">Дълбоко персонализирана</string>
+    <string name="setup_step0_feature2_desc">Персонализирайте подредби, теми, размери, жестове и многоезично писане според вашите предпочитания.</string>
+    <string name="setup_step0_feature3_title">Умна продуктивност</string>
+    <string name="setup_step0_feature3_desc">Бързи предложения за думи, мениджър на клипборда, гласово въвеждане и богати преки пътища за редактиране.</string>
+    <string name="text_expander_no_shortcuts_title">Все още няма конфигурирани преки пътища.</string>
+    <string name="text_expander_no_shortcuts_desc">Докоснете плаващия бутон \'Добавяне на пряк път\' в долния ъгъл, за да създадете първия си интелигентен шаблон за разширяване на текст.</string>
+    <string name="updates_new_update_title">Налична е нова актуализация</string>
+    <string name="updates_new_update_desc">Версия %s е готова за инсталиране</string>
+    <string name="updates_view_release">Преглед на изданието</string>
+    <string name="updates_installed_version">Инсталирана: v%1$s (%2$s)</string>
+    <string name="updates_badge_update">Актуализиране</string>
+    <string name="updates_badge_latest">Най-нова</string>
+    <string name="updates_badge_current">Текуща</string>
+    <string name="updates_whats_new_title">Какво ново във v%s</string>
+    <string name="updates_frequency_daily">Ежедневно</string>
+    <string name="updates_frequency_weekly">Едновременно седмично</string>
+    <string name="updates_frequency_monthly">Ежемесечно</string>
+    <string name="updates_network_error">Мрежова грешка при проверка за актуализации</string>
+    <string name="updates_update_available">Налична актуализация: %s</string>
+    <string name="sponsor_github_button">Спонсориране в GitHub</string>
+    <string name="sponsor_opencollective_button">Дарение в Open Collective</string>
+    <string name="emoji_dict_download_desc">Изтеглете или заредете файл с речник на емоджи за текущия език (%s), за да активирате предложенията за емоджи.</string>
+    <string name="emoji_dict_loaded_success">Речникът с емоджи е зареден успешно</string>
+    <string name="emoji_dict_load_failed">Неуспешно зареждане на речника с емоджи от файл</string>
+    <string name="emoji_dict_download_failed">Неуспешно изтегляне на речника с емоджи</string>
+    <string name="word_learning_category">Обучение на думи</string>
+    <string name="dictionary_available_in_repo">Наличен в хранилището за речници</string>
+    <string name="dictionary_no_active">Няма активни речници</string>
+    <string name="downloading_in_browser_import">Изтегляне в браузъра… импортирайте речника след приключване</string>
+    <string name="personal_dict_imported_count">Импортирани %1$d думи</string>
+    <string name="personal_dict_import_failed">Неуспешно импортиране: %1$s</string>
+    <string name="libraries_active_engines_title">Активни двигатели и възможности</string>
+    <string name="libraries_storage_category_title">Съхранение и поддръжка</string>
+    <string name="libraries_documentation_title">Документация</string>
+    <string name="libraries_features_guide_title">Ръководство за функциите</string>
+    <string name="libraries_features_guide_desc">Прегледайте подробното ръководство features.md в GitHub</string>
+    <string name="libraries_storage_cache_title">Памет и кеш</string>
+    <string name="libraries_storage_cache_desc">Преглеждайте и изтривайте добавки, офлайн модели, речници и кеш</string>
+    <string name="libraries_requires_android">Изисква Android %s</string>
+    <string name="voice_provider_online_ai">Онлайн AI</string>
+    <string name="voice_provider_system_third_party">Системно / Външно</string>
+    <string name="storage_overview_title">Преглед на паметта</string>
+    <string name="storage_internal_data">Вътрешни данни</string>
+    <string name="storage_cache">Кеш</string>
+    <string name="storage_total_used">Общо използвано</string>
+    <string name="storage_clear_cache_button">Изчистване на кеша</string>
+    <string name="storage_prune_files_button">Премахване на остарели файлове</string>
+    <string name="storage_installed_plugins">Инсталирани добавки (%d)</string>
+    <string name="storage_no_plugins">Няма инсталирани динамични добавки</string>
+    <string name="storage_translation_models">Модели за превод (%d)</string>
+    <string name="storage_no_translation_models">Няма изтеглени модели за превод</string>
+    <string name="storage_handwriting_models">Модели за ръкопис (%d)</string>
+    <string name="storage_no_handwriting_models">Няма изтеглени модели за ръкопис</string>
+    <string name="storage_cached_dictionaries">Речници (%d)</string>
+    <string name="storage_no_dictionaries">Няма намерени речници в кеша</string>
+    <string name="storage_cache_temp_files">Кеш и временни файлове (%d)</string>
+    <string name="storage_cache_clean">Кешът е чист</string>
+    <string name="storage_delete_confirm_title">Потвърждение за изтриване</string>
+    <string name="storage_delete_confirm_message">Сигурни ли сте, че искате да премахнете %1$s (%2$s)? Това ще освободи %3$s.</string>
+    <string name="storage_deleted_item">Изтрито %s</string>
+    <string name="storage_clear_cache_title">Изчистване на кеша на приложението</string>
+    <string name="storage_clear_cache_message">Сигурни ли сте, че искате да изчистите временните кешове за изтегляне и подготвените файлове? Това няма да премахне вашите изтеглени модели или настройки.</string>
+    <string name="storage_cache_cleared_freed">Кешът е изчистен (освободени %s)</string>
+    <string name="storage_prune_confirm_title">Премахване на излишни файлове</string>
+    <string name="storage_prune_confirm_message">Това ще сканира за дублирани папки на модели, остарели zip файлове и неизползвани кешове на речници и ще ги изтрие безопасно.</string>
+    <string name="storage_prune_complete_freed">Почистването завърши (освободени %s)</string>
+    <string name="storage_button_clear">Изчисти</string>
+    <string name="storage_button_prune">Премахни излишното</string>
+    <string name="translation_plugin_management">Управление на добавки</string>
+    <string name="translation_offline_models">Офлайн модели</string>
+    <string name="translation_engine_mlkit">Добавка за превод (ML Kit)</string>
+    <string name="translation_engine_local_gguf">Вграден AI (Локален GGUF)</string>
+    <string name="translation_engine_cloud_ai">Вграден AI (Gemini/Groq/OpenAI)</string>
+    <string name="translation_custom_language_button">+ Персонализиран език</string>
+    <string name="translation_add_custom_language_title">Добавяне на персонализиран език</string>
+    <string name="translation_custom_lang_name_hint">Име на езика (напр. Санскрит)</string>
+    <string name="translation_custom_lang_code_hint">Код на езика (напр. sa)</string>
+    <string name="translation_plugin_update_available_dialog">Налична е актуализация за добавката за превод!
+Локална версия: %1$s
+Последна версия: %2$s
+
+Искате ли да изтеглите и актуализирате?</string>
+    <string name="translation_plugin_active_warning">Добавката за превод е активна (версия %s).
+
+Предупреждение: зареждането на външен код може да бъде риск за сигурността. Използвайте добавки само от доверен източник.</string>
+    <string name="translation_plugin_download_dialog_msg">Изтеглете или заредете официалната добавка за превод на LeanType (APK), за да активирате офлайн невронен машинен превод, задвижван от ML Kit.
+
+Предупреждение: зареждането на външен код може да бъде риск за сигурността. Използвайте добавки само от доверен източник.</string>
+    <string name="translation_plugin_loaded_restarting">Добавката за превод е заредена. Рестартиране...</string>
+    <string name="translation_plugin_removed_restarting">Добавката за превод е премахната. Рестартиране...</string>
+    <string name="translation_plugin_open_browser_toast">Отваряне на изданията в GitHub в браузъра… изтеглете APK и изберете \'Зареждане от файл\'</string>
+    <string name="translation_import_model_title">Импортиране на модел за превод</string>
+    <string name="translation_imported_model">Импортиран модел за превод за %s</string>
+    <string name="translation_import_failed">Неуспешно импортиране на модела за превод</string>
+    <string name="translation_model_browser_note">Изтеглете модела в браузъра, след което импортирайте .zip</string>
+    <string name="translation_model_app_note">Изтеглете в приложението или импортирайте .zip</string>
+    <string name="translation_model_builtin">Вграден</string>
+    <string name="translation_model_downloaded_offline_ready">Изтеглен (Готов за офлайн)</string>
+    <string name="translation_model_removed">Моделът за %s е премахнат</string>
+    <string name="translation_model_remove_failed">Неуспешно премахване на модела</string>
+    <string name="translation_model_downloading_in_browser">Изтегляне в браузъра… импортирайте .zip след приключване</string>
+    <string name="translation_model_url_not_available">URL адресът за изтегляне не е наличен</string>
+    <string name="handwriting_models_title">Модели за ръкопис</string>
+    <string name="handwriting_import_model_title">Импортиране на модел за ръкопис</string>
+    <string name="handwriting_browser_download_note">Изтеглете модели в браузъра, след което импортирайте</string>
+    <string name="handwriting_app_download_note">Изтеглете в приложението или импортирайте файлове</string>
+    <string name="handwriting_status_ready_full">Готов (Пълен: Модел + FST)</string>
+    <string name="handwriting_status_ready">Готов</string>
+    <string name="handwriting_status_missing_fst">Липсва речник (FST)</string>
+    <string name="handwriting_status_missing_model">Липсва невронен модел</string>
+    <string name="handwriting_status_not_downloaded">Не е изтеглен</string>
+    <string name="handwriting_downloaded_model">Изтеглен %s</string>
+    <string name="handwriting_download_failed">Неуспешно изтегляне</string>
+    <string name="handwriting_imported_model">Импортиран модел за ръкопис за %s</string>
+    <string name="handwriting_import_failed">Неуспешно импортиране на файлове на модела</string>
+    <string name="background_services_title">Фонови услуги</string>
+    <string name="background_services_subtitle">Управление на фонови слушатели и заключвания на паметта.</string>
+    <string name="bg_service_spellchecker_title">Услуга за проверка на правописа</string>
+    <string name="bg_service_spellchecker_desc">Системна проверка на правописа и кеш на речника.</string>
+    <string name="bg_service_spellchecker_stopped">Проверката на правописа е спряна и паметта е освободена</string>
+    <string name="bg_service_clipboard_title">Слушател на клипборда</string>
+    <string name="bg_service_clipboard_desc">Следи за промени в основния клипборд на системата.</string>
+    <string name="bg_service_clipboard_stopped">Слушателят на клипборда е спрян</string>
+    <string name="bg_service_appsync_title">Синхронизация на стартираните приложения</string>
+    <string name="bg_service_appsync_desc">Следи инсталираните приложения за предложения за имена на приложения.</string>
+    <string name="bg_service_appsync_stopped">Слушателят за синхронизация на приложения е спрян</string>
+    <string name="bg_service_stop_free_memory">Спиране и освобождаване на памет</string>
+    <string name="status_active">АКТИВНО</string>
+    <string name="status_listening">СЛУША</string>
+    <string name="status_disabled">ДЕАКТИВИРАНО</string>
+    <string name="custom_ai_1">Персонализиран AI 1</string>
+    <string name="custom_ai_2">Персонализиран AI 2</string>
+    <string name="custom_ai_3">Персонализиран AI 3</string>
+    <string name="custom_ai_4">Персонализиран AI 4</string>
+    <string name="custom_ai_5">Персонализиран AI 5</string>
+    <string name="custom_ai_6">Персонализиран AI 6</string>
+    <string name="custom_ai_7">Персонализиран AI 7</string>
+    <string name="custom_ai_8">Персонализиран AI 8</string>
+    <string name="custom_ai_9">Персонализиран AI 9</string>
+    <string name="custom_ai_10">Персонализиран AI 10</string>
+    <string name="custom_ai_key_format">Клавиш %1$d</string>
+    <string name="custom_ai_key_not_set">Персонализираният клавиш AI не е зададен. Натиснете продължително за конфигуриране.</string>
+    <string name="proofread_output_truncated">Резултатът от редакцията бе прекъснат от модела; замяната е отменена.</string>
+    <string name="translation_output_truncated">Резултатът от превода бе прекъснат от модела; замяната е отменена.</string>
+    <string name="translation_unchanged">Преводът е непроменен или идентичен с изходния текст.</string>
+    <string name="error_getting_suggestions">Грешка при извличане на предложения</string>
+    <string name="ai_error_format">Грешка на AI: %s</string>
+    <string name="suggestion_word_removed">Премахнато \"%1$s\"</string>
+    <string name="key_set">Клавишът е зададен</string>
+    <string name="key_not_set">Не е зададен</string>
+    <string name="default_proofreading">По подразбиране (Редакция)</string>
+    <string name="search_languages_placeholder">Търсене на езици…</string>
+    <string name="search_placeholder">Търсене…</string>
+    <string name="custom_ai_keyword_editor_label">Редактиране на текст</string>
+    <string name="custom_ai_keyword_proofread_label">Коригиране на граматика</string>
+    <string name="custom_ai_keyword_paraphrase_label">Пренаписване</string>
+    <string name="custom_ai_keyword_summarize_label">Обобщаване</string>
+    <string name="custom_ai_keyword_expand_label">Разширяване</string>
+    <string name="custom_ai_keyword_toneshift_label">Промяна на тона</string>
+    <string name="custom_ai_keyword_generate_label">Генериране</string>
+    <string name="custom_ai_keyword_outputonly_label">Само резултат</string>
+    <string name="custom_ai_keyword_append_label">Прикачване на резултат</string>
+    <string name="custom_ai_keyword_showthought_label">Показване на разсъждения</string>
+    <string name="custom_ai_keyword_editor_desc">Свободно редактиране и форматиране на текст според заданието.</string>
+    <string name="custom_ai_keyword_proofread_desc">Коригира граматика, правопис и пунктуация.</string>
+    <string name="custom_ai_keyword_paraphrase_desc">Пренаписва текста, като запазва първоначалното значение.</string>
+    <string name="custom_ai_keyword_summarize_desc">Синтезира текста до най-важните му точки.</string>
+    <string name="custom_ai_keyword_expand_desc">Развива текста чрез добавяне на повече детайли.</string>
+    <string name="custom_ai_keyword_toneshift_desc">Променя тона (напр. професионален, непринуден).</string>
+    <string name="custom_ai_keyword_generate_desc">Генерира нов текст, като напълно игнорира избрания текст.</string>
+    <string name="custom_ai_keyword_outputonly_desc">Връща само променения текст, без разговорни въведения.</string>
+    <string name="custom_ai_keyword_append_desc">Добавя резултата в края на оригиналния текст.</string>
+    <string name="custom_ai_keyword_showthought_desc">Включва мисловния процес на AI заедно с резултата.</string>
+    <string name="label_select">Избор</string>
+    <string name="label_all">Всичко</string>
+    <string name="label_word">Дума</string>
+    <string name="next_step">Напред</string>
+<string name="handwriting_plugin_update_available_dialog">Налична е актуализация за приставката за ръкописен текст!
+Локална версия: %1$s
+Последна версия: %2$s
+
+Искате ли да изтеглите и актуализирате?</string>
+    <string name="handwriting_plugin_active_warning">Приставката за ръкописен текст е активна (версия %s).
+
+Предупреждение: зареждането на външен код може да бъде риск за сигурността. Използвайте само приставки от надеждни източници.</string>
+    <string name="handwriting_plugin_download_dialog_version_msg">Изтеглете най-новата приставка за ръкописен текст (%s) от GitHub или заредете APK от локалното хранилище.
+
+Предупреждение: зареждането на външен код може да бъде риск за сигурността. Използвайте само приставки от надеждни източници.</string>
+    <string name="handwriting_plugin_download_dialog_msg">Изтеглете приставката за ръкописен текст от GitHub или заредете APK от локалното хранилище.
+
+Предупреждение: зареждането на външен код може да бъде риск за сигурността. Използвайте само приставки от надеждни източници.</string>
+    <string name="handwriting_plugin_loaded_restarting">Приставката за ръкописен текст е заредена. Рестартиране...</string>
+    <string name="handwriting_plugin_removed_restarting">Приставката за ръкописен текст е премахната. Рестартиране...</string>
+    <string name="handwriting_plugin_open_browser_toast">Отваряне на изданията в GitHub в браузъра… изтеглете APK и използвайте \'Зареждане от файл\'</string>
+    <string name="ocr_plugin_update_available_dialog">Налична е актуализация за приставката OCR!
+Локална версия: %1$s
+Последна версия: %2$s
+
+Искате ли да изтеглите и актуализирате?</string>
+    <string name="ocr_plugin_active_warning">Приставката OCR е активна (версия %s).
+
+Предупреждение: зареждането на външен код може да бъде риск за сигурността. Използвайте само приставки от надеждни източници.</string>
+    <string name="ocr_plugin_download_dialog_version_msg">Изтеглете най-новата приставка OCR (%s) от GitHub или заредете APK от локалното хранилище.
+
+Предупреждение: зареждането на външен код може да бъде риск за сигурността. Използвайте само приставки от надеждни източници.</string>
+    <string name="ocr_plugin_download_dialog_msg">Изтеглете приставката OCR от GitHub или заредете APK от локалното хранилище.
+
+Предупреждение: зареждането на външен код може да бъде риск за сигурността. Използвайте само приставки от надеждни източници.</string>
+    <string name="ocr_plugin_button_update_version">Актуализиране до %s</string>
+    <string name="ocr_plugin_button_download_version">Изтегляне на приставка (%s)</string>
+    <string name="ocr_plugin_removed_restarting">Приставката OCR е премахната. Рестартиране...</string>
+    <string name="ocr_plugin_open_browser_toast">Отваряне на изданията в GitHub в браузъра… изтеглете APK и използвайте \'Зареждане на APK от хранилището\'</string>
+    <string name="ocr_plugin_downloading">Изтегляне на приставка...</string>
+    <string name="ocr_plugin_active_status">Активна</string>
+    <string name="ocr_plugin_active_version_status">Активна v%s</string>
+    <string name="offline_ai_plugin_update_available_dialog">Налична е актуализация за приставката за офлайн AI!
+Локална версия: %1$s
+Последна версия: %2$s
+
+Искате ли да актуализирате?</string>
+    <string name="offline_ai_plugin_active_desc">Приставката за офлайн AI е активна (версия %s).
+
+Позволява локално изпълнение на GGUF / llama.cpp на устройството за корекция и пренаписване.</string>
+    <string name="offline_ai_plugin_download_dialog_version_msg">Изтеглете най-новата приставка за офлайн AI (%s) от GitHub или заредете APK от локалното хранилище.</string>
+    <string name="offline_ai_plugin_download_dialog_msg">Изтеглете приставката за офлайн AI от GitHub или заредете APK от локалното хранилище за активиране на локална корекция с GGUF.</string>
+    <string name="offline_ai_plugin_loaded_restarting">Приставката за офлайн AI е заредена. Рестартиране...</string>
+    <string name="offline_ai_plugin_removed_restarting">Приставката за офлайн AI е премахната. Рестартиране...</string>
+    <string name="offline_ai_plugin_open_browser_toast">Отваряне на изданията в GitHub в браузъра… изтеглете APK и използвайте \'Зареждане от файл\'</string>
+    <string name="gesture_lib_loaded_restarting">Библиотеката за жестове е заредена. Рестартиране...</string>
+    <string name="gesture_lib_removed_restarting">Библиотеката за жестове е премахната. Рестартиране...</string>
+    <string name="gesture_lib_open_browser_toast">Отваряне на браузъра за изтегляне на библиотеката… използвайте \'Зареждане от файл\' след изтеглянето</string>
+    <string name="button_download_in_browser">Изтегляне в браузъра</string>
+    <string name="plugin_download_failed_format">Грешка при изтегляне: %s</string>
+    <string name="open_browser_failed_format">Неуспешно отваряне на браузъра: %s</string>
+    <string name="storage_item_temporary_cache_name">Временен кеш</string>
+    <string name="storage_item_temporary_cache_desc">Подготовка за изтегляне на модели, временни извличания и дневници на сривове</string>
+    <string name="storage_item_code_cache_name">Кеш на кода</string>
+    <string name="storage_item_code_cache_desc">Оптимизиран dex код и кешове за компилиране</string>
+    <string name="storage_item_plugin_translation_name">Приставка за превод</string>
+    <string name="storage_item_plugin_translation_desc">Динамична среда за офлайн превод с ML Kit</string>
+    <string name="storage_item_plugin_handwriting_name">Приставка за ръкописен текст</string>
+    <string name="storage_item_plugin_handwriting_desc">Двигател за разпознаване Digital Ink</string>
+    <string name="storage_item_plugin_ocr_name">Приставка за разпознаване на текст (OCR)</string>
+    <string name="storage_item_plugin_ocr_desc">Двигател за разпознаване OCR за камера и изображения</string>
+    <string name="storage_item_plugin_offline_ai_name">Приставка за офлайн AI</string>
+    <string name="storage_item_plugin_offline_ai_desc">Двигател за корекция на текст с LLM на устройството</string>
+    <string name="storage_item_trans_model_desc">Файлове с модели за офлайн превод</string>
+    <string name="storage_item_hw_model_desc">Модел за разпознаване Digital Ink</string>
+    <string name="storage_item_dict_desc">Кеширан речник на списъка с думи</string>
+    <string name="storage_type_plugin">приставка</string>
+    <string name="storage_type_translation_model">модел за превод</string>
+    <string name="storage_type_handwriting_model">модел за ръкописен текст</string>
+    <string name="storage_type_dictionary">речник</string>
+    <string name="storage_type_cache">елемент от кеша</string>
+    <string name="voice_plugin_not_installed">Гласовата приставка не е инсталирана. Моля, първо инсталирайте гласовата приставка.</string>
+    <string name="voice_model_installed_success">Моделът %s е инсталиран успешно!</string>
+    <string name="voice_plugin_import_failed">Неуспешно импортиране на модела в гласовата приставка. Уверете се, че приставката е актуализирана.</string>
+    <string name="voice_opening_browser_for">Отваряне на браузъра за %s</string>
+    <string name="voice_whisper_models_title">Модели Whisper</string>
+    <string name="voice_custom_model_title">Персонализиран GGML модел</string>
+    <string name="voice_loaded_external_model">Зареден външен модел</string>
+    <string name="voice_imported_and_ready">Импортиран и готов</string>
+    <string name="voice_load_external_bin">Зареждане на външен .bin файл</string>
+    <string name="voice_custom_model_removed">Персонализираният модел е премахнат</string>
+    <string name="voice_model_replace">Замяна</string>
+    <string name="voice_model_removed">Моделът %s е премахнат</string>
+    <string name="voice_model_name_format">Модел %s</string>
+    <string name="voice_model_downloaded_format">Изтеглен (%s)</string>
+    <string name="button_import">Импортиране</string>
+    <string name="sound_pack_browser_note">Изтеглете в браузъра, след което импортирайте .zip</string>
+    <string name="sound_pack_app_note">Изтеглете в приложението или импортирайте .zip</string>
+    <string name="search_sound_pack_placeholder">Търсене на звуков пакет…</string>
+    <string name="sound_pack_default_system_desc">Системен звук при натискане на клавиш по подразбиране</string>
+    <string name="sound_pack_installed_title">Инсталирани звукови пакети</string>
+    <string name="sound_pack_available_title">Налични звукови пакети</string>
+    <string name="sound_pack_imported_success">Звуковият пакет е импортиран успешно</string>
+    <string name="sound_pack_import_failed">Неуспешно импортиране на звуков пакет (трябва да съдържа валидни аудио файлове или pack.json)</string>
+<string name="sound_pack_downloaded_activated">%s е изтеглен и активиран</string>
+    <string name="sound_pack_download_failed">Неуспешно изтегляне на %s</string>
+    <string name="sound_pack_deleted_format">%s е изтрит</string>
+    <string name="sound_pack_downloading_in_browser_toast">Изтегляне в браузъра… импортирайте .zip след завършване</string>
+    <string name="sound_pack_preview">Преглед</string>
+<string name="app_slogan">Клавиатура с отворен код и разширени функции.</string>
+    <string name="debug_settings_title">Настройки за отстраняване на грешки</string>
+    <string name="prefs_show_debug_settings">Активиране на настройките за отстраняване на грешки</string>
+    <string name="prefs_debug_settings_enabled">Настройките за отстраняване на грешки са активирани. Намерете ги в разширените настройки.</string>
+    <string name="prefs_debug_mode">Режим за отстраняване на грешки</string>
+    <string name="prefs_show_suggestion_infos">Показване на информация за предложенията</string>
+    <string name="prefs_force_non_distinct_multitouch">Принудителен недискретен мултидопир</string>
+    <string name="sliding_key_input_preview">Показване на индикатор за плъзгане</string>
+    <string name="sliding_key_input_preview_summary">Показване на визуална подсказка при плъзгане от клавишите Shift или Символ</string>
+    <string name="prefs_dump_dynamic_dicts">Дъмп на речник</string>
+    <string name="debug_dump_dict_format">Дъмп на речник %s</string>
+    <string name="debug_dumping_dict_toast_format">Извеждане на речник %s в logcat…</string>
+    <string name="background_services_summary">Управление на активни фонови услуги, заключвания на памет и наблюдатели</string>
+    <string name="sound_pack_category_title">Звуков пакет</string>
+    <string name="sound_pack_active_info_title">Информация за активния пакет</string>
+    <string name="plugin_management_category">Управление на приставки</string>
+    <string name="handwriting_plugin_title">Приставка за ръкописен текст</string>
+    <string name="configuration_category">Конфигурация</string>
+    <string name="offline_models_category">Офлайн модели</string>
+    <string name="handwriting_models_management_desc">Изтегляне и управление на офлайн модели за разпознаване</string>
+    <string name="ocr_plugin_title">APK на приставка OCR</string>
+    <string name="plugin_active_version_format">Приставката е активна (версия %s)</string>
+    <string-array name="cloud_ai_max_tokens_entries">
+        <item>Компактен (1024 токена)</item>
+        <item>Стандартен (2048 токена)</item>
+        <item>Голям (4096 токена)</item>
+        <item>Много голям (8192 токена)</item>
+    </string-array>
+    <string-array name="offline_max_tokens_entries">
+        <item>Свръхбърз (12 токена)</item>
+        <item>Бърз (20 токена)</item>
+        <item>Балансиран (32 токена)</item>
+        <item>Точен (64 токена)</item>
+        <item>Задълбочен (128 токена)</item>
+    </string-array>
+    <string name="prefs_haptic_engine">Механизъм за хаптична обратна връзка</string>
+    <string name="haptic_engine_system">Система по подразбиране (Собствен изглед)</string>
+    <string name="haptic_engine_primitives">Съвременни примитиви (вибрационни ефекти)</string>
+    <string name="haptic_engine_oneshot">Наследен еднократен удар (импулсна вибрация)</string>
+    <string name="center_typed_word">Винаги показвайте въведената дума в средата</string>
+    <string name="center_typed_word_summary">Думата, която въвеждате, остава в средата, до нея се показва автоматичната корекция</string>
+    <string name="clipboard_select_items">Изберете клипове</string>
+    <string name="clipboard_selected_count">%1$d избрано</string>
+    <string name="clipboard_action_select_all">Изберете всички</string>
+    <string name="clipboard_action_deselect_all">Демаркирайте всички</string>
+    <string name="clipboard_action_pin">ПИН</string>
+    <string name="clipboard_action_unpin">Откачване</string>
+    <string name="clipboard_action_select">Изберете</string>
+    <string name="clipboard_items_deleted">%1$d елемента са изтрити</string>
+    <string name="shift_recapitalizes_word">Shift променя главните букви на въведената дума</string>
+    <string name="shift_recapitalizes_word_summary">Натискането на shift в края на дума преминава през малки букви, главни букви и ГЛАВНИ букви (с Caps Lock)</string>
+    <string name="action_back">Назад</string>
+    <string name="touchpad_close">Затворете режима на тъчпада</string>
+    <string name="text_expander_greeting_morning">добро утро</string>
+    <string name="text_expander_greeting_afternoon">добър ден</string>
+    <string name="text_expander_greeting_evening">Добър вечер</string>
+    <string name="text_expander_greeting_night">лека нощ</string>
+    <string name="dictionaries_screen_summary">Управлявайте основни, лични и речници за изтегляне</string>
+    <string name="crash_reports_dialog_title">Намерени са доклади за сривове</string>
+    <string name="crash_reports_dialog_message">От предишна сесия бяха намерени файлове с отчети за сривове.</string>
+    <string name="crash_report_save">Запазване във файл</string>
+    <string name="crash_report_share">Споделяне</string>
+    <string name="button_ignore">Игнорирайте</string>
+    <string name="voice_plugin_title">Гласов плъгин</string>
+    <string name="voice_plugin_view_update_github">Вижте актуализация в GitHub</string>
+    <string name="voice_plugin_download_github">Изтеглете приставката от GitHub</string>
+    <string name="voice_plugin_connect">Свържете се</string>
+    <string name="voice_plugin_uninstall">Деинсталиране</string>
+    <string name="voice_plugin_update_available_msg">Налична е актуализация за гласовия плъгин!\nИнсталирана версия:%1$s\nНай-нова версия:%2$s\n\nПосетете страницата за издание на GitHub, за да изтеглите и актуализирате.</string>
+    <string name="voice_plugin_active_msg">Гласовият плъгин е активен (версия%1$s).\n\nГласовият плъгин на LeanType обработва високоефективно извеждане на говор към текст на устройството Whisper.</string>
+    <string name="voice_plugin_disconnected_msg">Приставката за глас е инсталирана на това устройство, но в момента връзката е прекъсната.\n\nДокоснете Свързване, за да установите връзка.</string>
+    <string name="voice_plugin_download_latest_msg">Изтеглете най-новата гласова приставка (версия%1$s) от GitHub, за да активирате частно, бързо офлайн гласово въвеждане.</string>
+    <string name="voice_plugin_download_required_msg">Офлайн гласовото въвеждане изисква гласовия плъгин LeanType (com.leanbitlab.leantype.voice.offline).\n\nИзтеглете гласовия плъгин от GitHub, за да активирате частно, бързо офлайн гласово въвеждане.</string>
+    <string name="voice_plugin_status_update_available">Налична е актуализация (%1$s→%2$s)</string>
+    <string name="voice_plugin_status_active">Активен (%1$s)</string>
+    <string name="voice_plugin_status_disconnected">Инсталиран (прекъснат)</string>
+    <string name="voice_plugin_status_not_installed">Не е инсталиран</string>
+    <string name="voice_open_settings_error">Не можах да отворя настройките:%s</string>
+    <string name="permissions_category">Разрешения</string>
+    <string name="mic_permission_title">Разрешение за микрофон</string>
+    <string name="mic_permission_granted">Разрешение дадено</string>
+    <string name="mic_permission_prompt">Докоснете, за да предоставите разрешение на микрофона за гласова диктовка</string>
+    <string name="voice_engine_models_category">Двигател и модели</string>
+    <string name="voice_speech_language_category">Език на речта</string>
+    <string name="voice_badge_ready">Готови</string>
+    <string name="voice_badge_loading">Зарежда се...</string>
+    <string name="voice_badge_error">Грешка</string>
+    <string name="voice_badge_no_model">Без модел</string>
+    <string name="voice_badge_connecting">Свързване...</string>
+    <string name="voice_badge_disconnected">Прекъсната връзка</string>
+    <string name="voice_manage_download_models">Управление и изтегляне на модели</string>
+    <string name="voice_dictation_behavior_category">Диктовка и поведение</string>
+    <string name="voice_smart_punctuation_setting_title">Интелигентна пунктуация</string>
+    <string name="voice_smart_punctuation_setting_desc">Автоматично добавяне на препинателни знаци и главни букви в изречението</string>
+    <string name="voice_silence_timeout_title">Изчакване на тишината</string>
+    <string name="voice_silence_timeout_2s">2 секунди (най-бързо)</string>
+    <string name="voice_silence_timeout_3s">3 секунди</string>
+    <string name="voice_silence_timeout_5s">5 секунди (препоръчително)</string>
+    <string name="voice_silence_timeout_7s">7 секунди</string>
+    <string name="voice_silence_timeout_10s">10 секунди</string>
+    <string name="voice_silence_timeout_15s">15 секунди</string>
+    <string name="voice_silence_timeout_never">Никога (Слушайте до докосване на микрофона)</string>
+    <string name="voice_mic_sensitivity_title">Чувствителност на микрофона</string>
+    <string name="voice_mic_sensitivity_high">Високо (тихи стаи / шепот)</string>
+    <string name="voice_mic_sensitivity_normal">Стандартен (препоръчително)</string>
+    <string name="voice_mic_sensitivity_low">Ниска (Шумна среда / В кола)</string>
+    <string name="voice_max_duration_title">Максимална продължителност на записа</string>
+    <string name="voice_max_duration_15s">15 секунди</string>
+    <string name="voice_max_duration_30s">30 секунди (по подразбиране)</string>
+    <string name="voice_max_duration_60s">60 секунди</string>
+    <string name="voice_max_duration_unlimited">Неограничен</string>
+    <string name="voice_performance_advanced_category">Производителност и напреднали</string>
+    <string name="voice_cpu_threads_title">Нишки за извеждане на процесора</string>
+    <string name="voice_cpu_threads_2">2 нишки (спестяване на батерия)</string>
+    <string name="voice_cpu_threads_4">4 нишки (препоръчително)</string>
+    <string name="voice_cpu_threads_6">6 нишки (висока производителност)</string>
+    <string name="voice_cpu_threads_8">8 нишки (максимална скорост)</string>
+    <string name="voice_custom_prompt_title">Подсказка за речник и контекст</string>
+    <string name="voice_custom_prompt_desc">Насочвайте Шепот с технически термини, имена, жаргон или жаргон</string>
+    <string name="voice_whisper_keep_loaded_title">Поддържайте Whisper Loaded</string>
+    <string name="voice_keep_loaded_always">Винаги пазете в паметта</string>
+    <string name="voice_keep_loaded_15m">Запазете в паметта за 15 минути</string>
+    <string name="voice_keep_loaded_5m">Запазете в паметта за 5 минути</string>
+    <string name="voice_keep_loaded_1m">Запазете в паметта за 1 минута</string>
+    <string name="voice_keep_loaded_never">Разтоварете веднага след сесията</string>
+    <string name="voice_ai_provider_model_title">Доставчик на AI и гласов модел</string>
+    <string name="voice_whisper_import_dispatched">Вносът на модел Whisper е изпратен</string>
+    <string name="voice_model_import_failed_format">Неуспешно импортиране на модел:%s</string>
+    <string name="voice_model_multilingual">Многоезичен</string>
+    <string name="app_quirks_hide_suggestion_strip">Скриване на лентата с предложения</string>
+    <string name="app_quirks_hide_suggestion_strip_summary">Скрийте предложенията за думи и лентата с кандидати, когато пишете в това приложение</string>
+    <string name="app_quirks_hide_toolbar">Скриване на лентата с инструменти</string>
+    <string name="app_quirks_hide_toolbar_summary">Скриване на бутоните на лентата с инструменти, действията и бутона за разширяване, когато пишете в това приложение</string>
+    <string name="app_quirks_badge_no_suggestions">Няма предложения</string>
+    <string name="app_quirks_badge_no_toolbar">Без лента</string>
+    <string name="app_quirks_always_show_suggestions">Винаги показвайте предложения</string>
+    <string name="app_quirks_always_show_suggestions_summary">Игнорирайте заявките на това приложение за деактивиране на предложенията</string>
+    <string name="app_quirks_badge_always_suggestions">Винаги предложения</string>
+    <string name="app_quirks_use_selection_replacement">Замяна на думи въз основа на избор</string>
+    <string name="app_quirks_use_selection_replacement_summary">Замяна на думи чрез избиране и ангажиране вместо съставяне на интервали (коригира Chrome Omnibox)</string>
+    <string name="app_quirks_badge_selection_replacement">Избор Замяна</string>
+    <string name="gif">GIF</string>
+    <string name="gif_search_hint">Търсете GIF файлове</string>
+    <string name="gif_no_results">Няма резултати</string>
+    <string name="gif_error_plugin_not_installed">Приставката за GIF не е инсталирана</string>
+    <string name="gif_error_untrusted">Подписът на приставката GIF не е надежден</string>
+    <string name="gif_error_host_too_old">Актуализирайте клавиатурата</string>
+    <string name="gif_error_plugin_too_old">Актуализирайте приставката за GIF</string>
+    <string name="gif_error_unavailable">GIF плъгинът не отговаря</string>
+    <string name="gif_error_not_configured">Добавете вашия API ключ в настройките</string>
+    <string name="gif_error_rate_limited">Скоростта е ограничена, опитайте отново след малко</string>
+    <string name="gif_error_timeout">Времето изтече</string>
+    <string name="gif_error_busy">Приставката GIF е заета, опитайте отново</string>
+    <string name="gif_error_generic">GIF файловете не можаха да се заредят</string>
+    <string name="gif_settings_title">GIF Търсене</string>
+    <string name="gif_plugin_status_title">Състояние на приставката</string>
+    <string name="gif_plugin_not_installed_desc">GIF плъгинът осигурява търсене и вмъкване за GIPHY, Klipy и други доставчици, без да предоставя мрежов достъп до клавиатурата.</string>
+    <string name="gif_plugin_untrusted_desc">Подписът на инсталирания GIF плъгин не съответства на надеждния сертификат.</string>
+    <string name="gif_plugin_unavailable_desc">Услугата за приставка за GIF не отговаря. Моля, стартирайте плъгина веднъж или проверете неговите разрешения.</string>
+    <string name="gif_providers_title">Налични доставчици</string>
+    <string name="gif_dialog_title">Конфигуриране на API ключ</string>
+    <string name="gif_provider_configured">Конфигуриран</string>
+    <string name="gif_provider_not_configured">Изисква се API ключ</string>
+    <string name="gif_enter_api_key">Въведете API ключ</string>
+    <string name="gif_connecting">Свързване...</string>
+    <string name="gif_api_key_saved">API ключът е запазен</string>
+    <string name="gif_api_key_cleared">API ключът е изчистен</string>
+    <string name="gif_provider_active">Активен</string>
+    <string name="gif_search_clear">Изчистете търсенето</string>
+    <string name="gif_retry">Опитайте отново</string>
+    <string name="gif_open_settings">Отворете Настройки</string>
+    <string name="gif_no_results_query">Няма намерени GIF файлове за \"%s\"</string>
+    <string name="gif_category_gifs">GIF файлове</string>
+    <string name="gif_category_stickers">Стикери</string>
+    <string name="gif_category_memes">Мемета</string>
+    <string name="gif_category_emojis">Емотикони</string>
+    <string name="gif_enable">Включване</string>
+    <string name="gif_disable">Изключване</string>
+    <string name="gif_switched_to">Превключено към %s</string>
+    <string name="gif_disabled_message">Търсенето на GIF е деактивирано</string>
+    <string name="app_quirks_filter_all">Показване на всички приложения</string>
+    <string name="app_quirks_badge_custom">Персонализиран</string>
+    <string name="label_forward_delete_key">Изтриване напред</string>
+    <string name="forward_delete">Изтриване напред</string>
+    <string name="openai_use_max_completion_tokens_title">Използване на max_completion_tokens</string>
+    <string name="openai_use_max_completion_tokens_summary">Изпращане на max_completion_tokens вместо max_tokens за по-нови модели (напр. o1, o3, GPT-5/6)</string>
+    <string name="voice_keep_screen_on_title">Дръжте екрана включен</string>
+    <string name="voice_keep_screen_on_summary">Предотвратяване на времето за изчакване на екрана, докато гласовото въвеждане е активно</string>
+    <string name="gif_category_recent">Скорошни</string>
+    <string name="gif_no_recent_items">Няма скорошни елементи</string>
+    <string name="gif_manage_local_media">Управление на локални медии</string>
+
+    <string name="full_keyboard_swipe_gesture">Жест с плъзгане по цялата клавиатура</string>
+    <string name="full_keyboard_swipe_gesture_summary">Плъзнете хоризонтално по клавиатурата за изпълнение на действие (автоматично изключва писането с жестове)</string>
+    <string name="backup_category_dictionaries">Речници</string>
+    <string name="backup_category_typing_history">История на писане</string>
+    <string name="backup_category_api_keys">API ключове</string>
+    <string name="backup_api_keys_warning_title">Предупреждение за сигурност</string>
+    <string name="backup_api_keys_warning_message">API ключовете са чувствителни идентификационни данни. Включването им ще ги съхрани като некриптиран обикновен текст в архивния файл. Всеки с достъп до този файл ще има достъп до вашите API ключове.</string>
+    <string name="backup_api_keys_warning_confirm">Включете API ключове</string>
+    <string name="gif_get_api_key">Вземете API ключ</string>
+    <string name="gif_provider_disabled">Изключено</string>
+    <string name="translation_custom_language_label">Име или код на език (напр. есперанто, малаялам, de)</string>
+    <string name="translation_custom_target_language_title">Персонализиран целеви език</string>
+    <string name="offline_system_instruction_title">Системна инструкция</string>
+    <string name="offline_translate_system_instruction_title">Преведете системните инструкции</string>
+    <string name="cjk_candidate_prev_page">Предишни кандидати</string>
+    <string name="cjk_candidate_next_page">Следващи кандидати</string>
+    <string name="cjk_settings_title">Вход CJK</string>
+    <string name="cjk_plugin_management">Управление на плъгини</string>
+    <string name="load_cjk_plugin">Заредете CJK придружаващ плъгин</string>
+    <string name="load_cjk_plugin_success">Приставката CJK е импортирана успешно</string>
+    <string name="load_cjk_plugin_failed">Неуспешно зареждане на APK на приставката CJK</string>
+    <string name="cjk_plugin_active_status">Приставката е активна</string>
+    <string name="cjk_plugin_active_version_status">Добавката е активна (v%s)</string>
+    <string name="cjk_plugin_downloading">Приставката CJK се изтегля…</string>
+    <string name="cjk_plugin_update_available_dialog">Налична е актуализация за приставката CJK!\nЛокална версия:%1$s\nПоследна версия:%2$s\n\nИскате ли да изтеглите и актуализирате?</string>
+    <string name="cjk_plugin_active_warning">Придружаващата приставка CJK е активна (версия%s).\n\nПредупреждение: зареждането на външен код може да представлява риск за сигурността. Използвайте само плъгин от източник, на който имате доверие.</string>
+    <string name="cjk_plugin_download_dialog_msg">Изтеглете или заредете официалния придружаващ плъгин LeanType CJK (APK), за да активирате въвеждането на китайски пинин и японски ромаджи-кана-канджи.\n\nПредупреждение: зареждането на външен код може да представлява риск за сигурността. Използвайте само плъгин от източник, на който имате доверие.</string>
+    <string name="cjk_plugin_download_dialog_version_msg">Изтеглете или заредете приставката LeanType CJK (%s), за да активирате въвеждането на китайски пинин и японски ромаджи-кана-канджи.\n\nПредупреждение: зареждането на външен код може да представлява риск за сигурността. Използвайте само плъгин от източник, на който имате доверие.</string>
+    <string name="cjk_plugin_button_download_version">Изтегляне и инсталиране (%s)</string>
+    <string name="cjk_plugin_button_update_version">Актуализиране до%s</string>
+    <string name="cjk_plugin_loaded_restarting">Плъгинът CJK е зареден. Рестартира се...</string>
+    <string name="cjk_plugin_removed_restarting">Плъгинът CJK е премахнат. Рестартира се...</string>
+    <string name="cjk_plugin_open_browser_toast">Отваряне на версии на GitHub в браузър… изтеглете APK и използвайте \'Зареждане от хранилище\'</string>
+    <string name="cjk_supported_languages_title">Поддържани езици</string>
+    <string name="cjk_lang_chinese_title">китайски (пинин)</string>
+    <string name="cjk_lang_chinese_summary">Пинин декодиране на пълно изречение с кандидат-резолюция с много символи</string>
+    <string name="cjk_lang_japanese_title">японски (ромаджи към кана/канджи)</string>
+    <string name="cjk_lang_japanese_summary">Транслитерация на Hepburn/Kunrei Romaji с SKK речник от 297 хиляди думи</string>
+    <string name="cjk_lang_korean_title">корейски (хангул)</string>
+    <string name="cjk_lang_korean_summary">Комбинатор на хангъл за 2-Bulshik и Sebeolsik оформления</string>
+    <string name="cjk_engine_options_title">Помощни програми на двигателя</string>
+    <string name="cjk_mock_engine_title">Активиране на макетна машина (отстраняване на грешки)</string>
+    <string name="cjk_mock_engine_summary">Използвайте вградения макет на машина, когато придружаващата добавка не е инсталирана</string>
+    <string name="cjk_clear_user_dict_title">Изчистване на потребителската история на CJK</string>
+    <string name="cjk_clear_user_dict_summary">Нулиране на наученото класиране на кандидати и кеша на потребителския речник</string>
+    <string name="cjk_clear_user_dict_success">Потребителската история на CJK е изчистена</string>
+    <string name="backspace_repeat_deletes_words">Задържането на delete премахва цели думи</string>
+    <string name="backspace_repeat_deletes_words_summary">След като задържите клавиша за изтриване за момент, изтривайте дума по дума с нарастваща скорост</string>
+    <string name="clipboard_skip_sensitive">Не пазете пароли и кодове</string>
+    <string name="clipboard_skip_sensitive_summary">Записи, маркирани като поверителни (напр. от мениджъри на пароли) и еднократни кодове с 4 до 8 цифри не се добавят към хронологията. Залепването все още работи</string>
+    <string name="prefs_secondary_font_scale">Мащаб на шрифта на вторичен символ</string>
+    <string name="clipboard_font_scale">Мащаб на шрифта на историята на клипборда</string>
+    <string name="openai_omit_temperature_title">Пропуснете температурата</string>
+    <string name="openai_omit_temperature_summary">Не изпращайте температурния параметър (изисква се за по-новите модели Claude и reasoning)</string>
+    <string name="floating_keyboard_landscape_title">Плаващ режим в пейзаж</string>
+    <string name="floating_keyboard_landscape_summary">Автоматично превключване към плаваща клавиатура, когато сте в пейзажна ориентация</string>
+    <string name="keycodes_reference_title">Ключови кодове и справка за действия</string>
+    <string name="keycodes_reference_summary">Вижте пълните стойности на клавишния код за персонализирани оформления и преки пътища в лентата с инструменти</string>
+    <string name="keycodes_reference_button">Ключови кодове</string>
+    <string name="keycodes_link_text">Ръководство за ключови кодове</string>
+    <string name="message_keycodes_reference">Ключови кодове и справка за действия:%s</string>
+    <string name="updates_plugins_title">Придружаващи добавки</string>
+    <string name="updates_plugin_update_available">Налична е нова версия%s</string>
+    <string name="fine_tune_foldable_title">Сгъваем и голям дисплей</string>
+    <string name="unfolded_keyboard_height_scale">Височина на разгъната клавиатура</string>
+    <string name="unfolded_bottom_padding_scale">Разгъната долна подплата</string>
+    <string name="unfolded_split_keyboard">Разделена клавиатура при разгъване</string>
+    <string name="unfolded_split_spacer_scale">Разгъната разделена дистанционна скала</string>
+    <string name="fine_tune_key_previews_title">Ключови изскачащи прозорци и визуализации</string>
+    <string name="fine_tune_toolbar_title">Поведение на лентата с инструменти</string>
+    <string name="fine_tune_gesture_title">Въвеждане с жестове</string>
+    <string name="fine_tune_swipes_title">Плъзгащи жестове и тъчпад</string>
+    <string name="fine_tune_advanced_title">Физически клавиатури и експериментални</string>
+    <string name="layout_symbols_cjk">Символи (китайски / CJK)</string>
+    <string name="import_blocked_words">Импортирайте блокирани думи</string>
+    <string name="export_blocked_words">Експортиране на блокирани думи</string>
+    <string name="blocked_words_imported_count">Импортирани%1$dблокирани думи (%2$dпропуснати дубликати)</string>
+    <string name="blocked_words_exported_count">Експортирани%1$dблокирани думи</string>
+    <string name="blocked_words_no_words_to_export">Няма блокирани думи за експортиране</string>
+    <string name="blocked_words_import_failed">Неуспешно импортиране на блокирани думи:%1$s</string>
+    <string name="blocked_words_export_failed">Неуспешно експортиране на блокирани думи:%1$s</string>
+    <string name="select_import_language">Изберете език по подразбиране за импортирани думи без езикови тагове:</string>
+    <string name="clear_learned_words_title">Ясно научени думи</string>
+    <string name="clear_learned_words_success">Научените думи са изчистени</string>
+    <string name="space_swipe_delete_word_entry">Изтриване на дума</string>
+    <string name="personal_dict_export">Експортиране на речник</string>
+    <string name="personal_dict_exported_count">Експортирани%1$dдуми</string>
+    <string name="personal_dict_export_failed">Неуспешно експортиране:%1$s</string>
+    <string name="auto_pair_symbols_title">Автоматично сдвояване на символи</string>
+    <string name="auto_pair_symbols_summary">Автоматично вмъкване на затварящи скоби, кавички и знаци за заглавие</string>
+    <string name="font_style">Стил на шрифта</string>
+    <string name="style_active_indicator">Активен стил:%s</string>
+    <string name="style_active_none">Няма (обикновен текст)</string>
+    <string name="style_plain">нормално</string>
+    <string name="setup_skip_action">Преминете към настройките</string>
+    <string name="setup_wizard_title">Помощник за настройка</string>
+    <string name="setup_not_active_title">Активиране на %s</string>
+    <string name="setup_not_active_summary">Докоснете, за да завършите настройката на клавиатурата</string>
+    <string name="setup_welcome_summary">Стартирайте съветника за първоначална настройка и конфигурация</string>
+    <string name="localized_numbers_in_popups">Локализирани числа в изскачащи прозорци</string>
+    <string name="localized_numbers_in_popups_summary">Показване на локализирани цифри в изскачащите прозорци на числовия ред, когато числовият ред използва латински цифри</string>
+    <string name="text_expander_suggestions_title"></string>
+    <string name="text_expander_suggestions_summary">Показване на разгъващи се текстови фрагменти в лентата с предложения, докато пишете.</string>
+    <string name="text_expander_suggestions_only_title">Само предложение (без автоматично разширяване)</string>
+    <string name="text_expander_suggestions_only_summary">Разгъване на текст само когато е избран от предложения, предотвратявайки автоматично вмъкване.</string>
+    <string name="portrait">Портрет</string>
+    <string name="proofread_error">Неуспешна корекция:%s</string>
+    <string name="proofread_no_text">Няма текст за корекция</string>
+    <string name="proofread_no_api_key">Ключът за API на Gemini не е зададен. Отидете в Настройки → AI интеграция.</string>
+    <string name="restart_ime_title">Рестартирайте клавиатурата</string>
+    <string name="restart_ime_summary">Презаредете всички модели, плъгини и фонови услуги</string>
+    <string name="restart_ime_dialog_title">Процес презареждане</string>
+    <string name="restart_ime_dialog_message">Това ще прекрати процеса на клавиатурата и ще стартира повторно настройките. Всички модели, плъгини и фонови услуги ще бъдат чисто презаредени.</string>
+    <string name="restart_ime_confirm">Рестартирайте сега</string>
+    <string name="text_expander_all_as_text">Групов редактор</string>
+    <string name="text_expander_all_title">Групов редактор</string>
+    <string name="text_expander_shortcuts_count">%d преки пътища</string>
+    <string name="text_expander_all_hint">Формат: === пряк път === последван от текста за разширяване</string>
+    <string name="text_expander_save_file">Запазете като файл</string>
+    <string name="text_expander_file_name">text_shortcuts.txt</string>
+    <string name="text_expander_file_error">Файлът не можа да се прочете или запише</string>
+    <string name="text_expander_restore_previous">Възстановяване на предишното</string>
+    <string name="text_expander_restore_previous_confirm">Да се ​​възстановят ли преките пътища както са били преди последното записване? Текущото състояние се запазва, така че можете да превключите обратно.</string>
+    <string name="text_expander_no_changes">Без промени</string>
+    <string name="text_expander_saved">Запазено</string>
+    <string name="text_expander_save_question">Запазване на промените?</string>
+    <string name="text_expander_changes">%1$dнови,%2$dпроменени,%3$dизтрити</string>
+    <string name="text_expander_changes_deleted">Изтрито:%s</string>
+    <string name="text_expander_errors_title">Моля коригирайте</string>
+    <string name="text_expander_error_text_before">Ред%d: текст преди първия === пряк път === ред</string>
+    <string name="text_expander_error_empty_shortcut">Ред%d: липсва пряк път</string>
+    <string name="text_expander_error_space">Ред%1$d: не са разрешени интервали в \"%2$s\"</string>
+    <string name="text_expander_error_empty_text">Ред%1$d: няма текст за \"%2$s\"</string>
+    <string name="text_expander_error_duplicate">Ред%1$d: \"%2$s\" се появява два пъти</string>
+    <string name="text_expander_error_regex">Ред%1$d: невалиден регулярен израз \"%2$s\"</string>
+    <string name="text_expander_discard_title">Да се ​​отхвърлят промените ви?</string>
+    <string name="text_expander_discard">Изхвърлете</string>
+    <string name="text_expander_options_category">Конфигурация</string>
+    <string name="text_expander_tools_category">Управление и инструменти</string>
+    <string name="text_expander_guide_title">Онлайн ръководство и справочник по синтаксис</string>
+    <string name="text_expander_guide_summary">Пълно ръководство за динамични заместители, модели на регулярни изрази и модификатори</string>
+    <string name="text_expander_all_as_text_summary">Редактиране, експортиране и импортиране на преки пътища в обикновен текст</string>
+    <string name="text_expander_attach_image">Прикачете снимка или изображение</string>
+    <string name="text_expander_attach_image_desc">Изберете снимка, диаграма или изображение от хранилището</string>
+    <string name="text_expander_change_image">Смяна на снимка</string>
+    <string name="text_expander_remove_image">Премахване на снимка</string>
+    <string name="text_expander_image_shortcut_badge">снимка</string>
+    <string name="text_expander_image_optional_label">Надпис или етикет по избор</string>
+    <string name="text_expander_delete_confirm_title">Изтриване на пряк път</string>
+    <string name="text_expander_delete_confirm_message">Сигурни ли сте, че искате да изтриете \"%s\"?</string>
+    <string name="text_expander_create_first_button">Създаване на пряк път</string>
+    <string name="text_expander_file_too_large">Избраното изображение надвишава ограничението за максимален размер (20 MB)</string>
+    <string name="text_expander_image_attached">Приложена снимка</string>
+    <string name="active_keyboards_title">Активни клавиатури</string>
+    <string name="add_language_title">Добавете език</string>
+    <string name="add_language_summary">Управлявайте и активирайте езиците за писане</string>
+    <string name="auto_correct_indicator_underline_title">Подчертан индикатор за автоматична корекция</string>
+    <string name="auto_correct_indicator_underline_summary">Показване на подчертаване под думи, които ще бъдат автоматично коригирани, докато пишете</string>
+    <string name="after_keyboard_reopen">Повторно отваряне на клавиатурата</string>
+    <string name="text_expander_image_missing">Файлът с изображение не е намерен. Редактирайте прекия път, за да го прикачите отново.</string>
+    <string name="text_expander_image_missing_short">Липсва изображение - докоснете, за да прикачите отново</string>
+    <string name="text_expander_image_load_failed">Неуспешно зареждане или обработка на избраното изображение</string>
+    <string name="text_expander_image_processing">Изображението се подготвя…</string>
+    <string name="voice_max_duration_10m">10 минути</string>
+    <string name="text_expander_prefix_autocomplete_title">Преки пътища за автоматично довършване</string>
+    <string name="text_expander_prefix_autocomplete_summary">Предложете частични съвпадения за текстови и графични преки пътища без префикс след въвеждане на 2+ знака (префиксните преки пътища също се допълват автоматично).</string>
+    <string name="unfolded_side_padding_scale">Разгъната странична подплата</string>
+    <string name="voice_futo_models_title">FUTO гласови модели (ACFT)</string>
+    <string name="button_browse">Прегледайте</string>
+    <string name="voice_transcribe_while_speaking_title">Транскрибирайте, докато говорите</string>
+    <string name="voice_piecewise_field_changed">Диктовката е спряна: текстовото поле е променено, останалото не е вмъкнато</string>
+    <string name="settings_search_show_in_screen">Показване на екрана му</string>
+    <string name="custom_text_styles_title">Персонализирани текстови стилове</string>
+    <string name="custom_text_styles_summary">Един стил на ред. Формат: Име: стилизирано A-Z a-z 0-9 (52 или 62 знака).</string>
+    <string name="voice_transcribe_while_speaking_summary">По-кратко изчакване за дълги диктовки</string>
+    <string name="backup_category_personal_dictionary">Личен речник</string>
+    <string name="backup_category_text_expander">Текстов разширител</string>
+    <string name="gif_pack_close">Затвори пакета</string>
+    <string name="settings_screen_gestures_swipes">Жестове и плъзгания</string>
+    <string name="settings_category_input_sound_vibration">Вход, звук и вибрация</string>
+    <string name="settings_category_size_layout_fonts">Размер, оформление и шрифтове</string>
+    <string name="settings_group_keyboard">Клавиатура</string>
+    <string name="settings_group_typing">Въвеждане</string>
+    <string name="settings_group_extras">Екстри</string>
+    <string name="settings_group_system">Система</string>
+    <string-array name="translate_language_names">
+        <item>Английски</item>
+        <item>Испански</item>
+        <item>Френски</item>
+        <item>Немски</item>
+        <item>Италиански</item>
+        <item>Португалски</item>
+        <item>Китайски (опростена)</item>
+        <item>Китайски (традиционна)</item>
+        <item>Японски</item>
+        <item>Корейски</item>
+        <item>Арабски</item>
+        <item>Руски</item>
+        <item>Хинди</item>
+        <item>Бенгалски</item>
+        <item>Индонезийски</item>
+        <item>Нидерландски</item>
+        <item>Турски</item>
+        <item>Полски</item>
+        <item>Украински</item>
+        <item>Шведски</item>
+        <item>Датски</item>
+        <item>Норвежки</item>
+        <item>Фински</item>
+        <item>Гръцки</item>
+        <item>Иврит</item>
+        <item>Тайски</item>
+        <item>Виетнамски</item>
+        <item>Тамилски</item>
+        <item>Телугу</item>
+        <item>Марати</item>
+        <item>Гуджарати</item>
+        <item>Каннада</item>
+        <item>Малаялам</item>
+        <item>Урду</item>
+        <item>Персийски</item>
+        <item>Суахили</item>
+        <item>Румънски</item>
+        <item>Чешки</item>
+        <item>Унгарски</item>
+        <item>Филипински (тагалог)</item>
+        <item>Малайски</item>
+        <item>Сръбски</item>
+        <item>Хърватски</item>
+        <item>Български</item>
+        <item>Словашки</item>
+        <item>Словенски</item>
+        <item>Литовски</item>
+        <item>Латвийски</item>
+        <item>Естонски</item>
+        <item>Каталонски</item>
+        <item>Баски</item>
+    </string-array>
+    <string name="language_pack_title">Превод на приложението</string>
+    <string name="language_pack_installed">%s: инсталиран</string>
+    <string name="language_pack_missing">%s: не е инсталиран, приложението показва английски</string>
+    <string name="language_pack_dialog_title">Превод за %s</string>
+    <string name="language_pack_dialog_message">За да е малко приложението, преводите му се изтеглят отделно. Изтеглете превода за %s или го импортирайте от файл.</string>
+    <string name="language_pack_download_failed">Изтеглянето е неуспешно. Все още няма превод за тази версия на приложението.</string>
+    <string name="language_pack_wrong_build">Този файл с превод е създаден за друга версия на приложението.</string>
+    <string name="language_pack_invalid">Този файл не е файл с превод.</string>
+    <string name="storage_language_packs">Преводи на приложението (%d)</string>
+    <string name="storage_item_language_pack_desc">Изтеглен превод на приложението (текст на интерфейса)</string>
+    <string name="storage_type_language_pack">превод на приложението</string>
+    <string name="ocr_camera_failed">Камерата не успя да се стартира. Докоснете, за да опитате отново.</string>
+    <string name="handwriting_not_recognized">Ръкописният текст не можа да бъде разпознат. Опитайте отново.</string>
+    <string name="cursor_swipe_step">Разстояние на плъзгане на курсора</string>
+    <string name="cursor_swipe_step_summary">Разстоянието, което пръстът изминава за всеки символ при плъзгане по интервала или клавиша за изтриване. По-голямата стойност означава по-бавно</string>
+    <string name="ai_cancelled">Заявката към AI е отменена</string>
+    <string name="learned_words">Научени думи</string>
+    <string name="learned_words_summary">Преглед и изтриване на отделни думи, научени при писане</string>
+    <string name="learned_words_empty">Все още няма научени думи за текущите езици на клавиатурата</string>
+    <string name="clear_learned_words_details">Това изтрива всяка дума и предложение за следваща дума, научени от въвеждането ви, на всички езици. Личният ви речник и блокираните думи се запазват. Това действие не може да бъде отменено.</string>
+    <string name="auto_add_learned_words">Автоматично добавяне на научените думи</string>
+    <string name="auto_add_learned_words_summary">Запазване на думите, които клавиатурата научава от въвеждането ви, в личния речник на устройството</string>
+    <string name="prefs_physical_key_long_press_popup">Задържане на физически клавиши за знаци от изскачащото меню</string>
+    <string name="prefs_physical_key_long_press_popup_summary">Задържането на физически клавиш показва знаците от неговото изскачащо меню в лентата с предложения; изберете един, за да замените въведената буква</string>
+    <string name="clipboard_history_retention">Период на запазване на историята</string>
+    <string name="abbreviation_unit_hours">%s ч</string>
+    <string name="abbreviation_unit_days">%s д</string>
+    <string name="abbreviation_unit_months">%s мес</string>
+    <string name="abbreviation_unit_years">%s г</string>
+    <string name="theme_name_dynamic_vivid">Динамични цветове (живи)</string>
+    <string name="theme_name_warm_night">Топла нощ</string>
+    <string name="theme_name_high_contrast_light">Високо контрастна светла</string>
+    <string name="theme_name_high_contrast_dark">Високо контрастна тъмна</string>
+    <string name="theme_name_arctic">Арктика</string>
+    <string name="theme_name_solar_light">Слънчева светла</string>
+    <string name="theme_name_solar_dark">Слънчева тъмна</string>
+    <string name="theme_name_ocean">Океан</string>
+    <string name="theme_name_dynamic_subtle">Динамични цветове (фини)</string>
+    <string name="theme_name_clean_light">Чиста светла</string>
+    <string name="theme_name_clean_dark">Чиста тъмна</string>
+    <string name="theme_name_graphite">Графит</string>
+    <string name="theme_name_pure_black">Чисто черна (приглушена)</string>
+    <string name="theme_name_deep_sea">Дълбоко море</string>
+    <string name="theme_name_pastel">Пастелна</string>
+    <string name="auto">Автоматично</string>
+    <string name="layout_handwriting_bottom_row">Ръкописен долен ред</string>
+    <string name="layout_handwriting_bottom_row_with_action">Ръкописен долен ред с клавиш за действие</string>
+    <string name="fade_unavailable_toolbar_keys">Избледняване на недостъпните клавиши</string>
+</resources>
