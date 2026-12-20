@@ -1,0 +1,1766 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2008 The Android Open Source Project
+    modified
+    SPDX-License-Identifier: Apache-2.0 AND GPL-3.0-only
+--><resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2" xmlns:tools="http://schemas.android.com/tools">
+    <string name="vibrate_on_keypress">"Vibreeri klahvivajutusel"</string>
+    <string name="sound_on_keypress">"Heli klahvivajutusel"</string>
+    <string name="popup_on_keypress">"Klahvivajutusel kuva hüpik"</string>
+    <string name="settings_screen_preferences">"Eelistused"</string>
+    <string name="settings_screen_correction">"Teksti korrigeerimine"</string>
+    <string name="settings_screen_advanced">Täiendavad seadistused</string>
+    <string name="settings_screen_theme">Kujundus</string>
+    <string name="enable_split_keyboard">Kasuta kaheks jaotatud klahvistikku</string>
+    <string name="language_switch_key_switch_input_method">"Vaheta sisestusmeetodit"</string>
+    <string name="show_language_switch_key">"Keelevahetuse nupp"</string>
+    <string name="abbreviation_unit_milliseconds">"%s ms"</string>
+    <string name="settings_system_default">Süsteemi väärtus</string>
+    <string name="use_personalized_dicts">"Isikupärast. soovitused"</string>
+    <string name="use_double_space_period">"Punkt tühikuklahviga"</string>
+    <string name="use_double_space_period_summary">"Tühikuklahvi kaks korda puudutades sisestatakse punkt ja tühik"</string>
+    <string name="auto_cap">"Automaatne suurtähtede kasutamine"</string>
+    <string name="auto_cap_summary">"Iga lause esimese sõna kirjutamine suure algustähega"</string>
+    <string name="edit_personal_dictionary">"Isiklik sõnastik"</string>
+    <string name="main_dictionary">"Peamine sõnaraamat"</string>
+    <string name="prefs_show_suggestions">"Kuva korrigeerimise soovitused"</string>
+    <string name="prefs_show_suggestions_summary">"Kuva sisestamise ajal sõnasoovitusi"</string>
+    <string name="prefs_block_potentially_offensive_title">"Blokeeri solvavad sõnad"</string>
+    <string name="prefs_block_potentially_offensive_summary">"Ära soovita potentsiaalselt solvavaid sõnu"</string>
+    <string name="autocorrect">"Automaatne korrigeerimine"</string>
+    <string name="auto_correction_summary">Tühik ja kirjavahemärgid parandavad kirjavigadega sõnad</string>
+    <string name="auto_correction_threshold_mode_modest">"Mõõdukas"</string>
+    <string name="auto_correction_threshold_mode_aggressive">"Agressiivne"</string>
+    <string name="auto_correction_threshold_mode_very_aggressive">"Väga agressiivne"</string>
+    <string name="bigram_prediction">"Järgmise sõna soovitused"</string>
+    <string name="bigram_prediction_summary">"Soovituste tegemisel eelmise sõna kasutamine"</string>
+    <string name="gesture_input">"Luba joonistusega sisestamine"</string>
+    <string name="gesture_input_summary">"Sõna sisestamine tähtede lohistamisega"</string>
+    <string name="gesture_preview_trail">"Näita liigutuse jälge"</string>
+    <string name="gesture_floating_preview_text">"Dünaamiline ujuv eelvaade"</string>
+    <string name="gesture_space_aware">"Fraasi liigutus"</string>
+    <string name="gesture_space_aware_summary">"Sisestage liigutuste kasutamisel tühikuid, libistades tühikuklahvile"</string>
+    <string name="subtype_en_GB">"Inglise (UK)"</string>
+    <string name="subtype_en_US">"Inglise (USA)"</string>
+    <string name="subtype_es_US">Hispaania (USA)</string>
+    <string name="subtype_hi_Latn">"Hindi-inglise"</string>
+    <string name="subtype_sr_Latn">"Serbia (ladina)"</string>
+    <string name="subtype_generic_traditional">"%s (traditsiooniline)"</string>
+    <string name="subtype_generic_compact">"%s (kompaktne)"</string>
+    <string name="subtype_no_language">"Keel puudub"</string>
+    <string name="subtype_emoji">"Emotikon"</string>
+    <string name="add">"Lisa"</string>
+    <string name="save">"Salvesta"</string>
+    <string name="subtype_locale">"Keel"</string>
+    <string name="keyboard_layout_set">"Paigutus"</string>
+    <string name="prefs_keypress_vibration_duration_settings">"Klahvivajutuse vibreerimise kestus"</string>
+    <string name="prefs_keypress_sound_volume_settings">"Klahvivajutuse helitugevus"</string>
+    <string name="prefs_key_longpress_timeout_settings">"Pika klahvivajutuse viide"</string>
+    <string name="prefs_enable_emoji_alt_physical_key">Füüsilise klahvistiku emoji</string>
+    <string name="prefs_enable_emoji_alt_physical_key_summary">"Füüsiline klahv Alt kuvab emotikonide paleti"</string>
+    <string name="button_default">"Vaikeväärtus"</string>
+    <string name="setup_welcome_title">"Tere tulemast rakendusse %s"</string>
+    <string name="setup_start_action">Alusta siit</string>
+    <string name="setup_steps_title">"Rakenduse %s seadistamine"</string>
+    <string name="setup_step1_title">Võta %s kasutusele</string>
+    <string name="setup_step1_instruction">Palun märgi nutiseadme keele- ja sisendiseadetes „%s“ lubatuks. See võimaldab rakenduse kasutamist sinu nutiseadmes.</string>
+    <string name="setup_step1_action">"Luba seadetes"</string>
+    <string name="setup_step2_title">Võta %s kõikjal kasutusele</string>
+    <string name="setup_step2_instruction">Järgmisena vali aktiivseks tekstisisestusmeetodiks rakendus „%s“.</string>
+    <string name="setup_step2_action">"Vaheta sisestusmeetodeid"</string>
+    <string name="setup_step3_title">"Õnnitleme. Kõik on valmis!"</string>
+    <string name="setup_step3_instruction">Nüüd saad rakendusega %s sisestada kõikides oma lemmikrakendustes.</string>
+    <string name="setup_finish_action">"Lõpetatud"</string>
+    <string name="dictionary_category_title">"Pistiksõnastikud"</string>
+    <string name="dictionary_available">"Sõnastik on saadaval"</string>
+    <string name="settings">Seadistused</string>
+    <string name="delete">"Kustuta"</string>
+    <string name="version_text">Versioon %s</string>
+    <string name="user_dict_settings_add_shortcut_option_name">"Otsetee:"</string>
+    <string name="user_dict_settings_add_locale_option_name">"Keel:"</string>
+    <string name="user_dict_settings_add_word_hint">"Sisestage sõna"</string>
+    <string name="user_dict_settings_add_shortcut_hint">"Valikuline otsetee"</string>
+    <string name="user_dict_settings_edit_dialog_title">"Sõna muutmine"</string>
+    <string name="user_dict_settings_all_languages">"Kõikides keeltes"</string>
+    <string name="select_input_method">"Valige sisestusmeetod"</string>
+    <string name="undo">"Võta tagasi"</string>
+    <string name="redo">"Tee uuesti"</string>
+    <string name="use_personalized_dicts_summary">Täienduste parandamiseks õpi suhtluse ja sisestatud andmete alusel</string>
+    <string name="label_go_key">"Mine"</string>
+    <string name="label_next_key">"Edasi"</string>
+    <string name="label_previous_key">"Eelm."</string>
+    <string name="label_done_key">"Valmis"</string>
+    <string name="label_send_key">"Saada"</string>
+    <string name="label_search_key">"Otsing"</string>
+    <string name="label_pause_key">"Peata"</string>
+    <string name="label_wait_key">"Oota"</string>
+    <string name="show_popup_keys_normal">Näita vaid antud keelele vajalikke klahve</string>
+    <string name="settings_category_clipboard_history">Lõikelaua ajalugu</string>
+    <string name="settings_category_additional_keys">Lisaklahvid</string>
+    <string name="prefs_long_press_keyboard_to_change_lang">Vaheta sisestusmeetodit tühikuklahviga</string>
+    <string name="spell_checker_service_name">LeanTypei õigekirjakontroll</string>
+    <string name="ime_settings">LeanType</string>
+    <string name="android_spell_checker_settings">LeanTypei õigekirjakontrolli seadistused</string>
+    <string name="select_color_background">Klahvistiku taust</string>
+    <string name="var_toolbar_direction_summary">Vastupidine suund, kui klahvistiku paremalt-vasakule alamtüüp on valitud</string>
+    <string name="prefs_keyboard_height_scale">Klahvistiku kõrguse proportsioonid</string>
+    <string name="prefs_long_press_keyboard_to_change_lang_summary">Pika vajutusega tühikuklahvile avaneb sisestusmeetodite valiku menüü</string>
+    <string name="dictionary_file_wrong_script">Viga: märgistik ei ühildu selle klahvistikuga</string>
+    <string name="number_row">Numbririda</string>
+    <string name="gesture_floating_preview_static">Ujuv eelvaade</string>
+    <string name="gesture_floating_preview_static_summary">Viipamisel kuvatakse soovitatud sõna klahvistiku kohal</string>
+    <string name="gesture_fast_typing_cooldown">Ooteaeg kiirel kirjutamisel</string>
+    <string name="gesture_trail_fadeout_duration">Viipe kestus</string>
+    <string name="localized_number_row">Lokaliseeri numbririda</string>
+    <string name="show_emoji_key">Emoji klahv</string>
+    <string name="abbreviation_unit_minutes">%s min</string>
+    <string name="language_switch_key_behavior">Keelevahetuse nupu käitumine</string>
+    <string name="prefs_always_show_suggestions">Alati näita soovitusi</string>
+    <string name="more_autocorrect">Automaatne korrektuur kõikidel väljadel</string>
+    <string name="auto_correction_confidence">Automaatse korrektuuri usaldusmäär</string>
+    <string name="show_popup_keys_more">Kuva levinud variandid</string>
+    <string name="autospace_after_punctuation">Automaatne tühik pärast kirjavahemärke</string>
+    <string name="autospace_after_punctuation_summary">Uue sõnaga alustamisel lisa peale kirjavahemärki tühik automaatselt</string>
+    <string name="show_popup_keys_title">Näita hüpikaknas täiendavaid täpitähti</string>
+    <string name="url_detection_summary">Proovi tuvastada URLe ja muud sarnast ühe sõnana</string>
+    <string name="incognito">Kasuta privaatset töörežiimi</string>
+    <string name="prefs_force_incognito_mode_summary">Keela uute sõnade õppimine</string>
+    <string name="more_keys_strip_description">Rohkem klahve</string>
+    <string name="language_and_layouts_title">Keeled ja paigutused</string>
+    <string name="number_row_summary">Alati näita numbririda</string>
+    <string name="localized_number_row_summary">Eelista lokaliseeritud numbreid araabia numbritele</string>
+    <string name="show_popup_keys_all">Kuva kõik variandid</string>
+    <string name="url_detection_title">URLi tuvastus</string>
+    <string name="settings_category_correction">Parandused</string>
+    <string name="settings_category_suggestions">Soovitused</string>
+    <string name="settings_category_experimental">Katseline</string>
+    <string name="split_spacer_scale">Kaheks jaotatud klahvistiku eri poolte vahemaa</string>
+    <string name="language_switch_key_switch_both">Vaheta mõlemad</string>
+    <string name="center_suggestion_text_to_enter">Alati kasuta keskmist soovitust</string>
+    <string name="center_suggestion_text_to_enter_summary">Tühiku- või punktiklahvi vajutusel sisestame keskmise soovituse</string>
+    <string name="enable_clipboard_history_summary">Kui see eelistus pole kasutusel, siis lõikelaua klahv asetab selle, mis lõikelaual parasjagu leidub</string>
+    <string name="enable_clipboard_history">Luba lõikelaua ajaloo salvestamine</string>
+    <string name="backup_restore_title">Varundamine ja taastamine</string>
+    <string name="backup_error">Varunduse viga: %s</string>
+    <string name="button_backup">Tee varukoopia</string>
+    <string name="secondary_locale">Kirjutamine mitmes keeles</string>
+    <string name="switch_language">Vaheta keelt</string>
+    <string name="backup_restore_message">Salvesta varukoopia faili ja taasta sealt. Hoiatus: taastamisel varasemad andmed kirjutatakse üle</string>
+    <string name="restore_error">Viga varukoopiast taastamisel: %s</string>
+    <string name="button_restore">Taasta</string>
+    <string name="suggest_clipboard_content">Kasuta lõikelaua sisu soovitusena</string>
+    <string name="suggest_clipboard_content_summary">Näita soovitusena viimasena lõikelauale kopeeritud sisu</string>
+    <string name="gesture_fast_typing_cooldown_instant">Puudub - kirjutamine algab kohe</string>
+    <string name="prefs_always_show_suggestions_summary">Eira teiste rakenduste päringuid soovituste väljalülitamiseks (sellest võib vigu tekkida)</string>
+    <string name="gesture_floating_preview_dynamic_summary">Liiguta eelvaadet sõrme liigutamise ajal</string>
+    <string name="settings_no_limit">Piirangut pole</string>
+    <string name="more_autocorrect_summary">Käivata automaatne korrektuur ka siis, kui sisendväli seda otseselt ei eelda</string>
+    <string name="show_popup_keys_main">Kuva vaid väga levinud variante (vaikimisi väärtus)</string>
+    <string name="hint_source">Vali vihjete allikas</string>
+    <string name="toolbar_keys">Vali tööriistariba klahvid</string>
+    <string name="one_handed" tools:keep="@string/one_handed">Režiim kasutamiseks ühe käega</string>
+    <string name="full_left" tools:keep="@string/full_left">Täis vasak</string>
+    <string name="full_right" tools:keep="@string/full_right">Täis parem</string>
+    <string name="left" tools:keep="@string/left">Vasakule</string>
+    <string name="delete_swipe_summary">Alustades viipamist kustutamise nupust luba suurema kustutatava teksti valimine</string>
+    <string name="popup_order">Vali hüpikakna klahvide järjekord</string>
+    <string name="show_hints_summary">Näita klahvide pika vajutuse vihjeid</string>
+    <string name="delete_swipe">Kustutamine viipamisega</string>
+    <string name="checksum_mismatch_message">Tundmatu teegifail. Kas sa oled kindel, et said ta usaldusväärsest allikast ja ta on mõeldud „%s“ jaoks?</string>
+    <string name="load_gesture_library_message">Viipamiste teek on sul vajalik „%s“ jaoks.Mitteühilduvad teegid võivad trükkimisel viipamisega kokku joosta.
+\n
+\nHoiatus: välise koodi laadimine võib olla seotud turvariskiga. Kasuta vaid selliseid teek, mille allikat sa usaldad.</string>
+    <string name="close_history" tools:keep="@string/close_history">Sulge lõikelaua ajalugu</string>
+    <string name="load_gesture_library">Laadi trükkimisel kasutatavate viipamiste teek</string>
+    <string name="emoji" tools:keep="@string/emoji">Emoji</string>
+    <string name="page_start" tools:keep="@string/page_start">Lehe algus</string>
+    <string name="page_end" tools:keep="@string/page_end">Lehe lõpp</string>
+    <string name="word_left" tools:keep="@string/word_left">Sõna vasakule</string>
+    <string name="right" tools:keep="@string/right">Paremale</string>
+    <string name="page_down" tools:keep="@string/page_down">Lehekülg alla</string>
+    <string name="popup_keys_language_priority" tools:keep="@string/popup_keys_language_priority">Keel (prioriteetne)</string>
+    <string name="popup_keys_number" tools:keep="@string/popup_keys_number">Numbrite rida</string>
+    <string name="popup_keys_layout" tools:keep="@string/popup_keys_layout">Paigutus</string>
+    <string name="popup_keys_symbols" tools:keep="@string/popup_keys_symbols">Sümbolid</string>
+    <string name="up" tools:keep="@string/up">Üles</string>
+    <string name="down" tools:keep="@string/down">Alla</string>
+    <string name="clipboard" tools:keep="@string/clipboard">Lõikelaud</string>
+    <string name="clear_clipboard" tools:keep="@string/clear_clipboard">Tühjenda lõikelaud</string>
+    <string name="voice" tools:keep="@string/voice">Häälsisend</string>
+    <string name="select_word" tools:keep="@string/select_word">Vali sõna</string>
+    <string name="word_right" tools:keep="@string/word_right">Sõna paremale</string>
+    <string name="page_up" tools:keep="@string/page_up">Lehekülg üles</string>
+    <string name="show_hints">Näita klahvide vihjeid</string>
+    <string name="quick_pin_toolbar_keys">Tõsta tööriistariba nupp esile pika vajutusega</string>
+    <string name="subtype_mns">Mansi</string>
+    <string name="prefs_space_bar_text">Sinu tekst tühikuklahvil</string>
+    <string name="clipboard_toolbar_keys">Vali lõikelaua nupud tööriistariba jaoks</string>
+    <string name="subtype_generic_extended">%s (laiendatud)</string>
+    <string name="load">Laadi</string>
+    <string name="button_title_add_custom_layout">Lisa kohandatud paigutus</string>
+    <string name="message_add_custom_layout">Vali õiges vormingus fail. Teavet vormingute kohta leiad: %s.</string>
+    <string name="button_save_file">Salvesta faili</string>
+    <string name="copy_to_clipboard">Kopeeri lõikelauale</string>
+    <string name="file_read_error">Faili lugemine ei õnnestu</string>
+    <string name="delete_layout">Kas sa kindlasti soovid kustutada sinu tehtud klahvistiku paigutuse „%s“?</string>
+    <string name="layout_error">Klahvistiku paigutuse viga: %s</string>
+    <string name="pinned_toolbar_keys">Vali esiletõstetud tööriistariba nupud</string>
+    <string name="quick_pin_toolbar_keys_summary">Selle valiku kasutamisega blokeerid muud pikast vajutusest avanevad tegevused, välja arvatud need mille oled esile tõstnud</string>
+    <string name="prefs_narrow_key_gaps">Kitsaste klahvide vahed</string>
+    <string name="prefs_bottom_padding_scale">Alumiste veeriste mõõtkava</string>
+    <string name="prefs_long_press_symbol_for_numpad">Sümbolklahvi pika vajutusega avaneb numbriline klahvistik</string>
+    <string name="show_popup_hints">Näita funktsionaalseid vihjeid</string>
+    <string name="show_popup_hints_summary">Näita vihjeid, kui klahvi pika vajutusega on võimalik kasutada täiendavad funktsionaalsust</string>
+    <string name="remove_redundant_popups">Eemalda mittevajalikud hüpikvalikud</string>
+    <string name="remove_redundant_popups_summary">Ära käivita hüpikvalikuid, mis on juba olemas klaviatuuri tavapaigutuses</string>
+    <string name="internal_dictionary_summary">Sisemine põhisõnastik</string>
+    <string name="add_new_dictionary_title">Lisa sõnastik failist</string>
+    <string name="user_dict_settings_add_weight_value">Kaal:</string>
+    <string name="customize_currencies">Kohanda valuutasid</string>
+    <string name="dictionary_settings_category">Sõnastikud</string>
+    <string name="button_select_language">Vali keel</string>
+    <string name="user_dict_word_already_present">See sõna juba leidub kasutaja loodud sõnastikus „%s“. Palun sisesta uus.</string>
+    <string name="theme_style">Stiil</string>
+    <string name="customize_currencies_detail">Lisa põhivaluuta ja kuni kuue lisavaluuta sümbolid, eraldades need tühikuga</string>
+    <string name="customize_background_image">Säti taustapilti</string>
+    <string name="day_or_night_image">Säti pilt päeva või öörežiimi jaoks?</string>
+    <string name="day_or_night_day">Päeval</string>
+    <string name="day_or_night_night">Öösel</string>
+    <string name="theme_colors_night">Värvid (öösel)</string>
+    <string name="key_borders">Klahvide äärejooned</string>
+    <string name="theme_colors">Värvid</string>
+    <string name="day_night_mode">Automaatne päeva- ja öörežiim</string>
+    <string name="style_name_Rounded" tools:keep="@string/style_name_Rounded">Ümardatud</string>
+    <string name="add_dictionary">Vali lisatav sõnastik. Sõnastikke .dict vormingust saad alla laadida %s.</string>
+    <string name="dictionary_link_text">siit</string>
+    <string name="dictionary_load_error">Viga sõnastikufaili laadimisel</string>
+    <string name="replace_dictionary_message">Kas kindlasti soovid asendada enda lisatud sõnastiku „%1$s“? \n \nPraegune sõnastik: \n„%2$s“ \n \nUus sõnastik: \n„%3$s“</string>
+    <string name="dictionary_file_error">Viga: valitud fail pole korrektne sõnastikufail</string>
+    <string name="replace_dictionary">Asenda sõnastik</string>
+    <string name="no_dictionary_message">"Ilma sõnastikuta sisaldavad soovitused vaid neid sõnu, mida oled varem sisestanud.&lt;br&gt;\n        Sa saad laadida sõnastikke %1$s või kontrolli, kas „%2$s“ sõnastiku saad siit otse alla laadida %3$s."</string>
+    <string name="available_dictionary_experimental">%s (katseline)</string>
+    <string name="icon_style">Ikooni stiil</string>
+    <string name="layout_number_row" tools:keep="@string/layout_number_row">Numbririda</string>
+    <string name="toast_msg_clipboard_copy">Sisu on kopeeritud</string>
+    <string name="subtype_generic_student">%s (Õpilaste)</string>
+    <string name="layout_functional_keys" tools:keep="@string/layout_functional_keys">Funktsiooniklahvid</string>
+    <string name="subtype_generic_sebeolsik_final">%s (Sebeolsiku lõppvariant)</string>
+    <string name="hidden_features_title">Peidetud funktsionaalsuse kirjeldus</string>
+    <string name="hidden_features_text">seadme turvatud andmekogu</string>
+    <string name="layout_functional_keys_symbols" tools:keep="@string/layout_functional_keys_symbols">Funktsiooniklahvid (sümbolid)</string>
+    <string name="layout_phone" tools:keep="@string/layout_phone">Telefon</string>
+    <string name="select_color_gesture">Viipežest</string>
+    <string name="settings_screen_about">Rakenduse teave</string>
+    <string name="version">Versioon</string>
+    <string name="layout_numpad_landscape" tools:keep="@string/layout_numpad_landscape">Numbriklahvistik (rõhtne)</string>
+    <string name="layout_symbols_arabic" tools:keep="@string/layout_symbols_arabic">Sümbolid (araabia keele jaoks)</string>
+    <string name="layout_symbols" tools:keep="@string/layout_symbols">Sümbolid</string>
+    <string name="theme_name_holo_white" tools:keep="@string/theme_name_holo_white">Hologrammi valge</string>
+    <string name="layout_numpad" tools:keep="@string/layout_numpad">Numbriklahvistik</string>
+    <string name="layout_number" tools:keep="@string/layout_number">Numbrid</string>
+    <string name="select_color_suggestion">Soovituste riba tekst</string>
+    <string name="select_color_key_background">Klahvi taust</string>
+    <string name="theme_name_cloudy" tools:keep="@string/theme_name_cloudy">Pilvine</string>
+    <string name="theme_name_indigo" tools:keep="@string/theme_name_indigo">Indigosinine</string>
+    <string name="layout_emoji_bottom_row" tools:keep="@string/layout_emoji_bottom_row">Emojide alumine rida</string>
+    <string name="layout_clip_bottom_row" tools:keep="@string/layout_clip_bottom_row">Lõikelaua alumine rida</string>
+    <string name="day_night_mode_summary">Välimus järgib süsteemi seadistusi</string>
+    <string name="theme_navbar">Navigatsiooniriba värv</string>
+    <string name="theme_name_pink" tools:keep="@string/theme_name_pink">Roosa</string>
+    <string name="theme_name_sand" tools:keep="@string/theme_name_sand">Liivakarva</string>
+    <string name="about_github_link">Vaata GitHubis</string>
+    <string name="text_tap_languages">Seadistuste avamiseks klõpsi keelel</string>
+    <string name="layout_phone_symbols" tools:keep="@string/layout_phone_symbols">Telefoni sümbolid</string>
+    <string name="theme_name_dark" tools:keep="@string/theme_name_dark">Tume</string>
+    <string name="theme_name_black" tools:keep="@string/theme_name_black">Must</string>
+    <string name="edit_layout">Kalvistiku paigutuse muutmiseks klõpsi</string>
+    <string name="layout_symbols_shifted" tools:keep="@string/layout_symbols_shifted">Täiendavad sümbolid</string>
+    <string name="theme_name_user" tools:keep="@string/theme_name_user">Sinu määratud</string>
+    <string name="auto_user_color">Vali värv automaatselt</string>
+    <string name="theme_name_chocolate" tools:keep="@string/theme_name_chocolate">Šokolaadipruun</string>
+    <string name="theme_name_violette" tools:keep="@string/theme_name_violette">Punakassinine</string>
+    <string name="select_color_spacebar_text">Tühikuklahvi tekst</string>
+    <string name="action_none">Määramata</string>
+    <string name="show_vertical_space_swipe">Püstise tühikuklahvi viipežest</string>
+    <string name="show_horizontal_space_swipe">Rõhtse tühikuklahvi viipežest</string>
+    <string name="space_swipe_move_cursor_entry">Liiguta kursorit</string>
+    <string name="subtype_akkhor_bn_BD">%s (Akkhor)</string>
+    <string name="auto_show_toolbar_summary">Näita tööriistariba niipea, kui hakkad andmeid sisestama või valid teksti</string>
+    <string name="auto_hide_toolbar">Peida tööriistariba automaatselt</string>
+    <string name="auto_hide_toolbar_summary">Peida tööriistariba niipea, kui soovitused on olemas</string>
+    <string name="theme_name_light" tools:keep="@string/theme_name_light">Hele</string>
+    <string name="theme_name_darker" tools:keep="@string/theme_name_darker">Tumedam</string>
+    <string name="select_color_functional_key_background">Funktsiooniklahvi taust</string>
+    <string name="theme_name_blue_gray" tools:keep="@string/theme_name_blue_gray">Sinakashall</string>
+    <string name="select_color_accent">Aktsentvärv</string>
+    <string name="theme_name_brown" tools:keep="@string/theme_name_brown">Pruun</string>
+    <string name="theme_name_forest" tools:keep="@string/theme_name_forest">Mets</string>
+    <string name="hidden_features_summary">Näita funktsionaalsusi, mida niisama ei märka</string>
+    <string name="space_swipe_toggle_numpad_entry">Lülita numbriklahvistik sisse/välja</string>
+    <string name="switch_keyboard_after">Vaheta põhiklahvistikule peale…</string>
+    <string name="after_clip">Valides kirje lõikelaua ajaloost</string>
+    <string name="after_emoji">Valides emojide vaatest emoji</string>
+    <string name="after_symbol_and_space">Vajutades sümbolites vaates sisestusklahvi või tühikuklahvi peale muid klahve</string>
+    <string name="theme_name_dynamic" tools:keep="@string/theme_name_dynamic">Dünaamilised värvid</string>
+    <string name="hidden_features_message">► Long-pressing pinned toolbar keys results in additional functionality: &lt;br&gt;
+\n\t• clipboard &amp;#65515; paste &lt;br&gt;
+\n\t• move left/right &amp;#65515; word left/right &lt;br&gt;
+\n\t• move up/down &amp;#65515; page up/down &lt;br&gt;
+\n\t• word left/right &amp;#65515; line start/end &lt;br&gt;
+\n\t• page up/down &amp;#65515; page start/end &lt;br&gt;
+\n\t• copy &amp;#65515; cut &lt;br&gt;
+\n\t• select word &amp;#8596; select all &lt;br&gt;
+\n\t• undo &amp;#8596; redo &lt;br&gt; &lt;br&gt;
+\n► Long-pressing keys in the suggestion strip toolbar pins them to the suggestion strip. &lt;br&gt; &lt;br&gt;
+\n► Long-press the Comma-key to access Clipboard View, Emoji View, One-handed Mode, Settings, or Switch Language: &lt;br&gt;
+\n\t• Emoji View and Language Switch will disappear if you have the corresponding key enabled; &lt;br&gt;
+\n\t• For some layouts it\\\'s not the Comma-key, but the key at the same position (e.g. it\\\'s \\\'q\\\' for Dvorak layout). &lt;br&gt; &lt;br&gt;
+\n► When incognito mode is enabled, no words will be learned, and no emojis will be added to recents. &lt;br&gt; &lt;br&gt;
+\n► Press the Incognito icon to access the toolbar. &lt;br&gt; &lt;br&gt;
+\n► Sliding key input: Swipe from shift to another key to type a single uppercase key: &lt;br&gt;
+\n\t• This also works for the \\\'?123\\\' key to type a single symbol from the symbols keyboard, and for related keys. &lt;br&gt; &lt;br&gt;
+\n► Hold shift or symbol key, press one or more keys, and then release shift or symbol key to return to the previous keyboard. &lt;br&gt; &lt;br&gt;
+\n► Long-press a suggestion in the suggestion strip to show more suggestions, and a delete button to remove this suggestion. &lt;br&gt; &lt;br&gt;
+\n► Swipe up from a suggestion to open more suggestions, and release on the suggestion to select it. &lt;br&gt; &lt;br&gt;
+\n► Long-press an entry in the clipboard history to pin it (keep it in clipboard until you unpin). &lt;br&gt; &lt;br&gt;
+\n► Swipe left in clipboard view to remove an entry (except when it\\\'s pinned) &lt;br&gt; &lt;br&gt;
+\n► Select text and press shift to switch between uppercase, lowercase and capitalize words. &lt;br&gt; &lt;br&gt;
+\n► You can add dictionaries by opening them in a file explorer: &lt;br&gt;
+\n\t• This only works with &lt;i&gt;content-uris&lt;/i&gt; and not with &lt;i&gt;file-uris&lt;/i&gt;, meaning that it may not work with some file explorers. &lt;br&gt; &lt;br&gt;
+\n► For users doing manual backups with root access: &lt;br&gt;
+\n\t• Starting at Android 7, the shared preferences file is not in the default location, because the app is using %s. This is necessary so the settings can be read before the device is unlocked, e.g. at boot; &lt;br&gt;
+\n\t• The file is located in /data/user_de/0/package_id/shared_prefs/ though this may depend on the device and Android version. &lt;br&gt; &lt;br&gt;
+\n&lt;i&gt;&lt;b&gt;Debug mode / debug APK&lt;/b&gt;&lt;/i&gt; &lt;br&gt; &lt;br&gt;
+\n► Long-press a suggestion to show the source dictionary. &lt;br&gt; &lt;br&gt;
+\n► When using debug APK, you can find Debug Settings within the Advanced Preferences,though the usefulness is limited except for dumping dictionaries into the log. &lt;br&gt;
+\n\t• For a release APK, you need to tap the version in &lt;i&gt;About&lt;/i&gt; several times, then you can find debug settings in &lt;i&gt;Advanced Preferences&lt;/i&gt;. &lt;br&gt;
+\n\t• When enabling &lt;i&gt;Show suggestion infos&lt;/i&gt;, suggestions will have some tiny numbers on top showing some internal score and source dictionary. &lt;br&gt; &lt;br&gt;
+\n► In the event of an application crash, you will be prompted whether you want the crash logs when you open the Settings. &lt;br&gt; &lt;br&gt;
+\n► When using multilingual typing, space bar will show an confidence value used for determining the currently used language. &lt;br&gt; &lt;br&gt;
+\n► Suggestions will have some tiny numbers on top showing some internal score and source dictionary (can be disabled).</string>
+    <string name="subtype_xdq">Kaitagi</string>
+    <string name="dialog_close">Sulge</string>
+    <string name="label_enter_key" tools:keep="@string/label_enter_key">Sisestusklahv</string>
+    <string name="label_tab_key" tools:keep="@string/label_tab_key">Tabulaator</string>
+    <string name="label_delete_key" tools:keep="@string/label_delete_key">Kustuta</string>
+    <string name="label_shift_key" tools:keep="@string/label_shift_key">Tõstuklahv</string>
+    <string name="label_shift_key_shifted" tools:keep="@string/label_shift_key_shifted">Tõstuklahv (allavajutatuna)</string>
+    <string name="label_shift_key_locked" tools:keep="@string/label_shift_key_locked">Suurtähelukk</string>
+    <string name="label_space_key_for_number_layout" tools:keep="@string/label_space_key_for_number_layout">Tühikuklahv (numbriklahvistikul)</string>
+    <string name="label_resize_onehanded_key" tools:keep="@string/label_resize_onehanded_key">Muuda ühekäevaate suurust</string>
+    <string name="label_stop_onehanded_mode_key" tools:keep="@string/label_stop_onehanded_mode_key">Lõpeta ühekäevaade</string>
+    <string name="label_switch_onehanded_key" tools:keep="@string/label_switch_onehanded_key">Vaheta ühekäevaate poolt</string>
+    <string name="label_shortcut_key_disabled" tools:keep="@string/label_shortcut_key_disabled">Häälsisestus on väljalülitatud</string>
+    <string name="label_toolbar_key" tools:keep="@string/label_toolbar_key">Näita/peida tööriistariba</string>
+    <string name="label_zwj_key" tools:keep="@string/label_zwj_key">Laiuseta ühendusklahv</string>
+    <string name="label_zwnj_key" tools:keep="@string/label_zwnj_key">Laiuseta mitteühendav tühik</string>
+    <string name="var_toolbar_direction">Tööriistariba muutuv suund</string>
+    <string name="customize_toolbar_key_codes">Kohanda tööriistariba klahvide koode</string>
+    <string name="key_code">Klahvi kood</string>
+    <string name="long_press_code">Pika vajutuse kood</string>
+    <string name="customize_icons">Kohanada ikoone</string>
+    <string name="select_color_key">Klahvi tekst</string>
+    <string name="select_color_key_hint">Klahvi vihje tekst</string>
+    <string name="select_color_spacebar_background">Tühikuklahvi taust</string>
+    <string name="save_log">Salvesta logi</string>
+    <string name="license">Avatud lähtekoodi litsents</string>
+    <string name="gnu_gpl">GNU Üldine Avalik Litsents - versioon 3.0</string>
+    <string name="settings_screen_appearance">Välimus</string>
+    <string name="layout_functional_keys_symbols_shifted" tools:keep="@string/layout_functional_keys_symbols_shifted">Funktsiooniklahvid (täiendavad sümbolid)</string>
+    <string name="subtype_probhat_bn_BD">%s (Probhat)</string>
+    <string name="subtype_generic_sebeolsik_390">%s (Sebeolsik 390)</string>
+    <string name="settings_screen_toolbar">Tööriistariba</string>
+    <string name="label_bin" tools:keep="@string/label_bin">Prügikast</string>
+    <string name="customize_icons_reset_message">Kas kindlasti soovid lähtestada kõik sinu seadistatud ikoonid?</string>
+    <string name="vibrate_in_dnd_mode">Vibreeri rahulikus režiimis</string>
+    <string name="subtype_generic_phonetic">%s (Phonetic)</string>
+    <string name="prefs_key_emoji_max_sdk">Ära arvesta emojide versiooni Androidis</string>
+    <string name="subtype_dru">Dargi (Urahhi)</string>
+    <string name="auto_correct_shortcuts">Paranda lühendid automaatselt</string>
+    <string name="auto_correct_shortcuts_summary">Selle valikuga luuakse lühendist või sõnaosast terve sõna</string>
+    <string name="customize_background_image_landscape">Vali taustapilt (rõhtvormingus)</string>
+    <string name="summary_customize_background_image_landscape">Kui see valik pole sisselülitatud, siis kasutatakse püstvormingus taustapilti</string>
+    <string name="customize_toolbar_key_code_reset_message">Kas tõesti eemaldame kõik sinu loodud klahvide koodid?</string>
+    <string name="custom_font">Vali oma kirjatüübi fail</string>
+    <string name="prefs_font_scale">Klahvistiku kirjatüüpide mõõtkava</string>
+    <string name="prefs_emoji_font_scale">Emojide vaate kirjatüüpide mõõtkava</string>
+    <string name="prefs_side_padding_scale">Külgmiste veeriste mõõtkava</string>
+    <string name="number_row_hints">Näita numbrireas vihjeid</string>
+    <string name="prefs_language_swipe_distance">Horisontaalse viipe lävi</string>
+    <string name="split" tools:keep="@string/split">Poolitatud klahvistik</string>
+    <string name="enable_split_keyboard_landscape">Kasuta kaheks jaotatud klahvistikku (rõhtvaates)</string>
+    <string name="delete_confirmation">Kas kindlasti kustutame „%s“?</string>
+    <string name="layout_functional_keys_tablet" tools:keep="@string/layout_functional_keys_tablet">Funktsiooniklahvid (suurel ekraanil)</string>
+    <string name="name_invalid">Vigane nimi</string>
+    <string name="settings_screen_secondary_layouts">Teisesed paigutused</string>
+    <string name="locales_with_dict">Sõnastikega keeled</string>
+    <string name="layout_in_use">Hoiatus: klahvistiku paigutus on hetkel kasutusel</string>
+    <string name="get_layouts_message">Uusi klahvistike paigutusi võid leida ja jagada %s.</string>
+    <string name="discussion_section_link">kogukonna vestlustes</string>
+    <string name="get_colors_message">Uusi värve võid leida ja jagada %s.</string>
+    <string name="subtype_baishakhi_bn_IN">%s (Baishakhi)</string>
+    <string name="show_tld_popup_keys">Näita tippdomeenide hüpikklahve</string>
+    <string name="show_tld_popup_keys_summary">Võrgu- ja e-posti aadresside kirjutamisel asenda punktuatsiooni hüpikaknad tipptaseme domeenide omadega</string>
+    <string name="after_numpad_and_space">Vajutades numbriklahvistikus peale muud sisestust tühiku- või sisestusklahvi</string>
+    <string name="layout_number_row_basic" tools:keep="@string/layout_number_row_basic">Numbririda (lihtne)</string>
+    <string name="prefs_always_show_suggestions_except_web_text">Ära alati näita sisestuse soovitusi täites veebivormide välju</string>
+    <string name="prefs_always_show_suggestions_except_web_text_summary">Kui alati näitad sisestuse soovitusi veebivormide väljadel (nii nagu sa neid veebibrauseris näed), siis võib sellest tekkida probleeme</string>
+    <string name="settings_category_space">Tühik</string>
+    <string name="backspace_reverts_autocorrect">Tagasivõtuklahv muudab autokorrektsiooni tagasi</string>
+    <string name="autospace_after_suggestion">Automaatne tühik peale soovituse valimist</string>
+    <string name="autospace_before_gesture_typing">Automaatne tühik enne viipamisega sõna kirjutamist</string>
+    <string name="shift_removes_autospace">Automaatse tühiku keelamine shift-klahviga</string>
+    <string name="shift_removes_autospace_summary">Shift-klahvi vajutus välistab lisatava automaatse tühiku</string>
+    <string name="autospace_after_gesture_typing">Automaatne tühik peale viipamisega sõna kirjutamist</string>
+    <string name="timestamp_format_title">Ajatempli klahvi vorming</string>
+    <string name="subtype_dag">dagbani</string>
+    <string name="subtype_st">sotho</string>
+    <string name="prefs_emoji_key_fit">Kohenda emoji klahvi suurust tavateksti klahvide suuruste järgi</string>
+    <string name="backup_restored">Varukoopiast taastamine õnnestus</string>
+    <string name="use_apps_dict">Otsi välja rakenduste nimed</string>
+    <string name="use_apps_dict_summary">Otsi soovituste ja paranduste jaoks välja paigaldatud rakenduste nimed</string>
+    <string name="prefs_emoji_skin_tone">Emoji vaikimisi taustavärv</string>
+    <string name="prefs_emoji_skin_tone_neutral">Neutraalne</string>
+    <string name="subtype_with_layout_generic">%1$s (%2$s)</string>
+    <string name="toolbar_mode">Tööriistariba vaade</string>
+    <string name="toolbar_mode_suggestion_strip">Ainult soovitused</string>
+    <string name="toolbar_mode_expandable">Tööriistariba nupud ja soovitused</string>
+    <string name="toolbar_mode_toolbar_keys">Ainult tööriistariba nupud</string>
+    <string name="toolbar_mode_hidden">Peidetud</string>
+    <string name="toolbar_hiding_global">Peida ka lõikelaud ja emojide rida</string>
+    <string name="popup_order_and_hint_source">Klahvide järjestus hüpikaknas ja vihjete allikas</string>
+    <string name="landscape">Rõhtvaade</string>
+    <string name="show_emoji_descriptions">Näita emojide kirjeldusi pika vajutusega</string>
+    <string name="suggest_emojis">Soovita emojisid</string>
+    <string name="suggest_emojis_summary">Kasuta tavaliste soovituste jaoks emojide sõnastikku</string>
+    <string name="space_swipe_hide_keyboard_entry">Peida klahvistik</string>
+    <string name="suggest_punctuation">Kirjavahemärkide soovitused</string>
+    <string name="suggest_punctuation_summary">Kui muid soovitusi ei leidu, siis näita kirjavahemärkide soovitusi</string>
+    <string name="clipboard_history_pinned_first">Näita esiletõstetud objekte ülal</string>
+    <string name="save_subtype_per_app">Jäta kasutatud keel meelde rakendusekohaselt</string>
+    <string name="subtype_khipro_bn">%s (khipro)</string>
+    <string name="subtype_mhr">idamari</string>
+    <string name="inline_emoji_search">Emojide lõimitud otsing</string>
+    <string name="inline_emoji_search_summary">Soovita emojisid vaid siis, kui sõna ees on koolon</string>
+    <string name="emoji_dictionary_required">Et see funktsionaalsus toimiks, vajada emojide sõnastikku. Nõutavas .dict vormingus sõnastikke saad alla laadida siit: %s.</string>
+    <string name="layout_emoji_bottom_row_with_action" tools:keep="@string/layout_emoji_bottom_row_with_action">Alumine emojide rida tegevusnupu vajutamisel</string>
+    <string name="layout_clip_bottom_row_with_action" tools:keep="@string/layout_clip_bottom_row_with_action">Lõikelaua kirjete alumine rida tegevusnupu vajutamisel</string>
+    <string name="number_row_in_symbols">Näita sümbolite vaates numbririda</string>
+    <string name="custom_emoji_font">Lisa failist endavalitud emojid</string>
+    <string name="layout_functional_keys_khipro" tools:keep="@string/layout_functional_keys">Funktsiooniklahvid (khipro)</string>
+    <string name="settings_screen_suggestions">Soovitused</string>
+    <string name="settings_category_prediction">Ennustamine &amp; õppimine</string>
+    <string name="settings_category_smart_suggestions">Nutikad soovitused &amp; tööriistad</string>
+    <string name="settings_category_configuration">Seadistamine</string>
+    <string name="settings_category_visuals">Visuaalid &amp; eelvaade</string>
+    <string name="settings_category_gestures_advanced">Täiustatud viiped</string>
+    <string name="add_to_personal_dict_threshold">Õppimise lävi</string>
+    <string name="add_to_personal_dict_threshold_times_1">Lisa pärast 1 korda tippimist</string>
+    <string name="add_to_personal_dict_threshold_times_many">Lisa pärast %d korda tippimist</string>
+    <string name="edit_blocked_words">Blokeeritud sõnad</string>
+    <string name="add_blocked_word">Blokeeri sõna</string>
+    <string name="blocked_word_already_present">Sõna on juba blokeeritud</string>
+    <string name="clear_all_blocked_words_confirmation">Kas olete kindel, et soovite kõik sõnad blokeeringust vabastada?</string>
+    <string name="auto_correction_trigger">Automaatne parandamine sees</string>
+    <string name="auto_correction_trigger_both">Tühik ja kirjavahemärgid</string>
+    <string name="auto_correction_trigger_space">Ainult tühik</string>
+    <string name="auto_correction_trigger_punctuation">Ainult kirjavahemärgid</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts">Füüsilise klaviatuuri soovituste otseteed</string>
+    <string name="prefs_physical_keyboard_suggestion_shortcuts_summary">Vali soovitusi klaviatuuri otseteedega ja näita numbrimärke</string>
+    <string name="physical_keyboard_shortcut_disabled">Välja lülitatud</string>
+    <string name="physical_keyboard_shortcut_alt">Alt + number (Alt+1, Alt+2, Alt+3)</string>
+    <string name="physical_keyboard_shortcut_ctrl">Ctrl + number (Ctrl+1, Ctrl+2, Ctrl+3)</string>
+    <string name="physical_keyboard_shortcut_number">Numbrklahv (1, 2, 3 kirjutamise ajal)</string>
+    <string name="auto_correct_aggressiveness_title">Automaatse parandamise agressiivsus</string>
+    <string name="auto_correct_aggressiveness_desc_1">Tagasihoidlik\nParandab automaatselt ainult väga sarnase kirjapildiga sõnu standardsetes sisestusväljades.</string>
+    <string name="auto_correct_aggressiveness_desc_2">Tasakaalustatud (vaikimisi)\nStandardne parandamise enesekindlus toetatud sisestusväljades.</string>
+    <string name="auto_correct_aggressiveness_desc_3">Agressiivne\nLaiendab automaatset parandamist rohkematesse rakendustesse ja abistamata tekstiväljadele.</string>
+    <string name="auto_correct_aggressiveness_desc_4">Väga agressiivne\nTingimusteta parandamine igale lähedasele vastele kõigil väljadel.</string>
+    <string name="prioritize_personal_suggestions">Eelista isiklikke &amp; õpitud sõnu</string>
+    <string name="prioritize_personal_suggestions_summary">Anna isiklikule sõnastikule ja õpitud sõnadele järgmise sõna ennustamisel kõrgem skoori prioriteet</string>
+    <string name="suggestion_balance_title">Soovituste tasakaal</string>
+    <string name="suggestion_balance_summary">Kohanda tasakaalu sõnastiku täpsuse ja isikliku tippimisajaloo vahel</string>
+    <string name="suggestion_balance_desc_1">Sõnastikule keskendunud\nEelistab standardseid keelesõnastikke; minimeerib kinnitamata õpitud sõnu.</string>
+    <string name="suggestion_balance_desc_2">Konservatiivne\nKerge eelistus standardsetele sõnastikele madala isiklike sõnade võimendusega.</string>
+    <string name="suggestion_balance_desc_3">Tasakaalustatud (vaikimisi)\nStandardne tasakaal sõnastiku sõnavara ja isiklike tippimisharjumuste vahel.</string>
+    <string name="suggestion_balance_desc_4">Isikupärastatud\nEelistab sõnu ja fraase, mida olete sageli tippinud.</string>
+    <string name="suggestion_balance_desc_5">Tugevalt isikupärastatud\nEelistab tugevalt õpitud ajalugu ja isiklikke sõnu standardsele sõnavarale.</string>
+    <string name="next_word_strict_ngram">Nõua õpitud sõnadele konteksti vastet</string>
+    <string name="next_word_strict_ngram_summary">Soovita õpitud sõnu ainult siis, kui eelneva sõna kontekst kattub</string>
+    <string name="immediate_auto_space">Kohene automaatne tühik</string>
+    <string name="immediate_auto_space_summary">Kinnita tühik kohe soovituse valimisel, et vältida viivitust järgmise tippitava tähe juures</string>
+    <string name="suggest_screenshots">Soovita hiljutisi ekraanipilte</string>
+    <string name="suggest_screenshots_summary">Näita hiljuti tehtud ekraanipilte soovitusena</string>
+    <string name="compress_screenshots">Tihenda ekraanipiltide soovitusi</string>
+    <string name="compress_screenshots_summary">Vähenda ekraanipiltide soovituste kvaliteeti ja suurust ruumi säästmiseks</string>
+    <string name="clipboard_fold_pinned">Voldi kinnitatud üksused vaikimisi kokku</string>
+    <string name="clear_clipboard_icon">Lõikelaua tühjendamise ikoon</string>
+    <string name="clear_clipboard_icon_bin">Prügikast</string>
+    <string name="clear_clipboard_icon_sweep">Pühi / Tühjenda kõik</string>
+    <string name="clear_clipboard_icon_sweep_slanted">Kaldus jooned</string>
+    <string name="clear_clipboard_icon_clipboard_slash">Lõikelaua kontuur kaldkriipsuga</string>
+    <string name="clear_clipboard_icon_legacy">Klassikaline lõikelaud</string>
+    <string name="clipboard_pinned">Kinnitatud</string>
+    <string name="clipboard_search_hint">Otsi klippe...</string>
+    <string name="clipboard_empty_text">Üksusi ei leitud</string>
+    <string name="clipboard_item_deleted">Üksus kustutatud</string>
+    <string name="clipboard_no_search_results">Tulemusi ei leitud</string>
+    <string name="clear_all">Tühjenda kõik</string>
+    <string name="load_gesture_library_downloading">Viipeteegi allalaadimine…</string>
+    <string name="load_gesture_library_download_success">Allalaadimine lõpetatud! Taaskäivitamine…</string>
+    <string name="load_gesture_library_download_failed">Allalaadimine ebaõnnestus: %s</string>
+    <string name="load_handwriting_plugin">Laadi käekirja plugin</string>
+    <string name="load_handwriting_plugin_failed">Käekirja plugina APK laadimine ebaõnnestus</string>
+    <string name="load_translation_plugin">Laadi tõlkeplugin</string>
+    <string name="load_translation_plugin_failed">Tõlkeplugina APK laadimine ebaõnnestus</string>
+    <string name="load_offline_ai_plugin">Offlain AI plugin</string>
+    <string name="load_offline_ai_plugin_summary">Paku APK pluginat seadmes olevate GGUF mudelite lubamiseks</string>
+    <string name="load_offline_ai_plugin_failed">Offlain AI plugina APK laadimine ebaõnnestus</string>
+    <string name="ocr">Tekstituvastus (OCR)</string>
+    <string name="ocr_title">Tekstituvastus (OCR)</string>
+    <string name="ocr_settings_title">Tekstituvastuse seaded</string>
+    <string name="load_ocr_plugin">Laadi OCR plugin</string>
+    <string name="load_ocr_plugin_success">OCR plugin edukalt imporditud</string>
+    <string name="load_ocr_plugin_failed">OCR plugina APK laadimine ebaõnnestus</string>
+    <string name="ocr_plugin_required_title">Vajalik on OCR plugin</string>
+    <string name="ocr_plugin_required_summary">Installi tekstituvastuse plugina APK, et lubada kaamera ja ekraanipiltide OCR.</string>
+    <string name="ocr_plugin_open_settings">Ava OCR seaded</string>
+    <string name="ocr_flash_button_desc">Lülita kaamera välku</string>
+    <string name="ocr_shutter_button_desc">Jäädvusta tekst kaamerast</string>
+    <string name="ocr_camera_permission_required">OCR pildiotsija jaoks on vajalik kaamera luba</string>
+    <string name="ocr_screenshot_load_failed">Ekraanipildi laadimine ebaõnnestus</string>
+    <string name="ocr_no_text_detected">Teksti ei tuvastatud</string>
+    <string name="ocr_keep_line_breaks">Säilita reavahetused</string>
+    <string name="ocr_keep_line_breaks_summary">Hoia tuvastatud tekstiplokkides reavahetusi</string>
+    <string name="ocr_suggest_screenshot_text">Soovita teksti eraldamist ekraanipiltidelt</string>
+    <string name="ocr_suggest_screenshot_text_summary">Näita OCR teksti eraldamise valikut koos ekraanipiltide soovitustega (nõuab, et \"Soovita hiljutisi ekraanipilte\" oleks lubatud)</string>
+    <string name="ocr_trim_whitespace">Kärbi liigseid tühikuid</string>
+    <string name="ocr_trim_whitespace_summary">Eemalda tuvastatud tekstiridadelt eelnevad ja järgnevad tühikud</string>
+    <string name="ocr_casing_title">Teksti suurtähed</string>
+    <string name="ocr_casing_as_is">Nagu tuvastatud (originaal)</string>
+    <string name="ocr_casing_sentence">Lause algus</string>
+    <string name="ocr_casing_lower">väiketähed</string>
+    <string name="ocr_casing_upper">SUURTÄHED</string>
+    <string name="ocr_casing_title_case">Pealkirja stiil (sõnade algustähed suured)</string>
+    <string name="ocr_line_join_title">Ridade ühendamise vorming</string>
+    <string name="ocr_line_join_newline">Reavahetused (vaikimisi)</string>
+    <string name="ocr_line_join_space">Üksik tühik</string>
+    <string name="ocr_line_join_comma">Koma &amp; tühik (, )</string>
+    <string name="ocr_line_join_bullet">Täpploetelu (• )</string>
+    <string name="ocr_line_join_numbered">Nummerdatud loetelu (1. 2. 3.)</string>
+    <string name="ocr_dehyphenate">Eemalda poolitused katkenud sõnadel</string>
+    <string name="ocr_dehyphenate_summary">Ühenda uuesti poolitusmärkidega reavahetuste pealt jagatud sõnad</string>
+    <string name="ocr_normalize_punctuation">Normaliseeri kirjavahemärgid &amp; jutumärgid</string>
+    <string name="ocr_normalize_punctuation_summary">Teisenda nutikad jutumärgid standardseteks ja paranda kirjavahemärkide vahed</string>
+    <string name="ocr_strip_bullets">Eemalda loetelu täpid &amp; markerid</string>
+    <string name="ocr_strip_bullets_summary">Eemalda eraldatud ridadelt eelnevad täpid, märkeruudud, kriipsud ja numbrid</string>
+    <string name="ocr_remove_noise">Filtreeri eksitavaid mürasümboleid</string>
+    <string name="ocr_remove_noise_summary">Viska ära isoleeritud kirjavahemärgid või üksikud mitte-tähestikulised artefaktid</string>
+    <string name="ocr_auto_copy">Kopeeri automaatselt lõikelauale</string>
+    <string name="ocr_auto_copy_summary">Kopeeri tuvastatud tekst eraldamisel automaatselt süsteemi lõikelauale</string>
+    <string name="ocr_auto_insert">Sisesta automaatselt sisestusväljale</string>
+    <string name="ocr_auto_insert_summary">Sisesta eraldatud tekst automaatselt otse aktiivsesse tekstivälja</string>
+    <string name="ocr_persist_flash">Pea välgu olek meeles</string>
+    <string name="ocr_persist_flash_summary">Hoia taskulamp pildiotsija seansside vältel sees või väljas</string>
+    <string name="ocr_script_title">Tuvastamise kiri</string>
+    <string name="ocr_script_all">Universaalne (kõik kirjad: devanaagari, aasia &amp; ladina)</string>
+    <string name="ocr_script_devanagari">Devanaagari (hindi, marati, sanskrit, nepali)</string>
+    <string name="ocr_script_latin">Ladina (inglise, hispaania, prantsuse jne)</string>
+    <string name="ocr_script_chinese">Hiina</string>
+    <string name="ocr_script_japanese">Jaapani</string>
+    <string name="ocr_script_korean">Korea</string>
+    <string name="ocr_plugin_category">Pluginate haldus</string>
+    <string name="ocr_permissions_category">Load</string>
+    <string name="ocr_camera_permission">Kaamera luba</string>
+    <string name="ocr_camera_permission_granted">Luba antud</string>
+    <string name="ocr_camera_permission_desc">Puuduta, et anda klaviatuurisisese pildiotsija jaoks kaamera luba</string>
+    <string name="ocr_text_options_category">Teksti eraldamine &amp; vormindamine</string>
+    <string name="ocr_workflow_category">Töövoog &amp; automaatika</string>
+    <string name="ocr_camera_category">Kaamera &amp; pildiotsija</string>
+    <string name="screenshot">Ekraanipilt</string>
+    <string name="ocr_extract_text_button">Eralda tekst</string>
+    <string name="handwriting">Käekiri</string>
+    <string name="delete_handwriting_model">Kustuta allalaaditud mudel</string>
+    <string name="handwriting_model_deleted">Käekirja mudel kustutatud</string>
+    <string name="handwriting_plugin_required">Vajalik on käekirja plugin</string>
+    <string name="handwriting_plugin_summary_text">Palun laadige joonistuste tuvastamise lubamiseks käekirja plugina teek.</string>
+    <string name="handwriting_plugin_load_button">Laadi plugin</string>
+    <string name="handwriting_hint_write_here">Kirjuta siia</string>
+    <string name="autospace_after_emoji">Automaatne tühik pärast emotikoni</string>
+    <string name="autospace_after_emoji_summary">Sisesta uue sõna tippimisel pärast emotikoni automaatselt tühik</string>
+    <string name="preserve_space_before_punctuation">Säilita tühik enne kirjavahemärke</string>
+    <string name="preserve_space_before_punctuation_summary">Ära kustuta automaatselt tühikut enne kirjavahemärke: ]}):;!?,.</string>
+    <string name="touchpad">Puuteplaat</string>
+    <string name="text_edit">Teksti redigeerimine</string>
+    <string name="select_mode">Valikurežiim</string>
+    <string name="pref_inline_calculator_suggestions">Reasisene matemaatiline arvutus</string>
+    <string name="pref_inline_calculator_suggestions_summary">Soovita tippimise ajal arvutatud tulemusi (nt 25*4=)</string>
+    <string name="touchpad_fullscreen">Täisekraaniga puuteplaat</string>
+    <string name="touchpad_fullscreen_summary">Peida soovituste riba ja tööriistariba, kui puuteplaadi režiim on aktiivne</string>
+    <string name="languages_title">Keeled</string>
+    <string name="compact_number_row_in_symbols">Kompaktne sümbolite numbririda</string>
+    <string name="compact_number_row_in_symbols_summary">Asenda sümbolite esimene rida eraldi rea lisamise asemel</string>
+    <string name="clipboard_search">Lõikelaua otsing</string>
+    <string name="download">Laadi alla</string>
+    <string name="downloading">Allalaadimine…</string>
+    <string name="download_failed">Allalaadimine ebaõnnestus</string>
+    <string name="installed">Installitud</string>
+    <string name="voice_input_title">Häälesisestus</string>
+    <string name="pref_voice_language_title">Kõnetuvastuse keel</string>
+    <string name="voice_lang_follow_keyboard">Järgi klaviatuuri keelt</string>
+    <string name="voice_lang_auto_detect">Tuvasta räägitav keel automaatselt</string>
+    <string name="voice_command_executed">Häälkäsk täidetud</string>
+    <string name="voice_status_connecting">Kõnemootoriga ühendamine…</string>
+    <string name="voice_status_listening">Kuulan… rääkige nüüd</string>
+    <string name="voice_status_processing">Töötlen…</string>
+    <string name="voice_action_done">Valmis</string>
+    <string name="voice_provider_title">Häälesisestuse pakkuja</string>
+    <string name="voice_provider_summary">Vali, kuidas hääledikteerimist töödeldakse</string>
+    <string name="voice_provider_offline">Offlain häälesisestus (plugin)</string>
+    <string name="voice_provider_online">Veebipõhine AI häälesisestus</string>
+    <string name="voice_provider_third_party">Süsteemne / kolmanda osapoole häälesisestus</string>
+    <string name="voice_provider_none">Välja lülitatud</string>
+    <string name="voice_provider_none_summary">Lülita häälesisestus välja ja peida mikrofoniklahv</string>
+    <string name="voice_third_party_app_title">Hääletippimise rakendus</string>
+    <string name="voice_third_party_system_default">Süsteemi vaikeväärtus (automaatne tuvastus)</string>
+    <string name="voice_open_system_settings">Halda ekraaniklaviatuure</string>
+    <string name="voice_open_system_settings_summary">Luba või seadista installitud hääletippimise rakendusi Androidi seadetes</string>
+    <string name="voice_app_not_enabled">Hääletippimise rakendus on installitud, kuid pole lubatud. Luba see Androidi seadetes → Ekraaniklaviatuur.</string>
+    <string name="voice_no_app_found">Hääletippimise rakendust ei leitud. Installige rakendus nagu FUTO Voice Input või lubage LeanType seadetes offlain hääl.</string>
+    <string name="floating">Hõljuv</string>
+    <string name="proofread">Korrektuur</string>
+    <string name="api_error_rate_limit">Päringute limiit on täis. Palun oodake hetk ja proovige uuesti.</string>
+    <string name="api_error_service_unavailable">Teenus on ajutiselt kättesaamatu. Palun proovige hiljem uuesti.</string>
+    <string name="gemini_api_key_title">Gemini API võti</string>
+    <string name="gemini_api_key_summary">Sisestage oma Google Gemini API võti korrektuuri jaoks</string>
+    <string name="gemini_api_key_hint">Sisestage API võti</string>
+    <string name="get_api_key">Hangi API võti</string>
+    <string name="gemini_model_title">Gemini mudel</string>
+    <string name="gemini_model_summary">Valige korrektuuri jaoks AI mudel</string>
+    <string name="gemini_api_key_valid">API võti on kehtiv!</string>
+    <string name="ai_provider_title">AI pakkuja</string>
+    <string name="ai_provider_summary">Vali korrektuuri jaoks AI teenus</string>
+    <string name="ai_provider_gemini">Google Gemini</string>
+    <string name="split_toolbar">Jagatud tööriistariba</string>
+    <string name="split_toolbar_summary">Eralda soovitused tööriistaribast</string>
+    <string name="auto_span_toolbar_keys">Tööriistariba klahvide automaatne venitamine</string>
+    <string name="auto_span_toolbar_keys_summary">Laienda tööriistariba klahve, et täita saadaolev vaba ruum</string>
+    <string name="show_download_button_in_toolbar">Näita tööriistaribal allalaadimisnuppu</string>
+    <string name="show_download_button_in_toolbar_summary">Näita soovituste ribal sõnastiku allalaadimise ikooni, kui peamine sõnastik puudub</string>
+    <string name="ai_provider_huggingface">Groq</string>
+    <string name="ai_provider_openai">HF/OpenAI-ühilduv</string>
+    <string name="huggingface_token_title">API tunnusluba</string>
+    <string name="huggingface_token_summary">Sisestage oma HuggingFace või OpenAI-ga ühilduv API võti</string>
+    <string name="groq_token_title">API tunnusluba</string>
+    <string name="groq_token_summary">Sisestage oma Groq API võti</string>
+    <string name="groq_token_hint">Sisestage API võti</string>
+    <string name="huggingface_token_hint">Sisestage API võti</string>
+    <string name="get_groq_key">Hangi Groq võti</string>
+    <string name="get_huggingface_key">Hangi API tunnusluba</string>
+    <string name="huggingface_no_token">API tunnusluba pole määratud. Minge Seaded → AI integratsioon.</string>
+    <string name="huggingface_model_title">Mudel</string>
+    <string name="huggingface_model_summary">Valige Groq mudel</string>
+    <string name="huggingface_model_hint">mudeli-nimi</string>
+    <string name="huggingface_no_model">Mudelit pole seadistatud. Minge Seaded → AI integratsioon.</string>
+    <string name="huggingface_endpoint_title">API lõpp-punkt</string>
+    <string name="huggingface_endpoint_summary">API lõpp-punkti URL</string>
+    <string name="huggingface_endpoint_hint">https://api.groq.com/openai/v1/chat/completions</string>
+    <string name="insecure_connection_blocked">Ebaturvaline HTTP-ühendus blokeeritud. Luba AI seadetes \'Luba ebaturvalised ühendused\'.</string>
+    <string name="ai_allow_insecure_connections_title">Luba ebaturvalised ühendused</string>
+    <string name="ai_allow_insecure_connections_summary">Luba HTTP-ühendused ja ignoreeri SSL-sertifikaadi vigu. Hoiatus: paljastab sisendi kohalikus võrgus pealtkuulamisele.</string>
+    <string name="backup_category_layouts">Paigutused</string>
+    <string name="backup_category_theme">Teema &amp; kohandatud taustad</string>
+    <string name="backup_category_clipboard">Lõikelaua ajalugu</string>
+    <string name="backup_category_general">Üldised seaded</string>
+    <string name="backup_select_items">Valige elemendid, mida kaasata:</string>
+    <string name="offline_keep_model_loaded_title">Hoia mudel laetuna</string>
+    <string name="offline_keep_model_loaded_summary">Hoia offlain AI mudel mälus, et vältida uuesti laadimise viivitust (kasutab rohkem RAM-i)</string>
+    <string name="translate">Tõlgi</string>
+    <string name="translate_error">Tõlge ebaõnnestus: %s</string>
+    <string name="translate_no_text">Pole teksti, mida tõlkida</string>
+    <string name="translate_target_language_title">Tõlke sihtkeel</string>
+    <string name="translate_target_language_summary">Valige keel, millesse tõlkida</string>
+    <string name="translate_model_title">Tõlkemudel</string>
+    <string name="translate_model_summary">Valige AI mudel tõlkimiseks. Jätke tühjaks, et kasutada korrektuurimudelit.</string>
+    <string name="voice_model_title">Häälemudel</string>
+    <string name="voice_model_summary">Valige AI mudel hääle transkribeerimiseks</string>
+    <string name="plugins_title">Pluginad</string>
+    <string name="translation_settings_title">Tõlge</string>
+    <string name="translation_engine_title">Tõlkemootor</string>
+    <string name="translation_engine_summary">Valige tõlke taustsüsteem (plugin või AI)</string>
+    <string name="pref_translation_mode_title">Tõlkerežiim</string>
+    <string name="pref_translation_mode_auto">Automaatne (Esmalt offlain, varuvariandina veebipõhine)</string>
+    <string name="pref_translation_mode_offline_only">Ainult offlain (seadmes olevad ML Kit mudelid)</string>
+    <string name="pref_translation_mode_online_only">Ainult veebipõhine (Google Web)</string>
+    <string name="offline_translation_models_title">Offlain tõlkemudelid</string>
+    <string name="offline_translation_models_summary">Laadige alla ja hallake seadmes olevaid keelemudeleid (igaüks ~30 MB)</string>
+    <string name="translation_model_not_downloaded">Offlain mudel pole alla laaditud. Laadige alla jaotises Seaded → Tõlge.</string>
+    <string name="translation_specific_model_not_downloaded">%s mudel pole alla laaditud. Laadige alla jaotises Seaded → Tõlge.</string>
+    <string name="translation_switching_to_ai">%s mudelit pluginast ei leitud. Lülitumine AI-le…</string>
+    <string name="translation_plugin_fallback_to_ai">Plugin pole saadaval. Lülitumine AI-le…</string>
+    <string name="translate_source_language_title">Tõlke lähtekeel</string>
+    <string name="translate_source_language_summary">Valige lähtekeel või automaatne tuvastus</string>
+    <string name="translate_language_auto">Automaatne tuvastus</string>
+    <string name="translate_language_keyboard">Vaikimisi</string>
+    <string name="translate_language_keyboard_short">Vaikimisi</string>
+    <string name="toolbar_keys_alignment">Tööriistariba klahvide joondus</string>
+    <string name="toolbar_keys_alignment_summary">Joonda klahvid tööriistaribal ja lõikelaua ribal</string>
+    <string name="toolbar_keys_alignment_left">Vasakule</string>
+    <string name="toolbar_keys_alignment_center">Keskele</string>
+    <string name="toolbar_keys_alignment_right">Paremale</string>
+    <string name="toolbar_long_press_hint">Näita pika vajutuse vihjemulle</string>
+    <string name="toolbar_long_press_hint_summary">Näita mullikesi tööriistariba klahvidel, millel on pika vajutuse toiming</string>
+    <string name="prefs_popup_keys_vertical_offset">Pika vajutuse hüpikakna asukoht</string>
+    <string name="prefs_narrow_key_gaps_level">Kitsuse tase</string>
+    <string name="prefs_use_system_emoji">Kasuta süsteemi emoji fonti</string>
+    <string name="prefs_use_system_emoji_summary">Kasuta süsteemi emoji fonti seadetes ja otsingus (taaskäivitab rakenduse)</string>
+    <string name="edit">Muuda</string>
+    <string name="add_custom_layout">Lisa kohandatud paigutus</string>
+    <string name="layout_custom1">Kohandatud paigutus 1</string>
+    <string name="layout_custom2">Kohandatud paigutus 2</string>
+    <string name="layout_custom3">Kohandatud paigutus 3</string>
+    <string name="layout_custom4">Kohandatud paigutus 4</string>
+    <string name="layout_custom5">Kohandatud paigutus 5</string>
+    <string name="prefs_keypress_vibration_amplitude_settings">Klahvivajutuse vibratsiooni tugevus</string>
+    <string name="prefs_keypress_sound_style_settings">Klahvivajutuse heli stiil</string>
+    <string name="prefs_keypress_sound_style_system">Süsteemi vaikeväärtus</string>
+    <string name="prefs_keypress_sound_style_dialog_title">Klahvivajutuse heli stiil</string>
+    <string name="sound_packs_title">Klahvivajutuse audio</string>
+    <string name="prefs_sound_acoustics_category">Akustika &amp; taasesitus</string>
+    <string name="prefs_sound_pitch_scale">Heli kõrguse nihe</string>
+    <string name="prefs_sound_random_pitch">Juhuslik helikõrguse varieerumine</string>
+    <string name="prefs_sound_random_pitch_summary">Peened mikro-helikõrguse variatsioonid igal klahvivajutusel, et vältida korduva audio väsimust</string>
+    <string name="prefs_sound_stereo_pan">Ruumiline stereopanoraam</string>
+    <string name="prefs_sound_stereo_pan_summary">Panoraamib heli vasakule või paremale vastavalt klahvi asukohale klaviatuuril</string>
+    <string name="prefs_sound_dynamic_velocity">Dünaamiline tippimiskiirus</string>
+    <string name="prefs_sound_dynamic_velocity_summary">Toonib peenelt helitugevust kiirete tippimispurstete ajal</string>
+    <string name="prefs_sound_system_category">Süsteem &amp; profiilid</string>
+    <string name="prefs_sound_mute_in_silent">Vaigista vaikses/vibreerivas režiimis</string>
+    <string name="prefs_sound_mute_in_silent_summary">Suru maha klahvivajutuse heli, kui seadme helin on seatud vaikseks või vibreerivaks</string>
+    <string name="prefs_sound_mute_in_dnd">Vaigista režiimis &quot;Mitte segada&quot;</string>
+    <string name="prefs_sound_mute_in_dnd_summary">Suru maha klahvivajutuse heli, kui &quot;Mitte segada&quot; on aktiivne</string>
+    <string name="prefs_sound_play_over_bluetooth">Esita kohandatud helisid Bluetoothi kaudu</string>
+    <string name="prefs_sound_play_over_bluetooth_summary">Esita kohandatud helipakkide audiot Bluetooth-seadmete kaudu. Kui see on välja lülitatud, kasutatakse süsteemi enda klõpse, et vältida autoraadiote või meedia taasesituse katkestamist.</string>
+    <string name="prefs_sound_balance_category">Klahviheli tasakaal</string>
+    <string name="prefs_sound_vol_space">Tühiku helitugevus</string>
+    <string name="prefs_sound_vol_delete">Kustutusklahvi helitugevus</string>
+    <string name="prefs_sound_vol_enter">Enter-klahvi helitugevus</string>
+    <string name="prefs_sound_vol_modifiers">Modifikaatorite helitugevus (Shift &amp; sümbolid)</string>
+    <string name="user_dict_clear_all_confirmation">Kas olete kindel, et soovite kõik sõnad sellest sõnastikust kustutada?</string>
+    <string name="key_border_radius">Klahvi nurgaraadius</string>
+    <string name="key_border_radius_functional">Funktsioonklahvi nurgaraadius</string>
+    <string name="key_border_radius_action">Toiminguclahvi nurgaraadius</string>
+    <string name="key_preview_width_scale">Klahvi hüpikakna laius</string>
+    <string name="key_preview_height_scale">Klahvi hüpikakna kõrgus</string>
+    <string name="key_preview_radius">Klahvi hüpikakna nurgaraadius</string>
+    <string name="theme_name_mint_and_pink">Mint ja roosa</string>
+    <string name="theme_name_leanbitlab_light">LeanBitLab Light</string>
+    <string name="theme_name_leanbitlab_dark">LeanBitLab Dark</string>
+    <string name="sponsor_dialog_title">Toeta seda projekti</string>
+    <string name="sponsor_dialog_message">See projekt on täielikult kogukonna juhitud ja sõltub arenduse elushoidmiseks annetustest. Kui leiate, et see klaviatuur on kasulik, kaaluge toetamist!</string>
+    <string name="sponsor_dialog_never_show_again">Ära enam kunagi näita</string>
+    <string name="sponsor_dialog_not_now">Mitte praegu</string>
+    <string name="about_features_link">Mine FEATURES.md juurde</string>
+    <string name="about_features_link_description">Põhifunktsioonide loend ja klaviatuuri juhend</string>
+    <string name="settings_screen_updates">Uuendused</string>
+    <string name="updates_check_title">Kontrolli uuendusi</string>
+    <string name="updates_checking">Uuenduste kontrollimine…</string>
+    <string name="updates_up_to_date">Kasutate uusimat versiooni</string>
+    <string name="updates_auto_check_title">Uuenduste automaatne kontroll</string>
+    <string name="updates_auto_check_summary">Kontrolli perioodiliselt taustal uusi väljalaskeid</string>
+    <string name="updates_frequency_title">Kontrollimise sagedus</string>
+    <string name="updates_support_title">Toeta arendust</string>
+    <string name="updates_support_summary" formatted="false">LeanType on 100% tasuta, avatud lähtekoodiga ja sõltumatu. Teie toetus aitab meil otseselt jätkata aktiivset arendust!</string>
+    <string name="updates_github_sponsor_title">GitHub Sponsors</string>
+    <string name="updates_github_sponsor_desc">Toeta igakuiselt või ühekordselt GitHub Sponsorsi kaudu</string>
+    <string name="updates_opencollective_title">Anneta Open Collective\'is</string>
+    <string name="updates_opencollective_desc">Toeta meie avatud lähtekoodiga arendust Open Collective\'i kaudu</string>
+    <string name="updates_community_title">Kogukond &amp; sotsiaalmeedia</string>
+    <string name="updates_community_summary">Liitu meie ametlike kanalitega uuenduste, tagasiside ja arutelude jaoks</string>
+    <string name="social_website">Veebileht</string>
+    <string name="social_telegram">Telegram</string>
+    <string name="social_reddit">Reddit</string>
+    <string name="social_x">X</string>
+    <string name="social_youtube">YouTube</string>
+    <string name="libraries_hub_title">Teegid</string>
+    <string name="libraries_hub_emoji_title">Emoji teegid</string>
+    <string name="libraries_hub_handwriting_title">Käekirja sisestuse plugin</string>
+    <string name="pref_handwriting_language_title">Käekirja keel</string>
+    <string name="handwriting_lang_follow_keyboard">Järgi klaviatuuri keelt</string>
+    <string name="libraries_status_active">Aktiivne</string>
+    <string name="libraries_status_not_installed">Pole installitud</string>
+    <string name="log_options_title">Logimise valikud</string>
+    <string name="save_log_to_file">Salvesta faili</string>
+    <string name="clear_log">Tühjenda logi</string>
+    <string name="share_log">Jaga logi</string>
+    <string name="log_cleared">Logi tühjendatud</string>
+    <string name="direct_ime_switch_title">Otsese lülituse siht-IME</string>
+    <string name="direct_ime_switch_summary">Sisestusmeetod, millele lülituda otse kohandatud klahvikoodi valiku kasutamisel</string>
+    <string name="direct_ime_switch_none">Puudub</string>
+    <string name="app_language_title">Rakenduse keel</string>
+    <string name="app_language_summary">Muuda seadete ekraani ja klaviatuuri liidese keelt</string>
+    <string name="app_language_system">Süsteemi vaikeväärtus</string>
+    <string name="settings_screen_ai_integration">AI integratsioon</string>
+    <string name="custom_ai_keys_title">Kohandatud AI klahvid</string>
+    <string name="custom_ai_keys_summary">Kohanda nummerdatud tööriistariba klahve omaenda promptidega</string>
+    <string name="space_swipe_touchpad_mode_entry">Puuteplaadi režiim</string>
+    <string name="touchpad_sensitivity">Puuteplaadi tundlikkus</string>
+    <string name="force_auto_caps_title">Sunni automaatne suurtähtede kasutamine</string>
+    <string name="force_auto_caps_summary">Sunni lause alguse suurtäht kõigis tekstiväljades, välja arvatud paroolides</string>
+    <string name="toolbar_only_with_hw_keyboard">Näita ainult tööriistariba füüsilise klaviatuuriga</string>
+    <string name="toolbar_only_with_hw_keyboard_summary">Peate siiski lubama virtuaalse klaviatuuri kuvamise süsteemi seadetes</string>
+    <string name="auto_show_toolbar_open">Näita tööriistariba automaatselt avamisel</string>
+    <string name="auto_show_toolbar_select">Näita tööriistariba automaatselt valimisel</string>
+    <string name="auto_show_toolbar_select_summary">Näita tööriistariba teksti valimisel</string>
+    <string name="auto_show_toolbar_no_suggestions">Näita tööriistariba automaatselt, kui soovitusi pole</string>
+    <string name="auto_show_toolbar_no_suggestions_summary">Näita tööriistariba, kui sõnasoovitusi pole saadaval</string>
+    <string name="auto_hide_pinned_keys">Peida kinnitatud klahvid automaatselt</string>
+    <string name="auto_hide_pinned_keys_summary">Peida kinnitatud klahvid, kui tööriistariba on laiendatud</string>
+    <string name="remember_toolbar_state">Jäta tööriistariba olek meelde</string>
+    <string name="remember_toolbar_state_summary">Hoia tööriistariba laiendatuna või kokkuvoldituna seansside vahel ja tippimise ajal</string>
+    <string name="close_translate_language_selector">Sulge keelevalija</string>
+    <string name="offline_model_title">Offlain mudel</string>
+    <string name="offline_model_summary">Halda lokaalset LLM-i</string>
+    <string name="offline_max_tokens_title">Offlain AI maks. tokenid</string>
+    <string name="offline_max_tokens_custom_option">Kohandatud…</string>
+    <string name="offline_max_tokens_custom_desc">Kohandatud (%1$d tokenit)</string>
+    <string name="offline_temp_title">Temperatuur</string>
+    <string name="offline_top_p_title">Top-P (tuumvalim)</string>
+    <string name="offline_top_k_title">Top-K</string>
+    <string name="offline_min_p_title">Min-P</string>
+    <string name="offline_show_thinking_title">Näita mõtlemist</string>
+    <string name="offline_show_thinking_summary">Kuva arutluskäik ja sisemised mõtlemistokenid, kui mudel neid genereerib</string>
+    <string name="cloud_ai_max_tokens_title">Pilve AI maks. tokenid</string>
+    <string name="cloud_ai_max_tokens_summary">AI genereeritud vastuste maksimaalne pikkus</string>
+    <string name="cloud_ai_max_tokens_custom_option">Kohandatud…</string>
+    <string name="cloud_ai_max_tokens_custom_desc">Kohandatud (%1$d tokenit)</string>
+    <string name="image_pasting_not_supported">See rakendus ei toeta piltide kleepimist</string>
+    <string name="clear_emoji_history_title">Tühjenda emoji ajalugu</string>
+    <string name="floating_keyboard_drag_handle">Lohista klaviatuuri liigutamiseks</string>
+    <string name="floating_keyboard_resize_handle">Lohista klaviatuuri suuruse muutmiseks</string>
+    <string name="floating_keyboard_dock_handle">Dokkimisklahv</string>
+    <string name="remember_floating_keyboard_title">Jäta hõljuv režiim meelde</string>
+    <string name="remember_floating_keyboard_summary">Ava klaviatuur uuesti hõljuvas režiimis, kui tippimine algab uuesti ja see oli viimati hõljuv</string>
+    <string name="persist_text_edit_mode_title">Säilita teksti muutmise režiim</string>
+    <string name="persist_text_edit_mode_summary">Ära välju teksti muutmise režiimist, kui sisestus lõppeb</string>
+    <string name="disable_multi_word_suggestions_title">Keela mitmesõnalised soovitused</string>
+    <string name="disable_multi_word_suggestions_summary">Väldi soovitusi, mis koosnevad mitmest kombineeritud sõnast (soovitatav türgi keele jaoks)</string>
+    <string name="upgrade">Uuenda</string>
+    <string name="dictionary_update_available">Uuendus saadaval</string>
+    <string name="dictionary_source_title">Sõnastike hoidla</string>
+    <string name="dictionary_source_summary">Sirvi või laadi alla sõnastikke otse oma brauseris</string>
+    <string name="text_expander_title">Teksti laiendaja</string>
+    <string name="text_expander_enable_title">Luba teksti laiendaja</string>
+    <string name="text_expander_enable_summary">Laienda otseteid automaatselt tühiku või kirjavahemärgi peal natiivselt ja turvaliselt.</string>
+    <string name="text_expander_immediate_title">Laienda kohe</string>
+    <string name="text_expander_immediate_summary">Laienda otseteid kohe ilma tühikut vajutamata.</string>
+    <string name="text_expander_backspace_undo_title">Kustutusklahv tühistab laienduse</string>
+    <string name="text_expander_backspace_undo_summary">Taasta laiendatud tekst tagasi otsetee kujule kustutusklahvi vajutamisel.</string>
+    <string name="text_expander_custom_shortcuts_title">Kohandatud otseteed</string>
+    <string name="text_expander_add_shortcut">Lisa otsetee</string>
+    <string name="text_expander_edit_shortcut">Muuda otseteed</string>
+    <string name="text_expander_prefix_title">Eesliide (valikuline)</string>
+    <string name="text_expander_shortcut_title">Otsetee (nt \'brb\')</string>
+    <string name="text_expander_regex_pattern_title">Regexi muster</string>
+    <string name="text_expander_regex_title">Regulaaravaldis</string>
+    <string name="text_expander_regex_invalid">⚠️ Vigane regulaaravaldise muster</string>
+    <string name="text_expander_template_title">Malli laiendus</string>
+    <string name="text_expander_template_hint" formatted="false">Olen kohe tagasi! või Minu e-post on %clipboard%</string>
+    <string name="text_expander_quick_placeholders_title">Kiired kohahoidjad (puudutage kursori asukohta sisestamiseks):</string>
+    <string name="custom_ai_keys_what_are_keywords">Mis on märksõnad?</string>
+    <string name="custom_ai_keys_keywords_description">Märksõnad (nagu #proofread või #summarize) toimivad AI-le kiirete juhistena. Valige need klahvi konfigureerimisel, et määratleda selle käitumine. Klahvi loomiseks peate lisama ka oma kohandatud prompti.</string>
+    <string name="custom_ai_keys_show_tags_title">Näita silte klaviatuuril</string>
+    <string name="custom_ai_keys_show_tags_summary">Kui see on lubatud, kuvatakse kohandatud sildid klaviatuuri tööriistaribal temaatiliste kapslitena vaikimisi AI ikooni asemel.</string>
+    <string name="custom_ai_keys_not_configured">Pole konfigureeritud</string>
+    <string name="custom_ai_keys_configure_title">Konfigureeri klahv %1$d</string>
+    <string name="custom_ai_keys_config_instruction">Valige käitumise määratlemiseks märksõnad ja kombineerige need oma kohandatud juhistega.\n\nNäide: Valige #editor ja tippige &quot;Tõlgi prantsuse keelde&quot;, et luua spetsiaalne tõlkeklahv.\n\nMärkus: Salvestamiseks peate esitama nii kohandatud prompti kui ka valima vähemalt ühe märksõna.</string>
+    <string name="custom_ai_keys_prompt_label">Kohandatud prompt klahvi %1$d jaoks</string>
+    <string name="custom_ai_keys_tag_label">Silt / Märgis (nt \'Prantsuse\', \'Grammatika\', \'Ümberkirjutus\')</string>
+    <string name="custom_ai_keys_selected_functions">Valitud märksõnade funktsioonid:</string>
+    <string name="settings_category_window_modes">Akna &amp; hõljuvad režiimid</string>
+    <string name="settings_category_key_appearance">Klahvide välimus &amp; vihjed</string>
+    <string name="app_quirks_title">Rakenduste profiilid</string>
+    <string name="app_quirks_summary">Rakendusepõhine klaviatuuri käitumine, veebiga ühilduvus ja automaatne inkognito</string>
+    <string name="app_quirks_force_web_editor">Veebiredaktori ühilduvus</string>
+    <string name="app_quirks_force_web_editor_summary">Sunni veebiturvaline kustutusklahv, partii sünkroonimine ja vahemälu möödasõit tekstiväljade jaoks</string>
+    <string name="app_quirks_force_incognito">Automaatne inkognito</string>
+    <string name="app_quirks_force_incognito_summary">Ära kunagi õpi selles rakenduses tippimise ajal sisestatud sõnu ega salvesta ajalugu</string>
+    <string name="app_quirks_force_non_incognito">Sunni mitte-inkognito</string>
+    <string name="app_quirks_force_non_incognito_summary">Kirjuta üle inkognito lipud (nagu IME_FLAG_NO_PERSONALIZED_LEARNING), et lubada tavalised soovitused ja õppimine</string>
+    <string name="app_quirks_strip_no_enter">Eemalda No-Enter lipp</string>
+    <string name="app_quirks_strip_no_enter_summary">Näita toiminguklahvi isegi siis, kui rakendus seab IME_FLAG_NO_ENTER_ACTION (nt Pixel Launcher)</string>
+    <string name="app_quirks_enter_action">Toiminguklahvi ülekirjutamine</string>
+    <string name="app_quirks_enter_action_default">Süsteemi vaikeväärtus</string>
+    <string name="app_quirks_enter_action_none">Sunni uus rida (None)</string>
+    <string name="app_quirks_enter_action_send">Sunni saada</string>
+    <string name="app_quirks_enter_action_search">Sunni otsi</string>
+    <string name="app_quirks_enter_action_go">Sunni mine</string>
+    <string name="app_quirks_enter_action_next">Sunni järgmine</string>
+    <string name="app_quirks_enter_action_done">Sunni valmis</string>
+    <string name="app_quirks_badge_web">Veeb</string>
+    <string name="app_quirks_badge_incognito">Privaatne</string>
+    <string name="app_quirks_badge_non_incognito">Mitteprivaatne</string>
+    <string name="app_quirks_badge_action">Toiming</string>
+    <string name="app_quirks_badge_no_enter">No-Enter eemaldus</string>
+    <string name="app_quirks_badge_default">Vaikeprofiil</string>
+    <string name="app_quirks_filter_configured">Ainult konfigureeritud</string>
+    <string name="app_quirks_reset_default">Lähtesta vaikeseadetele</string>
+    <string name="app_quirks_force_direct_commit">Sunni otsene teksti kinnitamine</string>
+    <string name="app_quirks_force_direct_commit_summary">Möödu koostamise spanidest ja kinnita tähemärgid otse sisendühendusse (parandab katkised tekstijälgijad)</string>
+    <string name="app_quirks_allow_symbol_composing">Luba sümbolite komponeerimine</string>
+    <string name="app_quirks_allow_symbol_composing_summary">Hoia sümboleid nagu alakriipsud komponeeritavate sõnade sees, selle asemel et neid kohe kinnitada (parandab Taskeri muutujate väljad)</string>
+    <string name="app_quirks_disable_auto_space">Keela automaatne tühikute lisamine</string>
+    <string name="app_quirks_disable_auto_space_summary">Ära kunagi lisa automaatseid tühikuid enne ega pärast kirjavahemärke ja sümboleid</string>
+    <string name="app_quirks_badge_direct_commit">Otsesisestus</string>
+    <string name="app_quirks_badge_symbol_composing">Sümbolite koostamine</string>
+    <string name="app_quirks_badge_no_auto_space">Ilma automaattühikuta</string>
+    <string name="app_quirks_allow_type_null">Luba mitteredigeeritavatel väljadel</string>
+    <string name="app_quirks_allow_type_null_summary">Hoia klaviatuur saadaval isegi siis, kui rakendus ei määra redigeeritavat tekstivälja (InputType.TYPE_NULL)</string>
+    <string name="app_quirks_badge_allow_type_null">TYPE_NULL</string>
+    <string name="app_quirks_autocorrect_title">Automaatne parandamine</string>
+    <string name="app_quirks_autocorrect_default">Järgi globaalseid seadeid</string>
+    <string name="app_quirks_autocorrect_enable">Alati lubatud</string>
+    <string name="app_quirks_autocorrect_disable">Alati keelatud</string>
+    <string name="app_quirks_badge_autocorrect_on">Automaatne parandamine SEES</string>
+    <string name="app_quirks_badge_autocorrect_off">Automaatne parandamine VÄLJAS</string>
+<string name="suggestions_count_in_strip">Soovituste arv</string>
+    <string name="suggestions_count_in_strip_summary">Mitu soovitussõna kuvatakse korraga soovituste ribal</string>
+    <string name="prefs_physical_keyboard_layout">Füüsilise klaviatuuri paigutus</string>
+    <string name="prefs_physical_keyboard_layout_summary">Valige väliste riistvaraliste klaviatuuride paigutus (nt QWERTY, QWERTZ, Dvorak)</string>
+    <string name="physical_keyboard_layout_match_soft">Vastavus ekraaniklaviatuuriga (Automaatne)</string>
+    <string name="physical_keyboard_layout_system_default">Süsteemi vaikeväärtus</string>
+    <string name="delete_swipe_word_by_word">Kustuta sõna haaval</string>
+    <string name="delete_swipe_word_by_word_summary">Tervete sõnade valimine ja kustutamine kustutamisklahvilt vasakule libistades</string>
+    <string name="download_dictionary_for_language">Laadi alla %1$s sõnastik</string>
+    <string name="download_dictionary_prompt_description">Puudutage sõnastiku allalaadimiseks sõnasoovituste ja viipesisestuse jaoks</string>
+    <string name="download_dictionary_chip">Laadi sõnastik</string>
+    <string name="pref_animation_speed_scale">Animatsiooni kiirus</string>
+    <string name="pref_animation_speed_scale_summary">Juhib hüpikanimatsioonide ja ekraaniüleminekute kestust</string>
+    <string name="animation_speed_off">Väljas (Kohene)</string>
+    <string name="layout_editing">Teksti redigeerimine (tavaline)</string>
+    <string name="layout_editing_classic">Teksti redigeerimine (klassikaline)</string>
+    <string name="layout_editing_gboard">Teksti redigeerimine (Gboard)</string>
+    <string name="background_blur">Tausta hägusus</string>
+    <string name="background_blur_summary">Hägususefekti rakendamine taustapildile või tapeedile</string>
+    <string name="use_system_wallpaper">Kasuta süsteemi taustapilti</string>
+    <string name="use_system_wallpaper_summary">Kasuta praegust avakuva taustapilti klaviatuuri taustana</string>
+    <string name="system_wallpaper_restricted">Juurdepääs süsteemi taustapildile on selles Androidi versioonis piiratud. Valige pilt käsitsi valikuga \"Määra taustapilt\".</string>
+    <string name="blur_off">Väljas</string>
+    <string name="blur_radius">Hägusus: %d</string>
+    <string name="user_dict_sort_title">Sorteeri</string>
+    <string name="user_dict_sort_alphabetical">Tähestiku järgi</string>
+    <string name="user_dict_sort_last_added">Viimati lisatud</string>
+    <string name="user_dict_sort_oldest">Vanimad</string>
+    <string name="show_vertical_down_space_swipe">Allalibistamise viibe tühikuklahvil</string>
+    <string name="toolbar_swipe_up_gesture">Üleslibistamise viibe tööriistaribal</string>
+    <string name="toolbar_swipe_down_gesture">Allalibistamise viibe tööriistaribal</string>
+    <string name="toolbar_swipe_more_suggestions_entry">Rohkem soovitusi</string>
+    <string name="vertical_swipe_threshold">Vertikaalse viipe lävi</string>
+    <string name="vertical_swipe_threshold_summary">Vahemaa, mis on vajalik vertikaalsete viibete käivitamiseks tühikul ja tööriistaribal</string>
+
+    <string name="caps_control_on">Sisse lülitatud</string>
+    <string name="caps_control_off">Välja lülitatud</string>
+    <string name="caps_control_paused_auto_cap">Salvestatud sisselülitatuna; vajab automaatset suurtähtede kasutamist</string>
+    <string name="caps_control_no_uppercase">Salvestatud sisselülitatuna; sellel keelel puuduvad suurtähed</string>
+<string name="glide_typing_no_dict_warning_title">Sõnastik vajalik viipetippimiseks</string>
+    <string name="glide_typing_no_dict_warning_summary">Viipetippimine ei suuda sõnu tuvastada ilma installitud sõnastikuta. Palun laadige alla või importige oma keele sõnastik.</string>
+    <string name="glide_typing_no_dict_warning_toast">Viipetippimine vajab sõnastikku. Palun laadige see alla sõnastiku seadetes.</string>
+    <string name="download_dictionaries_button">Laadi sõnastik alla</string>
+    <string name="pref_voice_auto_retry_title">Ebaõnnestunud häälsisestuse automaatne kordus</string>
+    <string name="pref_voice_auto_retry_summary">Proovi transkribeerimist automaatselt uuesti ajutise võrgukatkestuse korral</string>
+    <string name="voice_no_internet_warning">Internetiühendus puudub</string>
+    <string name="voice_retry_button">Proovi uuesti</string>
+    <string name="select_color_strip_background">Tööriistariba taust</string>
+    <string name="select_color_toolbar_key">Tööriistariba ikoonid</string>
+    <string name="welcome_tagline">Sinu privaatne, kohandatav klaviatuur</string>
+    <string name="setup_step_previous">Eelmine</string>
+    <string name="setup_step3_title_languages">Keele ja sisestuse valik</string>
+    <string name="setup_step3_instruction_languages">Seadista oma tippimiskeeled.</string>
+    <string name="setup_typing_languages_title">Tippimiskeeled</string>
+    <string name="setup_enabled_languages_title">Lubatud keeled:</string>
+    <string name="setup_choose_languages_button">Vali keeled</string>
+    <string name="setup_step4_title_libraries">Teegid</string>
+    <string name="setup_step4_instruction_libraries">Laadi alla emoji ja viipeteegid tippimise ja soovituste parandamiseks.</string>
+    <string name="setup_enable_gesture_typing">Luba viipetippimine</string>
+    <string name="setup_gesture_typing_summary">Libista sõrmega üle klahvide sõnade tippimiseks</string>
+    <string name="setup_step5_title_offline_ai">Offlain AI integratsioon</string>
+    <string name="setup_step5_instruction_offline_ai">Seadista seadmesisesed GGUF AI mudelid lokaalseks korrektuuriks ja tõlkimiseks ilma internetita.</string>
+    <string name="setup_step5_title_cloud_ai">AI integratsioon</string>
+    <string name="setup_step5_instruction_cloud_ai">Seadista pilvepõhised AI teenused (Groq, Gemini või OpenAI-ga ühilduv) nutikaks korrektuuriks ja ümbersõnastamiseks.</string>
+    <string name="setup_offline_ai_plugin_active">Plugin aktiivne (versioon %s)</string>
+    <string name="setup_offline_ai_plugin_needed">Vajalik seadmesiseseks GGUF järelduseks - puuduta allalaadimiseks või laadimiseks</string>
+    <string name="setup_gguf_model_title">GGUF mudel (.gguf)</string>
+    <string name="setup_gguf_model_summary">Valikuline - vali kohalik GGUF mudelifail</string>
+    <string name="setup_remove_model">Eemalda mudel</string>
+    <string name="setup_remove_model_summary">Eemalda mudel mälust ja tühjenda valik</string>
+    <string name="setup_offline_lite_active">Offline Lite versioon aktiivne.
+Taustal ei tööta AI ega kasutata võrku.</string>
+    <string name="setup_step6_title_screenshots">Ekraanipiltide soovitused</string>
+    <string name="setup_step6_instruction_screenshots">Soovita hiljuti tehtud ekraanipilte soovituste ribal. Märkus: see luba võimaldab ka ekraanipiltide salvestamist lõikelauale.</string>
+    <string name="setup_step7_title_height">Klaviatuuri kõrgus</string>
+    <string name="setup_step7_instruction_height" formatted="false">Kohanda klaviatuuri kõrgust. Soovitatav: 77% kandilisemate klahvide jaoks, 100% kõrgemate klahvide jaoks.</string>
+    <string name="setup_step0_headline">Tere tulemast parema tippimiskogemuse juurde</string>
+    <string name="setup_step0_subtitle">LeanType on algusest peale loodud privaatsust, kiirust ja sügavat kohandatavust silmas pidades.</string>
+    <string name="setup_step0_feature1_title" formatted="false">100% privaatne ja turvaline</string>
+    <string name="setup_step0_feature1_desc">Telemeetria, võrgujälgimise ja pilvelogimise täielik puudumine. Sinu tippimine jääb sinu seadmesse.</string>
+    <string name="setup_step0_feature2_title">Sügavalt kohandatav</string>
+    <string name="setup_step0_feature2_desc">Kohanda paigutusi, klaviatuuri teemasid, suurusi, viipeid ja mitmekeelset tippimist vastavalt oma eelistustele.</string>
+    <string name="setup_step0_feature3_title">Nutikas produktiivsus</string>
+    <string name="setup_step0_feature3_desc">Kiired sõnasoovitused, lõikelauahaldur, häälsisestus ja rikkalikud redigeerimise otseteed.</string>
+    <string name="text_expander_no_shortcuts_title">Otseteid pole veel seadistatud.</string>
+    <string name="text_expander_no_shortcuts_desc">Puuduta alumises nurgas ujuvat nuppu \'Lisa otsetee\', et luua kiiresti oma esimene nutika teksti laiendamise mall.</string>
+    <string name="updates_new_update_title">Uus värskendus on saadaval</string>
+    <string name="updates_new_update_desc">Versioon %s on installimiseks valmis</string>
+    <string name="updates_view_release">Vaata väljalaset</string>
+    <string name="updates_installed_version">Installitud: v%1$s (%2$s)</string>
+    <string name="updates_badge_update">Värskenda</string>
+    <string name="updates_badge_latest">Uusim</string>
+    <string name="updates_badge_current">Praegune</string>
+    <string name="updates_whats_new_title">Mis on uut versioonis v%s</string>
+    <string name="updates_frequency_daily">Iga päev</string>
+    <string name="updates_frequency_weekly">Iga nädal</string>
+    <string name="updates_frequency_monthly">Iga kuu</string>
+    <string name="updates_network_error">Võrguviga värskenduste kontrollimisel</string>
+    <string name="updates_update_available">Värskendus saadaval: %s</string>
+    <string name="sponsor_github_button">Toeta GitHubis</string>
+    <string name="sponsor_opencollective_button">Anneta Open Collective kaudu</string>
+    <string name="emoji_dict_download_desc">Laadi alla või laadi failist emoji sõnastik praeguse keele (%s) jaoks, et lubada emoji soovitused.</string>
+    <string name="emoji_dict_loaded_success">Emoji sõnastik edukalt laaditud</string>
+    <string name="emoji_dict_load_failed">Emoji sõnastiku laadimine failist ebaõnnestus</string>
+    <string name="emoji_dict_download_failed">Emoji sõnastiku allalaadimine ebaõnnestus</string>
+    <string name="word_learning_category">Sõnade õppimine</string>
+    <string name="dictionary_available_in_repo">Saadaval sõnastike hoidlas</string>
+    <string name="dictionary_no_active">Aktiivseid sõnastikke pole</string>
+    <string name="downloading_in_browser_import">Allalaadimine brauseris… impordi sõnastik pärast lõpetamist</string>
+    <string name="personal_dict_imported_count">Imporditud %1$d sõna</string>
+    <string name="personal_dict_import_failed">Importimine ebaõnnestus: %1$s</string>
+    <string name="libraries_active_engines_title">Aktiivsed mootorid ja võimekused</string>
+    <string name="libraries_storage_category_title">Salvestusruum ja hooldus</string>
+    <string name="libraries_documentation_title">Dokumentatsioon</string>
+    <string name="libraries_features_guide_title">Funktsioonide juhend</string>
+    <string name="libraries_features_guide_desc">Vaata üksikasjalikku features.md juhendit GitHubis</string>
+    <string name="libraries_storage_cache_title">Salvestusruum ja vahemälu</string>
+    <string name="libraries_storage_cache_desc">Vaata ja kustuta pluginaid, offlain mudeleid, sõnastikke ja vahemälu</string>
+    <string name="libraries_requires_android">Nõuab Android %s</string>
+    <string name="voice_provider_online_ai">Veebipõhine AI</string>
+    <string name="voice_provider_system_third_party">Süsteemne / kolmanda osapoole</string>
+    <string name="storage_overview_title">Salvestusruumi ülevaade</string>
+    <string name="storage_internal_data">Siseandmed</string>
+    <string name="storage_cache">Vahemälu</string>
+    <string name="storage_total_used">Kokku kasutatud</string>
+    <string name="storage_clear_cache_button">Tühjenda vahemälu</string>
+    <string name="storage_prune_files_button">Eemalda vananenud failid</string>
+    <string name="storage_installed_plugins">Installitud pluginad (%d)</string>
+    <string name="storage_no_plugins">Dünaamilisi pluginaid pole installitud</string>
+    <string name="storage_translation_models">Tõlkemudelid (%d)</string>
+    <string name="storage_no_translation_models">Ühtegi tõlkemudelit pole alla laaditud</string>
+    <string name="storage_handwriting_models">Käekirjamudelid (%d)</string>
+    <string name="storage_no_handwriting_models">Ühtegi käekirjamudelit pole alla laaditud</string>
+    <string name="storage_cached_dictionaries">Sõnastikud (%d)</string>
+    <string name="storage_no_dictionaries">Vahemällu salvestatud sõnastikke ei leitud</string>
+    <string name="storage_cache_temp_files">Vahemälu ja ajutised failid (%d)</string>
+    <string name="storage_cache_clean">Vahemälu on puhas</string>
+    <string name="storage_delete_confirm_title">Kustutamise kinnitus</string>
+    <string name="storage_delete_confirm_message">Kas olete kindel, et soovite eemaldada üksuse %1$s (%2$s)? See vabastab %3$s.</string>
+    <string name="storage_deleted_item">Kustutatud: %s</string>
+    <string name="storage_clear_cache_title">Tühjenda rakenduse vahemälu</string>
+    <string name="storage_clear_cache_message">Kas olete kindel, et soovite tühjendada ajutised allalaadimiste vahemälud ja etapiviisilised failid? See ei eemalda teie allalaaditud mudeleid ega seadeid.</string>
+    <string name="storage_cache_cleared_freed">Vahemälu tühjendatud (%s vabastatud)</string>
+    <string name="storage_prune_confirm_title">Eemalda liigsed failid</string>
+    <string name="storage_prune_confirm_message">See otsib dubleerivaid mudelikaustu, vananenud .zip faile ja kasutamata sõnastike vahemälusid ning kustutab need turvaliselt.</string>
+    <string name="storage_prune_complete_freed">Puhastamine lõpetatud (%s vabastatud)</string>
+    <string name="storage_button_clear">Tühjenda</string>
+    <string name="storage_button_prune">Puhasta</string>
+    <string name="translation_plugin_management">Pluginate haldus</string>
+    <string name="translation_offline_models">Offlain mudelid</string>
+    <string name="translation_engine_mlkit">Tõlkeplugin (ML Kit)</string>
+    <string name="translation_engine_local_gguf">Sisseehitatud AI (kohalik GGUF)</string>
+    <string name="translation_engine_cloud_ai">Sisseehitatud AI (Gemini/Groq/OpenAI)</string>
+    <string name="translation_custom_language_button">+ Kohandatud keel</string>
+    <string name="translation_add_custom_language_title">Lisa kohandatud keel</string>
+    <string name="translation_custom_lang_name_hint">Keele nimi (nt sanskriti)</string>
+    <string name="translation_custom_lang_code_hint">Keele kood (nt sa)</string>
+    <string name="translation_plugin_update_available_dialog">Tõlkepluginale on saadaval värskendus!
+Kohalik versioon: %1$s
+Uusim versioon: %2$s
+
+Kas soovite alla laadida ja värskendada?</string>
+    <string name="translation_plugin_active_warning">Tõlkeplugin on aktiivne (versioon %s).
+
+Hoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärsest allikast pärit pluginat.</string>
+    <string name="translation_plugin_download_dialog_msg">Laadige alla või avage ametlik LeanType tõlkeplugin (APK), et lubada ML Kit toega närvivõrgupõhine masintõlge offlainis.
+
+Hoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärsest allikast pärit pluginat.</string>
+    <string name="translation_plugin_loaded_restarting">Tõlkeplugin laaditud. Taaskäivitamine…</string>
+    <string name="translation_plugin_removed_restarting">Tõlkeplugin eemaldatud. Taaskäivitamine…</string>
+    <string name="translation_plugin_open_browser_toast">GitHubi väljalasete avamine brauseris… laadige alla APK ja kasutage \'Load from file\'</string>
+    <string name="translation_import_model_title">Impordi tõlkemudel</string>
+    <string name="translation_imported_model">Imporditud tõlkemudel keelele %s</string>
+    <string name="translation_import_failed">Tõlkemudeli importimine ebaõnnestus</string>
+    <string name="translation_model_browser_note">Laadige mudel alla brauseris, seejärel importige .zip</string>
+    <string name="translation_model_app_note">Laadige alla rakenduses või importige .zip</string>
+    <string name="translation_model_builtin">Sisseehitatud</string>
+    <string name="translation_model_downloaded_offline_ready">Alla laaditud (offlainis valmis)</string>
+    <string name="translation_model_removed">%s mudel eemaldatud</string>
+    <string name="translation_model_remove_failed">Mudeli eemaldamine ebaõnnestus</string>
+    <string name="translation_model_downloading_in_browser">Allalaadimine brauseris… impordi .zip pärast lõpetamist</string>
+    <string name="translation_model_url_not_available">Allalaadimise URL pole saadaval</string>
+    <string name="handwriting_models_title">Käekirjamudelid</string>
+    <string name="handwriting_import_model_title">Impordi käekirjamudel</string>
+    <string name="handwriting_browser_download_note">Laadige mudelid alla brauseris, seejärel importige</string>
+    <string name="handwriting_app_download_note">Laadige alla rakenduses või importige failid</string>
+    <string name="handwriting_status_ready_full">Valmis (Täielik: mudel + FST)</string>
+    <string name="handwriting_status_ready">Valmis</string>
+    <string name="handwriting_status_missing_fst">Sõnastik (FST) puudub</string>
+    <string name="handwriting_status_missing_model">Närvivõrgu mudel puudub</string>
+    <string name="handwriting_status_not_downloaded">Pole alla laaditud</string>
+    <string name="handwriting_downloaded_model">Alla laaditud %s</string>
+    <string name="handwriting_download_failed">Allalaadimine ebaõnnestus</string>
+    <string name="handwriting_imported_model">Imporditud käekirjamudel keelele %s</string>
+    <string name="handwriting_import_failed">Mudelifailide importimine ebaõnnestus</string>
+    <string name="background_services_title">Taustateenused</string>
+    <string name="background_services_subtitle">Halda taustal töötavaid kuulajaid ja mälulukke.</string>
+    <string name="bg_service_spellchecker_title">Õigekirjakontrolli teenus</string>
+    <string name="bg_service_spellchecker_desc">Süsteemi õigekirjakontroll ja sõnastiku vahemälu.</string>
+    <string name="bg_service_spellchecker_stopped">Õigekirjakontroll peatatud ja mälu vabastatud</string>
+    <string name="bg_service_clipboard_title">Lõikelaua kuulaja</string>
+    <string name="bg_service_clipboard_desc">Jälgib süsteemi esmase lõikelaua muudatusi.</string>
+    <string name="bg_service_clipboard_stopped">Lõikelaua kuulaja peatatud</string>
+    <string name="bg_service_appsync_title">Rakenduste käivitaja sünkroonimine</string>
+    <string name="bg_service_appsync_desc">Jälgib rakenduste installimist rakendusenimede soovituste jaoks.</string>
+    <string name="bg_service_appsync_stopped">Rakenduste sünkroonimise kuulaja peatatud</string>
+    <string name="bg_service_stop_free_memory">Peata ja vabasta mälu</string>
+    <string name="status_active">AKTIIVNE</string>
+    <string name="status_listening">KUULAB</string>
+    <string name="status_disabled">KEELATUD</string>
+    <string name="custom_ai_1">Kohandatud AI 1</string>
+    <string name="custom_ai_2">Kohandatud AI 2</string>
+    <string name="custom_ai_3">Kohandatud AI 3</string>
+    <string name="custom_ai_4">Kohandatud AI 4</string>
+    <string name="custom_ai_5">Kohandatud AI 5</string>
+    <string name="custom_ai_6">Kohandatud AI 6</string>
+    <string name="custom_ai_7">Kohandatud AI 7</string>
+    <string name="custom_ai_8">Kohandatud AI 8</string>
+    <string name="custom_ai_9">Kohandatud AI 9</string>
+    <string name="custom_ai_10">Kohandatud AI 10</string>
+    <string name="custom_ai_key_format">Klahv %1$d</string>
+    <string name="custom_ai_key_not_set">Kohandatud AI klahv pole määratud. Seadistamiseks vajutage pikalt.</string>
+    <string name="proofread_output_truncated">Mudel lühendas korrektuuri väljundit; asendamine katkestati.</string>
+    <string name="translation_output_truncated">Mudel lühendas tõlke väljundit; asendamine katkestati.</string>
+    <string name="translation_unchanged">Tõlge ei muutunud või on identne lähtetekstiga.</string>
+    <string name="error_getting_suggestions">Viga soovituste hankimisel</string>
+    <string name="ai_error_format">AI viga: %s</string>
+    <string name="suggestion_word_removed">\"%1$s\" eemaldatud</string>
+    <string name="key_set">Klahv määratud</string>
+    <string name="key_not_set">Määramata</string>
+    <string name="default_proofreading">Vaikimisi (korrektuur)</string>
+    <string name="search_languages_placeholder">Otsi keeli…</string>
+    <string name="search_placeholder">Otsi…</string>
+    <string name="custom_ai_keyword_editor_label">Muuda teksti</string>
+    <string name="custom_ai_keyword_proofread_label">Paranda grammatikat</string>
+    <string name="custom_ai_keyword_paraphrase_label">Sõnasta ümber</string>
+    <string name="custom_ai_keyword_summarize_label">Tee kokkuvõte</string>
+    <string name="custom_ai_keyword_expand_label">Laienda</string>
+    <string name="custom_ai_keyword_toneshift_label">Kohanda tooni</string>
+    <string name="custom_ai_keyword_generate_label">Genereeri</string>
+    <string name="custom_ai_keyword_outputonly_label">Ainult tulemus</string>
+    <string name="custom_ai_keyword_append_label">Lisa tulemus lõppu</string>
+    <string name="custom_ai_keyword_showthought_label">Näita arutluskäiku</string>
+    <string name="custom_ai_keyword_editor_desc">Teksti vabas vormis muutmine ja vormindamine vastavalt viibale.</string>
+    <string name="custom_ai_keyword_proofread_desc">Parandab grammatikat, õigekirja ja kirjavahemärke.</string>
+    <string name="custom_ai_keyword_paraphrase_desc">Sõnastab teksti ümber, säilitades algse tähenduse.</string>
+    <string name="custom_ai_keyword_summarize_desc">Tihendab teksti kõige olulisemate punktideni.</string>
+    <string name="custom_ai_keyword_expand_desc">Laiendab teksti, lisades rohkem üksikasju.</string>
+    <string name="custom_ai_keyword_toneshift_desc">Muudab tooni (nt ametlik, vaba).</string>
+    <string name="custom_ai_keyword_generate_desc">Genereerib uue teksti, ignoreerides täielikult valitud teksti.</string>
+    <string name="custom_ai_keyword_outputonly_desc">Tagastab ainult muudetud teksti ilma vestluslike lisanditeta.</string>
+    <string name="custom_ai_keyword_append_desc">Lisab tulemuse algse teksti lõppu.</string>
+    <string name="custom_ai_keyword_showthought_desc">Lisab koos tulemusega ka AI mõttekäigu.</string>
+    <string name="label_select">Vali</string>
+    <string name="label_all">Kõik</string>
+    <string name="label_word">Sõna</string>
+    <string name="next_step">Edasi</string>
+<string name="handwriting_plugin_update_available_dialog">Käsitsikirja plugina jaoks on saadaval värskendus!
+Kohalik versioon: %1$s
+Uusim versioon: %2$s
+
+Kas soovite alla laadida ja värskendada?</string>
+    <string name="handwriting_plugin_active_warning">Käsitsikirja plugin on aktiivne (versioon %s).
+
+Hoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärsest allikast pärit pluginaid.</string>
+    <string name="handwriting_plugin_download_dialog_version_msg">Laadige GitHubist alla uusim käsitsikirja plugin (versioon %s) või laadige APK kohalikust salvestusruumist.
+
+Hoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärsest allikast pärit pluginaid.</string>
+    <string name="handwriting_plugin_download_dialog_msg">Laadige käsitsikirja plugin GitHubist alla või laadige APK kohalikust salvestusruumist.
+
+Hoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärsest allikast pärit pluginaid.</string>
+    <string name="handwriting_plugin_loaded_restarting">Käsitsikirja plugin laaditud. Taaskäivitamine...</string>
+    <string name="handwriting_plugin_removed_restarting">Käsitsikirja plugin eemaldatud. Taaskäivitamine...</string>
+    <string name="handwriting_plugin_open_browser_toast">GitHubi väljalasete avamine brauseris… laadige alla APK ja kasutage valikut \'Laadi failist\'</string>
+    <string name="ocr_plugin_update_available_dialog">OCR-plugina jaoks on saadaval värskendus!
+Kohalik versioon: %1$s
+Uusim versioon: %2$s
+
+Kas soovite alla laadida ja värskendada?</string>
+    <string name="ocr_plugin_active_warning">OCR-plugin on aktiivne (versioon %s).
+
+Hoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärsest allikast pärit pluginaid.</string>
+    <string name="ocr_plugin_download_dialog_version_msg">Laadige GitHubist alla uusim OCR-plugin (versioon %s) või laadige APK kohalikust salvestusruumist.
+
+Hoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärsest allikast pärit pluginaid.</string>
+    <string name="ocr_plugin_download_dialog_msg">Laadige OCR-plugin GitHubist alla või laadige APK kohalikust salvestusruumist.
+
+Hoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärsest allikast pärit pluginaid.</string>
+    <string name="ocr_plugin_button_update_version">Värskenda versioonile %s</string>
+    <string name="ocr_plugin_button_download_version">Laadi plugin alla (%s)</string>
+    <string name="ocr_plugin_removed_restarting">OCR-plugin eemaldatud. Taaskäivitamine...</string>
+    <string name="ocr_plugin_open_browser_toast">GitHubi väljalasete avamine brauseris… laadige alla APK ja kasutage valikut \'Laadi APK salvestusruumist\'</string>
+    <string name="ocr_plugin_downloading">Plugina allalaadimine...</string>
+    <string name="ocr_plugin_active_status">Aktiivne</string>
+    <string name="ocr_plugin_active_version_status">Aktiivne v%s</string>
+    <string name="offline_ai_plugin_update_available_dialog">Võrguühenduseta AI plugina jaoks on saadaval värskendus!
+Kohalik versioon: %1$s
+Uusim versioon: %2$s
+
+Kas soovite värskendada?</string>
+    <string name="offline_ai_plugin_active_desc">Võrguühenduseta AI plugin on aktiivne (versioon %s).
+
+Võimaldab seadmesisese GGUF / llama.cpp järelduse korrektuuri ja ümbersõnastamise jaoks.</string>
+    <string name="offline_ai_plugin_download_dialog_version_msg">Laadige GitHubist alla uusim võrguühenduseta AI plugin (versioon %s) või laadige APK kohalikust salvestusruumist.</string>
+    <string name="offline_ai_plugin_download_dialog_msg">Laadige võrguühenduseta AI plugin GitHubist alla või laadige APK kohalikust salvestusruumist, et lubada kohalik GGUF-korrektuur.</string>
+    <string name="offline_ai_plugin_loaded_restarting">Võrguühenduseta AI plugin laaditud. Taaskäivitamine...</string>
+    <string name="offline_ai_plugin_removed_restarting">Võrguühenduseta AI plugin eemaldatud. Taaskäivitamine...</string>
+    <string name="offline_ai_plugin_open_browser_toast">GitHubi väljalasete avamine brauseris… laadige alla APK ja kasutage valikut \'Laadi failist\'</string>
+    <string name="gesture_lib_loaded_restarting">Vipekogu laaditud. Taaskäivitamine...</string>
+    <string name="gesture_lib_removed_restarting">Vipekogu eemaldatud. Taaskäivitamine...</string>
+    <string name="gesture_lib_open_browser_toast">Kogu allalaadimiseks brauseri avamine… pärast allalaadimist kasutage valikut \'Laadi failist\'</string>
+    <string name="button_download_in_browser">Laadi brauseris alla</string>
+    <string name="plugin_download_failed_format">Allalaadimine ebaõnnestus: %s</string>
+    <string name="open_browser_failed_format">Brauseri avamine ebaõnnestus: %s</string>
+    <string name="storage_item_temporary_cache_name">Ajutine vahemälu</string>
+    <string name="storage_item_temporary_cache_desc">Mudelite allalaadimise ettevalmistus, ajutised väljavõtted ja krahhilogid</string>
+    <string name="storage_item_code_cache_name">Koodi vahemälu</string>
+    <string name="storage_item_code_cache_desc">Optimeeritud dexi kood ja kompileerimise vahemälud</string>
+    <string name="storage_item_plugin_translation_name">Tõlkeplugin</string>
+    <string name="storage_item_plugin_translation_desc">Dünaamiline käitusaeg võrguühenduseta ML Kiti tõlkimiseks</string>
+    <string name="storage_item_plugin_handwriting_name">Käsitsikirja plugin</string>
+    <string name="storage_item_plugin_handwriting_desc">Digital Inki tuvastusmootor</string>
+    <string name="storage_item_plugin_ocr_name">Tekstituvastuse (OCR) plugin</string>
+    <string name="storage_item_plugin_ocr_desc">Kaamera ja pildi OCR-tuvastusmootor</string>
+    <string name="storage_item_plugin_offline_ai_name">Võrguühenduseta AI plugin</string>
+    <string name="storage_item_plugin_offline_ai_desc">Seadmesisene LLM-i korrektuurimootor</string>
+    <string name="storage_item_trans_model_desc">Võrguühenduseta tõlkemudeli failid</string>
+    <string name="storage_item_hw_model_desc">Digital Inki tuvastusmudel</string>
+    <string name="storage_item_dict_desc">Vahemällu salvestatud sõnalisti sõnastik</string>
+    <string name="storage_type_plugin">plugin</string>
+    <string name="storage_type_translation_model">tõlkemudel</string>
+    <string name="storage_type_handwriting_model">käsitsikirjamudel</string>
+    <string name="storage_type_dictionary">sõnastik</string>
+    <string name="storage_type_cache">vahemäluüksus</string>
+    <string name="voice_plugin_not_installed">Hääleplugin pole installitud. Palun installige esmalt hääleplugin.</string>
+    <string name="voice_model_installed_success">Mudel %s edukalt installitud!</string>
+    <string name="voice_plugin_import_failed">Mudeli importimine häälepluginasse ebaõnnestus. Veenduge, et hääleplugin on värskendatud.</string>
+    <string name="voice_opening_browser_for">Brauseri avamine mudeli %s jaoks</string>
+    <string name="voice_whisper_models_title">Whisperi mudelid</string>
+    <string name="voice_custom_model_title">Kohandatud GGML-mudel</string>
+    <string name="voice_loaded_external_model">Laaditud väline mudel</string>
+    <string name="voice_imported_and_ready">Imporditud ja valmis</string>
+    <string name="voice_load_external_bin">Laadi väline .bin-fail</string>
+    <string name="voice_custom_model_removed">Kohandatud mudel eemaldatud</string>
+    <string name="voice_model_replace">Asenda</string>
+    <string name="voice_model_removed">Mudel %s eemaldatud</string>
+    <string name="voice_model_name_format">Mudel %s</string>
+    <string name="voice_model_downloaded_format">Alla laaditud (%s)</string>
+    <string name="button_import">Impordi</string>
+    <string name="sound_pack_browser_note">Laadige brauseris alla, seejärel importige .zip</string>
+    <string name="sound_pack_app_note">Laadige rakenduses alla või importige .zip</string>
+    <string name="search_sound_pack_placeholder">Otsi helipaketti…</string>
+    <string name="sound_pack_default_system_desc">Süsteemi vaikimisi klahvivajutuse klõpsuheli</string>
+    <string name="sound_pack_installed_title">Installitud helipaketid</string>
+    <string name="sound_pack_available_title">Saadaolevad helipaketid</string>
+    <string name="sound_pack_imported_success">Helipakett edukalt imporditud</string>
+    <string name="sound_pack_import_failed">Helipaketi importimine ebaõnnestus (peab sisaldama kehtivaid helifaile või pack.json-i)</string>
+    <string name="sound_pack_downloaded_activated">%s alla laaditud ja aktiveeritud</string>
+    <string name="sound_pack_download_failed">Allalaadimine ebaõnnestus paketile %s</string>
+    <string name="sound_pack_deleted_format">%s kustutatud</string>
+    <string name="sound_pack_downloading_in_browser_toast">Allalaadimine brauseris… importige .zip pärast lõpetamist</string>
+    <string name="sound_pack_preview">Eelvaade</string>
+<string name="app_slogan">Avatud lähtekoodiga klaviatuur täiustatud funktsioonidega.</string>
+    <string name="debug_settings_title">Silumisseaded</string>
+    <string name="prefs_show_debug_settings">Luba silumisseaded</string>
+    <string name="prefs_debug_settings_enabled">Silumisseaded on lubatud. Leiate need lisaseadetest.</string>
+    <string name="prefs_debug_mode">Silumisrežiim</string>
+    <string name="prefs_show_suggestion_infos">Kuva soovituste teave</string>
+    <string name="prefs_force_non_distinct_multitouch">Sunni eristamata mitmikpuute</string>
+    <string name="sliding_key_input_preview">Kuva libistamisnäidik</string>
+    <string name="sliding_key_input_preview_summary">Kuva visuaalne vihje Shift- või sümboliklahvidelt libistades</string>
+    <string name="prefs_dump_dynamic_dicts">Ekspordi sõnastik</string>
+    <string name="debug_dump_dict_format">Ekspordi %s sõnastik</string>
+    <string name="debug_dumping_dict_toast_format">%s sõnastiku eksportimine logcatisse…</string>
+    <string name="background_services_summary">Halda aktiivseid taustateenuseid, mälulukke ja vaatlejaid</string>
+    <string name="sound_pack_category_title">Helipakett</string>
+    <string name="sound_pack_active_info_title">Aktiivse paketi teave</string>
+    <string name="plugin_management_category">Pluginate haldus</string>
+    <string name="handwriting_plugin_title">Käsitsikirja plugin</string>
+    <string name="configuration_category">Seadistamine</string>
+    <string name="offline_models_category">Võrguühenduseta mudelid</string>
+    <string name="handwriting_models_management_desc">Laadi alla ja halda võrguühenduseta tuvastusmudeleid</string>
+    <string name="ocr_plugin_title">OCR plugina APK</string>
+    <string name="plugin_active_version_format">Plugin aktiivne (versioon %s)</string>
+    <string-array name="cloud_ai_max_tokens_entries">
+        <item>Kompaktne (1024 tokenit)</item>
+        <item>Standardne (2048 tokenit)</item>
+        <item>Suur (4096 tokenit)</item>
+        <item>Väga suur (8192 tokenit)</item>
+    </string-array>
+    <string-array name="offline_max_tokens_entries">
+        <item>Ülikiire (12 tokenit)</item>
+        <item>Kiire (20 tokenit)</item>
+        <item>Tasakaalustatud (32 tokenit)</item>
+        <item>Täpne (64 tokenit)</item>
+        <item>Põhjalik (128 tokenit)</item>
+    </string-array>
+    <string name="prefs_haptic_engine">Haptiline tagasiside mootor</string>
+    <string name="haptic_engine_system">Süsteemi vaikevaade (omavaade)</string>
+    <string name="haptic_engine_primitives">Kaasaegsed primitiivid (vibratsiooniefektid)</string>
+    <string name="haptic_engine_oneshot">Pärand ühekordne (impulssvibratsioon)</string>
+    <string name="center_typed_word">Näita sisestatud sõna alati keskel</string>
+    <string name="center_typed_word_summary">Sisestatav sõna jääb keskele, selle kõrval kuvatakse automaatne parandus</string>
+    <string name="clipboard_select_items">Valige klipid</string>
+    <string name="clipboard_selected_count">%1$d valitud</string>
+    <string name="clipboard_action_select_all">Valige kõik</string>
+    <string name="clipboard_action_deselect_all">Tühista kõik valikud</string>
+    <string name="clipboard_action_pin">Pin</string>
+    <string name="clipboard_action_unpin">Vabastage</string>
+    <string name="clipboard_action_select">Valige</string>
+    <string name="clipboard_items_deleted">%1$d üksust kustutatud</string>
+    <string name="shift_recapitalizes_word">Shift muudab trükitud sõna suurtähtede kasutamist</string>
+    <string name="shift_recapitalizes_word_summary">Tõstuklahvi vajutamine sõna lõpus vahetab väiketähti, suurtähti ja SUURTÄHE (suurtähelukuga)</string>
+    <string name="action_back">Tagasi</string>
+    <string name="touchpad_close">Sulgege puuteplaadi režiim</string>
+    <string name="text_expander_greeting_morning">Tere hommikust</string>
+    <string name="text_expander_greeting_afternoon">Tere pärastlõunast</string>
+    <string name="text_expander_greeting_evening">Tere õhtust</string>
+    <string name="text_expander_greeting_night">Head ööd</string>
+    <string name="dictionaries_screen_summary">Hallake peamisi, isiklikke ja allalaaditavaid sõnastikke</string>
+    <string name="crash_reports_dialog_title">Leiti krahhiaruanded</string>
+    <string name="crash_reports_dialog_message">Eelmisest seansist leiti krahhiaruande failid.</string>
+    <string name="crash_report_save">Salvesta faili</string>
+    <string name="crash_report_share">Jaga</string>
+    <string name="button_ignore">Ignoreeri</string>
+    <string name="voice_plugin_title">Voice Plugin</string>
+    <string name="voice_plugin_view_update_github">Vaadake värskendust GitHubis</string>
+    <string name="voice_plugin_download_github">Laadige GitHubist alla pistikprogramm</string>
+    <string name="voice_plugin_connect">Ühendage</string>
+    <string name="voice_plugin_uninstall">Desinstalli</string>
+    <string name="voice_plugin_update_available_msg">Häälpistikprogrammi jaoks on saadaval värskendus!\nInstallitud versioon:%1$s\nUusim versioon:%2$s\n\nLaadimiseks ja värskendamiseks külastage GitHubi väljalaskelehte.</string>
+    <string name="voice_plugin_active_msg">Voice plugin on aktiivne (versioon%1$s).\n\nLeanType Voice Plugin käsitleb suure jõudlusega seadmes sosistavat kõnest tekstiks järeldamist.</string>
+    <string name="voice_plugin_disconnected_msg">Sellesse seadmesse on installitud hääle pistikprogramm, kuid ühendus on praegu katkestatud.\n\nPuudutage Ühenduse loomiseks Ühenda.</string>
+    <string name="voice_plugin_download_latest_msg">Laadige GitHubist alla uusim häälpistikprogramm (versioon%1$s), et lubada privaatne ja kiire võrguühenduseta häälsisestus.</string>
+    <string name="voice_plugin_download_required_msg">Võrguühenduseta häälsisendiks on vaja LeanType\'i häälepluginat (com.leanbitlab.leantype.voice.offline).\n\nLaadige GitHubist alla häälpistikprogramm, et lubada privaatne ja kiire võrguühenduseta häälsisestus.</string>
+    <string name="voice_plugin_status_update_available">Värskendus on saadaval (%1$s→%2$s)</string>
+    <string name="voice_plugin_status_active">Aktiivne (%1$s)</string>
+    <string name="voice_plugin_status_disconnected">Installitud (lahti ühendatud)</string>
+    <string name="voice_plugin_status_not_installed">Pole installitud</string>
+    <string name="voice_open_settings_error">Seadeid ei saanud avada:%s</string>
+    <string name="permissions_category">load</string>
+    <string name="mic_permission_title">Mikrofoni luba</string>
+    <string name="mic_permission_granted">Luba antud</string>
+    <string name="mic_permission_prompt">Puudutage, et anda mikrofonile hääldikteerimise luba</string>
+    <string name="voice_engine_models_category">Mootor ja mudelid</string>
+    <string name="voice_speech_language_category">Kõnekeel</string>
+    <string name="voice_badge_ready">Valmis</string>
+    <string name="voice_badge_loading">Laadimine…</string>
+    <string name="voice_badge_error">Viga</string>
+    <string name="voice_badge_no_model">Pole mudelit</string>
+    <string name="voice_badge_connecting">Ühendamine…</string>
+    <string name="voice_badge_disconnected">Ühendus katkestatud</string>
+    <string name="voice_manage_download_models">Mudelite haldamine ja allalaadimine</string>
+    <string name="voice_dictation_behavior_category">Dikteerimine ja käitumine</string>
+    <string name="voice_smart_punctuation_setting_title">Nutikad kirjavahemärgid</string>
+    <string name="voice_smart_punctuation_setting_desc">Lisage automaatselt kirjavahemärgid ja lause suurtähtede kasutamine</string>
+    <string name="voice_silence_timeout_title">Vaikuse ajalõpp</string>
+    <string name="voice_silence_timeout_2s">2 sekundit (kiireim)</string>
+    <string name="voice_silence_timeout_3s">3 sekundit</string>
+    <string name="voice_silence_timeout_5s">5 sekundit (soovitatav)</string>
+    <string name="voice_silence_timeout_7s">7 sekundit</string>
+    <string name="voice_silence_timeout_10s">10 sekundit</string>
+    <string name="voice_silence_timeout_15s">15 sekundit</string>
+    <string name="voice_silence_timeout_never">Mitte kunagi (kuulake, kuni mikrofoni puudutatakse)</string>
+    <string name="voice_mic_sensitivity_title">Mikrofoni tundlikkus</string>
+    <string name="voice_mic_sensitivity_high">Kõrge (vaiksed toad / sosin)</string>
+    <string name="voice_mic_sensitivity_normal">Standardne (soovitatav)</string>
+    <string name="voice_mic_sensitivity_low">Madal (mürarikas keskkond / autosisene)</string>
+    <string name="voice_max_duration_title">Maksimaalne salvestamise kestus</string>
+    <string name="voice_max_duration_15s">15 sekundit</string>
+    <string name="voice_max_duration_30s">30 sekundit (vaikimisi)</string>
+    <string name="voice_max_duration_60s">60 sekundit</string>
+    <string name="voice_max_duration_unlimited">Piiramatu</string>
+    <string name="voice_performance_advanced_category">Performance &amp; Advanced</string>
+    <string name="voice_cpu_threads_title">Protsessori järelduste lõimed</string>
+    <string name="voice_cpu_threads_2">2 lõime (akusäästja)</string>
+    <string name="voice_cpu_threads_4">4 lõime (soovitatav)</string>
+    <string name="voice_cpu_threads_6">6 lõime (kõrge jõudlus)</string>
+    <string name="voice_cpu_threads_8">8 niiti (maksimaalne kiirus)</string>
+    <string name="voice_custom_prompt_title">Sõnavara ja kontekstiviip</string>
+    <string name="voice_custom_prompt_desc">Juhend sosistamist tehniliste terminite, nimede, slängi või kõnepruugiga</string>
+    <string name="voice_whisper_keep_loaded_title">Hoidke sosinat laetuna</string>
+    <string name="voice_keep_loaded_always">Hoidke alati mälus</string>
+    <string name="voice_keep_loaded_15m">Hoidke mälus 15 minutit</string>
+    <string name="voice_keep_loaded_5m">Hoidke mälus 5 minutit</string>
+    <string name="voice_keep_loaded_1m">Hoidke mälus 1 minut</string>
+    <string name="voice_keep_loaded_never">Laadige maha kohe pärast seanssi</string>
+    <string name="voice_ai_provider_model_title">AI pakkuja ja häälemudel</string>
+    <string name="voice_whisper_import_dispatched">Whisper mudeli import on saadetud</string>
+    <string name="voice_model_import_failed_format">Mudeli importimine ebaõnnestus:%s</string>
+    <string name="voice_model_multilingual">Mitmekeelne</string>
+    <string name="app_quirks_hide_suggestion_strip">Peida soovitusriba</string>
+    <string name="app_quirks_hide_suggestion_strip_summary">Peida selles rakenduses tippimisel sõnasoovitused ja kandidaadiriba</string>
+    <string name="app_quirks_hide_toolbar">Peida tööriistariba</string>
+    <string name="app_quirks_hide_toolbar_summary">Peida tööriistariba klahvid, toimingud ja laiendamisnupp sellesse rakendusse tippimisel</string>
+    <string name="app_quirks_badge_no_suggestions">Soovitusi pole</string>
+    <string name="app_quirks_badge_no_toolbar">Ilma ribata</string>
+    <string name="app_quirks_always_show_suggestions">Näita alati soovitusi</string>
+    <string name="app_quirks_always_show_suggestions_summary">Ignoreeri selle rakenduse taotlusi soovituste keelamiseks</string>
+    <string name="app_quirks_badge_always_suggestions">Alati soovitused</string>
+    <string name="app_quirks_use_selection_replacement">Valikupõhine sõnaasendus</string>
+    <string name="app_quirks_use_selection_replacement_summary">Asendage sõnu, valides ja sidudes vahemike koostamise asemel (parandab Chrome\'i omnikastike)</string>
+    <string name="app_quirks_badge_selection_replacement">Valik Asenda</string>
+    <string name="gif">GIF</string>
+    <string name="gif_search_hint">Otsige GIF-e</string>
+    <string name="gif_no_results">Tulemusi pole</string>
+    <string name="gif_error_plugin_not_installed">GIF-pluginat pole installitud</string>
+    <string name="gif_error_untrusted">GIF-i pistikprogrammi allkiri pole usaldusväärne</string>
+    <string name="gif_error_host_too_old">Uuenda klaviatuuri</string>
+    <string name="gif_error_plugin_too_old">Värskendage GIF-i pistikprogrammi</string>
+    <string name="gif_error_unavailable">GIF-plugin ei reageeri</string>
+    <string name="gif_error_not_configured">Lisage seadetes oma API võti</string>
+    <string name="gif_error_rate_limited">Hind piiratud, proovige varsti uuesti</string>
+    <string name="gif_error_timeout">Aeg läbi</string>
+    <string name="gif_error_busy">GIF-i pistikprogramm on hõivatud, proovige uuesti</string>
+    <string name="gif_error_generic">GIF-e ei saanud laadida</string>
+    <string name="gif_settings_title">GIF-i otsing</string>
+    <string name="gif_plugin_status_title">Plugina olek</string>
+    <string name="gif_plugin_not_installed_desc">GIF-i pistikprogramm pakub GIPHYi, Klipy ja teiste pakkujate otsingut ja sisestamist ilma klaviatuurile võrgujuurdepääsu andmata.</string>
+    <string name="gif_plugin_untrusted_desc">Installitud GIF-i pistikprogrammi allkiri ei ühti usaldusväärse sertifikaadiga.</string>
+    <string name="gif_plugin_unavailable_desc">GIF-i pistikprogrammi teenus ei reageeri. Käivitage pistikprogramm üks kord või kontrollige selle õigusi.</string>
+    <string name="gif_providers_title">Saadaolevad pakkujad</string>
+    <string name="gif_dialog_title">Seadistage API võti</string>
+    <string name="gif_provider_configured">Seadistatud</string>
+    <string name="gif_provider_not_configured">Vajalik on API võti</string>
+    <string name="gif_enter_api_key">Sisestage API võti</string>
+    <string name="gif_connecting">Ühendamine…</string>
+    <string name="gif_api_key_saved">API võti on salvestatud</string>
+    <string name="gif_api_key_cleared">API võti on kustutatud</string>
+    <string name="gif_provider_active">Aktiivne</string>
+    <string name="gif_search_clear">Tühjenda otsing</string>
+    <string name="gif_retry">Proovi uuesti</string>
+    <string name="gif_open_settings">Avage Seaded</string>
+    <string name="gif_no_results_query">\"%s\" jaoks ei leitud ühtegi GIF-i</string>
+    <string name="gif_category_gifs">GIF-id</string>
+    <string name="gif_category_stickers">Kleebised</string>
+    <string name="gif_category_memes">Meemid</string>
+    <string name="gif_category_emojis">Emotikonid</string>
+    <string name="gif_enable">Luba</string>
+    <string name="gif_disable">Keela</string>
+    <string name="gif_switched_to">Lülitati %s-le</string>
+    <string name="gif_disabled_message">GIF-otsing on keelatud</string>
+    <string name="app_quirks_filter_all">Kuva kõik rakendused</string>
+    <string name="app_quirks_badge_custom">Kohandatud</string>
+    <string name="label_forward_delete_key">Kustuta edasi</string>
+    <string name="forward_delete">Kustuta edasi</string>
+    <string name="openai_use_max_completion_tokens_title">Kasuta max_completion_tokens</string>
+    <string name="openai_use_max_completion_tokens_summary">Saada uuemate mudelite puhul max_completion_tokens asemel max_tokens (nt o1, o3, GPT-5/6)</string>
+    <string name="voice_keep_screen_on_title">Hoidke ekraan sees</string>
+    <string name="voice_keep_screen_on_summary">Vältige ekraani ajalõppu, kui häälsisestus on aktiivne</string>
+    <string name="gif_category_recent">Hiljutised</string>
+    <string name="gif_no_recent_items">Hiljutisi üksusi pole</string>
+    <string name="gif_manage_local_media">Halda kohalikku meediat</string>
+
+    <string name="full_keyboard_swipe_gesture">Terve klaviatuuri pühkimise žest</string>
+    <string name="full_keyboard_swipe_gesture_summary">Toimingu tegemiseks pühkige horisontaalselt üle klaviatuuri (lülitab viipega sisestamise automaatselt välja)</string>
+    <string name="backup_category_dictionaries">Sõnaraamatud</string>
+    <string name="backup_category_typing_history">Tippimisajalugu</string>
+    <string name="backup_category_api_keys">API võtmed</string>
+    <string name="backup_api_keys_warning_title">Turvahoiatus</string>
+    <string name="backup_api_keys_warning_message">API-võtmed on tundlikud mandaadid. Nende kaasamine salvestab need varukoopiafaili krüptimata lihttekstina. Kõigil, kellel on sellele failile juurdepääs, on juurdepääs teie API võtmetele.</string>
+    <string name="backup_api_keys_warning_confirm">Kaasake API võtmed</string>
+    <string name="gif_get_api_key">Hankige API võti</string>
+    <string name="gif_provider_disabled">Välja lülitatud</string>
+    <string name="translation_custom_language_label">Keele nimi või kood (nt esperanto, malajalami, de)</string>
+    <string name="translation_custom_target_language_title">Kohandatud sihtkeel</string>
+    <string name="offline_system_instruction_title">Süsteemi juhised</string>
+    <string name="offline_translate_system_instruction_title">Tõlgi süsteemijuhised</string>
+    <string name="cjk_candidate_prev_page">Varasemad kandidaadid</string>
+    <string name="cjk_candidate_next_page">Järgmised kandidaadid</string>
+    <string name="cjk_settings_title">CJK sisend</string>
+    <string name="cjk_plugin_management">Pistikprogrammide haldamine</string>
+    <string name="load_cjk_plugin">Laadige CJK kaaspistikprogramm</string>
+    <string name="load_cjk_plugin_success">CJK pistikprogrammi importimine õnnestus</string>
+    <string name="load_cjk_plugin_failed">CJK pistikprogrammi APK laadimine ebaõnnestus</string>
+    <string name="cjk_plugin_active_status">Plugin aktiivne</string>
+    <string name="cjk_plugin_active_version_status">Plugin aktiivne (v%s)</string>
+    <string name="cjk_plugin_downloading">CJK pistikprogrammi allalaadimine…</string>
+    <string name="cjk_plugin_update_available_dialog">CJK pistikprogrammi jaoks on saadaval värskendus!\nKohalik versioon:%1$s\nViimane versioon:%2$s\n\nKas soovite alla laadida ja värskendada?</string>
+    <string name="cjk_plugin_active_warning">CJK kaasplugin on aktiivne (versioon%s).\n\nHoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärse allika pistikprogrammi.</string>
+    <string name="cjk_plugin_download_dialog_msg">Laadige alla või laadige alla ametlik LeanType\'i CJK kaaspistikprogramm (APK), et lubada Hiina pinyini ja jaapani Romaji-Kana-Kanji sisendit.\n\nHoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärse allika pistikprogrammi.</string>
+    <string name="cjk_plugin_download_dialog_version_msg">Laadige alla või laadige LeanType CJK pistikprogramm (%s), et lubada Hiina pinyini ja jaapani Romaji-Kana-Kanji sisendit.\n\nHoiatus: välise koodi laadimine võib olla turvarisk. Kasutage ainult usaldusväärse allika pistikprogrammi.</string>
+    <string name="cjk_plugin_button_download_version">Laadi alla ja installi (%s)</string>
+    <string name="cjk_plugin_button_update_version">Värskenda versioonile%s</string>
+    <string name="cjk_plugin_loaded_restarting">CJK pistikprogramm on laaditud. Taaskäivitamine...</string>
+    <string name="cjk_plugin_removed_restarting">CJK plugin eemaldatud. Taaskäivitamine...</string>
+    <string name="cjk_plugin_open_browser_toast">GitHubi versioonide avamine brauseris… laadige alla APK ja kasutage käsku \"Laadi salvestusruumist\"</string>
+    <string name="cjk_supported_languages_title">Toetatud keeled</string>
+    <string name="cjk_lang_chinese_title">hiina (pinyin)</string>
+    <string name="cjk_lang_chinese_summary">Täislause pinyini dekodeerimine mitme tähemärgiga kandidaadi eraldusvõimega</string>
+    <string name="cjk_lang_japanese_title">jaapani keel (romaji kuni kana/kanji)</string>
+    <string name="cjk_lang_japanese_summary">Hepburn/Kunrei Romaji transliteratsioon 297 000 sõna SKK sõnastikuga</string>
+    <string name="cjk_lang_korean_title">korea (hangul)</string>
+    <string name="cjk_lang_korean_summary">Native Hangul kombineerija 2-Bulshik ja Sebeolsik paigutusega</string>
+    <string name="cjk_engine_options_title">Mootori utiliidid</string>
+    <string name="cjk_mock_engine_title">Luba Mock Engine (silumine)</string>
+    <string name="cjk_mock_engine_summary">Kui kaaspistikprogrammi pole installitud, kasutage sisseehitatud näidismootorit</string>
+    <string name="cjk_clear_user_dict_title">Tühjendage CJK kasutaja ajalugu</string>
+    <string name="cjk_clear_user_dict_summary">Lähtestage õpitud kandidaatide pingeread ja kasutajasõnastiku vahemälu</string>
+    <string name="cjk_clear_user_dict_success">CJK kasutaja ajalugu on kustutatud</string>
+    <string name="backspace_repeat_deletes_words">Kustutamise all hoidmine eemaldab terved sõnad</string>
+    <string name="backspace_repeat_deletes_words_summary">Pärast kustutamisklahvi hetke hoidmist kustutage sõna-sõnalt kasvava kiirusega</string>
+    <string name="clipboard_skip_sensitive">Ärge hoidke paroole ja koode</string>
+    <string name="clipboard_skip_sensitive_summary">Ajaloosse ei lisata konfidentsiaalseks märgitud kirjeid (nt paroolihalduritelt) ja ühekordseid 4–8-kohalisi koode. Kleepimine ikka toimib</string>
+    <string name="prefs_secondary_font_scale">Sekundaarse tähemärgi skaala</string>
+    <string name="clipboard_font_scale">Lõikepuhvri ajaloo fontide skaala</string>
+    <string name="openai_omit_temperature_title">Jäta temperatuur vahele</string>
+    <string name="openai_omit_temperature_summary">Ärge saatke temperatuuri parameetrit (nõutav uuemate Claude\'i ja arutlusmudelite jaoks)</string>
+    <string name="floating_keyboard_landscape_title">Ujuv režiim maastikul</string>
+    <string name="floating_keyboard_landscape_summary">Rõhtpaigutuses lülituge automaatselt ujuvale klaviatuurile</string>
+    <string name="keycodes_reference_title">Võtmekoodide ja toimingute viide</string>
+    <string name="keycodes_reference_summary">Vaadake kohandatud paigutuste ja tööriistariba otseteede täielikke klahvikoodi väärtusi</string>
+    <string name="keycodes_reference_button">Võtmekoodid</string>
+    <string name="keycodes_link_text">Võtmekoodide juhend</string>
+    <string name="message_keycodes_reference">Võtmekoodide ja toimingute viide:%s</string>
+    <string name="updates_plugins_title">Kaaspistikprogrammid</string>
+    <string name="updates_plugin_update_available">Uus versioon%son saadaval</string>
+    <string name="fine_tune_foldable_title">Kokkupandav ja suur ekraan</string>
+    <string name="unfolded_keyboard_height_scale">Kokkupandamata klaviatuuri kõrgus</string>
+    <string name="unfolded_bottom_padding_scale">Voldimata põhja polsterdus</string>
+    <string name="unfolded_split_keyboard">Lahtipanemisel poolitatud klaviatuur</string>
+    <string name="unfolded_split_spacer_scale">Kokkuvoldimata split spacer skaala</string>
+    <string name="fine_tune_key_previews_title">Peamised hüpikaknad ja eelvaated</string>
+    <string name="fine_tune_toolbar_title">Tööriistariba käitumine</string>
+    <string name="fine_tune_gesture_title">Viipetega sisestamine</string>
+    <string name="fine_tune_swipes_title">Pühkimisliigutused ja puuteplaat</string>
+    <string name="fine_tune_advanced_title">Füüsilised klaviatuurid ja eksperimentaalsed</string>
+    <string name="layout_symbols_cjk">Sümbolid (hiina / CJK)</string>
+    <string name="import_blocked_words">Blokeeritud sõnade importimine</string>
+    <string name="export_blocked_words">Ekspordi blokeeritud sõnad</string>
+    <string name="blocked_words_imported_count">Imporditud%1$dblokeeritud sõna (%2$dduplikaati jäeti vahele)</string>
+    <string name="blocked_words_exported_count">Eksporditi%1$dblokeeritud sõna</string>
+    <string name="blocked_words_no_words_to_export">Eksportimiseks pole blokeeritud sõnu</string>
+    <string name="blocked_words_import_failed">Blokeeritud sõnade importimine ebaõnnestus:%1$s</string>
+    <string name="blocked_words_export_failed">Blokeeritud sõnade eksportimine ebaõnnestus:%1$s</string>
+    <string name="select_import_language">Valige ilma keelemärgenditeta imporditud sõnade jaoks vaikekeel:</string>
+    <string name="clear_learned_words_title">Selge õpitud sõnad</string>
+    <string name="clear_learned_words_success">Õpitud sõnad kustutatud</string>
+    <string name="space_swipe_delete_word_entry">Kustuta sõna</string>
+    <string name="personal_dict_export">Ekspordi sõnastik</string>
+    <string name="personal_dict_exported_count">Eksporditud%1$dsõna</string>
+    <string name="personal_dict_export_failed">Eksport ebaõnnestus:%1$s</string>
+    <string name="auto_pair_symbols_title">Automaatse sidumise sümbolid</string>
+    <string name="auto_pair_symbols_summary">Sisestage automaatselt sulud, jutumärgid ja pealkirjamärgid</string>
+    <string name="font_style">Fondi stiil</string>
+    <string name="style_active_indicator">Aktiivne stiil:%s</string>
+    <string name="style_active_none">Puudub (lihttekst)</string>
+    <string name="style_plain">Tavaline</string>
+    <string name="setup_skip_action">Liikuge seadete juurde</string>
+    <string name="setup_wizard_title">Seadistusviisard</string>
+    <string name="setup_not_active_title">Luba %s</string>
+    <string name="setup_not_active_summary">Puudutage klaviatuuri seadistamise lõpetamiseks</string>
+    <string name="setup_welcome_summary">Käivitage algseadistuse ja konfiguratsiooni viisard</string>
+    <string name="localized_numbers_in_popups">Lokaliseeritud numbrid hüpikakendes</string>
+    <string name="localized_numbers_in_popups_summary">Kui numbririda kasutab ladina numbreid, kuvatakse numbrirea hüpikakendes lokaliseeritud numbrid</string>
+    <string name="text_expander_suggestions_title">Kuva soovitustes</string>
+    <string name="text_expander_suggestions_summary">Kuvage tippimise ajal soovitusribal laiendatavaid tekstilõike.</string>
+    <string name="text_expander_suggestions_only_title">Ainult soovitus (automaatset laiendamist pole)</string>
+    <string name="text_expander_suggestions_only_summary">Laiendage teksti ainult siis, kui see on valitud soovituste hulgast, vältides automaatset sisestamist.</string>
+    <string name="portrait">Portree</string>
+    <string name="proofread_error">Korrektuur ebaõnnestus:%s</string>
+    <string name="proofread_no_text">Korrigeeritavat teksti pole</string>
+    <string name="proofread_no_api_key">Gemini API võtit pole määratud. Avage Seaded → AI integreerimine.</string>
+    <string name="restart_ime_title">Taaskäivitage klaviatuur</string>
+    <string name="restart_ime_summary">Laadige uuesti kõik mudelid, pistikprogrammid ja taustateenused</string>
+    <string name="restart_ime_dialog_title">Protsessi uuesti laadimine</string>
+    <string name="restart_ime_dialog_message">See lõpetab klaviatuuri protsessi ja taaskäivitab seaded. Kõik mudelid, pistikprogrammid ja taustteenused laaditakse puhtalt uuesti.</string>
+    <string name="restart_ime_confirm">Taaskäivitage kohe</string>
+    <string name="text_expander_all_as_text">Hulgiredaktor</string>
+    <string name="text_expander_all_title">Hulgiredaktor</string>
+    <string name="text_expander_shortcuts_count">%d otseteed</string>
+    <string name="text_expander_all_hint">Vorming: === otsetee === millele järgneb laienduse tekst</string>
+    <string name="text_expander_save_file">Salvesta failina</string>
+    <string name="text_expander_file_name">text_shortcuts.txt</string>
+    <string name="text_expander_file_error">Faili ei saanud lugeda ega kirjutada</string>
+    <string name="text_expander_restore_previous">Taasta eelmine</string>
+    <string name="text_expander_restore_previous_confirm">Kas taastada otseteed nii, nagu need olid enne viimast salvestamist? Praegune olek jääb alles, nii et saate tagasi lülituda.</string>
+    <string name="text_expander_no_changes">Muudatusi pole</string>
+    <string name="text_expander_saved">Salvestatud</string>
+    <string name="text_expander_save_question">Kas salvestada muudatused?</string>
+    <string name="text_expander_changes">%1$duus,%2$dmuudetud,%3$dkustutatud</string>
+    <string name="text_expander_changes_deleted">Kustutatud:%s</string>
+    <string name="text_expander_errors_title">Palun paranda</string>
+    <string name="text_expander_error_text_before">Rida%d: tekst enne esimest === otseteed === rida</string>
+    <string name="text_expander_error_empty_shortcut">Rida%d: otsetee puudub</string>
+    <string name="text_expander_error_space">Rida%1$d: \"%2$s\" tühikud pole lubatud</string>
+    <string name="text_expander_error_empty_text">Rida%1$d: puudub tekst päringule \"%2$s\"</string>
+    <string name="text_expander_error_duplicate">Rida%1$d: \"%2$s\" ilmub kaks korda</string>
+    <string name="text_expander_error_regex">Rida%1$d: kehtetu regex \"%2$s\"</string>
+    <string name="text_expander_discard_title">Kas loobuda muudatustest?</string>
+    <string name="text_expander_discard">Visake ära</string>
+    <string name="text_expander_options_category">Seadistamine</string>
+    <string name="text_expander_tools_category">Juhtimine ja tööriistad</string>
+    <string name="text_expander_guide_title">Veebijuhend ja süntaksiviide</string>
+    <string name="text_expander_guide_summary">Täielik juhend dünaamiliste kohahoidjate, regex-mustrite ja modifikaatorite jaoks</string>
+    <string name="text_expander_all_as_text_summary">Otseteede muutmine, eksportimine ja importimine lihttekstina</string>
+    <string name="text_expander_attach_image">Lisage foto või pilt</string>
+    <string name="text_expander_attach_image_desc">Valige mälust foto, diagramm või pilt</string>
+    <string name="text_expander_change_image">Muuda fotot</string>
+    <string name="text_expander_remove_image">Eemalda foto</string>
+    <string name="text_expander_image_shortcut_badge">Foto</string>
+    <string name="text_expander_image_optional_label">Valikuline pealkiri või silt</string>
+    <string name="text_expander_delete_confirm_title">Kustuta otsetee</string>
+    <string name="text_expander_delete_confirm_message">Kas olete kindel, et soovite \"%s\" kustutada?</string>
+    <string name="text_expander_create_first_button">Loo otsetee</string>
+    <string name="text_expander_file_too_large">Valitud pilt ületab maksimaalse suuruse (20 MB)</string>
+    <string name="text_expander_image_attached">Foto lisatud</string>
+    <string name="active_keyboards_title">Aktiivsed klaviatuurid</string>
+    <string name="add_language_title">Lisa keel</string>
+    <string name="add_language_summary">Hallake ja lubage tippimiskeeli</string>
+    <string name="auto_correct_indicator_underline_title">Automaatselt korrigeeriv indikaator allajoonitud</string>
+    <string name="auto_correct_indicator_underline_summary">Kirjutamise ajal automaatselt parandatavate sõnade all kuvatakse allajoon</string>
+    <string name="after_keyboard_reopen">Klaviatuuri uuesti avamine</string>
+    <string name="text_expander_image_missing">Pildifaili ei leitud. Muutke otsetee selle uuesti kinnitamiseks.</string>
+    <string name="text_expander_image_load_failed">Valitud pilti ei saanud laadida ega töödelda</string>
+    <string name="text_expander_image_processing">Pildi ettevalmistamine…</string>
+    <string name="text_expander_image_missing_short">Pilt puudub – puudutage uuesti kinnitamiseks</string>
+    <string name="voice_max_duration_10m">10 minutit</string>
+    <string name="text_expander_prefix_autocomplete_title">Automaatse täitmise otseteed</string>
+    <string name="text_expander_prefix_autocomplete_summary">Pärast 2+ tähemärgi sisestamist soovitage eesliiteta teksti ja pildi otseteede jaoks osalisi vasteid (eesliitega otseteed täidetakse ka automaatselt).</string>
+    <string name="unfolded_side_padding_scale">Voldimata küljepolster</string>
+    <string name="voice_futo_models_title">FUTO häälemudelid (ACFT)</string>
+    <string name="button_browse">Sirvige</string>
+    <string name="voice_transcribe_while_speaking_title">Transkribeeri rääkimise ajal</string>
+    <string name="voice_piecewise_field_changed">Dikteerimine peatus: tekstiväli muutus, ülejäänud jäi sisestamata</string>
+    <string name="settings_search_show_in_screen">Kuva selle ekraanil</string>
+    <string name="custom_text_styles_title">Kohandatud tekstistiilid</string>
+    <string name="custom_text_styles_summary">Üks stiil rea kohta. Vorming: Nimi: stiilis A-Z a-z 0-9 (52 või 62 tähemärki).</string>
+    <string name="voice_transcribe_while_speaking_summary">Lühem ootamine pikkade diktaatide jaoks</string>
+    <string name="backup_category_personal_dictionary">Isiklik sõnastik</string>
+    <string name="backup_category_text_expander">Tekstilaiend</string>
+    <string name="gif_pack_close">Sulge pakk</string>
+    <string name="settings_screen_gestures_swipes">Žestid ja pühkimised</string>
+    <string name="settings_category_input_sound_vibration">Sisend, heli ja vibratsioon</string>
+    <string name="settings_category_size_layout_fonts">Suurus, paigutus ja fondid</string>
+    <string name="settings_group_keyboard">Klaviatuur</string>
+    <string name="settings_group_typing">Tippimine</string>
+    <string name="settings_group_extras">Lisad</string>
+    <string name="settings_group_system">Süsteem</string>
+    <string-array name="translate_language_names">
+        <item>Inglise</item>
+        <item>Hispaania</item>
+        <item>Prantsuse</item>
+        <item>Saksa</item>
+        <item>Itaalia</item>
+        <item>Portugali</item>
+        <item>Hiina (lihtsustatud)</item>
+        <item>Hiina (traditsiooniline)</item>
+        <item>Jaapani</item>
+        <item>Korea</item>
+        <item>Araabia</item>
+        <item>Vene</item>
+        <item>Hindi</item>
+        <item>Bengali</item>
+        <item>Indoneesia</item>
+        <item>Hollandi</item>
+        <item>Türgi</item>
+        <item>Poola</item>
+        <item>Ukraina</item>
+        <item>Rootsi</item>
+        <item>Taani</item>
+        <item>Norra</item>
+        <item>Soome</item>
+        <item>Kreeka</item>
+        <item>Heebrea</item>
+        <item>Tai</item>
+        <item>Vietnami</item>
+        <item>Tamili</item>
+        <item>Telugu</item>
+        <item>Marathi</item>
+        <item>Gudžarati</item>
+        <item>Kannada</item>
+        <item>Malajalami</item>
+        <item>Urdu</item>
+        <item>Pärsia</item>
+        <item>Suahiili</item>
+        <item>Rumeenia</item>
+        <item>Tšehhi</item>
+        <item>Ungari</item>
+        <item>Filipiini (tagalogi)</item>
+        <item>Malai</item>
+        <item>Serbia</item>
+        <item>Horvaadi</item>
+        <item>Bulgaaria</item>
+        <item>Slovaki</item>
+        <item>Sloveeni</item>
+        <item>Leedu</item>
+        <item>Läti</item>
+        <item>Eesti</item>
+        <item>Katalaani</item>
+        <item>Baski</item>
+    </string-array>
+    <string name="language_pack_title">Rakenduse tõlge</string>
+    <string name="language_pack_installed">%s: paigaldatud</string>
+    <string name="language_pack_missing">%s: pole paigaldatud, rakendus kuvab inglise keeles</string>
+    <string name="language_pack_dialog_title">Tõlge keelele %s</string>
+    <string name="language_pack_dialog_message">Rakenduse väiksena hoidmiseks laaditakse tõlked eraldi alla. Laadige alla keele %s tõlge või importige see failist.</string>
+    <string name="language_pack_download_failed">Allalaadimine ebaõnnestus. Sellele rakenduse versioonile pole veel tõlget saadaval.</string>
+    <string name="language_pack_wrong_build">See tõlkefail on loodud teise rakenduse versiooni jaoks.</string>
+    <string name="language_pack_invalid">See fail ei ole tõlkefail.</string>
+    <string name="storage_language_packs">Rakenduse tõlked (%d)</string>
+    <string name="storage_item_language_pack_desc">Allalaaditud rakenduse tõlge (kasutajaliidese tekstid)</string>
+    <string name="storage_type_language_pack">rakenduse tõlge</string>
+    <string name="ocr_camera_failed">Kaamera käivitamine ebaõnnestus. Puudutage uuesti proovimiseks.</string>
+    <string name="handwriting_not_recognized">Käekirja ei õnnestunud tuvastada. Proovige uuesti.</string>
+    <string name="cursor_swipe_step">Kursori libistamise vahemaa</string>
+    <string name="cursor_swipe_step_summary">Sõrme liikumine iga märgi kohta tühikuklahvil või kustutusklahvil libistamisel. Suurem väärtus tähendab aeglasemat liikumist</string>
+    <string name="ai_cancelled">AI päring tühistati</string>
+    <string name="learned_words">Õpitud sõnad</string>
+    <string name="learned_words_summary">Vaata ja kustuta üksikuid tippimisel õpitud sõnu</string>
+    <string name="learned_words_empty">Klaviatuuri praeguste keelte jaoks pole veel õpitud sõnu</string>
+    <string name="clear_learned_words_details">See kustutab kõik sõnad ja järgmise sõna soovitused, mis on õpitud sinu tippimisest, kõigis keeltes. Isiklik sõnastik ja blokeeritud sõnad jäävad alles. Seda ei saa tagasi võtta.</string>
+    <string name="auto_add_learned_words">Lisa õpitud sõnad automaatselt</string>
+    <string name="auto_add_learned_words_summary">Salvesta seadme isiklikku sõnastikku sõnad, mida klaviatuur sinu sisestusest õpib</string>
+    <string name="prefs_physical_key_long_press_popup">Füüsiliste klahvide hoidmisel kuvatakse hüpikakna tähemärgid</string>
+    <string name="prefs_physical_key_long_press_popup_summary">Füüsilise klahvi hoidmisel kuvatakse soovitusribal selle hüpikakna tähemärgid; valige üks, et trükitud täht asendada</string>
+    <string name="clipboard_history_retention">Ajaloo säilitamine</string>
+    <string name="abbreviation_unit_hours">%s t</string>
+    <string name="abbreviation_unit_days">%s p</string>
+    <string name="abbreviation_unit_months">%s k</string>
+    <string name="abbreviation_unit_years">%s a</string>
+    <string name="theme_name_dynamic_vivid">Dünaamilised värvid (eredad)</string>
+    <string name="theme_name_warm_night">Soe öö</string>
+    <string name="theme_name_high_contrast_light">Kõrge kontrast hele</string>
+    <string name="theme_name_high_contrast_dark">Kõrge kontrast tume</string>
+    <string name="theme_name_arctic">Arktiline</string>
+    <string name="theme_name_solar_light">Päikeseline hele</string>
+    <string name="theme_name_solar_dark">Päikeseline tume</string>
+    <string name="theme_name_ocean">Ookean</string>
+    <string name="theme_name_dynamic_subtle">Dünaamilised värvid (vaoshoitud)</string>
+    <string name="theme_name_clean_light">Puhas hele</string>
+    <string name="theme_name_clean_dark">Puhas tume</string>
+    <string name="theme_name_graphite">Grafiit</string>
+    <string name="theme_name_pure_black">Puhas must (tuhmistatud)</string>
+    <string name="theme_name_deep_sea">Sügav meri</string>
+    <string name="theme_name_pastel">Pastell</string>
+    <string name="auto">Automaatne</string>
+    <string name="layout_handwriting_bottom_row">Käekirja alumine rida</string>
+    <string name="layout_handwriting_bottom_row_with_action">Käekirja alumine rida tegevusklahviga</string>
+    <string name="fade_unavailable_toolbar_keys">Hägusta kättesaamatud klahvid</string>
+</resources>
