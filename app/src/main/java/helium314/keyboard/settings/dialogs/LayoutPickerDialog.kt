@@ -1,0 +1,229 @@
+// SPDX-License-Identifier: GPL-3.0-only
+package helium314.keyboard.settings.dialogs
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.RadioButton
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import helium314.keyboard.keyboard.KeyboardLayoutSet
+import helium314.keyboard.keyboard.KeyboardSwitcher
+import helium314.keyboard.latin.R
+import helium314.keyboard.latin.common.Constants.Subtype.ExtraValue
+import helium314.keyboard.latin.settings.Defaults.default
+import helium314.keyboard.latin.settings.Settings
+import helium314.keyboard.latin.utils.LayoutType
+import helium314.keyboard.latin.utils.LayoutUtils
+import helium314.keyboard.latin.utils.LayoutUtilsCustom
+import helium314.keyboard.latin.utils.Log
+import helium314.keyboard.latin.utils.SubtypeSettings
+import helium314.keyboard.latin.utils.getActivity
+import helium314.keyboard.latin.utils.getStringResourceOrName
+import helium314.keyboard.latin.utils.prefs
+import helium314.keyboard.settings.DeleteButton
+import helium314.keyboard.settings.EditButton
+import helium314.keyboard.settings.Setting
+import helium314.keyboard.settings.SettingsActivity
+import helium314.keyboard.settings.Theme
+import helium314.keyboard.settings.layoutFilePicker
+import helium314.keyboard.settings.layoutIntent
+import helium314.keyboard.settings.previewDark
+
+@Composable
+fun LayoutPickerDialog(
+    onDismissRequest: () -> Unit,
+    setting: Setting,
+    layoutType: LayoutType,
+    prefKey: String = Settings.PREF_LAYOUT_PREFIX + layoutType.name,
+    defaultLayoutName: String = layoutType.default,
+) {
+    val ctx = LocalContext.current
+    val prefs = ctx.prefs()
+    val b = (ctx.getActivity() as? SettingsActivity)?.prefChanged?.collectAsState()
+    if ((b?.value ?: 0) < 0)
+        Log.v("irrelevant", "stupid way to trigger recomposition on preference change")
+
+    val currentLayout = prefs.getString(prefKey, defaultLayoutName) ?: defaultLayoutName
+    val isArabicSymbols = prefKey.endsWith("ARABIC")
+    val internalLayouts = if (isArabicSymbols) {
+        listOf("symbols_arabic")
+    } else if (layoutType == LayoutType.SYMBOLS) {
+        listOf("symbols")
+    } else {
+        LayoutUtils.getAvailableLayouts(layoutType, ctx)
+    }
+    val customLayouts = LayoutUtilsCustom.getLayoutFiles(layoutType, ctx).map { it.name }.sorted()
+    val layouts = internalLayouts + customLayouts
+
+    val state = rememberLazyListState()
+    LaunchedEffect(currentLayout) {
+        val index = layouts.indexOfFirst { it == currentLayout }
+        if (index != -1) state.scrollToItem(index, -state.layoutInfo.viewportSize.height / 3)
+    }
+    var errorDialog by rememberSaveable { mutableStateOf(false) }
+    var newLayoutDialog: Pair<String, String?>? by rememberSaveable { mutableStateOf(null) }
+    val picker = layoutFilePicker { content, name ->
+        newLayoutDialog = (name ?: defaultLayoutName) to content
+    }
+    ThreeButtonAlertDialog(
+        onDismissRequest = onDismissRequest,
+        cancelButtonText = null,
+        onConfirmed = {
+            // a copy of the selected layout under a free name, both editable in the editor
+            val isCustom = currentLayout in customLayouts
+            val base = if (isCustom) LayoutUtilsCustom.getDisplayName(currentLayout)
+                else currentLayout.getStringResourceOrName("layout_", ctx)
+            val name = generateSequence(2) { it + 1 }.map { "$base $it" }
+                .first { LayoutUtilsCustom.getLayoutName(it, layoutType) !in customLayouts }
+            newLayoutDialog = name to
+                if (isCustom) LayoutUtilsCustom.getLayoutFile(currentLayout, layoutType, ctx).readText()
+                else LayoutUtils.getContent(layoutType, currentLayout, ctx)
+        },
+        confirmButtonText = stringResource(R.string.add),
+        dismissOnConfirm = false,
+        neutralButtonText = stringResource(R.string.button_import),
+        onNeutral = { picker.launch(layoutIntent) },
+        title = { Text(setting.title) },
+        content = {
+            CompositionLocalProvider(
+                LocalTextStyle provides MaterialTheme.typography.bodyLarge
+            ) {
+                LazyColumn(state = state) {
+                    items(layouts, key = { it }) { item ->
+                        LayoutItemRow(
+                            onDismissRequest = onDismissRequest,
+                            onClickEdit = { newLayoutDialog = it },
+                            onDelete = { deletedLayout ->
+                                LayoutUtilsCustom.deleteLayout(deletedLayout, layoutType, ctx)
+                                if (deletedLayout == currentLayout) {
+                                    prefs.edit().putString(prefKey, defaultLayoutName).apply()
+                                }
+                                KeyboardLayoutSet.clearKeyboardCache()
+                                KeyboardSwitcher.getInstance().setThemeNeedsReload()
+                            },
+                            layoutType = layoutType,
+                            prefKey = prefKey,
+                            layoutName = item,
+                            isSelected = item == currentLayout,
+                            isCustom = item in customLayouts
+                        )
+                    }
+                }
+            }
+        },
+    )
+    if (errorDialog)
+        InfoDialog(stringResource(R.string.file_read_error)) { errorDialog = false }
+    if (newLayoutDialog != null) {
+        LayoutEditDialog(
+            onDismissRequest = { newLayoutDialog = null },
+            layoutType = layoutType,
+            initialLayoutName = newLayoutDialog?.first ?: defaultLayoutName,
+            startContent = newLayoutDialog?.second,
+            onEdited = { newName ->
+                prefs.edit().putString(prefKey, newName).apply()
+                KeyboardLayoutSet.clearKeyboardCache()
+                (ctx.getActivity() as? SettingsActivity)?.prefChanged()
+                KeyboardSwitcher.getInstance().setThemeNeedsReload()
+            },
+            isNameValid = { it.isNotBlank() && it !in customLayouts }
+        )
+    }
+}
+
+@Composable
+private fun LayoutItemRow(
+    onDismissRequest: () -> Unit,
+    onClickEdit: (Pair<String, String?>) -> Unit,
+    onDelete: (String) -> Unit,
+    layoutType: LayoutType,
+    prefKey: String,
+    layoutName: String,
+    isSelected: Boolean,
+    isCustom: Boolean,
+) {
+    val ctx = LocalContext.current
+    val prefs = ctx.prefs()
+    val onSelect = {
+        onDismissRequest()
+        prefs.edit().putString(prefKey, layoutName).apply()
+        KeyboardLayoutSet.clearKeyboardCache()
+        (ctx.getActivity() as? SettingsActivity)?.prefChanged()
+        KeyboardSwitcher.getInstance().setThemeNeedsReload()
+    }
+    Row(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        modifier = Modifier
+            .clickable(onClick = onSelect)
+            .padding(start = 6.dp)
+            .heightIn(min = 40.dp)
+    ) {
+        RadioButton(
+            selected = isSelected,
+            onClick = onSelect
+        )
+        Text(
+            text = if (isCustom) LayoutUtilsCustom.getDisplayName(layoutName)
+                else layoutName.getStringResourceOrName("layout_", ctx),
+            style = MaterialTheme.typography.bodyLarge,
+            modifier = Modifier.weight(1f),
+        )
+        if (isCustom) {
+            var showDeleteDialog by remember { mutableStateOf(false) }
+            DeleteButton { showDeleteDialog = true }
+            if (showDeleteDialog) {
+                val inUse = SubtypeSettings.getAdditionalSubtypes().any { st ->
+                    val map = LayoutType.getLayoutMap(st.getExtraValueOf(ExtraValue.KEYBOARD_LAYOUT_SET))
+                    map[layoutType] == layoutName
+                }
+                ConfirmationDialog(
+                    onDismissRequest = { showDeleteDialog = false },
+                    title = { Text(stringResource(R.string.delete_layout, LayoutUtilsCustom.getDisplayName(layoutName))) },
+                    content = { if (inUse) Text(stringResource(R.string.layout_in_use)) },
+                    confirmButtonText = stringResource(R.string.delete),
+                    onConfirmed = {
+                        showDeleteDialog = false
+                        onDelete(layoutName)
+                        (ctx.getActivity() as? SettingsActivity)?.prefChanged()
+                    }
+                )
+            }
+        }
+        EditButton { onClickEdit(layoutName to (if (isCustom) null else LayoutUtils.getContent(layoutType, layoutName, ctx))) }
+    }
+}
+
+@Preview
+@Composable
+private fun Preview() {
+    Theme(previewDark) {
+        LayoutPickerDialog(
+            onDismissRequest = {},
+            setting = Setting(LocalContext.current, "", R.string.settings) {},
+            layoutType = LayoutType.SYMBOLS
+        )
+    }
+}
