@@ -1120,8 +1120,17 @@ class LatinIME : InputMethodService(),
             }
             optionsDialog = null
         }
-        voiceInputManager?.cancelVoice()
-        updateVoiceKeepScreenOn(VoiceInputManager.VoiceState.IDLE)
+        // Keystone: hiding the keyboard window must not kill a live
+        // dictation. The session belongs to the editor, not to the view:
+        // recording continues while the window is hidden and the text keeps
+        // landing in the same field. If the user moves to another field,
+        // VoiceInputManager's own editor guard ends the session safely.
+        if (voiceInputManager?.isRecording() == true) {
+            Log.i(TAG, "onWindowHidden: voice session keeps recording")
+        } else {
+            voiceInputManager?.cancelVoice()
+            updateVoiceKeepScreenOn(VoiceInputManager.VoiceState.IDLE)
+        }
         releaseVoicePluginOnIdle(preserveExistingSchedule = true)
         keyboardSwitcher.hideGifPicker()
         keyboardSwitcher.hideOcrPanels()
@@ -1161,8 +1170,12 @@ class LatinIME : InputMethodService(),
             keyboardSwitcher.hideOcrPanels()
         }
         ProofreadHelper.cancelCurrentJob()
-        voiceInputManager?.cancelVoice()
-        updateVoiceKeepScreenOn(VoiceInputManager.VoiceState.IDLE)
+        // Keystone: a hide (finishingInput = false) keeps a live dictation
+        // recording, same rule as onWindowHidden; a real finish cancels it.
+        if (finishingInput || voiceInputManager?.isRecording() != true) {
+            voiceInputManager?.cancelVoice()
+            updateVoiceKeepScreenOn(VoiceInputManager.VoiceState.IDLE)
+        }
         releaseVoicePluginOnIdle(preserveExistingSchedule = true)
         clipboardHistoryManager.onFinishInputView()
         AudioAndHapticFeedbackManager.getInstance().onFinishInputView()

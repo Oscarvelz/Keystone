@@ -404,7 +404,9 @@ val defaultToolbarPref by lazy {
 }
 
 val defaultPinnedToolbarPref by lazy {
-    val pinnedDefault = listOf(CLIPBOARD, PROOFREAD, TOUCHPAD, TEXT_EDIT, FLOATING)
+    // Keystone: the microphone leads the pinned keys. Dictation is this
+    // keyboard's reason to exist; it must never hide behind an expander.
+    val pinnedDefault = listOf(VOICE, CLIPBOARD, PROOFREAD, TOUCHPAD, TEXT_EDIT, FLOATING)
 
     entries.filterNot { it in excludedKeys }.joinToString(Separators.ENTRY) {
         it.name + Separators.KV + (it in pinnedDefault)
