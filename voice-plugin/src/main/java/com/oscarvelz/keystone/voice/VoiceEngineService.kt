@@ -306,6 +306,7 @@ class VoiceEngineService : Service() {
             var segments = 0
             var lastPartialAt = 0L
             var lastPartialSize = 0
+            var lastPartialDecodeMs = 0L
             while (true) {
                 val flushing = stopRequested || inputClosed.get()
                 val pending = buffer.peek(buffer.size())
@@ -325,13 +326,20 @@ class VoiceEngineService : Service() {
                     continue
                 }
                 if (flushing) break
-                // provisional text for the segment still being spoken
+                // Provisional text for the segment still being spoken. The
+                // wait before the next one adapts to what the last one cost:
+                // a provisional that takes 2 s pushes the next to 4 s, so the
+                // engine never works back-to-back and starves the phone
+                // (the freeze of 2026-12-20 came from this loop running hot).
                 if (config.enablePartial && pending.size >= sampleRate * 2) { // >= 1 s of audio
                     val now = System.currentTimeMillis()
-                    if (now - lastPartialAt >= PARTIAL_EVERY_MS && pending.size != lastPartialSize) {
+                    val waitMs = maxOf(PARTIAL_EVERY_MS, lastPartialDecodeMs * 2)
+                    if (now - lastPartialAt >= waitMs && pending.size != lastPartialSize) {
                         lastPartialAt = now
                         lastPartialSize = pending.size
+                        val started = System.currentTimeMillis()
                         val text = decode(rec, pending.toFloatSamples(), sampleRate)
+                        lastPartialDecodeMs = System.currentTimeMillis() - started
                         if (!cancelRequested && text.isNotEmpty()) {
                             try { callback.onPartial(text) } catch (_: Exception) { }
                         }
