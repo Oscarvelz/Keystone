@@ -7,6 +7,7 @@ import android.os.Bundle
 import android.view.Gravity
 import android.widget.Button
 import android.widget.LinearLayout
+import android.widget.ScrollView
 import android.widget.TextView
 import com.leanbitlab.leantype.voice.ModelState
 import java.io.InputStream
@@ -50,7 +51,10 @@ class MainActivity : Activity() {
         layout.addView(status)
         layout.addView(importButton)
         layout.addView(journal)
-        setContentView(layout)
+        // The whole face scrolls: the journal grows to its cap and a plain
+        // layout left the screen looking frozen, impossible to scroll
+        // (Oscar's catch of 2026-12-21, twice mistaken for a hang).
+        setContentView(ScrollView(this).apply { addView(layout) })
         refreshStatus()
     }
 
@@ -60,8 +64,11 @@ class MainActivity : Activity() {
     }
 
     private fun refreshJournal() {
+        // Only the tail is shown: the last steps are what a diagnosis reads,
+        // and the file keeps the rest up to its own cap.
         val text = Journal.read(this)
-        journal.text = if (text.isEmpty()) "" else "\nEngine journal (last steps):\n$text"
+        val tail = text.lines().takeLast(45).joinToString("\n")
+        journal.text = if (text.isEmpty()) "" else "\nEngine journal (last steps):\n$tail"
     }
 
     private fun refreshStatus() {
