@@ -19,6 +19,7 @@ import com.leanbitlab.leantype.voice.VoiceConstants
 import com.leanbitlab.leantype.voice.VoiceEngineInfo
 import com.leanbitlab.leantype.voice.VoiceSessionConfig
 import java.io.FileInputStream
+import java.util.concurrent.atomic.AtomicBoolean
 import kotlin.concurrent.thread
 import kotlin.math.abs
 
@@ -285,7 +286,7 @@ class VoiceEngineService : Service() {
             Journal.log(this, "session: started (rate=$sampleRate)")
 
             val buffer = PcmBuffer()
-            @Volatile var inputClosed = false
+            val inputClosed = AtomicBoolean(false)
             val reader = thread(name = "keystone-voice-reader") {
                 try {
                     ParcelFileDescriptor.AutoCloseInputStream(audioInput).use { input ->
@@ -298,15 +299,15 @@ class VoiceEngineService : Service() {
                     }
                 } catch (_: Exception) {
                 } finally {
-                    inputClosed = true
+                    inputClosed.set(true)
                 }
             }
 
             var segments = 0
-            var lastPartialAt = 0
+            var lastPartialAt = 0L
             var lastPartialSize = 0
             while (true) {
-                val flushing = stopRequested || inputClosed
+                val flushing = stopRequested || inputClosed.get()
                 val pending = buffer.peek(buffer.size())
                 val cut = findCut(pending, sampleRate, flushing)
                 if (cut > 0) {
