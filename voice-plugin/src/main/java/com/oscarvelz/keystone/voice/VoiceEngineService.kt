@@ -20,15 +20,21 @@ import com.leanbitlab.leantype.voice.VoiceEngineInfo
 import com.leanbitlab.leantype.voice.VoiceSessionConfig
 import java.io.FileInputStream
 import kotlin.concurrent.thread
+import kotlin.math.abs
 
 /**
- * Keystone's voice engine: Parakeet (NeMo transducer, the Ultra/v3 family)
- * running on device through sherpa-onnx. The keyboard records and streams
- * PCM16 through a pipe; this service transcribes it. No network, no account.
+ * Keystone's voice engine: Parakeet (NeMo transducer) running on device
+ * through sherpa-onnx. The keyboard records and streams PCM16 through a
+ * pipe; this service transcribes it IN SEGMENTS: a reader thread only
+ * captures, a worker thread cuts the stream at quiet pauses (never longer
+ * than a hard cap) and commits each segment with onFinal while the user
+ * keeps speaking, which is the contract VoiceInputManager expects
+ * ("Segment refined & committed. Continuing continuous recording.").
+ * No network, no account.
  *
- * Engine slot: the keyboard asks for VoiceConstants.ENGINE_WHISPER (the base's
- * only offline slot). This plugin answers that slot with Parakeet inside;
- * getInfo() names the real engine so nothing is hidden.
+ * Engine slot: the keyboard asks for VoiceConstants.ENGINE_WHISPER (the
+ * base's only offline slot). This plugin answers that slot with Parakeet
+ * inside; getInfo() names the real engine so nothing is hidden.
  */
 class VoiceEngineService : Service() {
 
@@ -180,6 +186,93 @@ class VoiceEngineService : Service() {
         }
     }
 
+    /** Growable PCM16 buffer shared by the reader thread and the worker. */
+    private class PcmBuffer {
+        private var data = ByteArray(1 shl 16)
+        private var size = 0
+
+        @Synchronized fun append(chunk: ByteArray, n: Int) {
+            if (size + n > data.size) {
+                var cap = data.size
+                while (cap < size + n) cap = cap shl 1
+                data = data.copyOf(cap)
+            }
+            System.arraycopy(chunk, 0, data, size, n)
+            size += n
+        }
+
+        @Synchronized fun size(): Int = size
+
+        /** A copy of the first [bytes] without removing them. */
+        @Synchronized fun peek(bytes: Int): ByteArray = data.copyOf(minOf(bytes, size))
+
+        /** Removes and returns the first [bytes]. */
+        @Synchronized fun take(bytes: Int): ByteArray {
+            val n = minOf(bytes, size)
+            val out = data.copyOf(n)
+            System.arraycopy(data, n, data, 0, size - n)
+            size -= n
+            return out
+        }
+    }
+
+    private fun ByteArray.toFloatSamples(): FloatArray {
+        val out = FloatArray(size / 2)
+        var i = 0
+        var j = 0
+        while (i + 1 < size) {
+            val v = (this[i].toInt() and 0xFF) or (this[i + 1].toInt() shl 8)
+            out[j++] = v.toShort() / 32768f
+            i += 2
+        }
+        return out
+    }
+
+    /**
+     * Where to cut the pending audio, in bytes, or -1 to keep waiting.
+     * Frames of 100 ms: a cut is offered at the middle of the first quiet
+     * run of at least [QUIET_MS] once [MIN_SEGMENT_MS] of audio exists;
+     * [MAX_SEGMENT_MS] always cuts. Quiet = mean absolute amplitude below
+     * [QUIET_LEVEL] (PCM16 scale), a plain energy gate standing in for a
+     * VAD until the measured engine work replaces it.
+     */
+    private fun findCut(pcm: ByteArray, sampleRate: Int, flushing: Boolean): Int {
+        val bytesPerFrame = sampleRate / 10 * 2
+        val frames = pcm.size / bytesPerFrame
+        if (frames == 0) return -1
+        val maxBytes = MAX_SEGMENT_MS / 100 * bytesPerFrame
+        if (pcm.size >= maxBytes) return maxBytes
+        if (flushing) return pcm.size - (pcm.size % 2)
+        val minFrames = MIN_SEGMENT_MS / 100
+        if (frames < minFrames) return -1
+        val quietFramesNeeded = QUIET_MS / 100
+        var quietRun = 0
+        var f = 0
+        while (f < frames) {
+            var sum = 0L
+            var i = f * bytesPerFrame
+            val end = i + bytesPerFrame
+            while (i + 1 < end) {
+                val v = (pcm[i].toInt() and 0xFF) or (pcm[i + 1].toInt() shl 8)
+                sum += abs(v.toShort().toInt())
+                i += 2
+            }
+            val mean = sum / (bytesPerFrame / 2)
+            if (mean < QUIET_LEVEL) {
+                quietRun++
+                if (quietRun >= quietFramesNeeded && f + 1 >= minFrames) {
+                    // cut in the middle of the quiet run
+                    val cutFrame = f + 1 - quietRun / 2
+                    return cutFrame * bytesPerFrame
+                }
+            } else {
+                quietRun = 0
+            }
+            f++
+        }
+        return -1
+    }
+
     private fun runSession(config: VoiceSessionConfig, audioInput: ParcelFileDescriptor, callback: IVoiceCallback) {
         val sampleRate = if (config.sampleRate > 0) config.sampleRate else 16000
         try {
@@ -190,33 +283,64 @@ class VoiceEngineService : Service() {
             }
             callback.onSessionStarted()
             Journal.log(this, "session: started (rate=$sampleRate)")
-            val samples = ArrayList<Float>(sampleRate * 30)
-            val buffer = ByteArray(8192)
-            var lastPartialAt = 0
-            ParcelFileDescriptor.AutoCloseInputStream(audioInput).use { input ->
-                while (!stopRequested) {
-                    val n = input.read(buffer)
-                    if (n < 0) break
-                    var i = 0
-                    while (i + 1 < n) {
-                        val v = (buffer[i].toInt() and 0xFF) or (buffer[i + 1].toInt() shl 8)
-                        samples.add(v.toShort() / 32768f)
-                        i += 2
+
+            val buffer = PcmBuffer()
+            @Volatile var inputClosed = false
+            val reader = thread(name = "keystone-voice-reader") {
+                try {
+                    ParcelFileDescriptor.AutoCloseInputStream(audioInput).use { input ->
+                        val chunk = ByteArray(8192)
+                        while (true) {
+                            val n = input.read(chunk)
+                            if (n < 0) break
+                            buffer.append(chunk, n)
+                        }
                     }
-                    if (config.enablePartial && samples.size - lastPartialAt >= sampleRate * 3 / 2) {
-                        lastPartialAt = samples.size
-                        val snapshot = samples.toFloatArray()
-                        val partial = decode(rec, snapshot, sampleRate)
-                        if (partial.isNotEmpty()) callback.onPartial(partial)
-                    }
+                } catch (_: Exception) {
+                } finally {
+                    inputClosed = true
                 }
             }
-            if (!cancelRequested) {
-                val arr = samples.toFloatArray()
-                val text = if (arr.isEmpty()) "" else decode(rec, arr, sampleRate)
-                Journal.log(this, "session: final decode ok (${arr.size} samples, ${text.length} chars)")
-                callback.onFinal(text)
+
+            var segments = 0
+            var lastPartialAt = 0
+            var lastPartialSize = 0
+            while (true) {
+                val flushing = stopRequested || inputClosed
+                val pending = buffer.peek(buffer.size())
+                val cut = findCut(pending, sampleRate, flushing)
+                if (cut > 0) {
+                    val segment = buffer.take(cut)
+                    lastPartialSize = 0
+                    lastPartialAt = System.currentTimeMillis()
+                    val started = System.currentTimeMillis()
+                    val text = decode(rec, segment.toFloatSamples(), sampleRate)
+                    val tookMs = System.currentTimeMillis() - started
+                    segments++
+                    Journal.log(this, "session: segment $segments (${segment.size / 2 / sampleRate}s audio, ${tookMs}ms decode, ${text.length} chars)")
+                    if (!cancelRequested && text.isNotEmpty()) {
+                        try { callback.onFinal(text) } catch (_: Exception) { }
+                    }
+                    continue
+                }
+                if (flushing) break
+                // provisional text for the segment still being spoken
+                if (config.enablePartial && pending.size >= sampleRate * 2) { // >= 1 s of audio
+                    val now = System.currentTimeMillis()
+                    if (now - lastPartialAt >= PARTIAL_EVERY_MS && pending.size != lastPartialSize) {
+                        lastPartialAt = now
+                        lastPartialSize = pending.size
+                        val text = decode(rec, pending.toFloatSamples(), sampleRate)
+                        if (!cancelRequested && text.isNotEmpty()) {
+                            try { callback.onPartial(text) } catch (_: Exception) { }
+                        }
+                        continue
+                    }
+                }
+                Thread.sleep(60)
             }
+            reader.join(1500)
+            Journal.log(this, "session: ended ($segments segments)")
         } catch (e: Exception) {
             Log.e(TAG, "session failed", e)
             Journal.log(this, "session: FAILED ${e.message}")
@@ -227,13 +351,12 @@ class VoiceEngineService : Service() {
         }
     }
 
-    private fun ArrayList<Float>.toFloatArray(): FloatArray {
-        val out = FloatArray(size)
-        for (i in indices) out[i] = this[i]
-        return out
-    }
-
     companion object {
         private const val TAG = "KeystoneVoice"
+        private const val MIN_SEGMENT_MS = 2500
+        private const val MAX_SEGMENT_MS = 12000
+        private const val QUIET_MS = 500
+        private const val QUIET_LEVEL = 350
+        private const val PARTIAL_EVERY_MS = 1500L
     }
 }
