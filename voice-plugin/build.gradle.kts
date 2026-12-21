@@ -29,7 +29,21 @@ android {
         aidl = true
     }
 
+    signingConfigs {
+        // Same fixed debug key as the keyboard (see app/build.gradle.kts):
+        // every CI build must install over the previous one.
+        getByName("debug") {
+            storeFile = rootProject.file("keystore/keystone-debug.p12")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
+    }
+
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("debug")
+        }
         release {
             isMinifyEnabled = false
         }

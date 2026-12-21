@@ -110,7 +110,16 @@ class VoiceEngineService : Service() {
         override fun release() = releaseRecognizer()
     }
 
-    override fun onBind(intent: Intent?): IBinder = binder
+    override fun onCreate() {
+        super.onCreate()
+        Journal.installCrashRecorder(this)
+        Journal.log(this, "service created")
+    }
+
+    override fun onBind(intent: Intent?): IBinder {
+        Journal.log(this, "service bound")
+        return binder
+    }
 
     private fun releaseRecognizer() {
         synchronized(this) {
@@ -127,9 +136,12 @@ class VoiceEngineService : Service() {
                 lastError = ModelStore.stateMessage(this)
                 return null
             }
+            Journal.log(this, "engine init: start (threads=$threads)")
             return try {
                 val config = OfflineRecognizerConfig(
-                    featConfig = FeatureConfig(sampleRate = 16000, featureDim = 80),
+                    // Parakeet (NeMo FastConformer) reads 128-dim log-mel
+                    // features; 80 is Whisper's size and crashes the encoder.
+                    featConfig = FeatureConfig(sampleRate = 16000, featureDim = 128),
                     modelConfig = OfflineModelConfig(
                         transducer = OfflineTransducerModelConfig(
                             encoder = files.encoder.absolutePath,
@@ -146,10 +158,12 @@ class VoiceEngineService : Service() {
                 OfflineRecognizer(config = config).also {
                     recognizer = it
                     lastError = null
+                    Journal.log(this, "engine init: ready")
                 }
             } catch (e: Exception) {
                 Log.e(TAG, "recognizer init failed", e)
                 lastError = "Engine init failed: ${e.message}"
+                Journal.log(this, "engine init: FAILED ${e.message}")
                 null
             }
         }
@@ -175,6 +189,7 @@ class VoiceEngineService : Service() {
                 return
             }
             callback.onSessionStarted()
+            Journal.log(this, "session: started (rate=$sampleRate)")
             val samples = ArrayList<Float>(sampleRate * 30)
             val buffer = ByteArray(8192)
             var lastPartialAt = 0
@@ -199,10 +214,12 @@ class VoiceEngineService : Service() {
             if (!cancelRequested) {
                 val arr = samples.toFloatArray()
                 val text = if (arr.isEmpty()) "" else decode(rec, arr, sampleRate)
+                Journal.log(this, "session: final decode ok (${arr.size} samples, ${text.length} chars)")
                 callback.onFinal(text)
             }
         } catch (e: Exception) {
             Log.e(TAG, "session failed", e)
+            Journal.log(this, "session: FAILED ${e.message}")
             try { callback.onError(VoiceConstants.VOICE_ERROR_UNKNOWN, e.message ?: "session failed") } catch (_: Exception) { }
         } finally {
             sessionRunning = false

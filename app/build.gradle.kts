@@ -57,6 +57,16 @@ android {
     }
 
     signingConfigs {
+        // Keystone: one fixed debug key for every CI build, committed on
+        // purpose (a debug key is not a secret). Without it each CI runner
+        // signs with a fresh key and Android refuses to install the new
+        // build over the previous one ("App not installed").
+        getByName("debug") {
+            storeFile = rootProject.file("keystore/keystone-debug.p12")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
         if (keystorePropertiesFile.exists()) {
             create("release") {
                 keyAlias = keystoreProperties["keyAlias"] as String

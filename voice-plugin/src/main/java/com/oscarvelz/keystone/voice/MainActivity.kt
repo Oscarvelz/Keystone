@@ -19,9 +19,11 @@ import java.io.InputStream
 class MainActivity : Activity() {
 
     private lateinit var status: TextView
+    private lateinit var journal: TextView
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Journal.installCrashRecorder(this)
         val layout = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             gravity = Gravity.CENTER
@@ -43,14 +45,27 @@ class MainActivity : Activity() {
                 startActivityForResult(intent, REQUEST_IMPORT)
             }
         }
+        journal = TextView(this).apply { textSize = 11f }
         layout.addView(title)
         layout.addView(status)
         layout.addView(importButton)
+        layout.addView(journal)
         setContentView(layout)
         refreshStatus()
     }
 
+    override fun onResume() {
+        super.onResume()
+        if (::journal.isInitialized) refreshJournal()
+    }
+
+    private fun refreshJournal() {
+        val text = Journal.read(this)
+        journal.text = if (text.isEmpty()) "" else "\nEngine journal (last steps):\n$text"
+    }
+
     private fun refreshStatus() {
+        if (::journal.isInitialized) refreshJournal()
         val state = ModelStore.state(this)
         status.text = if (state == ModelState.STATE_READY) {
             "Model installed and ready.\n\nDictation runs on this phone with Parakeet through sherpa-onnx. No network, no account."
