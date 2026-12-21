@@ -18,8 +18,10 @@ android {
         applicationId = "com.oscarvelz.keystone.voice"
         minSdk = 23
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        // Same rule as the keyboard: bump on every shipped wave so the
+        // phone can prove the update is newer than the installed one.
+        versionCode = 4
+        versionName = "0.4.0"
         ndk {
             abiFilters.addAll(arrayOf("arm64-v8a", "armeabi-v7a"))
         }

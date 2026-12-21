@@ -31,8 +31,13 @@ android {
         minSdk = 23
         targetSdk = 35
         // ponytail: release version 4.3.3
-        versionCode = 4460
-        versionName = "4.4.6"
+        // Keystone carries its OWN version line, apart from the base's
+        // 4.4.6/4460: every delivery to Oscar bumps both numbers, so the
+        // phone can prove an update is really newer (his catch of
+        // 2026-12-21: identical versions made every APK look unchanged).
+        // Keystone 1.0 = the base as born; bump on every shipped wave.
+        versionCode = 4461
+        versionName = "1.0.1"
 
         proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         
