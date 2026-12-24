@@ -138,6 +138,10 @@ class DebugVoiceEngineService : Service() {
         }
 
         override fun isBackgroundSessionActive(): Boolean = false
+
+        override fun noteFromKeyboard(note: String?) {
+            Log.i(TAG, "Debug stub note from keyboard: $note")
+        }
     }
 
     override fun onBind(intent: Intent?): IBinder {
