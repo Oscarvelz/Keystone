@@ -488,8 +488,12 @@ class VoicePluginManager(private val context: Context) : IBinder.DeathRecipient 
 
     fun startBackgroundSession(config: VoiceSessionConfig, callback: IVoiceCallback): Boolean {
         cancelScheduledUnbind()
+        // An absent engine is a failed start, not a silent success: with the
+        // old form the caller believed a background session was recording
+        // while nothing had been asked of the plugin at all.
+        val current = engine ?: return false
         return try {
-            engine?.startBackgroundSession(config, callback)
+            current.startBackgroundSession(config, callback)
             true
         } catch (e: DeadObjectException) {
             Log.e(TAG, "Voice plugin service died in startBackgroundSession", e)

@@ -282,6 +282,15 @@ class VoiceInputManager(
                 updateState(VoiceState.ERROR)
                 return
             }
+            if (pluginManager.isPluginConnected()) {
+                // The connection landed before the listener was set: the
+                // manager posts its delivery to the listener of the moment,
+                // and a connection completed earlier has no one to notify.
+                // Complete the start here instead of waiting in CONNECTING
+                // for a notification that already went by.
+                cancelConnectingTimeout()
+                initiateSessionHandshake(sessionId)
+            }
         } else {
             initiateSessionHandshake(sessionId)
         }
@@ -1028,18 +1037,33 @@ class VoiceInputManager(
      * cancel as usual.
      */
     fun detachIfBackground(): Boolean {
-        if (state == VoiceState.CONNECTING_PLUGIN || (state == VoiceState.STARTING_SESSION && !sessionIsBackground)) {
+        if (state == VoiceState.CONNECTING_PLUGIN) {
             // The dictation has not reached the plugin yet: cancelling here
             // killed every cold-start dictation the moment the view closed
-            // (Oscar's test of 2026-12-24: the plugin journal showed the
+            // (Oscar's tests of 2026-12-24: the plugin journal showed the
             // bind and no session at all, and nothing formed at the top of
-            // his screen). Let the start finish without a view; when it
-            // lands, onPluginConnected / onSessionStarted detaches it into
-            // the plugin's keeping.
+            // his screen). When the connection has already landed, run the
+            // start now and detach it in the same step; when it has not,
+            // mark the start detached and let its landing detach it.
+            val pendingId = activeSessionId
+            if (pendingId != null && pluginManager.isPluginConnected()) {
+                cancelConnectingTimeout()
+                initiateSessionHandshake(pendingId)
+                if (detachIfBackground()) return true
+                cleanupSession()
+                updateState(VoiceState.IDLE)
+                return true
+            }
             detachedWhileStarting = true
             cancelConnectingTimeout()
             cancelHandshakeTimeout()
-            Log.i(TAG, "Keyboard going away while the dictation starts: the start continues in the background")
+            Log.i(TAG, "Keyboard going away while connecting: the start continues in the background")
+            return true
+        }
+        if (state == VoiceState.STARTING_SESSION && !sessionIsBackground) {
+            detachedWhileStarting = true
+            cancelHandshakeTimeout()
+            Log.i(TAG, "Keyboard going away while the session starts: the start continues in the background")
             return true
         }
         if (!sessionIsBackground) return false

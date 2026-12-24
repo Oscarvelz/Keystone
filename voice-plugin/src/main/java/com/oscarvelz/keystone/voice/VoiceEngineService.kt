@@ -70,14 +70,17 @@ class VoiceEngineService : Service() {
 
     private val binder = object : IVoiceEngine.Stub() {
 
-        override fun getInfo(): VoiceEngineInfo = VoiceEngineInfo(
-            VoiceConstants.VOICE_CONTRACT_VERSION,
-            "keystone.voice.parakeet",
-            "Keystone Voice - Parakeet (sherpa-onnx)",
-            false, // supportsVosk
-            true,  // supportsWhisper: fills the base's offline engine slot
-            false  // supportsHybrid
-        )
+        override fun getInfo(): VoiceEngineInfo {
+            Journal.log(this@VoiceEngineService, "engine: info requested")
+            return VoiceEngineInfo(
+                VoiceConstants.VOICE_CONTRACT_VERSION,
+                "keystone.voice.parakeet",
+                "Keystone Voice - Parakeet (sherpa-onnx)",
+                false, // supportsVosk
+                true,  // supportsWhisper: fills the base's offline engine slot
+                false  // supportsHybrid
+            )
+        }
 
         override fun getModelState(engineType: String): ModelState {
             if (sessionRunning && recognizer == null) {
@@ -116,6 +119,7 @@ class VoiceEngineService : Service() {
         }
 
         override fun startSession(config: VoiceSessionConfig, audioInput: ParcelFileDescriptor, callback: IVoiceCallback) {
+            Journal.log(this@VoiceEngineService, "session: start requested (pipe)")
             if (sessionRunning) {
                 callback.onError(VoiceConstants.VOICE_ERROR_UNKNOWN, "A session is already running")
                 return
@@ -196,7 +200,10 @@ class VoiceEngineService : Service() {
             flushBgUndelivered()
         }
 
-        override fun isBackgroundSessionActive(): Boolean = bgRunning
+        override fun isBackgroundSessionActive(): Boolean {
+            Journal.log(this@VoiceEngineService, "bg session: status asked, active=$bgRunning")
+            return bgRunning
+        }
     }
 
     override fun onCreate() {
@@ -208,6 +215,16 @@ class VoiceEngineService : Service() {
     override fun onBind(intent: Intent?): IBinder {
         Journal.log(this, "service bound")
         return binder
+    }
+
+    override fun onUnbind(intent: Intent?): Boolean {
+        Journal.log(this, "service unbound (bg active=$bgRunning, pipe active=$sessionRunning)")
+        return super.onUnbind(intent)
+    }
+
+    override fun onDestroy() {
+        Journal.log(this, "service destroyed (bg active=$bgRunning, pipe active=$sessionRunning)")
+        super.onDestroy()
     }
 
     private fun releaseRecognizer() {
