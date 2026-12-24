@@ -77,7 +77,11 @@ class MainActivity : Activity() {
 
     override fun onResume() {
         super.onResume()
-        if (::journal.isInitialized) refreshJournal()
+        // The whole face refreshes on return, not only the journal: after
+        // granting the microphone permission in Settings, the status line
+        // kept saying it was missing until the app was recreated (Oscar's
+        // catch of 2026-12-24).
+        if (::journal.isInitialized) refreshStatus()
     }
 
     private fun refreshJournal() {
