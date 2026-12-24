@@ -484,6 +484,56 @@ class VoicePluginManager(private val context: Context) : IBinder.DeathRecipient 
         }
     }
 
+    // ---- Keystone background dictation (the plugin records by itself) ----
+
+    fun startBackgroundSession(config: VoiceSessionConfig, callback: IVoiceCallback): Boolean {
+        cancelScheduledUnbind()
+        return try {
+            engine?.startBackgroundSession(config, callback)
+            true
+        } catch (e: DeadObjectException) {
+            Log.e(TAG, "Voice plugin service died in startBackgroundSession", e)
+            handleDisconnection()
+            false
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to start background voice session", e)
+            false
+        }
+    }
+
+    fun stopBackgroundSession() {
+        try {
+            engine?.stopBackgroundSession()
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to stop background session", e)
+        }
+    }
+
+    fun detachBackgroundCallback() {
+        try {
+            engine?.detachBackgroundCallback()
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to detach background callback", e)
+        }
+    }
+
+    fun attachBackgroundCallback(callback: IVoiceCallback) {
+        try {
+            engine?.attachBackgroundCallback(callback)
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to attach background callback", e)
+        }
+    }
+
+    fun isBackgroundSessionActive(): Boolean {
+        return try {
+            engine?.isBackgroundSessionActive() == true
+        } catch (e: Exception) {
+            Log.e(TAG, "Failed to query background session state", e)
+            false
+        }
+    }
+
     companion object {
         private const val VOICE_PLUGIN_CERTIFICATE = "c537f49420355ff10423355bb7345caf83ca844d6416e364c53ca3db4494f119"
         private const val TAG = "VoicePluginManager"

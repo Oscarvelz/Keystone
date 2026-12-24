@@ -2,6 +2,13 @@
 <!-- SPDX-License-Identifier: GPL-3.0-only -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!-- Background dictation: this app records with its own microphone as a
+         foreground service so a dictation survives the keyboard closing. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
     <application
         android:label="@string/app_name"
         android:icon="@mipmap/ic_launcher"
@@ -20,7 +27,8 @@
         <!-- The keyboard binds to this service explicitly by component name. -->
         <service
             android:name=".VoiceEngineService"
-            android:exported="true" />
+            android:exported="true"
+            android:foregroundServiceType="microphone" />
 
     </application>
 

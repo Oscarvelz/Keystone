@@ -21,4 +21,14 @@ interface IVoiceEngine {
     void stopSession();
     void cancelSession();
     void release();
+    // Keystone background dictation: the plugin captures with its own
+    // microphone as a foreground service, so the recording survives the
+    // keyboard closing. Finals the keyboard could not receive are held
+    // and flushed to the callback given to attachBackgroundCallback.
+    void startBackgroundSession(in VoiceSessionConfig config, IVoiceCallback callback);
+    void stopBackgroundSession();
+    void cancelBackgroundSession();
+    void detachBackgroundCallback();
+    void attachBackgroundCallback(IVoiceCallback callback);
+    boolean isBackgroundSessionActive();
 }

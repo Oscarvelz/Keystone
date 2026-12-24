@@ -1120,7 +1120,11 @@ class LatinIME : InputMethodService(),
             }
             optionsDialog = null
         }
-        voiceInputManager?.cancelVoice()
+        // a background dictation survives the window closing: the plugin
+        // keeps recording and holds the text until he comes back for it
+        if (voiceInputManager?.detachIfBackground() != true) {
+            voiceInputManager?.cancelVoice()
+        }
         updateVoiceKeepScreenOn(VoiceInputManager.VoiceState.IDLE)
         releaseVoicePluginOnIdle(preserveExistingSchedule = true)
         keyboardSwitcher.hideGifPicker()
@@ -1161,7 +1165,9 @@ class LatinIME : InputMethodService(),
             keyboardSwitcher.hideOcrPanels()
         }
         ProofreadHelper.cancelCurrentJob()
-        voiceInputManager?.cancelVoice()
+        if (voiceInputManager?.detachIfBackground() != true) {
+            voiceInputManager?.cancelVoice()
+        }
         updateVoiceKeepScreenOn(VoiceInputManager.VoiceState.IDLE)
         releaseVoicePluginOnIdle(preserveExistingSchedule = true)
         clipboardHistoryManager.onFinishInputView()

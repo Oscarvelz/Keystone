@@ -20,8 +20,8 @@ android {
         targetSdk = 35
         // Same rule as the keyboard: bump on every shipped wave so the
         // phone can prove the update is newer than the installed one.
-        versionCode = 5
-        versionName = "0.4.1"
+        versionCode = 6
+        versionName = "0.5.0"
         ndk {
             abiFilters.addAll(arrayOf("arm64-v8a", "armeabi-v7a"))
         }

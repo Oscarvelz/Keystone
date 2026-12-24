@@ -1,8 +1,11 @@
 // SPDX-License-Identifier: GPL-3.0-only
 package com.oscarvelz.keystone.voice
 
+import android.Manifest
 import android.app.Activity
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Build
 import android.os.Bundle
 import android.view.Gravity
 import android.widget.Button
@@ -55,6 +58,20 @@ class MainActivity : Activity() {
         // layout left the screen looking frozen, impossible to scroll
         // (Oscar's catch of 2026-12-21, twice mistaken for a hang).
         setContentView(ScrollView(this).apply { addView(layout) })
+        // Background dictation records from THIS app, so the microphone
+        // permission must be granted here, not only in the keyboard.
+        val missing = mutableListOf<String>()
+        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+            missing.add(Manifest.permission.RECORD_AUDIO)
+        }
+        if (Build.VERSION.SDK_INT >= 33 &&
+            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) {
+            missing.add(Manifest.permission.POST_NOTIFICATIONS)
+        }
+        if (missing.isNotEmpty()) {
+            requestPermissions(missing.toTypedArray(), REQUEST_PERMISSIONS)
+        }
         refreshStatus()
     }
 
@@ -74,10 +91,15 @@ class MainActivity : Activity() {
     private fun refreshStatus() {
         if (::journal.isInitialized) refreshJournal()
         val state = ModelStore.state(this)
-        status.text = if (state == ModelState.STATE_READY) {
-            "Model installed and ready.\n\nDictation runs on this phone with Parakeet through sherpa-onnx. No network, no account."
+        val micNote = if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+            "\n\nMicrophone permission is not granted to this app yet: background dictation cannot record until it is."
         } else {
-            "Model not installed yet.\n\n${ModelStore.stateMessage(this) ?: ""}\n\nImport the Parakeet model bundle to enable dictation."
+            ""
+        }
+        status.text = if (state == ModelState.STATE_READY) {
+            "Model installed and ready.\n\nDictation runs on this phone with Parakeet through sherpa-onnx. No network, no account.$micNote"
+        } else {
+            "Model not installed yet.\n\n${ModelStore.stateMessage(this) ?: ""}\n\nImport the Parakeet model bundle to enable dictation.$micNote"
         }
     }
 
@@ -96,5 +118,6 @@ class MainActivity : Activity() {
 
     companion object {
         private const val REQUEST_IMPORT = 41
+        private const val REQUEST_PERMISSIONS = 42
     }
 }

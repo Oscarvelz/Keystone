@@ -115,6 +115,29 @@ class DebugVoiceEngineService : Service() {
             Log.i(TAG, "Debug stub release called")
             isSessionActive.set(false)
         }
+
+        override fun startBackgroundSession(config: VoiceSessionConfig?, callback: IVoiceCallback?) {
+            Log.i(TAG, "Debug stub startBackgroundSession called")
+            callback?.onError(VoiceConstants.VOICE_ERROR_UNKNOWN, "Background dictation is not implemented in the debug stub")
+        }
+
+        override fun stopBackgroundSession() {
+            Log.i(TAG, "Debug stub stopBackgroundSession called")
+        }
+
+        override fun cancelBackgroundSession() {
+            Log.i(TAG, "Debug stub cancelBackgroundSession called")
+        }
+
+        override fun detachBackgroundCallback() {
+            Log.i(TAG, "Debug stub detachBackgroundCallback called")
+        }
+
+        override fun attachBackgroundCallback(callback: IVoiceCallback?) {
+            Log.i(TAG, "Debug stub attachBackgroundCallback called")
+        }
+
+        override fun isBackgroundSessionActive(): Boolean = false
     }
 
     override fun onBind(intent: Intent?): IBinder {
