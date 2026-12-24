@@ -31,4 +31,8 @@ interface IVoiceEngine {
     void detachBackgroundCallback();
     void attachBackgroundCallback(IVoiceCallback callback);
     boolean isBackgroundSessionActive();
+    // Keystone diagnostics: the keyboard leaves its testimony in the
+    // plugin's journal, the one log its owner can photograph. Appended
+    // last so every earlier transaction code keeps its number.
+    oneway void noteFromKeyboard(String note);
 }

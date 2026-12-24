@@ -185,6 +185,7 @@ class VoiceInputManager(
         }
         // a new session must not let a later Retry resend older audio
         clearFailedAudio()
+        pluginManager.note("startVoice: state=$state, connected=${pluginManager.isPluginConnected()}")
 
         if (state != VoiceState.IDLE && state != VoiceState.ERROR) {
             Log.w(TAG, "Resetting previous state $state for new voice session")
@@ -246,7 +247,9 @@ class VoiceInputManager(
                     cancelConnectingTimeout()
                     mainHandler.post {
                         if (activeSessionId == sessionId && state == VoiceState.CONNECTING_PLUGIN) {
+                            pluginManager.note("connection delivered: detached=$detachedWhileStarting")
                             initiateSessionHandshake(sessionId)
+                            pluginManager.note("handshake ran: state=$state, bg=$sessionIsBackground")
                             if (detachedWhileStarting) {
                                 // The view is already gone: hand the session
                                 // that just started to the plugin's keeping.
@@ -282,6 +285,7 @@ class VoiceInputManager(
                 updateState(VoiceState.ERROR)
                 return
             }
+            pluginManager.note("startVoice: bind accepted, connected=${pluginManager.isPluginConnected()}")
             if (pluginManager.isPluginConnected()) {
                 // The connection landed before the listener was set: the
                 // manager posts its delivery to the listener of the moment,
@@ -373,12 +377,14 @@ class VoiceInputManager(
         // current field instead of starting a new session: everything he
         // said while away lands here, in the field he came back to.
         if (pluginManager.isBackgroundSessionActive()) {
+            pluginManager.note("handshake: collecting a running background session")
             collectBackgroundSession(sessionId)
             return
         }
         // Keystone dictation is recorded by the plugin itself, so it can
         // survive the keyboard closing; the pipe session below stays as the
         // fallback if the plugin refuses to record on its own.
+        pluginManager.note("handshake: starting the background session")
         startBackgroundHandshake(sessionId)
     }
 
@@ -387,6 +393,7 @@ class VoiceInputManager(
             override fun onSessionStarted() {
                 mainHandler.post {
                     if (activeSessionId == sessionId) {
+                        pluginManager.note("session started callback: detached=$detachedWhileStarting, bg=$sessionIsBackground")
                         if (detachedWhileStarting) {
                             // The start landed after the view went away:
                             // detach instead of entering the recording state
@@ -485,7 +492,9 @@ class VoiceInputManager(
         sessionIsBackground = true
         isRecording.set(true)
         recordingStartedAt = System.currentTimeMillis()
-        if (!pluginManager.startBackgroundSession(config, callback)) {
+        val bgAccepted = pluginManager.startBackgroundSession(config, callback)
+        pluginManager.note("bg start: accepted=$bgAccepted")
+        if (!bgAccepted) {
             // The plugin could not even be asked to record by itself: fall
             // back to the classic pipe session so dictation never breaks.
             Log.w(TAG, "Background session could not start, falling back to the pipe session")
@@ -508,6 +517,7 @@ class VoiceInputManager(
     }
 
     private fun startPipeSession(sessionId: String) {
+        pluginManager.note("pipe session: starting")
         updateState(VoiceState.STARTING_SESSION)
 
         val pipe: Array<ParcelFileDescriptor>
@@ -877,6 +887,7 @@ class VoiceInputManager(
     }
 
     fun stopVoice() {
+        pluginManager.note("stopVoice: state=$state, bg=$sessionIsBackground")
         Log.i(TAG, "stopVoice() called, state=$state, isOnline=$isCurrentSessionOnline")
         if (state == VoiceState.RECORDING || state == VoiceState.STARTING_SESSION || state == VoiceState.CONNECTING_PLUGIN) {
             updateState(VoiceState.PROCESSING_FINAL)
@@ -1002,6 +1013,7 @@ class VoiceInputManager(
 
     @JvmOverloads
     fun cancelVoice(notifyIdle: Boolean = true, hard: Boolean = false) {
+        pluginManager.note("cancelVoice: hard=$hard, state=$state, bg=$sessionIsBackground, detached=$detachedWhileStarting")
         Log.i(TAG, "cancelVoice() called, state=$state, isOnline=$isCurrentSessionOnline")
         if (!hard && (detachedWhileStarting ||
                 (sessionIsBackground && (state == VoiceState.RECORDING || state == VoiceState.STARTING_SESSION)))
@@ -1037,6 +1049,7 @@ class VoiceInputManager(
      * cancel as usual.
      */
     fun detachIfBackground(): Boolean {
+        pluginManager.note("detach asked: state=$state, bg=$sessionIsBackground, connected=${pluginManager.isPluginConnected()}")
         if (state == VoiceState.CONNECTING_PLUGIN) {
             // The dictation has not reached the plugin yet: cancelling here
             // killed every cold-start dictation the moment the view closed

@@ -204,6 +204,10 @@ class VoiceEngineService : Service() {
             Journal.log(this@VoiceEngineService, "bg session: status asked, active=$bgRunning")
             return bgRunning
         }
+
+        override fun noteFromKeyboard(note: String) {
+            Journal.log(this@VoiceEngineService, "keyboard: $note")
+        }
     }
 
     override fun onCreate() {

@@ -60,6 +60,7 @@ class VoicePluginManager(private val context: Context) : IBinder.DeathRecipient 
             } catch (e: Exception) {
                 Log.e(TAG, "Failed to link to binder death", e)
             }
+            flushPendingNotes()
             val info = getInfo()
             mainHandler.post {
                 connectionListener?.onPluginConnected(info)
@@ -76,6 +77,41 @@ class VoicePluginManager(private val context: Context) : IBinder.DeathRecipient 
 
     fun setConnectionListener(listener: PluginConnectionListener?) {
         this.connectionListener = listener
+    }
+
+    private val pendingNotes = mutableListOf<String>()
+
+    /**
+     * The keyboard's testimony for the plugin's journal, the one log its
+     * owner can photograph. Notes taken while the engine is absent are
+     * queued and flushed the moment the connection lands, so even a start
+     * that dies while connecting leaves its trace in order.
+     */
+    fun note(text: String) {
+        val current = engine
+        if (current == null) {
+            synchronized(pendingNotes) { if (pendingNotes.size < 60) pendingNotes.add(text) }
+            return
+        }
+        try {
+            current.noteFromKeyboard(text)
+        } catch (_: Exception) {
+        }
+    }
+
+    private fun flushPendingNotes() {
+        val queued: List<String>
+        synchronized(pendingNotes) {
+            queued = pendingNotes.toList()
+            pendingNotes.clear()
+        }
+        val current = engine ?: return
+        for (text in queued) {
+            try {
+                current.noteFromKeyboard(text)
+            } catch (_: Exception) {
+            }
+        }
     }
 
     fun isPluginInstalled(): Boolean {
