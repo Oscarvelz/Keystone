@@ -216,7 +216,17 @@ class VoiceEngineService : Service() {
         }
     }
 
+    @Volatile private var loadedGeneration = 0L
+
     private fun ensureRecognizer(threads: Int): OfflineRecognizer? {
+        // A model imported after this process loaded the previous one must
+        // not keep dictating with the old weights: the import stamps a new
+        // generation and the engine reloads when the stamp has moved.
+        val currentGeneration = ModelStore.generation(this)
+        if (recognizer != null && currentGeneration != 0L && currentGeneration != loadedGeneration) {
+            Journal.log(this, "engine: model changed on disk, reloading")
+            releaseRecognizer()
+        }
         recognizer?.let { return it }
         synchronized(this) {
             recognizer?.let { return it }
@@ -245,8 +255,9 @@ class VoiceEngineService : Service() {
                 )
                 OfflineRecognizer(config = config).also {
                     recognizer = it
+                    loadedGeneration = ModelStore.generation(this@VoiceEngineService)
                     lastError = null
-                    Journal.log(this, "engine init: ready")
+                    Journal.log(this, "engine init: ready (${ModelStore.identity(this@VoiceEngineService)})")
                 }
             } catch (e: Exception) {
                 Log.e(TAG, "recognizer init failed", e)

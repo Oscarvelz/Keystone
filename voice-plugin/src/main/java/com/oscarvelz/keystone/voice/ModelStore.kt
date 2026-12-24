@@ -61,18 +61,52 @@ object ModelStore {
         val read = buffered.read(magic)
         buffered.reset()
         if (read == 2 && magic[0] == 'P'.code.toByte() && magic[1] == 'K'.code.toByte()) {
+            Journal.log(context, "model import: started")
             ZipInputStream(buffered).use { zip ->
                 var entry = zip.nextEntry
                 while (entry != null) {
                     val name = entry.name.substringAfterLast('/')
                     if (!entry.isDirectory && name.isNotEmpty()) {
-                        File(dir, name).outputStream().use { out -> zip.copyTo(out) }
+                        val target = File(dir, name)
+                        target.outputStream().use { out -> zip.copyTo(out) }
+                        Journal.log(context, "model import: $name (${target.length()} bytes)")
                     }
                     entry = zip.nextEntry
                 }
             }
+            // A finished import stamps a new generation: a service that
+            // already holds the previous model in memory sees the stamp and
+            // reloads, instead of dictating with the old weights in silence.
+            File(dir, GENERATION_FILE).writeText(System.currentTimeMillis().toString())
+            Journal.log(context, "model import: done (${identity(context)})")
         } else {
             File(dir, "model.bin").outputStream().use { out -> buffered.copyTo(out) }
+            Journal.log(context, "model import: stored as model.bin (not a zip)")
+        }
+    }
+
+    private const val GENERATION_FILE = "model-generation.txt"
+
+    /** The stamp of the last finished import, 0 when none was recorded. */
+    fun generation(context: Context): Long {
+        val file = File(modelDir(context), GENERATION_FILE)
+        return try {
+            if (file.exists()) file.readText().trim().toLongOrNull() ?: 0L else 0L
+        } catch (_: Exception) {
+            0L
+        }
+    }
+
+    /**
+     * Which model is on disk, named by its encoder's exact size: the two
+     * packages in circulation differ there and nowhere else so plainly.
+     */
+    fun identity(context: Context): String {
+        val encoder = files(context)?.encoder ?: return "no model"
+        return when (encoder.length()) {
+            652282395L -> "Parakeet Ultra"
+            653312901L -> "Parakeet v3 (base)"
+            else -> "encoder of ${encoder.length()} bytes"
         }
     }
 

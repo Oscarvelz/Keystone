@@ -101,7 +101,7 @@ class MainActivity : Activity() {
             ""
         }
         status.text = if (state == ModelState.STATE_READY) {
-            "Model installed and ready.\n\nDictation runs on this phone with Parakeet through sherpa-onnx. No network, no account.$micNote"
+            "Model installed and ready: ${ModelStore.identity(this)}.\n\nDictation runs on this phone with Parakeet through sherpa-onnx. No network, no account.$micNote"
         } else {
             "Model not installed yet.\n\n${ModelStore.stateMessage(this) ?: ""}\n\nImport the Parakeet model bundle to enable dictation.$micNote"
         }
@@ -112,11 +112,23 @@ class MainActivity : Activity() {
         super.onActivityResult(requestCode, resultCode, data)
         if (requestCode == REQUEST_IMPORT && resultCode == RESULT_OK) {
             val uri = data?.data ?: return
-            val input: InputStream? = contentResolver.openInputStream(uri)
-            if (input != null) {
-                input.use { ModelStore.importStream(this, it) }
+            // The bundle is ~670 MB uncompressed: extracting it on the UI
+            // thread left the screen black and silent, with no word on
+            // whether the model had landed (Oscar's report of 2026-12-24).
+            // It runs on its own thread now, and the face says so.
+            status.text = "Importing the model package. This takes a moment; keep this app open."
+            val appContext = applicationContext
+            kotlin.concurrent.thread(name = "keystone-model-import") {
+                try {
+                    val input: InputStream? = contentResolver.openInputStream(uri)
+                    if (input != null) {
+                        input.use { ModelStore.importStream(appContext, it) }
+                    }
+                } catch (e: Exception) {
+                    Journal.log(appContext, "model import: FAILED ${e.message}")
+                }
+                runOnUiThread { refreshStatus() }
             }
-            refreshStatus()
         }
     }
 
