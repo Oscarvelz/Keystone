@@ -878,6 +878,8 @@ class LatinIME : InputMethodService(),
         refreshDeviceLocked(this)
         ProofreadHelper.preloadModel(this)
 
+        // Text held from a background dictation lands in this field.
+        voiceInputManager?.flushHeldText()
         clipboardHistoryManager.onStartInputView()
         AudioAndHapticFeedbackManager.getInstance().onStartInputView()
         CjkInputManager.getInstance(this).onStartInputView(editorInfo, restarting)

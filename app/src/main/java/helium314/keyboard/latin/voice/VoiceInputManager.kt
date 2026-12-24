@@ -126,6 +126,12 @@ class VoiceInputManager(
      */
     @Volatile private var detachedWhileStarting = false
 
+    // A background session whose keyboard is currently hidden: its finals
+    // are held here instead of being committed to an editor nobody sees,
+    // and they land in the field he comes back to.
+    @Volatile private var bgDetached = false
+    private val bgHeldText = StringBuilder()
+
     private var audioRecord: AudioRecord? = null
     private var audioPipeWriteSide: ParcelFileDescriptor? = null
     private var audioPipeReadSide: ParcelFileDescriptor? = null
@@ -186,6 +192,9 @@ class VoiceInputManager(
         // a new session must not let a later Retry resend older audio
         clearFailedAudio()
         pluginManager.note("startVoice: state=$state, connected=${pluginManager.isPluginConnected()}")
+        // Text held from a background dictation that ended while he was
+        // away lands in this field before anything new is recorded.
+        flushHeldText()
 
         if (state != VoiceState.IDLE && state != VoiceState.ERROR) {
             Log.w(TAG, "Resetting previous state $state for new voice session")
@@ -367,11 +376,6 @@ class VoiceInputManager(
     }
 
     private fun initiateSessionHandshake(sessionId: String) {
-        // transcribe the recording in pieces while still speaking
-        if (ims.prefs().getBoolean(VoiceConstants.PREF_VOICE_TRANSCRIBE_WHILE_SPEAKING, false)) {
-            startPiecewiseRecording()
-            return
-        }
         // A background dictation left running in the plugin (the keyboard was
         // closed mid-recording and he kept talking) is collected into the
         // current field instead of starting a new session: everything he
@@ -381,9 +385,13 @@ class VoiceInputManager(
             collectBackgroundSession(sessionId)
             return
         }
-        // Keystone dictation is recorded by the plugin itself, so it can
-        // survive the keyboard closing; the pipe session below stays as the
-        // fallback if the plugin refuses to record on its own.
+        // The background road comes first for Keystone's own plugin. The
+        // base's transcribe-while-speaking path used to be checked before
+        // this point: it records in the keyboard view itself and dies with
+        // it, and with that switch on it swallowed every start Oscar made
+        // on 2026-12-24 (the plugin journal showed bg=false sessions and
+        // no background start at all). It now applies only inside the
+        // fallback, when the background capture itself was refused.
         pluginManager.note("handshake: starting the background session")
         startBackgroundHandshake(sessionId)
     }
@@ -395,12 +403,19 @@ class VoiceInputManager(
                     if (activeSessionId == sessionId) {
                         pluginManager.note("session started callback: detached=$detachedWhileStarting, bg=$sessionIsBackground")
                         if (detachedWhileStarting) {
-                            // The start landed after the view went away:
-                            // detach instead of entering the recording state
-                            // of a keyboard nobody can see.
-                            if (sessionIsBackground) pluginManager.detachBackgroundCallback()
-                            cleanupSession()
-                            updateState(VoiceState.IDLE)
+                            detachedWhileStarting = false
+                            if (sessionIsBackground) {
+                                // The start landed after the view went
+                                // away: the foreground service is already
+                                // capturing, so the session simply
+                                // continues detached and holds its text.
+                                bgDetached = true
+                                cancelHandshakeTimeout()
+                                updateState(VoiceState.RECORDING)
+                            } else {
+                                cleanupSession()
+                                updateState(VoiceState.IDLE)
+                            }
                         } else {
                             cancelHandshakeTimeout()
                             updateState(VoiceState.RECORDING)
@@ -412,7 +427,7 @@ class VoiceInputManager(
             override fun onPartial(text: String?) {
                 Log.i(TAG, "Received onPartial from plugin: ${text?.length ?: 0} chars")
                 mainHandler.post {
-                    if (activeSessionId == sessionId && isRecording.get()) {
+                    if (activeSessionId == sessionId && isRecording.get() && !bgDetached) {
                         syncRecognizedText(text.orEmpty(), isFinal = false)
                     }
                 }
@@ -422,7 +437,20 @@ class VoiceInputManager(
                 Log.i(TAG, "Received onFinal: ${text?.length ?: 0} chars (isRecording=${isRecording.get()})")
                 mainHandler.post {
                     if (activeSessionId == sessionId) {
-                        syncRecognizedText(text.orEmpty(), isFinal = true)
+                        if (bgDetached) {
+                            // No editor is in front of him: hold the text
+                            // instead of committing it into the dark. It
+                            // lands in the field he comes back to.
+                            val segment = text.orEmpty()
+                            if (segment.isNotEmpty()) {
+                                if (bgHeldText.isNotEmpty() && bgHeldText.lastOrNull() != ' ' && !segment.startsWith(" ")) {
+                                    bgHeldText.append(" ")
+                                }
+                                bgHeldText.append(segment)
+                            }
+                        } else {
+                            syncRecognizedText(text.orEmpty(), isFinal = true)
+                        }
                         lastPartialText = null
 
                         if (!isRecording.get()) {
@@ -483,26 +511,34 @@ class VoiceInputManager(
     }
 
     private fun startBackgroundHandshake(sessionId: String) {
-        // also when the plugin was already connected (state IDLE): only in
-        // STARTING_SESSION the handshake timeout fires and stopVoice() works if the plugin does not answer yet
-        updateState(VoiceState.STARTING_SESSION)
-        val config = buildSessionConfig(sessionId, userVoicePrompt())
-        val callback = makePluginCallback(sessionId)
-        scheduleHandshakeTimeout(sessionId)
-        sessionIsBackground = true
-        isRecording.set(true)
-        recordingStartedAt = System.currentTimeMillis()
-        val bgAccepted = pluginManager.startBackgroundSession(config, callback)
-        pluginManager.note("bg start: accepted=$bgAccepted")
-        if (!bgAccepted) {
-            // The plugin could not even be asked to record by itself: fall
-            // back to the classic pipe session so dictation never breaks.
-            Log.w(TAG, "Background session could not start, falling back to the pipe session")
-            sessionIsBackground = false
-            isRecording.set(false)
-            cancelHandshakeTimeout()
-            startPipeSession(sessionId)
-        }
+        // The capture belongs to the keyboard app's own microphone
+        // foreground service (BackgroundCaptureService); the plugin only
+        // transcribes what arrives over the classic pipe. The earlier
+        // design let the plugin record by itself, and Android refused its
+        // foreground service every time: a microphone service may only
+        // start from an eligible state, and the plugin app in the
+        // background is never eligible (journaled by the plugin on
+        // 2026-12-24 as "Starting FGS with type microphone ... requires
+        // ... the app must be in the eligible state").
+        startPipeSession(sessionId, background = true)
+    }
+
+    /**
+     * Text dictated into a background session while the keyboard was
+     * hidden is held, never dropped: it lands in the field in front of
+     * him now. Called when an input view starts and when a new dictation
+     * is about to begin.
+     */
+    fun flushHeldText() {
+        if (bgHeldText.isEmpty()) return
+        val ic = ims.currentInputConnection ?: return
+        val text = bgHeldText.toString()
+        bgHeldText.setLength(0)
+        bgDetached = false
+        ic.beginBatchEdit()
+        ic.commitText(text, 1)
+        ic.endBatchEdit()
+        pluginManager.note("held text delivered: ${text.length} chars")
     }
 
     private fun collectBackgroundSession(sessionId: String) {
@@ -516,8 +552,8 @@ class VoiceInputManager(
         pluginManager.stopBackgroundSession()
     }
 
-    private fun startPipeSession(sessionId: String) {
-        pluginManager.note("pipe session: starting")
+    private fun startPipeSession(sessionId: String, background: Boolean = false) {
+        pluginManager.note("pipe session: starting (background=$background)")
         updateState(VoiceState.STARTING_SESSION)
 
         val pipe: Array<ParcelFileDescriptor>
@@ -536,8 +572,36 @@ class VoiceInputManager(
         val callback = makePluginCallback(sessionId)
         scheduleHandshakeTimeout(sessionId)
 
-        // Start hardware audio capture IMMEDIATELY so the green mic privacy dot appears without IPC delay
-        if (!startAudioRecordingThread()) {
+        if (background) {
+            // The keyboard app's own foreground service takes the
+            // microphone and the pipe's write end, so the recording
+            // survives the keyboard closing. The service owns the write
+            // end from here and closes it when the capture ends.
+            sessionIsBackground = true
+            val writeSide = audioPipeWriteSide
+            if (writeSide != null && BackgroundCaptureService.start(ims, writeSide)) {
+                audioPipeWriteSide = null
+                isRecording.set(true)
+                recordingStartedAt = System.currentTimeMillis()
+            } else {
+                // The system refused our own foreground service: keep the
+                // dictation alive instead of dying. The base's
+                // transcribe-while-speaking applies here if he has it on;
+                // otherwise the classic in-view recording runs.
+                pluginManager.note("background capture refused: falling back")
+                sessionIsBackground = false
+                if (ims.prefs().getBoolean(VoiceConstants.PREF_VOICE_TRANSCRIBE_WHILE_SPEAKING, false)) {
+                    cancelHandshakeTimeout()
+                    startPiecewiseRecording()
+                    return
+                }
+                if (!startAudioRecordingThread()) {
+                    failHandshake("Failed to start audio recording")
+                    return
+                }
+            }
+        } else if (!startAudioRecordingThread()) {
+            // Start hardware audio capture IMMEDIATELY so the green mic privacy dot appears without IPC delay
             failHandshake("Failed to start audio recording")
             return
         }
@@ -896,7 +960,13 @@ class VoiceInputManager(
             if (isCurrentSessionOnline && !piecewiseActive) {
                 processOnlineTranscription()
             } else if (!piecewiseActive) {
-                if (sessionIsBackground) pluginManager.stopBackgroundSession() else pluginManager.stopSession()
+                if (sessionIsBackground) {
+                    // Stop our own capture service (closing the pipe is
+                    // the plugin's end-of-audio signal) and end the pipe
+                    // session the plugin is transcribing.
+                    BackgroundCaptureService.stop(ims)
+                    pluginManager.stopSession()
+                } else pluginManager.stopSession()
             }
             // transcribing while speaking: the end of the recording is reported by the audio thread
         }
@@ -1081,11 +1151,14 @@ class VoiceInputManager(
         }
         if (!sessionIsBackground) return false
         if (state != VoiceState.RECORDING && state != VoiceState.STARTING_SESSION) return false
-        Log.i(TAG, "Keyboard going away: background dictation continues in the plugin")
-        pluginManager.detachBackgroundCallback()
-        cleanupSession()
-        clearComposingText()
-        updateState(VoiceState.IDLE)
+        // The capture lives in the keyboard app's own foreground service
+        // and the pipe session stays open in this manager: nothing is
+        // cancelled, detached or cleaned up. The session keeps its
+        // recording state; finals that arrive from here on are held and
+        // land in the field he comes back to.
+        bgDetached = true
+        pluginManager.note("detached: capture continues in the foreground service")
+        Log.i(TAG, "Keyboard going away: background dictation continues, text will be held")
         return true
     }
 
@@ -1519,6 +1592,7 @@ class VoiceInputManager(
     }
 
     private fun cleanupSession() {
+        if (sessionIsBackground) BackgroundCaptureService.stop(ims)
         cancelConnectingTimeout()
         cancelHandshakeTimeout()
         cancelProcessingTimeout()

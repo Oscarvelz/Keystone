@@ -95,10 +95,10 @@ fun MainSettingsScreen(
             Defaults.PREF_LAST_SPONSOR_DIALOG_SHOWN
         )
         var settingsOpenCount by remember { mutableStateOf(prefs.getInt("settings_open_count", 0)) }
-        // Show the changelog once per version, but not on a fresh install (no earlier settings open)
-        val whatsNewPending = remember {
-            prefs.getInt(Settings.PREF_LAST_WHATS_NEW_VERSION, 0) < BuildConfig.VERSION_CODE
-        }
+        // Keystone does not auto-show the base's changelog: those entries
+        // are the base project's news, not Keystone's, and the dialog
+        // greeted Oscar with them on 2026-12-24 as if they were ours.
+        val whatsNewPending = false
         var showWhatsNew by rememberSaveable { mutableStateOf(false) }
         if (whatsNewPending) {
             LaunchedEffect(Unit) {
