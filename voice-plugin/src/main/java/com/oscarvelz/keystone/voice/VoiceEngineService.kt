@@ -146,6 +146,7 @@ class VoiceEngineService : Service() {
         override fun release() = releaseRecognizer()
 
         override fun startBackgroundSession(config: VoiceSessionConfig, callback: IVoiceCallback) {
+            Journal.log(this@VoiceEngineService, "bg session: start requested")
             if (sessionRunning || bgRunning) {
                 callback.onError(VoiceConstants.VOICE_ERROR_UNKNOWN, "A session is already running")
                 return
@@ -532,6 +533,7 @@ class VoiceEngineService : Service() {
                 return
             }
             startForegroundRecording()
+            Journal.log(this, "bg session: recording, foreground service up")
 
             val minBuffer = AudioRecord.getMinBufferSize(sampleRate, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT)
             val bufferSize = maxOf(minBuffer, sampleRate * 2)

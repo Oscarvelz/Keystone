@@ -118,6 +118,14 @@ class VoiceInputManager(
     /** true while the plugin records by itself (background-capable session) */
     private var sessionIsBackground = false
 
+    /**
+     * The keyboard went away while a dictation was still starting (the
+     * plugin connection or the handshake had not landed yet). The start is
+     * allowed to finish without a view: the moment it lands it is detached
+     * into the plugin's keeping instead of being cancelled.
+     */
+    @Volatile private var detachedWhileStarting = false
+
     private var audioRecord: AudioRecord? = null
     private var audioPipeWriteSide: ParcelFileDescriptor? = null
     private var audioPipeReadSide: ParcelFileDescriptor? = null
@@ -239,6 +247,17 @@ class VoiceInputManager(
                     mainHandler.post {
                         if (activeSessionId == sessionId && state == VoiceState.CONNECTING_PLUGIN) {
                             initiateSessionHandshake(sessionId)
+                            if (detachedWhileStarting) {
+                                // The view is already gone: hand the session
+                                // that just started to the plugin's keeping.
+                                // When the handshake fell back to the pipe,
+                                // there is nothing detachable; the local
+                                // session is closed so its pipe ends it.
+                                if (!detachIfBackground()) {
+                                    cleanupSession()
+                                    updateState(VoiceState.IDLE)
+                                }
+                            }
                         }
                     }
                 }
@@ -359,8 +378,17 @@ class VoiceInputManager(
             override fun onSessionStarted() {
                 mainHandler.post {
                     if (activeSessionId == sessionId) {
-                        cancelHandshakeTimeout()
-                        updateState(VoiceState.RECORDING)
+                        if (detachedWhileStarting) {
+                            // The start landed after the view went away:
+                            // detach instead of entering the recording state
+                            // of a keyboard nobody can see.
+                            if (sessionIsBackground) pluginManager.detachBackgroundCallback()
+                            cleanupSession()
+                            updateState(VoiceState.IDLE)
+                        } else {
+                            cancelHandshakeTimeout()
+                            updateState(VoiceState.RECORDING)
+                        }
                     }
                 }
             }
@@ -964,8 +992,20 @@ class VoiceInputManager(
     }
 
     @JvmOverloads
-    fun cancelVoice(notifyIdle: Boolean = true) {
+    fun cancelVoice(notifyIdle: Boolean = true, hard: Boolean = false) {
         Log.i(TAG, "cancelVoice() called, state=$state, isOnline=$isCurrentSessionOnline")
+        if (!hard && (detachedWhileStarting ||
+                (sessionIsBackground && (state == VoiceState.RECORDING || state == VoiceState.STARTING_SESSION)))
+        ) {
+            // A view-side cancel must not kill a dictation the plugin records
+            // on its own: detach it instead. This also covers the calls that
+            // arrive right after the window hides (the memory trim at
+            // UI_HIDDEN reached this method after the detach and murdered
+            // the session it had just saved). Only an explicit cancel from
+            // the voice panel, or release(), passes hard = true.
+            detachIfBackground()
+            return
+        }
         if (state != VoiceState.IDLE || isRecording.get() || audioThread != null || audioRecord != null) {
             val wasOffline = !isCurrentSessionOnline
             cleanupSession()
@@ -988,6 +1028,20 @@ class VoiceInputManager(
      * cancel as usual.
      */
     fun detachIfBackground(): Boolean {
+        if (state == VoiceState.CONNECTING_PLUGIN || (state == VoiceState.STARTING_SESSION && !sessionIsBackground)) {
+            // The dictation has not reached the plugin yet: cancelling here
+            // killed every cold-start dictation the moment the view closed
+            // (Oscar's test of 2026-12-24: the plugin journal showed the
+            // bind and no session at all, and nothing formed at the top of
+            // his screen). Let the start finish without a view; when it
+            // lands, onPluginConnected / onSessionStarted detaches it into
+            // the plugin's keeping.
+            detachedWhileStarting = true
+            cancelConnectingTimeout()
+            cancelHandshakeTimeout()
+            Log.i(TAG, "Keyboard going away while the dictation starts: the start continues in the background")
+            return true
+        }
         if (!sessionIsBackground) return false
         if (state != VoiceState.RECORDING && state != VoiceState.STARTING_SESSION) return false
         Log.i(TAG, "Keyboard going away: background dictation continues in the plugin")
@@ -1445,6 +1499,7 @@ class VoiceInputManager(
         isCurrentSessionOnline = false
         isKeepScreenOnLeaseActive = false
         sessionIsBackground = false
+        detachedWhileStarting = false
         pluginManager.setConnectionListener(null)
         stopAudioLoop()
         closeQuietly(audioPipeReadSide)
@@ -1481,7 +1536,7 @@ class VoiceInputManager(
     }
 
     fun release() {
-        cancelVoice()
+        cancelVoice(hard = true)
         coroutineScope.cancel()
         pluginManager.release()
     }

@@ -648,14 +648,14 @@ class LatinIME : InputMethodService(),
                     VoiceInputManager.VoiceState.CONNECTING_PLUGIN, VoiceInputManager.VoiceState.STARTING_SESSION -> {
                         strip.showVoiceStatus(
                             getString(R.string.voice_status_connecting), false,
-                            { voiceInputManager?.stopVoice() }, { voiceInputManager?.cancelVoice() },
+                            { voiceInputManager?.stopVoice() }, { voiceInputManager?.cancelVoice(hard = true) },
                             VoiceVisualizerView.Mode.CONNECTING
                         )
                     }
                     VoiceInputManager.VoiceState.RECORDING -> {
                         strip.showVoiceStatus(
                             getString(R.string.voice_status_listening), false,
-                            { voiceInputManager?.stopVoice() }, { voiceInputManager?.cancelVoice() },
+                            { voiceInputManager?.stopVoice() }, { voiceInputManager?.cancelVoice(hard = true) },
                             VoiceVisualizerView.Mode.RECORDING,
                             { voiceInputManager?.currentAudioLevel ?: 0f }
                         )
@@ -663,7 +663,7 @@ class LatinIME : InputMethodService(),
                     VoiceInputManager.VoiceState.PROCESSING_FINAL -> {
                         strip.showVoiceStatus(
                             getString(R.string.voice_status_processing), true,
-                            null, { voiceInputManager?.cancelVoice() },
+                            null, { voiceInputManager?.cancelVoice(hard = true) },
                             VoiceVisualizerView.Mode.PROCESSING
                         )
                     }
