@@ -961,11 +961,14 @@ class VoiceInputManager(
                 processOnlineTranscription()
             } else if (!piecewiseActive) {
                 if (sessionIsBackground) {
-                    // Stop our own capture service (closing the pipe is
-                    // the plugin's end-of-audio signal) and end the pipe
-                    // session the plugin is transcribing.
-                    BackgroundCaptureService.stop(ims)
-                    pluginManager.stopSession()
+                    // End our own capture gracefully: the ring drains into
+                    // the pipe and its closing is the plugin's end-of-audio
+                    // signal, so the plugin flushes everything it received
+                    // and ends the session itself. (Calling stopSession
+                    // here would race the drain and cut its tail.)
+                    val dropped = BackgroundCaptureService.droppedBytes
+                    if (dropped > 0) pluginManager.note("capture ring overflowed: ${dropped / 2 / 16000}s of audio dropped")
+                    BackgroundCaptureService.finish()
                 } else pluginManager.stopSession()
             }
             // transcribing while speaking: the end of the recording is reported by the audio thread
