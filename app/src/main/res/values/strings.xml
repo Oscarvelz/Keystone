@@ -540,6 +540,8 @@
     <string name="number_row">Number row</string>
     <!-- Description of the settings to enable number row -->
     <string name="number_row_summary">Always show number row</string>
+    <string name="arrow_row">Cursor arrow row</string>
+    <string name="arrow_row_summary">Show a bottom row with the four cursor arrows</string>
     <!-- Title of the setting to replace the top row in symbols layout with number row -->
     <string name="number_row_in_symbols">Show number row in symbols view</string>
     <!-- Title of the setting to replace the top row in symbols layout with number row -->

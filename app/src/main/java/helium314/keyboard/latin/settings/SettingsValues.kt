@@ -84,6 +84,7 @@ open class SettingsValues(
     val mLocalizedNumberRow: Boolean
     val mLocalizedNumbersInPopups: Boolean
     val mShowNumberRowHints: Boolean
+    val mShowArrowRow: Boolean
     val mShowsHints: Boolean
     val mShowsPopupHints: Boolean
     val mShowTldPopupKeys: Boolean
@@ -321,6 +322,7 @@ open class SettingsValues(
         mLocalizedNumberRow = getHasLocalizedNumberRow(selectedSubtype, prefs)
         mLocalizedNumbersInPopups = getHasLocalizedNumbersInPopups(selectedSubtype, prefs)
         mShowNumberRowHints = prefs.getBoolean(Settings.PREF_SHOW_NUMBER_ROW_HINTS, Defaults.PREF_SHOW_NUMBER_ROW_HINTS)
+        mShowArrowRow = prefs.getBoolean(Settings.PREF_SHOW_ARROW_ROW, Defaults.PREF_SHOW_ARROW_ROW)
         mShowsHints = prefs.getBoolean(Settings.PREF_SHOW_HINTS, Defaults.PREF_SHOW_HINTS)
         mShowsPopupHints = prefs.getBoolean(Settings.PREF_SHOW_POPUP_HINTS, Defaults.PREF_SHOW_POPUP_HINTS)
         mShowTldPopupKeys = prefs.getBoolean(Settings.PREF_SHOW_TLD_POPUP_KEYS, Defaults.PREF_SHOW_TLD_POPUP_KEYS)

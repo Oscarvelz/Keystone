@@ -70,6 +70,22 @@ class KeyboardParser(private val params: KeyboardParams, private val context: Co
         }
         val baseKeys = LayoutParser.parseLayout(layoutType, params, context)
         val keysInRows = createRows(baseKeys)
+        // Keystone's cursor arrow row (Oscar's order, 2026-12-26, from his
+        // photo of the Samsung board): four wide keys under the spacebar
+        // row, in the photo's order (up, down, left, right), moving the
+        // cursor and repeating when held. It joins before the height
+        // rescale below so the engine's own row math absorbs it, like
+        // the number row. On by default; its switch sits beside the
+        // number row's in Preferences.
+        if (Settings.getValues().mShowArrowRow && params.mId.isAlphaOrSymbolKeyboard
+            && !params.isHexagonal && !params.mId.isKanaGrid) {
+            keysInRows.add(arrayListOf(
+                TextKeyData(type = KeyType.CHARACTER, code = KeyCode.ARROW_UP, label = "▲", width = 0.25f).toKeyParams(params),
+                TextKeyData(type = KeyType.CHARACTER, code = KeyCode.ARROW_DOWN, label = "▼", width = 0.25f).toKeyParams(params),
+                TextKeyData(type = KeyType.CHARACTER, code = KeyCode.ARROW_LEFT, label = "◀", width = 0.25f).toKeyParams(params),
+                TextKeyData(type = KeyType.CHARACTER, code = KeyCode.ARROW_RIGHT, label = "▶", width = 0.25f).toKeyParams(params)
+            ))
+        }
         val heightRescale: Float
         if (params.mId.isEmojiClipBottomRow) {
             val dims = KeyboardBottomRowGeometry.getDimensions(context, Settings.getValues())

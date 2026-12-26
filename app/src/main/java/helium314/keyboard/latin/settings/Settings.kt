@@ -478,6 +478,7 @@ class Settings private constructor() : SharedPreferences.OnSharedPreferenceChang
         const val PREF_LOCALIZED_NUMBER_ROW = "localized_number_row"
         const val PREF_LOCALIZED_NUMBERS_IN_POPUPS = "localized_numbers_in_popups"
         const val PREF_SHOW_NUMBER_ROW_HINTS = "show_number_row_hints"
+        const val PREF_SHOW_ARROW_ROW = "show_arrow_row"
         const val PREF_CUSTOM_CURRENCY_KEY = "custom_currency_key"
 
         const val PREF_SHOW_HINTS = "show_hints"

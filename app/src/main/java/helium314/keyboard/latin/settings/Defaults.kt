@@ -207,6 +207,7 @@ object Defaults {
     const val PREF_LOCALIZED_NUMBER_ROW = true
     const val PREF_LOCALIZED_NUMBERS_IN_POPUPS = true
     const val PREF_SHOW_NUMBER_ROW_HINTS = false
+    const val PREF_SHOW_ARROW_ROW = true
     const val PREF_CUSTOM_CURRENCY_KEY = ""
     const val PREF_SHOW_HINTS = true
     const val PREF_POPUP_KEYS_ORDER = POPUP_KEYS_ORDER_DEFAULT
