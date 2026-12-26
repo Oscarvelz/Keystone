@@ -36,8 +36,8 @@ android {
         // phone can prove an update is really newer (his catch of
         // 2026-12-21: identical versions made every APK look unchanged).
         // Keystone 1.0 = the base as born; bump on every shipped wave.
-        versionCode = 4469
-        versionName = "1.1.7"
+        versionCode = 4470
+        versionName = "1.1.8"
 
         proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         

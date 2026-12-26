@@ -99,6 +99,7 @@ fun PreferencesScreen(
             // Additional keys
             R.string.settings_category_additional_keys,
             Settings.PREF_SHOW_NUMBER_ROW,
+            Settings.PREF_SHOW_ARROW_ROW,
             Settings.PREF_SHOW_LANGUAGE_SWITCH_KEY,
             Settings.PREF_SPACE_LONG_PRESS,
             if (SubtypeSettings.getEnabledSubtypes(true).any { it.locale().language in localesWithLocalizedNumberRow })
