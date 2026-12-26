@@ -273,13 +273,18 @@ class VoiceEngineService : Service() {
                         debug = false,
                         modelType = "nemo_transducer"
                     ),
-                    decodingMethod = "greedy_search"
+                    // Beam search hears better than the greedy pass: it
+                    // keeps four candidate readings of each segment
+                    // instead of committing to the first. It costs time
+                    // per segment, which dictation can pay.
+                    decodingMethod = "modified_beam_search",
+                    maxActivePaths = 4
                 )
                 OfflineRecognizer(config = config).also {
                     recognizer = it
                     loadedGeneration = ModelStore.generation(this@VoiceEngineService)
                     lastError = null
-                    Journal.log(this, "engine init: ready (${ModelStore.identity(this@VoiceEngineService)})")
+                    Journal.log(this, "engine init: ready (${ModelStore.identity(this@VoiceEngineService)}, beam=4, segments from ${MIN_SEGMENT_MS / 1000f}s)")
                 }
             } catch (e: Exception) {
                 Log.e(TAG, "recognizer init failed", e)
@@ -675,9 +680,9 @@ class VoiceEngineService : Service() {
 
     companion object {
         private const val TAG = "KeystoneVoice"
-        private const val MIN_SEGMENT_MS = 2500
+        private const val MIN_SEGMENT_MS = 4000
         private const val MAX_SEGMENT_MS = 12000
-        private const val QUIET_MS = 500
+        private const val QUIET_MS = 750
         private const val QUIET_LEVEL = 350
         private const val PARTIAL_EVERY_MS = 1500L
         private const val BG_CHANNEL_ID = "keystone_recording"
