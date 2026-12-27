@@ -1153,6 +1153,37 @@ class KeyboardSwitcher private constructor() : KeyboardState.SwitchActions {
         reloadKeyboard()
     }
 
+    // Keystone's resize mode (SwiftKey's shape, Oscar's order of
+    // 2026-12-27): the overlay lives on the input view, above the keys,
+    // and dies with it; onCreateInputView drops the reference.
+    private var mResizeOverlay: helium314.keyboard.latin.KeyboardResizeOverlay? = null
+
+    fun toggleKeyboardResizeOverlay() {
+        if (mResizeOverlay?.isShowing == true) hideKeyboardResizeOverlay()
+        else showKeyboardResizeOverlay()
+    }
+
+    fun showKeyboardResizeOverlay() {
+        val inputView = mCurrentInputView ?: return
+        // the floating keyboard already has its own drag resize
+        if (FloatingKeyboardManager.isFloatingMode(inputView.context)) return
+        val overlay = mResizeOverlay ?: helium314.keyboard.latin.KeyboardResizeOverlay(inputView.context)
+            .also { mResizeOverlay = it }
+        if (overlay.parent !== inputView) {
+            (overlay.parent as? ViewGroup)?.removeView(overlay)
+            inputView.addView(overlay, FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT))
+        }
+        overlay.showOverlay()
+        overlay.bringToFront()
+    }
+
+    fun hideKeyboardResizeOverlay() {
+        mResizeOverlay?.hideOverlay()
+    }
+
+    fun isResizeOverlayShowing(): Boolean = mResizeOverlay?.isShowing == true
+
     fun reloadKeyboard() {
         if (mCurrentInputView == null) return
         KeyboardLayoutSet.clearKeyboardCache()
@@ -1378,6 +1409,7 @@ class KeyboardSwitcher private constructor() : KeyboardState.SwitchActions {
 
     @SuppressLint("InflateParams")
     fun onCreateInputView(displayContext: Context, isHardwareAcceleratedDrawingEnabled: Boolean): View {
+        mResizeOverlay = null
         mCurrentInputView?.removeAllViews()
         mKeyboardView?.closing()
         PointerTracker.clearOldViewData()

@@ -167,6 +167,7 @@ class KeyboardIconsSet private constructor() {
                     ToolbarKey.PASTE -> R.drawable.sym_keyboard_paste
                     ToolbarKey.ONE_HANDED -> R.drawable.sym_keyboard_start_onehanded_holo
                     ToolbarKey.FLOATING -> R.drawable.ic_drag_indicator
+                    ToolbarKey.RESIZE -> R.drawable.ic_floating_resize
                     ToolbarKey.INCOGNITO -> R.drawable.ic_incognito_final
                     ToolbarKey.TOUCHPAD -> R.drawable.ic_touchpad
                     ToolbarKey.TEXT_EDIT -> R.drawable.ic_text_edit
@@ -252,6 +253,7 @@ class KeyboardIconsSet private constructor() {
                     ToolbarKey.PASTE -> R.drawable.sym_keyboard_paste
                     ToolbarKey.ONE_HANDED -> R.drawable.sym_keyboard_start_onehanded_lxx
                     ToolbarKey.FLOATING -> R.drawable.ic_drag_indicator
+                    ToolbarKey.RESIZE -> R.drawable.ic_floating_resize
                     ToolbarKey.INCOGNITO -> R.drawable.ic_incognito_final
                     ToolbarKey.TOUCHPAD -> R.drawable.ic_touchpad
                     ToolbarKey.TEXT_EDIT -> R.drawable.ic_text_edit
@@ -337,6 +339,7 @@ class KeyboardIconsSet private constructor() {
                     ToolbarKey.PASTE -> R.drawable.sym_keyboard_paste_rounded
                     ToolbarKey.ONE_HANDED -> R.drawable.sym_keyboard_start_onehanded_rounded
                     ToolbarKey.FLOATING -> R.drawable.ic_drag_indicator
+                    ToolbarKey.RESIZE -> R.drawable.ic_floating_resize
                     ToolbarKey.INCOGNITO -> R.drawable.ic_incognito_final
                     ToolbarKey.TOUCHPAD -> R.drawable.ic_touchpad_rounded
                     ToolbarKey.TEXT_EDIT -> R.drawable.ic_text_edit

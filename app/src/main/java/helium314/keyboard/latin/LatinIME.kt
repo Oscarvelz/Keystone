@@ -1113,6 +1113,7 @@ class LatinIME : InputMethodService(),
     override fun onWindowHidden() {
         super.onWindowHidden()
         Log.i(TAG, "onWindowHidden")
+        keyboardSwitcher.hideKeyboardResizeOverlay()
         keyboardSwitcher.onHideWindow()
         if (isShowingOptionDialog()) {
             try {
@@ -2254,6 +2255,10 @@ class LatinIME : InputMethodService(),
         if (keyCode == KeyEvent.KEYCODE_BACK && isShowingOptionDialog()) {
             optionsDialog?.dismiss()
             optionsDialog = null
+            return true
+        }
+        if (keyCode == KeyEvent.KEYCODE_BACK && keyboardSwitcher.isResizeOverlayShowing()) {
+            keyboardSwitcher.hideKeyboardResizeOverlay()
             return true
         }
         if (keyCode == KeyEvent.KEYCODE_BACK && keyboardSwitcher.isOcrShowing) {

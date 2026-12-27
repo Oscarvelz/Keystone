@@ -357,6 +357,10 @@ class KeyboardActionListenerImpl(private val latinIME: LatinIME, private val inp
                 keyboardSwitcher.mainKeyboardView?.invalidateAllKeys()
                 return
             }
+            KeyCode.TOGGLE_RESIZE_MODE -> {
+                keyboardSwitcher.toggleKeyboardResizeOverlay()
+                return
+            }
             KeyCode.TOGGLE_TOUCHPAD_MODE -> {
                 PointerTracker.sPersistentTouchpadModeActive = !PointerTracker.sPersistentTouchpadModeActive
                 if (PointerTracker.sPersistentTouchpadModeActive) {

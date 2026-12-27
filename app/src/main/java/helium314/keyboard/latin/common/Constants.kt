@@ -239,6 +239,7 @@ object Constants {
             KeyCode.TOGGLE_ONE_HANDED_MODE -> "toggleOneHandedMode"
             KeyCode.SWITCH_ONE_HANDED_MODE -> "switchOneHandedMode"
             KeyCode.TOGGLE_FLOATING_KEYBOARD -> "toggleFloatingKeyboard"
+            KeyCode.TOGGLE_RESIZE_MODE -> "toggleResizeMode"
             KeyCode.SPLIT_LAYOUT -> "splitLayout"
             KeyCode.NUMPAD -> "numpad"
             KeyCode.SWITCH_TO_USER_IME -> "switchToUserIme"
